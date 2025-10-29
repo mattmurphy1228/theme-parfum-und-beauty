@@ -1,0 +1,585 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero_QjFAb43": {
+      "type": "hero",
+      "blocks": {
+        "slide_FDjDjk": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "upper_title": "",
+            "heading": "Late Summer Sale",
+            "text": "Genießen Sie den Spätsommer! Jetzt mit 19 % Rabatt auf Düfte und Pflegeprodukte dieser Kollektion. Rabattcode: LATESUMMER",
+            "button_text": "Shoppen",
+            "button_link": "https://www.dasparfum-beauty.de/collections/late-summer-essentials",
+            "mobile_image": "shopify://shop_images/LaterSummerEssentials.jpg",
+            "featured_video": "",
+            "video_hosted": "shopify://files/videos/Late Summer Essentials.mp4"
+          }
+        },
+        "slide_tgyPrh": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "upper_title": "",
+            "heading": "Founder's Summer Favourites",
+            "text": "Sommerfrische für Ihre Sinne – Entdecken Sie die Lieblingsprodukte unserer Gründerin. Von Sommersparfums bis Beauty-Refresh.",
+            "button_text": "Shoppen",
+            "button_link": "https://www.dasparfum-beauty.de/collections/liljanas-sommerfavoriten",
+            "featured_video": "",
+            "video_hosted": "shopify://files/videos/Liljanas Spring Favorites 2025.mp4"
+          }
+        },
+        "slide_TyqfjL": {
+          "type": "slide",
+          "settings": {
+            "upper_title": "Neu bei uns",
+            "heading": "Westman Atelier",
+            "text": "Ein strahlender Teint und cremige Texturen: Die ikonischen Clean-Make-up-Produkte von Star-Visagistin Gucci Westman.",
+            "button_text": "SHOPPEN",
+            "button_link": "https://www.dasparfum-beauty.de/pages/westman-atelier",
+            "mobile_image": "shopify://shop_images/Westman_Atelier_Makeup.jpg",
+            "desktop_image_left": "shopify://shop_images/Gucci_Westman_Atelier_Makeup.jpg",
+            "desktop_image_right": "shopify://shop_images/Westman_Atelier_Makeup_Beauty.jpg",
+            "featured_video": ""
+          }
+        },
+        "slide_qfwArk": {
+          "type": "slide",
+          "settings": {
+            "upper_title": "Für den Sommer",
+            "heading": "Glowing Stillness",
+            "text": "Entdecken Sie edle Sonnenpflege, luxuriöse Düfte und Pflegeprodukte, die Ihre Haut zum Strahlen bringen.",
+            "button_text": "Shoppen",
+            "button_link": "https://www.dasparfum-beauty.de/collections/glowing-stillness",
+            "mobile_image": "shopify://shop_images/Glowing_Stillness_Beauty_DPB.jpg",
+            "desktop_image_left": "shopify://shop_images/Glowing_Stillness_Sun.jpg",
+            "desktop_image_right": "shopify://shop_images/Glowing_Stillness_Beauty_DPB_Parfum.jpg",
+            "featured_video": ""
+          }
+        },
+        "slide_9P8XQd": {
+          "type": "slide",
+          "settings": {
+            "upper_title": "Entspannende Teesorten",
+            "heading": "Slow Summer mit Team Dr. Joseph",
+            "text": "",
+            "button_text": "Shoppen",
+            "button_link": "https://www.dasparfum-beauty.de/collections/tee-team-dr-joseph",
+            "mobile_image": "shopify://shop_images/Team_Dr_Joseph_Tea.jpg",
+            "desktop_image_left": "shopify://shop_images/Tea_Team_Dr_Joseph.jpg",
+            "desktop_image_right": "shopify://shop_images/Tee_von_Team_Dr_Joseph.jpg",
+            "featured_video": ""
+          }
+        },
+        "slide_aydMnX": {
+          "type": "slide",
+          "settings": {
+            "upper_title": "Duft und Frische",
+            "heading": "Sommerliche Hair and Body Mists",
+            "text": "",
+            "button_text": "Shoppen",
+            "button_link": "https://www.dasparfum-beauty.de/collections/hair-body-mist-summer",
+            "mobile_image": "shopify://shop_images/Summer_Mists_Hair_and_Body.jpg",
+            "desktop_image_left": "shopify://shop_images/Summer_Mists_Parfum.jpg",
+            "desktop_image_right": "shopify://shop_images/Summer_Mists_Bois_Hair_and_Body.jpg",
+            "featured_video": ""
+          }
+        },
+        "slide_BpceQ9": {
+          "type": "slide",
+          "settings": {
+            "upper_title": "Haarpflege mit Oribe",
+            "heading": "The Quiet Cut",
+            "text": "Exklusive Oribe-Pflege für Volumen, Leichtigkeit und eleganten Halt.",
+            "button_text": "Shoppen",
+            "button_link": "https://www.dasparfum-beauty.de/collections/the-quiet-cut-oribe",
+            "mobile_image": "shopify://shop_images/Orib_Haircare_Woman.jpg",
+            "desktop_image_left": "shopify://shop_images/Orib_Haircare.jpg",
+            "desktop_image_right": "shopify://shop_images/The_Quiet_Cut_Oribe_Haircare_Styling.jpg",
+            "featured_video": ""
+          }
+        },
+        "slide_U6ALLy": {
+          "type": "slide",
+          "settings": {
+            "upper_title": "",
+            "heading": "Ahoi, Amour!",
+            "text": "Eine olfaktorische Reise entlang der schönsten Küsten Europas. Entdecken Sie stilvolle Parfums mit mediterranen Esprit.",
+            "button_text": "Shoppen",
+            "button_link": "https://www.dasparfum-beauty.de/collections/ahoi-amour-parfum-summer",
+            "mobile_image": "shopify://shop_images/Ahoi_Amour_Parfum_Summer.jpg",
+            "desktop_image_left": "shopify://shop_images/Ahoi_Amour_Perfume.jpg",
+            "desktop_image_right": "shopify://shop_images/Ahoi_Amour_Parfum.jpg",
+            "featured_video": ""
+          }
+        },
+        "slide_DUwEm6": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "upper_title": "",
+            "heading": "Bois Impérial: 10ml Travel Size gratis",
+            "text": "Erleben Sie die exklusive Bois Impérial Kollektion. Beim Kauf von zwei Produkten erhalten Sie das Parfum als 10ml Travel Size gratis dazu.",
+            "button_text": "SHOPPEN",
+            "button_link": "https://www.dasparfum-beauty.de/collections/bois-imperial",
+            "mobile_image": "shopify://shop_images/Bois_Imperial_Collection.jpg",
+            "desktop_image_left": "shopify://shop_images/Bois_Imperial_Collection_Parfum.jpg",
+            "desktop_image_right": "shopify://shop_images/Bois_Imperial_Parfum.jpg",
+            "featured_video": ""
+          }
+        },
+        "slide_zjaDmg": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "upper_title": "Frühlingsparfums",
+            "heading": "Lieblingsdüfte unseres Teams",
+            "text": "",
+            "button_text": "SHOPPEN",
+            "button_link": "https://www.dasparfum-beauty.de/collections/parfums-fruehling",
+            "mobile_image": "shopify://shop_images/Empfehlung-Fruehling-Parfum.jpg",
+            "desktop_image_left": "shopify://shop_images/Fruehlingparfums-des-Teams.jpg",
+            "desktop_image_right": "shopify://shop_images/Parfums-fuer-den-Fruehling-team.jpg",
+            "featured_video": ""
+          }
+        },
+        "slide_rNjEQz": {
+          "type": "slide",
+          "settings": {
+            "upper_title": "",
+            "heading": "Casa Far Niente",
+            "text": "Italienische Eleganz, Pariser Parfümkunst & Made in Germany",
+            "button_text": "Shoppen",
+            "button_link": "https://www.dasparfum-beauty.de/collections/casa-far-niente",
+            "featured_video": "",
+            "video_hosted": "shopify://files/videos/Casa Far Niente_dfd3a56e-7826-4946-964c-00608ecdc637.mp4"
+          }
+        },
+        "slide_etCgpN": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "upper_title": "29.11. bis 02.12.",
+            "heading": "BLACK WEEKEND",
+            "text": "Nur für kurze Zeit: 20% Rabatt auf  Nischenparfums, Beautyprodukte und Raumdüfte. Nur solange der Vorrat reicht!",
+            "button_text": "CODE: Black20",
+            "button_link": "https://www.dasparfum-beauty.de/discount/Black20",
+            "mobile_image": "shopify://shop_images/BlackWeekend24-Mobile.jpg",
+            "desktop_image_left": "shopify://shop_images/BlackFridayDPB2024.jpg",
+            "desktop_image_right": "shopify://shop_images/BlackWeekend24Header.jpg",
+            "featured_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_FDjDjk",
+        "slide_tgyPrh",
+        "slide_TyqfjL",
+        "slide_qfwArk",
+        "slide_9P8XQd",
+        "slide_aydMnX",
+        "slide_BpceQ9",
+        "slide_U6ALLy",
+        "slide_DUwEm6",
+        "slide_zjaDmg",
+        "slide_rNjEQz",
+        "slide_etCgpN"
+      ],
+      "settings": {
+        "slider_speed": 10
+      }
+    },
+    "brands_slider_Jedi87": {
+      "type": "brands-slider",
+      "settings": {
+        "vendor_list": [
+          "diptyque",
+          "byredo",
+          "xerjoff",
+          "ligne-st-barth",
+          "bdk",
+          "comfort-zone",
+          "augustinus-bader",
+          "memo-paris"
+        ]
+      }
+    },
+    "featured_collection_jRiQHX": {
+      "type": "featured-collection",
+      "settings": {
+        "is_vendor_collection": false,
+        "heading": "Top-Kategorien",
+        "sub_text": "",
+        "collection_list": [
+          "parfums",
+          "gesichtspflege",
+          "koerperpflege",
+          "raumduefte",
+          "herren-parfum"
+        ]
+      }
+    },
+    "image_with_text_hM6QmM": {
+      "type": "image-with-text",
+      "disabled": true,
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Bois-Imperial-Kollektion.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die Bois Imperial Kollektion: Travel Size Parfum jetzt gratis sichern",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Vom eleganten <a href=\"/products/bois-imperial\" title=\"Bois Imperial\"><strong>Bois Imperial Parfum</strong></a> über das intensivere Extrait de Parfum bis hin zur wohltuenden <a href=\"/products/bois-imperial-flussige-hand-und-korperseife\" title=\"Bois Imperial Flüssige Hand- und Körperseife\"><strong>Hand- und Körperseife</strong></a>, der verführerischen Kerze und dem parfümierten Waschmittel – jedes Produkt verleiht Ihrem Alltag einen Hauch von Luxus. Profitieren Sie jetzt von einer exklusiven Aktion: Beim Kauf von zwei Produkten aus der Bois Impérial Kollektion im Gesamtwert von mindestens 100 Euro, erhalten Sie das Bois Impérial Parfum als <a href=\"/collections/bois-imperial\" title=\"Bois Imperial: 10ml Travel Size Parfum gratis sichern\"><strong>10ml Travel Size gratis</strong></a> dazu.</p>",
+        "verlinkung": "button",
+        "btn_text": "Produkte entdecken",
+        "btn_link": "shopify://collections/bois-imperial",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_CyfXRU": {
+      "type": "image-with-text",
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#FFFFFF",
+        "main_image": "shopify://shop_images/Korres-Gesichtspflege-Discount.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "25 % Rabatt! Entdecken Sie die Gesichtspflege von Korres ",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Gönnen Sie Ihrer Haut eine Auszeit mit den natürlichen Pflegehighlights von Korres. Inspiriert von der griechischen Natur, vereinen die Produkte wertvolle Pflanzenextrakte mit moderner Hautpflegeforschung. Mit feuchtigkeitsspendende Cremes, sanfte Reinigungsprodukte oder intensive Anti-Aging-Formeln bietet die passende Pflege für jeden Hauttyp. Die leichten Texturen und wohltuenden Düfte verwandeln Ihre Pflegeroutine in einen Moment purer Entspannung. Mit dem Code <a href=\"https://www.dasparfum-beauty.de/discount/KORRES25?redirect=%2Fcollections%2Fkorres-gesichtspflege\" title=\"https://www.dasparfum-beauty.de/discount/KORRES25?redirect=%2Fcollections%2Fkorres-gesichtspflege\"><strong>KORRES25</strong></a> erhalten Sie 25 % Rabatt auf die gesamte Gesichtspflege von Korres.</p>",
+        "verlinkung": "button",
+        "btn_text": "Produkte entdecken",
+        "btn_link": "shopify://collections/korres-gesichtspflege",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_Ldi8rb": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/The_Quiet_Cut_Oribe_Haarpflege.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "The Quiet Cut: Mühelos Haarpflege und Styling mit Oribe",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Manche Veränderungen beginnen leise und entfalten gerade deshalb große Wirkung. „The Quiet Cut“ ist ein Statement für stilvolle Zurückhaltung, klare Linien und mühelose Eleganz. Inspiriert von diesem modernen Look, haben wir mit den Produkten von <a href=\"/collections/the-quiet-cut-oribe\" title=\"The Quiet Cut: Haarpflege mit Oribe\"><strong>Oribe</strong></a> eine exklusive Pflegeroutine zusammengestellt, die Volumen, Struktur und Leichtigkeit perfekt vereint. Ob beim täglichen Styling oder als schnelle Frischekur zwischendurch: Die ausgewählten Produkte schenken Ihrem Haar das gewisse Etwas, ohne viel Aufwand.</p>",
+        "verlinkung": "button",
+        "btn_text": "Produkte entdecken",
+        "btn_link": "shopify://collections/the-quiet-cut-oribe",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_77N7rB": {
+      "type": "image-with-text",
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Riva_Rush_Casa_Far_Niente.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Riva Rush von Casa Far Niente: Der Duft der italienischen Riviera",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><a href=\"/products/riva-rush-casa-far-niente\" title=\"Riva Rush Casa Far Niente\"><strong>Riva Rush</strong></a>  entführt Sie an einen perfekten Sommertag am Comer See in Italien. Die Sonne taucht das kristallklare Wasser in goldenes Licht, während Sie mit einem Boot sanft durch die Wellen gleiten. Die Luft ist durchzogen von erfrischendem Ingwer, kühler Minze, reifen Feigen und feinen Holznoten. Ein Duft, der die Freiheit und die Magie eines endlosen Sommerrausches einfängt.</p>",
+        "verlinkung": "button",
+        "btn_text": "Parfum entdecken",
+        "btn_link": "shopify://products/riva-rush-casa-far-niente",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_iCgErV": {
+      "type": "image-with-text",
+      "disabled": true,
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Sunkissed-Goddess-Kilian-Paris.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Erlebe die Sonne in einem Flakon: Sunkissed Goddess von Kilian Paris",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Lass dich von <a href=\"/products/sunkissed-goddess\" title=\"Sunkissed Goddess\"><strong>Sunkissed Goddess</strong></a> verführen – ein Duft, der wie ein warmes Sonnenbad auf der Haut wirkt. Mandarine und Bergamot eröffnen den Duft, während Tuberose und Gardenie eine blumige Tiefe schaffen. Abgerundet von Vanille und warmen Holznoten, hinterlässt dieser Duft eine unvergessliche, sinnliche Aura. Perfekt für die selbstbewusste Frau, die das Leben in vollen Zügen genießt und sich wie eine wahre Göttin fühlen möchte.</p>",
+        "verlinkung": "button",
+        "btn_text": "Parfum entdecken",
+        "btn_link": "shopify://products/sunkissed-goddess",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TzN9KC": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Sommerpflege-Routine-mit-Luce-di-Sorrento.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die perfekte Sommerpflege-Routine mit Luce di Sorrento",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Sonnige Tage, warme Temperaturen und salzige Luft – der Sommer stellt Ihre Haut vor besondere Herausforderungen. Die Pflegelinie von <a href=\"/collections/luce-di-sorrento\" title=\"Luce di Sorrento\"><strong>Luce di Sorrento</strong></a> verwöhnt sie mit mediterraner Leichtigkeit und luxuriöser Wirksamkeit. Kaltgepresstes Bio-Zitronenöl aus Sorrent, kombiniert mit hochwertigen Pflanzenextrakten und modernster Hautpflege-Technologie, sorgt für ein frisches, strahlendes Hautbild – ganz ohne schwere Texturen. Von der sanften Reinigung über intensive Feuchtigkeit bis hin zum natürlichen Glow: Diese Pflege-Routine bringt die Leuchtkraft Süditaliens direkt in Ihr Badezimmer.</p>",
+        "verlinkung": "button",
+        "btn_text": "Produkte entdecken",
+        "btn_link": "shopify://collections/luce-di-sorrento",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_Qk8kF7": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Ligne-St-Barth-Mann_f2a737ef-b7cb-43e4-a7e2-8bf7b109cc59.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Luxuspflege für den modernen Mann mit Ligne St Barth",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Entdecken Sie eine Pflegelinie, die ebenso kompromisslos wie stilvoll ist. <a href=\"/collections/ligne-st-barth-for-men\" title=\"Ligne St Barth for Men\"><strong>Ligne St Barth For Men</strong></a> vereint karibische Pflanzenkraft mit modernster Pflegekompetenz. Ob erfrischendes Duschgel, pflegende Body Lotion oder luxuriöse Parfums – jedes Produkt ist eine Hommage an einen karibischen Sommer. Die Texturen sind leicht, die Düfte markant und doch dezent. Inspiriert von Meer, Wind und tropischer Freiheit. Diese exklusive Kollektion schenkt Ihrer Haut Frische, Energie und ein gepflegtes Hautgefühl – Tag für Tag.</p>",
+        "verlinkung": "button",
+        "btn_text": "Produkte entdecken",
+        "btn_link": "shopify://collections/ligne-st-barth-for-men",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_eBQNxx": {
+      "type": "image-with-text",
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Koerperpflege_Body_Ritual_Sommer.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Körperpflege: Ihr Body Ritual für den perfekten Sommer",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Lassen Sie Ihre Haut in diesem Sommer mit ausgewählten Pflegeprodukten strahlen. Entdecken Sie sinnliche Texturen und wirkungsvolle Formeln, die Ihre Haut intensiv pflegen und sie perfekt auf warme Tage vorbereiten. Ob sanftes Peeling, feuchtigkeitsspendende Lotion, hochwertiger Sonnenschutz oder ein erfrischender Körperspray – jedes Produkt schenkt Ihnen einen Moment purer Verwöhnung. Machen Sie Ihr tägliches Pflegeritual zu einem besonderen Erlebnis und genießen Sie den Sommer mit allen Sinnen.</p>",
+        "verlinkung": "button",
+        "btn_text": "PRODUKTE ENTDECKEN",
+        "btn_link": "shopify://collections/body-ritual-sommer",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_3gD66M": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Liljana_Fruehling_Favoriten.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Liljanas Skincare Routine: Lieblingsprodukte für eine strahlende Haut",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Entdecken Sie die Pflegeprodukte, die Liljana, die Gründerin von Das Parfum und Beauty, in ihrer täglichen Routine liebt. Vom feuchtigkeitsspendenden <a href=\"https://www.dasparfum-beauty.de/products/the-cream\" title=\"The Creme\"><strong>The Cream </strong></a>von Augustinus Bader bis hin zum Hautpflege-Must-Have, dem <a href=\"https://www.dasparfum-beauty.de/products/primary-serum\" title=\"Primary Serum\"><strong>Primary Serum </strong></a>von Valmont – diese Produkte sind die Grundlage für Liljanas strahlende Haut. Erfahren Sie, welche Produkte Liljana für eine frische, gepflegte Haut empfiehlt und bringen Sie Ihre Hautpflege auf das nächste Level.</p>",
+        "verlinkung": "button",
+        "btn_text": "Produkte entdecken",
+        "btn_link": "shopify://collections/liljanas-skincare-routine",
+        "less_padding": "none"
+      }
+    },
+    "banner_yeQzAd": {
+      "type": "banner",
+      "settings": {
+        "mobile_img": "shopify://shop_images/Aedes_de_Venustas_Brand_of_the_Month_Parfum.jpg",
+        "desktop_img": "shopify://shop_images/Aedes_de_Venustas_Brand_of_the_Month_Parfum_und_Beauty.jpg",
+        "heading": "Brand of the Month: Aedes de Venustas",
+        "text": "Die Düfte von Aedes de Venustas stehen für avantgardistische Parfümkunst, bei der Eleganz auf Individualität trifft. Jedes Parfum ist eine Einladung zu einer sinnlichen Reise, komponiert von Meisterparfümeuren, getragen von seltenen Ingredienzien und verpackt in ikonischem Design. Seit der Gründung 1995 in New York hat sich die Marke einen Ruf für außergewöhnliche Düfte erarbeitet.",
+        "btn1_text": "Shoppen",
+        "btn1_link": "shopify://collections/aedes-de-venustas",
+        "btn2_text": "Mehr zur brand",
+        "btn2_link": "shopify://pages/aedes-de-venustas"
+      }
+    },
+    "top_brands_qH4q9n": {
+      "type": "top-brands",
+      "settings": {
+        "heading": "Top-Brands",
+        "vendor_collections": [
+          "team-dr-joseph",
+          "augustinus-bader",
+          "valmont"
+        ]
+      }
+    },
+    "product_slider_8d6CAB": {
+      "type": "product-slider",
+      "disabled": true,
+      "settings": {
+        "featured_products": [],
+        "collection": "testing-collection",
+        "take_collection_data": false,
+        "heading": "Favoriten",
+        "upper_heading": "Must-haves",
+        "description": "<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt.</p>"
+      }
+    },
+    "featured_collection_WQFkyr": {
+      "type": "featured-collection",
+      "settings": {
+        "is_vendor_collection": true,
+        "heading": "Trending Now",
+        "sub_text": "",
+        "collection_list": [
+          "casa-far-niente",
+          "byredo-blanche",
+          "montale",
+          "marvis",
+          "diptyque-philosykos",
+          "bdk",
+          "bellekin",
+          "sabe-masson",
+          "looops",
+          "borntostandout",
+          "cire-trudon",
+          "ligne-st-barth",
+          "diptyque",
+          "byredo",
+          "augustinus-bader",
+          "comfort-zone"
+        ]
+      }
+    },
+    "storefront_magazin_bMg4qt": {
+      "type": "storefront-magazin",
+      "blocks": {
+        "blog_jfrGyN": {
+          "type": "blog",
+          "settings": {
+            "blog_entry": "magazin/glowing-stillness"
+          }
+        },
+        "blog_j9wjnX": {
+          "type": "blog",
+          "settings": {
+            "blog_entry": "magazin/philosykos-diptyque"
+          }
+        },
+        "blog_933zPc": {
+          "type": "blog",
+          "settings": {
+            "blog_entry": "magazin/hautpflege-routine-mann-fruehling-sommer"
+          }
+        }
+      },
+      "block_order": [
+        "blog_jfrGyN",
+        "blog_j9wjnX",
+        "blog_933zPc"
+      ],
+      "settings": {
+        "heading": "Das DPAB Magazin"
+      }
+    },
+    "usp_bar_ym8QMm": {
+      "type": "usp-bar",
+      "blocks": {
+        "usp_n9DkPp": {
+          "type": "usp",
+          "settings": {
+            "usp_svg": "shopify://shop_images/versand.svg",
+            "usp_text": "Kostenloser versand"
+          }
+        },
+        "usp_gxCQAF": {
+          "type": "usp",
+          "settings": {
+            "usp_svg": "shopify://shop_images/heart.svg",
+            "usp_text": "mit liebe verpackt"
+          }
+        },
+        "usp_GP3iqy": {
+          "type": "usp",
+          "settings": {
+            "usp_svg": "shopify://shop_images/proben.svg",
+            "usp_text": "inklusive 3 gratisproben"
+          }
+        }
+      },
+      "block_order": [
+        "usp_n9DkPp",
+        "usp_gxCQAF",
+        "usp_GP3iqy"
+      ],
+      "settings": {}
+    },
+    "store_info_8A8Mn3": {
+      "type": "store-info",
+      "settings": {
+        "heading_left": "Luxusverpackung für Premiumprodukte!",
+        "text_left": "Ob als Geschenk, oder für Sie selbst. Mit unseren liebevoll und handverpackten Produkte schaffen wir ein großartiges Unboxing Erlebnis.",
+        "btn_text": "mehr erfahren",
+        "btn_link": "https://dasparfum-store.de",
+        "img_left": "shopify://shop_images/Luxusverpackung.jpg",
+        "heading_right": "Besuchen Sie unseren Store",
+        "img_right": "shopify://shop_images/Das_Parfum_und_Beauty_Store.jpg"
+      }
+    },
+    "text_collection_iwGNQ8": {
+      "type": "text-collection",
+      "settings": {
+        "heading": "Ihre Einzigartigkeitist unsere Leidenschaft.",
+        "main_text": "<p>Parfum ist eine Kunst, die im tiefsten Inneren berührt. Der faszinierenden Ausstrahlung und Wirkung von Parfum und Beauty haben wir uns gewidmet. Das sind wir: DASPARFUM & Beauty – <strong>Expert:innen im Nischenmarkt, Beauty-Liebhaber und Parfumkenner aus Leidenschaft.</strong><br/><br/>Wir beraten Sie rund um Parfum und Beauty und bieten Ihnen in unserem Onlineshop sowie in unserem Showroom vor Ort noch <strong>unbekannte Nischeninsider und Geheimtipps </strong>direkt aus den Beauty-Metropolen. Einzigartige Nischenprodukte im Bereich <a href=\"/collections/damenduefte\" title=\"FRAUEN\">Düfte für Damen</a> und <a href=\"/collections/herrenpflege\" title=\"HERREN\">Herren</a>, <a href=\"/collections/gesichtspflege\" title=\"GESICHT\">Pflege für Gesicht</a> und <a href=\"/collections/koerperpflege\" title=\"KÖRPER\">Körper</a>, natürliche „<a href=\"/collections/clean-beauty\" title=\"Clean Beauty\">Clean Beauty</a>“-Kosmetik, <a href=\"/collections/haarpflege\" title=\"HAARPFLEGE\">Haarpflege</a> und <a href=\"/collections/make-up\" title=\"MAKE-UP\">Make-up</a>, Beauty Food, <a href=\"/collections/raumduefte\" title=\"RAUMDÜFTE\">Raumdüfte</a> und viele weitere <a href=\"/collections/accesoires\" title=\"ACCESSOIRES\">Luxusaccessoires</a>. </p>",
+        "youtube_video": ""
+      }
+    }
+  },
+  "order": [
+    "hero_QjFAb43",
+    "brands_slider_Jedi87",
+    "featured_collection_jRiQHX",
+    "image_with_text_hM6QmM",
+    "image_with_text_CyfXRU",
+    "image_with_text_Ldi8rb",
+    "image_with_text_77N7rB",
+    "image_with_text_iCgErV",
+    "image_with_text_TzN9KC",
+    "image_with_text_Qk8kF7",
+    "image_with_text_eBQNxx",
+    "image_with_text_3gD66M",
+    "banner_yeQzAd",
+    "top_brands_qH4q9n",
+    "product_slider_8d6CAB",
+    "featured_collection_WQFkyr",
+    "storefront_magazin_bMg4qt",
+    "usp_bar_ym8QMm",
+    "store_info_8A8Mn3",
+    "text_collection_iwGNQ8"
+  ]
+}

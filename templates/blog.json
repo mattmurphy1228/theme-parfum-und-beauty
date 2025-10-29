@@ -1,0 +1,136 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "magazine_hero": {
+      "type": "magazine-hero",
+      "settings": {
+        "heading": "Das DPAB Magazin",
+        "tagline": "düfte. pflege. leben. luxus"
+      }
+    },
+    "cover_story": {
+      "type": "cover-story",
+      "settings": {
+        "article": "magazin/glowing-stillness",
+        "tagline": "coverstory",
+        "button_text": "lesen und shoppen",
+        "pic_under_text": true
+      }
+    },
+    "article_list": {
+      "type": "article-list",
+      "blocks": {
+        "beitrag_kPc9T8": {
+          "type": "beitrag",
+          "settings": {
+            "featured_article": "magazin/the-quiet-cut"
+          }
+        },
+        "beitrag_WnhHFB": {
+          "type": "beitrag",
+          "settings": {
+            "featured_article": "magazin/sommerpflege-routine-luce-di-sorrento"
+          }
+        },
+        "beitrag_bFzEdQ": {
+          "type": "beitrag",
+          "settings": {
+            "featured_article": "magazin/kilian-paris-sunkissed-goddess"
+          }
+        }
+      },
+      "block_order": [
+        "beitrag_kPc9T8",
+        "beitrag_WnhHFB",
+        "beitrag_bFzEdQ"
+      ],
+      "settings": {
+        "title": ""
+      }
+    },
+    "product_slider_j4iX9g": {
+      "type": "product-slider",
+      "disabled": true,
+      "settings": {
+        "featured_products": [],
+        "collection": "kilian-paris",
+        "take_collection_data": false,
+        "heading": "Essentials für den Winter",
+        "upper_heading": "must-haves",
+        "description": ""
+      }
+    },
+    "cover_story_bfVwiT": {
+      "type": "cover-story",
+      "settings": {
+        "article": "magazin/philosykos-diptyque",
+        "tagline": "coverstory",
+        "button_text": "lesen und shoppen",
+        "pic_under_text": true
+      }
+    },
+    "article_list_BrjWbE": {
+      "type": "article-list",
+      "disabled": true,
+      "settings": {
+        "title": ""
+      }
+    },
+    "featured_article_section_ryn8Vc": {
+      "type": "featured-article-section",
+      "blocks": {
+        "article_aXdNmX": {
+          "type": "article",
+          "settings": {
+            "article": "news/dufte-fur-morgen"
+          }
+        },
+        "article_TEHJda": {
+          "type": "article",
+          "settings": {
+            "article": "news/herb-und-maskulin-in-den-winter"
+          }
+        },
+        "article_WVR4Dj": {
+          "type": "article",
+          "settings": {
+            "article": "magazin/das-fur-rasurol-pflege-und-schutz-in-einem"
+          }
+        },
+        "article_CkJcQp": {
+          "type": "article",
+          "settings": {
+            "article": "magazin/herbstliche-wohlfuhlmomente-fur-dich-und-dein-zuhause"
+          }
+        }
+      },
+      "block_order": [
+        "article_aXdNmX",
+        "article_TEHJda",
+        "article_WVR4Dj",
+        "article_CkJcQp"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "BEAUTY ESSENTIALS"
+      }
+    }
+  },
+  "order": [
+    "magazine_hero",
+    "cover_story",
+    "article_list",
+    "product_slider_j4iX9g",
+    "cover_story_bfVwiT",
+    "article_list_BrjWbE",
+    "featured_article_section_ryn8Vc"
+  ]
+}

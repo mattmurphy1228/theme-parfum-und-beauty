@@ -1,0 +1,91 @@
+<link
+  rel="stylesheet"
+  href="{{ 'login.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="login page-width">
+  <h2 class="h2 text-black text--center">{{ 'customer.contact.title' | t }}</h2>
+  <p class="body-light text-black text--center">{{ 'customer.contact.paragraph' | t }}</p>
+  {% form form 'contact', class: 'default-form' %}
+    {% if form.posted_successfully? %}
+      <span class="body-medium default-form__success">{{ 'customer.contact.success' | t }}</span>
+    {% endif %}
+    {% if form.errors %}
+      <div class="body-medium default-form__error">
+        {{ form.errors | default_errors }}
+      </div>
+    {% endif %}
+    <label class="default-input-group">
+      <span class="body-medium text-black">{{ 'customer.contact.full_name' | t }}</span>
+      <input
+        class="default-text-input"
+        type="text"
+        placeholder="{{ 'customer.contact.full_name' | t }}"
+        name="contact[vorname_nachname]"
+        required
+      >
+    </label>
+    <label class="default-input-group">
+      <span class="body-medium text-black">{{ 'customer.register.email' | t }}</span>
+      <input
+        class="default-text-input"
+        type="email"
+        placeholder="{{ "customer.register.email" | t }}"
+        name="contact[email]"
+        required
+      >
+    </label>
+
+    <label class="default-input-group">
+      <span class="body-medium text-black">{{ 'customer.contact.betreff' | t }}</span>
+      <input
+        class="default-text-input"
+        type="text"
+        placeholder="{{ "customer.contact.betreff" | t }}"
+        name="contact[betreff]"
+        required
+      >
+    </label>
+
+    <label class="default-input-group">
+      <span class="body-medium text-black">
+        {{- 'customer.contact.order_id' | t }}
+        {{ 'customer.contact.optional' | t -}}
+      </span>
+      <input
+        class="default-text-input"
+        type="text"
+        placeholder="{{ "customer.contact.order_id" | t }}"
+        name="contact[order_id]"
+      >
+    </label>
+
+    <label class="default-input-group">
+      <span class="body-medium text-black">{{ 'customer.contact.message' | t }}</span>
+      <textarea
+        placeholder="{{ 'customer.contact.message' | t }}"
+        name="contact[nachricht]"
+        id="message"
+        rows="5"
+        required
+      ></textarea>
+    </label>
+    <button type="submit" class="js-submit-reg button button--black button--small">
+      {{ 'customer.contact.send' | t }}
+    </button>
+    <span class="body-light text-dark-gray text--center">{{ 'customer.register.data_protection' | t }}</span>
+  {% endform %}
+</section>
+
+{% schema %}
+{
+  "name": "Contact Form",
+  "presets": [
+    {
+      "name": "Contact Form"
+    }
+  ]
+}
+{% endschema %}

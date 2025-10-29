@@ -1,0 +1,112 @@
+.image-and-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
+.image-and-content__content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-inline: 24px;
+}
+
+.image-and-content__date {
+  display: block;
+}
+
+.image-and-content__image {
+  object-fit: cover;
+  aspect-ratio: 16/11;
+  height: 220px;
+}
+
+@media screen and (min-width: 1024px) {
+  .image-and-content {
+    flex-direction: row;
+    position: relative;
+    justify-content: flex-end;
+  }
+
+  .image-and-content__image {
+    aspect-ratio: unset;
+    position: absolute;
+    width: 41.6%;
+    height: calc(100% - 40px);
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    z-index: 1;
+  }
+
+  .image-and-content__content-wrapper {
+    position: relative;
+    z-index: 0;
+    flex: 0 0 78.13%;
+    padding-inline-end: 80px;
+    display: flex;
+    justify-content: flex-end;
+    background: #fff;
+    padding-block: 20px;
+  }
+
+  .image-and-content__content {
+    padding-inline: 0;
+    text-align: center;
+    max-width: 400px;
+  }
+
+  .image-and-content__content-header {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .image-and-content__button {
+    align-self: center;
+  }
+
+  .image-and-content--overlapping .image-and-content__image {
+    width: 71.42%;
+    height: 100%;
+  }
+
+  .image-and-content--overlapping .image-and-content__content-wrapper {
+    padding-inline: 120px;
+    flex-basis: 48.57%;
+    z-index: 2;
+    padding-block: 24px;
+    margin-block: 20px;
+  }
+}
+
+@media screen and (min-width: 1280px) {
+  .image-and-content__image {
+    width: 49.33%;
+  }
+
+  .image-and-content__content-wrapper {
+    flex-basis: 83.33%;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .image-and-content__image {
+    width: 51.39%;
+  }
+
+  .image-and-content__content-wrapper {
+    flex-basis: 69.44%;
+    padding-inline-end: 160px;
+  }
+
+  .image-and-content__content-header {
+    gap: 8px;
+  }
+
+  .image-and-content__content {
+    gap: 24px;
+  }
+}

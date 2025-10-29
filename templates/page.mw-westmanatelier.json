@@ -1,0 +1,516 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Westman_Atelier_Portfolio.jpg",
+        "video": "shopify://files/videos/Westman Atelier Makeup.mp4",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Westman Atelier",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Gegründet von der renommierten Visagistin Gucci Westman, die seit über zwei Jahrzehnten Hollywoods A‑Liste verzaubert, spiegeln die Produkte von Westman  Atelier ihre Leidenschaft für strahlende, gesunde Haut wider. Inspiriert von ihrem kalifornisch-schwedischen Background, kombiniert sie cleane, pflanzenbasierte Formulierungen mit luxuriöser Performance. Jeder Stick, jede Nuance ist wie ein Pinselstrich auf einer Leinwand – natürlich, unkompliziert und gleichzeitig für jeden Anlass perfekt. Westman  Atelier vereint Make‑up und Skincare in einer elegant minimalistischen Linie. Nachhaltig, nachfüllbar, modern und dabei so intuitiv, dass man das Atelier-Gefühl sofort spürt.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/westman-atelier",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "westman-atelier",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten Produkte von Westman Atelier",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Wenn ein Produkt Kultstatus erreicht, liegt das oft an einem unschlagbaren Mix aus Performance, Textur und Stil. Bei Westman Atelier ist genau das der Fall: Jedes Produkt wird entwickelt, um die Haut zu verschönern und zu pflegen. Der „Westman Glow“ ist längst zu einem Synonym für makellose Natürlichkeit geworden.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Vom Backstage zur eigenen Marke",
+            "content": "<p>Gucci Westman hat über zwei Jahrzehnte lang das Gesicht der internationalen Beauty-Szene mitgestaltet. Ihre Looks zierten die Covers von <em>Vogue und</em> <em>Harper’s Bazaar</em>. Stars wie Jennifer Aniston, Anne Hathaway, Reese Witherspoon und Gwyneth Paltrow schwören auf ihren Stil. Gucci beherrscht die Kunst, Make-up fast unsichtbar wirken zu lassen, während es gleichzeitig die Ausstrahlung vervielfacht. Geboren in Kalifornien und aufgewachsen in Schweden, entwickelte sie früh ein Gespür für Ästhetik und ein ausgeprägtes Bewusstsein für Gesundheit und Umwelt. Ihr Lebensstil – vegetarisch, wellnessorientiert, bewusst – prägte nicht nur sie selbst, sondern wurde zur Basis ihrer Philosophie: Kosmetik, die nicht nur gut aussieht, sondern auch gut tut.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Westman_Atelier_Lip-Shape-Lip-Liner-Lip-Suede-Matte-Lipstick.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_PGrJT9": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Geburtsstunde von Westman Atelier",
+            "content": "<p>2018 gründete sie ihr Herzensprojekt: <em>Westman Atelier</em>. Die Idee war revolutionär! Luxuriöses Make-up, das die Haut nicht nur verschönert, sondern auch pflegt. Keine schädlichen Inhaltsstoffe, keine Kompromisse bei der Wirksamkeit. Stattdessen cleane Formulierungen, gepaart mit hochwirksamen Pflanzenextrakten und dermatologisch getesteten Wirkstoffen. Verpackt in elegantes, nachfüllbares Design. Guccis Ziel war nie bloß ein weiteres Make-up-Label, sie wollte eine moderne Antwort auf die Bedürfnisse einer Generation, die sich nicht mehr zwischen Ethik und Ästhetik entscheiden will. Das Ergebnis war eine Kollektion, die mühelos zu verwenden ist, aber so luxuriös aussieht, dass sie auf jedem Schminktisch glänzt. Der Name „Atelier“ ist dabei nicht zufällig gewählt. Guccis Anspruch ist es, jedes Produkt wie in einem Handwerksatelier zu erschaffen. Mit Liebe zum Detail, hochwertigen Materialien, getesteten Texturen und präziser Farbauswahl. Jedes Produkt soll ein Werkzeug sein für Kunst, für Selbstausdruck, für Schönheit in ihrer natürlichsten Form.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Westman_Atelier_Gucci-Westman_CEO.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_HqEb8t": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Ein ganzheitlicher Beauty-Ansatz",
+            "content": "<p>Der Name „Atelier“ ist dabei nicht zufällig gewählt. Guccis Anspruch ist es, jedes Produkt wie in einem Handwerksatelier zu erschaffen. Mit Liebe zum Detail, hochwertigen Materialien, getesteten Texturen und präziser Farbauswahl. Jedes Produkt soll ein Werkzeug sein für Kunst, für Selbstausdruck, für Schönheit in ihrer natürlichsten Form.<em> </em>Gucci Westman sieht Make-up nicht als Maske, sondern als Verstärker der Persönlichkeit. Ihre Produkte laden dazu ein, sich selbst zu entdecken, unabhängig von Trends oder Perfektionsdruck.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Westman_Atelier_Gucci-Westman.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_PGrJT9",
+        "content_HqEb8t"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#f5ece9",
+        "main_image": "shopify://shop_images/Westman_Atelier_Gucci-Westman_Founder.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründerin und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Geschichte von <em>Westman Atelier</em> ist untrennbar mit der charismatischen Gründerin Gucci Westman verbunden. Eine der bekanntesten Visagistinnen der Welt. Ihr Name steht heute für einen ganz eigenen Look: makellos, natürlich, strahlend. Doch dahinter steckt mehr als nur Expertise im Umgang mit Pinsel und Produkt. Es ist eine Vision von Schönheit, die Hautgesundheit, Nachhaltigkeit und High-Performance vereint.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Make-up, das wie Haut aussieht",
+            "content": "<p>Die beiden ikonischen Linien der Marke sind die „Extrait de Parfum“-Linie und die „Eau de Parfum“-Linie, die neue Maßstäbe in Bezug auf Intensität und Haltbarkeit setzen. Mit einem Parfümölanteil von bis zu 50 % sorgen die Extrait de Parfums für ein langanhaltendes und kraftvolles Dufterlebnis, das den ganzen Tag über anhält. Die Eau de Parfums mit 20 % Parfümöl bieten eine ausgewogene Balance zwischen Intensität und Leichtigkeit.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_EXtRFb": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Farben, die mit der Haut verschmelzen",
+            "content": "<p>Die Shades der Kollektion wurden mit einem tiefen Verständnis für Hauttonvielfalt entwickelt. Jede Nuance wirkt tragbar, nie künstlich. Besonders die Blushes und Lip Suede Paletten begeistern durch intensive, aber natürlich wirkende Farben. Egal ob Sie nach einem frischen Pfirsichton, einem tiefen Berry oder einem subtilen Nude suchst, die Auswahl trifft den Ton moderner Eleganz. Westman Atelier verzichtet zudem auf synthetische Duftstoffe, PEGs, Silikone, Parabene, Mineralöl und Phthalate. Stattdessen kommen pflanzliche Wirkstoffe, hautidentische Lipide und antioxidantienreiche Pflanzenextrakte zum Einsatz. Die Produkte sind tierversuchsfrei und teilweise nachfüllbar. Ein Zeichen für die konsequente Verbindung aus Luxus und Verantwortung.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Westman_Atelier_Vital-Skincare-Complexion-Drops-Beauty.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_EXtRFb"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Westman_Atelier_Petal-Shade-Extensions.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Make-up mit Farbkraft",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Make-up ist nicht länger nur Mittel zur Verschönerung. Bei <em>Westman Atelier</em> ist es ein Ausdruck von Wohlbefinden, Hautpflege und moderner Ästhetik zugleich. Gucci Westmans Vision: Produkte, die sich wie Haut anfühlen, wie Pflege wirken und dennoch performen wie Profi-Make-up. Dieser Ansatz prägt jede Foundation, jeden Blush und jeden Highlighter. Entwickelt, um den natürlichen Glow der Haut zu unterstützen, nicht zu überdecken.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Lip Shape Lip Liner",
+            "content": "<p>Inspiriert von Guccis eigener Technik, Lippen auf natürliche Weise zu formen, ist dieser <a href=\"/products/lip-shape-lip-liner\" title=\"Lip Shape Lip Liner\"><strong>Lipliner</strong></a> ein kleines Meisterwerk der Zurückhaltung. Die weiche, gleitende Textur auf Basis cremiger Wachse und mikronisierter Pigmente lässt sich mühelos entlang der Lippenkontur auftragen – für mehr Fülle, ganz ohne harte Linien. Die Farbtöne sind bewusst an natürlichen Lippenfarben orientiert. So wirkt der Look nie gemacht, sondern immer wie ein Hauch „more“. Ein Liner für jeden Tag, der Form gibt, ohne zu dominieren.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Westman_Atelier_Lip-Suede-Matte-Lipstick-Makeup.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_HFqkXf": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Lip Suede Matte Lipstick",
+            "content": "<p>Dieser luxuriöse, cleane <a href=\"/products/lip-suede-matte-lipstick\" title=\"Lip Suede Matte Lipstick\"><strong>Lippenstift</strong></a> bietet das, was viele matte Texturen versprechen, aber selten halten: Komfort. Dank der einzigartigen <em>Hydro Suede Technology</em> bleibt das Finish matt und samtig, ohne auszutrocknen. Angereichert mit pflegendem Vitamin C, E und volumengebenden Peptiden sorgt der Lippenstift für weiche, geglättete Lippen mit intensiver Farbe und langem Halt. Die elegante, magnetisch schließende Hülse enthält sogar einen integrierten Spiegel. Für den perfekten Touch-up unterwegs.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Westman_Atelier_Lip-Suede-Matte-Lipstick-Beauty.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_DRQaRc": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Lip Suede Les Nudes",
+            "content": "<p><a href=\"/products/lip-suede-les-nudes\" title=\"Lip Suede Les Nudes\"><strong>Diese Palette </strong></a>ist ein Statement für subtile, aber wirkungsvolle Lippenlooks. Vier Nude-Töne, von zartem Rosé bis zu tieferem Café Crème, lassen sich solo oder kombiniert auftragen. Die pflegende Formel mit Jojobaöl und Peptiden beruhigt, nährt und schenkt ein seidiges Finish mit einem leichten Glanz. Ideal für alle, die Vielfalt lieben, aber gleichzeitig auf Nachhaltigkeit und cleane Inhaltsstoffe setzen: Die Palette basiert auf 100 % natürlichen Pigmenten, ganz ohne Vaseline oder Konservierungsstoffe.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Westman_Atelier_Lip-Suede-Palette.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_WArTYK": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Eye Want You Mascara",
+            "content": "<p>Ein echter Gamechanger im Bereich Clean Mascara: Diese <a href=\"/products/eye-want-you-mascara\" title=\"Eye Want You Mascara\"><strong>Wimperntusche</strong></a> verlängert, definiert und pflegt – und ist dabei so sanft, dass selbst empfindliche Augen begeistert sind. Die cremige Wachsbasis auf pflanzlicher Grundlage sorgt für Volumen, ohne zu verklumpen oder zu verschmieren. Die sanduhrförmige Bürste erreicht sogar kleinste Wimpern und sorgt für ein rundum geöffnetes, waches Auge. Shea Butter wirkt zusätzlich pflegend und sorgt für gesund aussehende, flexible Wimpern mit Schwung.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Westman_Atelier_Eye-Want-You-Mascara.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_HFqkXf",
+        "content_DRQaRc",
+        "content_WArTYK"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Westman_Atelier_Eye-Pods-Toujours.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Echte Make-up-Stars im Westman Kosmos",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Neben den ikonischen Sticks und Blushes bringt die Marke immer wieder neue Lieblinge hervor, die nicht nur durch cleane Formulierungen, sondern auch durch smarte Anwendung und High-End-Finish überzeugen. Ob samtig-matte Lippen, natürliche Definition oder ein frischer Wimpernaufschlag. Diese Highlights sind echte Gamechanger für deine tägliche Routine. Wir stellen Ihnen vier dieser außergewöhnliche Produkte etwas genauer vor.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_N4UqzM": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Baby Cheeks Blush Stick",
+            "content": "<p>Diese Ästhetik ist längst zur Signatur von Westman Atelier geworden. Clean, mühelos und luxuriös zugleich. Im Zentrum stehen cremige Texturen, die intuitiv aufzutragen sind und dank hochwertiger, pflegender Inhaltsstoffe mit der Haut verschmelzen. Der <strong>Baby Cheeks Blush Stick</strong> ist Guccis Hommage an gesunde, lebendige Wangen. Die cremige Textur verschmilzt mit der Haut und lässt sich mit Fingern oder Pinsel mühelos auftragen und verblenden. Die Shades, von frischem Pfirsich („Petal“) bis zu natürlichen Rosétönen oder satten Beerennuancen („Poppet“), schenken sofort Frische und lassen den Teint jugendlich und erholt wirken. Pflegende Inhaltsstoffe wie Jojobaöl sorgen zusätzlich für ein geschmeidiges Hautgefühl. Ein ikonisches Produkt, das Pflege und Farbe in perfektem Gleichgewicht vereint.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Westman_Atelier_Baby-Cheeks.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_zVDame": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Lip Suede Matte Lipstick",
+            "content": "<p>Als moderne Ergänzung zu den bekannten <strong>Lip Suede</strong> Paletten bringt dieser matte Lippenstift intensive Pigmentierung mit pflegendem Komfort zusammen. Mit Vitamin C, E und aufpolsternden Peptiden formuliert, sorgt er für glatte, gepflegte Lippen – ganz ohne auszutrocknen. Die Textur ist leicht und doch ausdrucksstark. Die Farben, von tragbaren Nudes bis zu kräftigem Rot, ergänzen den natürlichen Westman Look ideal. Das Packaging? Elegant, nachfüllbar, mit integriertem Spiegel. Ein durchdachtes Luxusprodukt für unterwegs.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Westman_Atelier_Lip-Suede-Matte-Lipstick.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_ewVH6q": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Eyeshadow Pods",
+            "content": "<p>Guccis <a href=\"/products/eye-pods\" title=\"Eye Pods\"><strong>Eye Pods</strong></a> sind Ausdruck ihrer Kunst, Farben zu kuratieren. Jedes Trio besteht aus drei perfekt abgestimmten Nuancen, die für verschiedene Tageszeiten, Stimmungen oder Looks gedacht sind. Les Jours ist für weiche, erdige Töne mit einem elfenbeinfarbenen Schimmer. Ideal für einen frischen, natürlichen Look. Les Nuits enthält ein tiefes Schwarz und burgundige Töne für dramatische Smokey Eyes oder definierte Eyeliner-Looks. Und Rendez-Vous ist eine verspielte Kombination aus Khaki, Gold und Pfirsich für romantische, aber moderne Augenblicke. Die Lidschatten sind seidig-cremig, gut pigmentiert und lassen sich mit Finger oder Pinsel einfach verblenden. Für müheloses Augen-Make-up ohne Fallout oder harte Übergänge. Abgerundet wird der Look durch die feinen Puderformeln von <em>Westman Atelier</em>, die mattieren, ohne zu beschweren – sowie durch hochwertig verarbeitete, vegane Pinsel wie den Foundation Brush, der den typischen Second-Skin-Look vollendet.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Eye_Pods_Eye_Shadow.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_N4UqzM",
+        "content_zVDame",
+        "content_ewVH6q"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Westman_Atelier_Lip-Suede-Matte-Lipstick-Makeup-Beauty.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Der Look von Gucci Westman",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Wenn man an Gucci Westman denkt, denkt man an makellose Haut, sanften Glow und einen Look, der so subtil ist, dass man ihn kaum als Make-up erkennt. Und genau das ist die Kunst. Der typische <em>Westman Look</em> wirkt wie „nichts – und doch alles“. Er bringt die natürliche Schönheit zum Vorschein, statt sie zu überdecken. Kein Wunder also, dass Celebrities wie Jennifer Aniston, Drew Barrymore oder Gwyneth Paltrow ihn lieben: ein Teint, der aussieht, als würde er von innen heraus leuchten. Gepflegt, strahlend und unverfälscht.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_AgCCHM": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_QdN6Ud": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Clean Beauty trifft Wirkstoff-Power",
+            "content": "<p>Gucci Westman war von Anfang an überzeugt: Wirkstoffpflege und Natürlichkeit müssen sich nicht ausschließen. Ihre Skincare-Formulierungen vereinen pflanzliche Inhaltsstoffe in klinisch relevanter Konzentration, ganz ohne schädliche Zusätze. Auf der Blacklist stehen Parabene, PEGs, Mineralöle, Phthalate, Silikone, synthetische Duftstoffe und natürlich Tierversuche. Stattdessen finden sich hautfreundliche Power-Wirkstoffe wie Vitamin C, Hyaluronsäure, Niacinamid, Probiotika und Antioxidantien aus pflanzlichen Quellen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_YqjiM8": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Skin Activator – der Star der Linie",
+            "content": "<p>Ein absolutes Highlight der Linie ist der <a href=\"/products/skin-activator\" title=\"Skin Activator\"><strong>Skin Activator </strong></a>– ein hochentwickeltes All-in-1-Serum, das die Essenz moderner Hautpflege verkörpert. Entwickelt in Zusammenarbeit mit einem führenden koreanischen Hautwissenschaftler, bietet dieses Serum ein multilamellares Abgabesystem, das Wirkstoffe in der optimalen Konzentration genau dort deponiert, wo sie wirken sollen – ganz ohne Irritationen.</p><p>Die Formel enthält 12 gezielt ausgewählte Inhaltsstoffe und wirkt auf drei Ebenen. <strong>Regenerierend: </strong>Sie stärkt die Feuchtigkeitsbarriere, verbessert die Elastizität und sorgt für ein ausgeglichenes, hydratisiertes Hautgefühl. <strong>Korrigierend: </strong>Feine Linien wirken geglättet, die Haut erscheint straffer, das Porenbild verfeinert. <strong>Schützend: </strong>Hochwirksame Antioxidantien beugen künftigen Hautschäden vor und unterstützen die Haut im Alltag gegen Umweltstress.</p><p><strong>Besonders bemerkenswert: </strong>Das Serum ist parfümfrei, nicht komedogen und dermatologisch getestet. Perfekt auch für empfindliche Haut. Es funktioniert sowohl als intensive Pflege als auch als idealer Primer unter dem Make-up, um die Haut zu glätten und zum Strahlen zu bringen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Westman_Atelier_Supreme-C.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_jdqCnh": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Make-up-ready Haut – ohne zehn Schritte",
+            "content": "<p>Die Skincare-Produkte von Westman Atelier sind bewusst so konzipiert, dass sie sich perfekt mit dem Make-up der Marke verbinden. Keine langen Layering-Rituale, keine überfrachtete Routine. Der Fokus liegt auf wenigen, aber effektiven Steps: Reinigen, Aktivieren, Pflegen. Gerade in der Kombination mit Produkten wie dem Vital Skin Foundation Stick zeigt sich die Stärke der Linie, denn gepflegte Haut braucht weniger Make-up.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_3UhYWE": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Nachhaltigkeit meets Science",
+            "content": "<p>Die Formulierungen fühlen sich nicht nur luxuriös an – sie sind es auch. Jeder Tropfen gleitet seidig auf die Haut, hinterlässt keinen Film und riecht dabei dezent natürlich. Gucci arbeitet mit einem internationalen Netzwerk aus Dermatologinnen, Formulatorinnen und Pflanzenwissenschaftlerinnen, um Produkte zu kreieren, die sowohl wissenschaftlich als auch sinnlich überzeugen. Auch in der Skincare denkt Westman Atelier langfristig. Die Verpackungen sind hochwertig, nachfüllbar und recycelbar. Produktionsketten werden regelmäßig auf Umweltfreundlichkeit geprüft, und viele der pflanzlichen Wirkstoffe stammen aus nachhaltigem Anbau. Kooperationen mit Organisationen wie Pact Collective und Planet zeigen, dass Schönheit hier nie auf Kosten des Planeten geht.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Westman_Atelier_Skin-Activator-Serum.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_iamxHf": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Für wen ist Westman Skincare gemacht?",
+            "content": "<p>Für alle, die ihre Hautpflege nicht überkomplizieren wollen – aber dennoch höchste Ansprüche stellen. Für Menschen, die ehrliche Inhaltsstoffe, ein ruhiges Hautgefühl und sichtbare Ergebnisse suchen. Und für alle, die Make-up nur dann wirklich genießen können, wenn die Haut darunter sich gut anfühlt. Westman Skincare ist intuitiv, modern und angenehm anders. Sie gibt Ihnen das Gefühl, Ihre Haut zu verstehen – und nicht gegen sie arbeiten zu müssen. </p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_QdN6Ud",
+        "content_YqjiM8",
+        "content_jdqCnh",
+        "content_3UhYWE",
+        "content_iamxHf"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Westman_Atelier_Skin-Activator-Duo.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Skincare von Westman Atelier: Hautpflege, die mehr kann",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Wer glaubt, Westman Atelier sei „nur“ eine Make-up-Marke, unterschätzt die Tiefe hinter Gucci Westmans Philosophie. Denn im Herzen jedes Produkts steckt mehr als nur Farbe: Es geht immer auch um Pflege. Die Skincare-Linie von Westman Atelier bringt genau das auf den Punkt. Cleane, hochwirksame Hautpflege, die luxuriös wirkt, aber kompromisslos ehrlich formuliert ist. Modern, sensorisch, nachhaltig – Skincare, die man nicht nur sieht, sondern spürt.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_7HLxWG": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_VwPtVH": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Ergonomische Handwerkskunst trifft vegane Innovation",
+            "content": "<p>Alle Pinsel von <em>Westman Atelier</em> werden in Japan handgefertigt – in einer Region, die seit Generationen für ihre exzellente Pinselkunst bekannt ist. Statt tierischer Borsten kommen hochwertige, vegane Nylonfasern zum Einsatz, die in ihrer Weichheit, Elastizität und Formbeständigkeit den besten Naturhaarpinseln in nichts nachstehen. Das Ergebnis: ein superweiches, angenehmes Hautgefühl, selbst für empfindliche Hauttypen. Gucci Westman weiß genau, wie sich ein Pinsel anfühlen muss, um perfekt zu funktionieren. Deshalb liegt jeder ihrer Pinsel optimal in der Hand – ausbalanciert, nicht zu schwer, nicht zu leicht. Die Griffe bestehen aus nachhaltigem Holz, das lackiert und poliert wurde, um sowohl optisch als auch haptisch zu überzeugen. Die Formgebung jedes Pinselkopfs ist so präzise durchdacht, dass selbst Anfänger mühelos professionelle Ergebnisse erzielen können.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_ThxNTp": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Statements in Sachen Präzision: der Liquid Blender Brush",
+            "content": "<p>Der perfekte Partner für flüssige Foundations wie die Vital Skincare Complexion Drops. <a href=\"/products/liquid-blender-brush\" title=\"Liquid Blender Brush\"><strong>Dieser Pinsel</strong></a> ist kompakt, abgerundet und sorgt für ein makelloses, hautnahes Finish. Die Pinselhaare bestehen zu 66 % aus recyceltem Material und sind vollständig vegan. Gucci selbst bezeichnet ihn als ihren „Favoriten für Liquid Formulas“. Durch seine dichte Bindung wird das Produkt sanft eingearbeitet, ohne Streifen oder Maskeneffekt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Westman_Atelier_Liquid-Blender-Brush.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_yBbzjy": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Foundation Brush",
+            "content": "<p><a href=\"/products/foundation-brush\" title=\"Foundation Brush\"><strong>Der Klassiker</strong></a> unter den Pinseln von Westman Atelier. Seine sanft gerundete, dicht gebundene Form macht ihn zum ultimativen Tool für das Auftragen und Verblenden der Vital Skin Foundation. Gucci über ihren Signature-Pinsel: „Ich stelle mir diesen Pinsel als Verlängerung meiner Hand vor. Eer macht das Make-up-Erlebnis intuitiv und mühelos.“ Er eignet sich besonders für ein natürliches, ebenmäßiges Finish. Perfekt für den „second-skin“-Look.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_m3aytX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Eyeshadow I Brush",
+            "content": "<p>Ein echter Alleskönner unter den <a href=\"/products/eyeshadow-i-brush\" title=\"Eye Shadow I Brush\"><strong>Lidschattenpinseln</strong></a>. Die flachen, konisch zulaufenden Borsten erlauben sowohl präzises Auftragen als auch sanftes Verblenden von cremigen und pudrigen Texturen. Gucci hat diesen Pinsel speziell für ihre ikonischen Eye Pods entwickelt, für definierte, aber nie harte Übergänge. Kombiniert mit dem <a href=\"/products/eyeshadow-ii-brush\" title=\"Eye Shadow II Brush\"><strong>Eyeshadow II Brush</strong></a> ergibt sich ein Dream-Team für ausdrucksstarke, aber subtile Augen-Make-up-Looks.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_FLgNW3": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Funktionalität und Langlebigkeit als Statement",
+            "content": "<p>Diese Brushes sind keine Wegwerfartikel, sie sind für die Ewigkeit gemacht. Richtig gepflegt, begleiten sie dich über Jahre hinweg. Die hochwertige Verarbeitung schützt vor Haarverlust, die Form bleibt auch nach vielen Anwendungen erhalten. Und weil die Pinsel so gut durchdacht sind, reduziert sich auch der Produktverbrauch. Das sanfte Streichen über die Haut, das präzise Verblenden, das fast sinnliche Erlebnis – all das verleiht dem täglichen Make-up eine neue Tiefe. Die minimalistische, elegante Optik der Pinsel macht sie zum Hingucker auf jedem Schminktisch. Sie sind so schön, dass man sie nicht in einer Schublade verstecken möchte.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Westman_Atelier_Vital-Skincare-Complexion-Drops-Makeup.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_VwPtVH",
+        "content_ThxNTp",
+        "content_yBbzjy",
+        "content_m3aytX",
+        "content_FLgNW3"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Westman_Atelier_Foundation-Brush.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Westman Atelier Brushes",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>In der Welt von Gucci Westman ist jedes Detail bedeutungsvoll. Das gilt besonders für die Werkzeuge, mit denen ihre Looks entstehen. Die Make-up-Pinsel von <em>Westman Atelier</em> sind keine bloßen Tools. Sie sind Ausdruck von Qualität, Funktionalität und Ästhetik. Jeder Pinsel wurde mit demselben hohen Anspruch entwickelt wie die Produkte selbst: für perfekte Ergebnisse mit minimalem Aufwand, ob im Profistudio oder am heimischen Spiegel.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_VVHydr": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_HXD3yb": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Philosophie dahinter: Natürlichkeit mit Tiefe",
+            "content": "<p>Gucci Westmans Ziel war es, Puder neu zu denken, jenseits von mattierenden, plakativen Finishes. Ihre <a href=\"/products/baby-cheeks-face-trace-sculpting-powder-duo\" title=\"Baby Cheeks + Face Trace Sculpting Powder Duo\"><strong>Powder Duos</strong></a> sind vielmehr Tools zur sanften Definition, zum subtilen Highlighten und für ein dimensionales Finish, das niemals flach wirkt. Statt harte Kontraste zu schaffen, umarmen diese Puder das Gesicht. Sie schmeicheln, modellieren, betonen, ohne dabei jemals maskenhaft zu wirken.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Westman_Atelier_The-Duos-Makeup.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_dDHNXG": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Face Trace Sculpting Duo – Soft Contour, smarter Chic",
+            "content": "<p><a href=\"/products/baby-cheeks-powder-blush-duo\" title=\"Baby Cheeks Powder Blush Duo\"><strong>Dieses Duo</strong></a> kombiniert eine konturierende Shade mit einem soften Highlighter. Abgestimmt auf verschiedene Hauttöne und mit einer Formel, die sich kaum wie Puder anfühlt. Die Textur ist ultrafein, fast cremig beim Auftragen, und lässt sich intuitiv verblenden. Die Sculpting-Seite schafft sanfte Schatten, die das Gesicht modellieren, ohne sichtbare Ränder. Der Highlighter schenkt Glow, der nicht glitzert, sondern leuchtet wie gesunde, gut versorgte Haut.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Westman_Atelier_The-Duos-Kosmetik.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_hwnxRy": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Baby Cheeks Blush Duos – Farbspiel mit Glow-Finish",
+            "content": "<p>Inspiriert vom beliebten Baby Cheeks Cream Blush, vereinen diese Duos zwei perfekt harmonierende Blush-Töne, für einen frischen, lebendigen Teint. Die Shades können einzeln oder gemischt verwendet werden. Das Finish: soft satin mit einem Touch von gesundem Glow. Die Farbtöne reichen von Rosé und Koralle bis zu Berry und Apricot – ideal für alle Hauttöne und Looks, von natürlich bis intensiv. Auch hier bleibt sich Westman Atelier treu: Die Powder Duos enthalten keine synthetischen Duftstoffe, keine Parabene, keine Talkum-Bestandteile. Stattdessen stecken in ihnen hautpflegende Inhaltsstoffe wie Vitamin C-Derivate, Reispuder und natürliche Antioxidantien. Das Finish ist atmungsaktiv, verstopft keine Poren und eignet sich sogar für sensible Hauttypen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_HXD3yb",
+        "content_dDHNXG",
+        "content_hwnxRy"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Westman_Atelier_The-Duos-Beauty.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Powder Duos – Dimensional Beauty in ihrer edelsten Form",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Wenn man die <a href=\"/products/baby-cheeks-face-trace-sculpting-powder-duo\" title=\"Baby Cheeks + Face Trace Sculpting Powder Duo\"><strong>Powder Duos</strong></a> von Westman Atelier zum ersten Mal sieht, ist man sofort fasziniert: Die feinen Farbverläufe, die elegante Verpackung, das minimalistische Design – alles wirkt wie ein Kunstobjekt. Doch das wahre Erlebnis beginnt, wenn man das Produkt berührt. Die samtige Textur, die mühelose Anwendung, das perfekte Zusammenspiel von Farbe und Licht machen die Face Trace Sculpting Duos und Baby Cheeks Powder Blush Duos zu echten Gamechangern im modernen Beauty-Regal.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_m3Lwyg",
+    "image_with_text_AgCCHM",
+    "image_with_text_7HLxWG",
+    "image_with_text_VVHydr"
+  ]
+}

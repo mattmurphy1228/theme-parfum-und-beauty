@@ -1,0 +1,45 @@
+{% if template contains 'index' %}
+  <link
+    rel="stylesheet"
+    href="{{ 'offer-bar.css' | asset_url }}"
+    media="print"
+    onload="this.media='all'; this.onload=null;"
+  >
+
+  <section
+    class="offer-bar"
+    style="--offer-bar-background-color: {{ section.settings.background_color }};"
+  >
+    <div class="offer-bar-content page-width body-light text-black">
+      {{ section.settings.text }}
+    </div>
+  </section>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Offer Bar",
+  "limit": 1,
+  "settings": [
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Hintergrundfarbe",
+      "default": "#EAC56A"
+    },
+    {
+      "type": "richtext",
+      "label": "Text",
+      "id": "text"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Offer Bar"
+    }
+  ],
+  "enabled_on": {
+    "groups": ["header"]
+  }
+}
+{% endschema %}

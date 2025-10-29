@@ -1,0 +1,61 @@
+<link
+  rel="stylesheet"
+  href="{{ 'product-slider.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ "ProductSliderModule.js" | asset_url }}"></script>
+<script defer src="{{ "ProductRecommendationModule.js" | asset_url }}"></script>
+
+<product-reccommendations data-product-id="{{ product.id }}" class="product-slider page-width">
+  <header class="product-slider__header">
+    <span class="body-black text-black text--uppercase">{{ section.settings.upper_heading }}</span>
+    <h2 class="h2 text-black">
+      {{ section.settings.heading }}
+    </h2>
+    <div class="body-light text-black">
+      {{ section.settings.description }}
+    </div>
+  </header>
+  <div class="swiper product-slider-swiper js-product-slider-swiper">
+    <div class="swiper-wrapper">
+      {% for i in (1..8) %}
+        <div class="swiper-slide">
+          {% render 'product-card', product: product, mobileLarge: true %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</product-reccommendations>
+
+{% schema %}
+{
+  "name": "Product Recommendations",
+  "settings": [
+    {
+      "type": "text",
+      "label": "Heading",
+      "id": "heading"
+    },
+    {
+      "type": "text",
+      "label": "Upper Heading",
+      "id": "upper_heading"
+    },
+    {
+      "type": "richtext",
+      "label": "Description",
+      "id": "description"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Recommendations"
+    }
+  ],
+  "enabled_on": {
+    "templates": ["product"]
+  }
+}
+{% endschema %}

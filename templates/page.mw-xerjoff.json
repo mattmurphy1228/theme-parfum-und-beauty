@@ -1,0 +1,181 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Xerjoff-Produkte.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Xerjoff",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p><strong>Nischenparfums von Xerjoff – die Leichtigkeit Italiens verpackt in opulentem Luxus.</strong><br/><br/>Inspiriert von der Vielfalt der Natur, den persönlichen Kindheitserinnerungen an heiße Sommertage in italienischen Gärten und der Suche nach Schönheit in einer Welt voll unersättlichem Konsumwahn ist die italienische Luxusmarke für Parfum, Xerjoff entstanden.</p>",
+        "verlinkung": "button",
+        "btn_text": "Zur kollektion",
+        "btn_link": "shopify://collections/xerjoff",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+          "accento",
+          "erba-pura",
+          "golden-dallah",
+          "opera",
+          "soprano",
+          "alexandria-ll"
+        ],
+        "collection": "xerjoff",
+        "take_collection_data": false,
+        "heading": "Die besten Xerjoff Düfte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Extravagant, luxuriös, einzigartig – die exklusive Nischenmarke Xerjoff erschafft <a href=\"/collections/unisexduefte\" title=\"Unisex\"><span style=\"text-decoration:underline\">Unisex-Düfte</span></a> mit absolutem Wiedererkennungswert. </p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_TcWwCD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "",
+            "text_center": false,
+            "youtube_video": "",
+            "video": "shopify://files/videos/Xerjoff-Video.mp4"
+          }
+        },
+        "content_CggRTh": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Eau de Parfums von Xerjoff repräsentieren Individualität und sind für Menschen geschaffen, die das Besondere und Kunstvolle lieben. Jedes einzelne Xerjoff Parfum ist eine unglaubliche Kreation. Mit dem Leitmotiv „Naturae Xquisite“, übersetzt die <strong>Exzellenz der Natur</strong>, steht Xerjoff für <strong>Vollkommenheit und Natürlichkeit</strong>. Alles, was Sergio Momo kreiert, steht im Einklang zu seiner Liebe und seinem Bezug zur Natur. Er erschafft Duftkreationen, die so starke sensorische Assoziationen wecken, dass die Parfums wahrlich als Abbilder der Natur bezeichnet werden können. Die unvoreingenommenen und klaren Dufteindrücke verkörpern das Wahre und Reine der Natur und erwecken mit ihrer unleugbaren olfaktorischen Präsenz Ihre Vorstellungskraft.</p><p>Die Kombination aus seltenen und <strong>natürlichen Materialien</strong> mit <strong>uralten Traditionen der Handwerkskunst</strong> wird durch eine künstlerische Komponente ergänzt. Zeitlose, charmante, intensive, lebendige, aber auch verspielte Parfums sind das Ergebnis, das Frauen und Männer gleichermaßen um den Verstand bringt. Das Beste aus der Natur vereint mit dem Besten, was der Mensch kreieren kann – dieses Ziel hat Sergio Momo mit Xerjoff erreicht und genau das verkörpert die wahre Exzellenz und Inspiration seines Schaffens.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_TcWwCD",
+        "content_CggRTh"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Xerjoff-Gruender.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "GRÜNDER UND GESCHICHTE",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Von italienischen Gärten zur Suche nach Schönheit: Die Intention Sergio Momos.</strong></p><p>Angetrieben von seiner Liebe zu schönen Dingen und der Faszination für die Welt der Luxusparfums gründete Sergio Momo im Jahr 2004 die Duftmanufaktur Xerjoff. Bereits mit seiner ersten Kollektion XJ17/17 schuf er höchste Parfumkunst mit einzigartigen Dufteigenschaften. Inzwischen umfasst Xerjoff neun Duftkollektionen, die alle den hohen Anspruch an Qualität und Exklusivität sowie die Positionierung der Marke in der Nischenwelt wiedergeben. Neben Verkaufsstellen in London und Dubai werden die exklusiven Düfte seit 2017 nun auch in Momos Heimat und der Gründungsstadt von Xerjoff, Turin verkauft.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3T8By": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#FFFFFF",
+        "main_image": "shopify://shop_images/Xerjoff-Skizze.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Kunst, Natur und Duft",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Bei der Kreation seiner Werke bleibt Sergio Momo, der Gründer, stets seinen Idealen treu: der engen Verbundenheit von Parfum, Kunst und Natur. </p><p>Aus diesen drei Komponenten fertigt er ein multisensorisches Erlebnis aus Aromen, Erinnerungen und haptischen Eindrücken mit Akzenten der Leichtigkeit Italiens und der Vielfalt des Orients. Entdecken Sie mit den Eau de Parfums von Xerjoff die künstlerische und anmutige Seite der Nischenparfums und begeben Sie sich auf eine Reise der Sinne – hinein in luxuriöse Duftwelten voller Grazie, Erhabenheit und authentischer Natürlichkeit.</p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_diCn9D": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Die kostbaren Essenzen sind allesamt sorgsam aufeinander abgestimmt. Hinter jedem Duft stecken jahrelange Arbeit und ein sorgfältiger kreativer Prozess. Nur die wertvollsten, kostbarsten und individuellsten Ingredienzien werden zu einer harmonischen Komposition verarbeitet.</p><p>Die Vorlagen für seine natürlichen Parfumkompositionen sind sehr persönlich und intim: Es sind Erinnerungen an seine Kindheit. Ein wilder Garten … Aus der fruchtbaren Erde sprießen unter der heißen Sonne Italiens die Kräuter empor – würzig, scharf, aromatisch und etwas lieblich. Üppige Blumen und Sträucher gedeihen neben Beeten voll saftigem Gemüse. Die Intensität und das Aroma einer der Gärten seiner Kindheit verarbeitet er zu den luxuriösen Parfums – <strong>einer Verschmelzung aus Natur, Kunst, Leidenschaft und Erinnerung</strong>.</p><p>Genauso wie die Schauspiele der Natur liefern ihm <strong>geschichtliche Ereignisse</strong> die Impulse für seine Duftkreationen. Diese präsentiert Sergio Momo in der <strong>Neuauflage der Düfte von Casamorati</strong>, einst im 19. Jahrhundert von Claudio Casamorati kreiert. Die luxuriösen und künstlerischen Parfums beleben in Form des Jugendstils die Belle Époque neu und verbreiten mit Quasten an den Flakons ihren charmanten <strong>Vintage-Charme</strong>.</p><p>Grundsätzlich sind alle Flakons der Xerjoff Parfums so kunstvoll wie die Düfte selbst. <strong>Die avantgardistische Form mit den Goldkappen</strong> verbreiten Luxus und betörende Eleganz. Je nach Kollektion passt der Xerjoff-Gründer das Design dem Thema an und verwendet dafür hochwertige Materialien, die gekonnt Einzigartigkeit demonstrieren. In unserem Shop finden Sie Xerjoff Parfums aus verschiedenen Kollektionen: Golden Dallah aus der Kollektion „Coffee Break“ und Alexandria II der „Oud Stars“-Kollektion aus <strong>transparentem Glas</strong> sowie die Düfte Erba Pura, Accento, Soprano und Opera mit den <strong>samtüberzogenen Flakons</strong> der „V“-Kollektion.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_diCn9D"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Xerjoff-Golden.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "INHALTSSTOFFE",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Ausdrucksstarke Naturstoffe & überdurchschnittliche Duftölkonzentration.</strong></p><p>Bei der Qualität der Rohstoffe ist Sergio Momo kompromisslos. Allein<strong>natürliche Inhaltsstoffe ohne synthetische Zusätze</strong>und ein selten<strong>hoher Duftölanteil von bis zu 40 %</strong>(doppelt so hoch wie bei normalen Eau de Parfums) werden Teil seiner Parfumkompositionen. Seine Inspiration für immer neue und innovative Kombinationsmöglichkeiten liefert ihm dabei wieder die Natur. Der Xerjoff-Gründer nimmt die reiche Rohstoffvielfalt hochachtungsvoll als Geschenk an. Seine Dankbarkeit zeigt er, indem er die natürlichen Inhaltsstoffe im möglichen Maß nutzt und in die hochwertigen Parfums einarbeitet.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_J7UDwU": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Xerjoff_Store.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "ANWENDUNG",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Wie die Luxusparfums von Xerjoff Ihre Sicht auf Schönheit verändern:</strong></p><p>„Beauty will safe the world“ sagte Fedor Dostoevskij. Ein Motto, das sich der Gründer von Xerjoff, Sergio Momo mit seinen Kreationen zu Herzen genommen hat. Denn genau das möchte er mit seinen exklusiven Luxusparfums bewirken: Die verlorene Schönheit in der Welt des Konsums wieder hervorheben und mit seinen Parfums verbreiten. Dies geschieht auf eine höchst subtile und exklusive Art und Weise, denn seine sensorischen Düfte scheinen unfassbar und haben dennoch eine omnipräsente Existenz. Die Liebe zum Detail und der unglaubliche Facettenreichtum entfachen in den Xerjoff-Düften die Kraft, Fantasiewelten heraufzubeschwören. Lassen Sie Erinnerungen wach werden, Gefühle sprechen und Wünsche und Hoffnungen wachsen. Entdecken Sie die verborgene Schönheit in der Welt – alles möglich mit den Düften von Xerjoff.</p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_m3T8By",
+    "image_with_text_RA8fhD",
+    "image_with_text_J7UDwU"
+  ]
+}

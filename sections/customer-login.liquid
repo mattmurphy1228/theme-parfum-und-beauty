@@ -1,0 +1,101 @@
+<link
+  rel="stylesheet"
+  href="{{ 'login.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'LoginModule.js' | asset_url }}"></script>
+
+<section class="login page-width">
+  <header class="login__header">
+    <h2 class="h2 text-black text--center">{{ 'customer.login_page.sign_in' | t }}</h2>
+    {% if settings.customer_login_message != blank %}
+      <div class="body-light text-black text--center richtext">
+        {{ settings.customer_login_message }}
+      </div>
+    {% endif %}
+    <div class="login__register-reminder">
+      <span class="body-light text-black">{{ 'customer.login_page.new_customer' | t }} </span
+      ><a class="button button--underline-link button--small" href="{{ routes.account_register_url }}">
+        {{- 'customer.login_page.create_account' | t -}}
+      </a>
+    </div>
+  </header>
+
+  {% form 'customer_login', return_to: routes.account_url, class: 'default-form' %}
+    {% if form.errors %}
+      <div class="body-medium default-form__error">
+        {{ form.errors | default_errors }}
+      </div>
+    {% endif %}
+    <label class="default-input-group"
+      ><span class="body-medium text-black">{{ 'customer.login_page.email' | t }}</span
+      ><input
+        class="default-text-input"
+        type="email"
+        placeholder="{{ 'customer.login_page.email' | t }}"
+        name="customer[email]"
+        required
+    ></label>
+    <div class="form__password-holder">
+      <label class="default-input-group"
+        ><span class="body-medium text-black">{{ 'customer.login_page.password' | t }}</span
+        ><input
+          class="default-text-input"
+          type="password"
+          placeholder="{{ 'customer.login_page.password' | t }}"
+          name="customer[password]"
+          required
+      ></label>
+      <a class="js-forgor-password-btn body-medium text-black text--underline">
+        {{- 'customer.login_page.forgot_password' | t -}}
+      </a>
+    </div>
+    <div class="default-form__btn-wrapper">
+      <button type="submit" class="button button--black button--small">{{ 'customer.login_page.sign_in' | t }}</button>
+    </div>
+  {% endform %}
+  <div class="hidden">
+    {% form 'recover_customer_password', class: 'default-form js-forgor-form login__forgor' %}
+      <h3 class="h3 text-black text--center">{{ 'customer.recover_password.title' | t }}</h3>
+      {% if form.errors %}
+        <div class="body-medium default-form__error">
+          {{ form.errors | default_errors }}
+        </div>
+      {% endif %}
+      <p class="body-light text--center">{{ 'customer.recover_password.subtext' | t }}</p>
+      <span class="body-medium default-form__success hidden js-recover-success">
+        {{- 'customer.recover_password.success' | t -}}
+      </span>
+      <span class="body-medium default-form__error hidden js-recover-fail">
+        {{ 'customer.recover_password.fail' | t }}
+      </span>
+      <label class="default-input-group">
+        <span class="body-medium text-black">{{ 'customer.recover_password.email' | t }}</span>
+        <input
+          class="default-text-input"
+          type="email"
+          placeholder="{{ 'customer.login_page.password' | t }}"
+          name="email"
+          required
+        >
+      </label>
+
+      <button type="submit" class="button button--black button--small">
+        {{ 'customer.reset_password.submit' | t }}
+      </button>
+    {% endform %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Customer Login",
+  "presets": [
+    {
+      "name": "Customer Login"
+    }
+  ]
+}
+{% endschema %}

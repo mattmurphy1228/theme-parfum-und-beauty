@@ -1,0 +1,54 @@
+<link
+  rel="stylesheet"
+  href="{{ 'order.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% comment %}
+  order
+{% endcomment %}
+
+<article class="order">
+  <div class="order--mobile">
+    <div class="order__item">
+      <span class="body-medium text-black">{{ 'customer.orders.products' | t }}:</span>
+      <div class="order__product-grid">
+        {% for line_item in order.line_items %}
+          {% if line_item.product %}
+            <a href="{{ line_item.url }}" class="order__image">
+              {{ line_item.image | image_url: width: 100 | image_tag: class: 'contain' }}
+            </a>
+          {% else %}
+            <div class="order__image">
+              {{ 'product-1' | placeholder_svg_tag }}
+            </div>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+    <div class="order__item">
+      <span class="body-medium text-black">{{ 'customer.orders.order_number' | t }}:</span
+      ><span class="body-light text-black">#{{ order.order_number }}</span>
+    </div>
+    <div class="order__item">
+      <span class="body-medium text-black">{{ 'customer.orders.date' | t }}:</span
+      ><span class="body-light text-black">{{ order.created_at | date: format: 'date' }}</span>
+    </div>
+    <div class="order__item">
+      <span class="body-medium text-black">{{ 'customer.orders.payment_status' | t }}:</span>
+      {% render 'order-state', order: order %}
+    </div>
+    <div class="order__item">
+      <span class="body-medium text-black">{{ 'customer.orders.fulfillment_status' | t }}:</span
+      ><span class="body-light text-black">{{ order.fulfillment_status_label }}</span>
+    </div>
+    <div class="order__item">
+      <span class="body-medium text-black">{{ 'customer.orders.total' | t }}:</span>
+      <span class="body-light text-black">{{ order.total_net_amount | money_without_trailing_zeros }}</span>
+    </div>
+    <button data-order-id="{{ order.id }}" class="js-order-info-opener button button--outline-black button--small">
+      {{ 'customer.orders.show_details' | t }}
+    </button>
+  </div>
+</article>

@@ -1,0 +1,45 @@
+.article-list {
+  margin-inline: auto;
+  max-width: 1440px;
+  display: flex;
+  gap: 24px;
+  flex-direction: column;
+  padding-block: 24px;
+}
+
+.article-list__articles {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.article-list__title {
+  padding-inline: 24px;
+}
+
+@media screen and (min-width: 1024px) {
+  .article-list__articles {
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    align-items: unset;
+    justify-content: space-between;
+    gap: 30px;
+  }
+
+  .article-list__articles > * {
+    flex: 1;
+  }
+
+  .article-list__title {
+    text-align: center;
+  }
+
+  .article-list {
+    gap: 40px;
+    padding: 48px 20px;
+  }
+}

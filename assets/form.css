@@ -1,0 +1,98 @@
+.default-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.default-checkbox-with-text {
+  display: inline-flex;
+  gap: 8px;
+}
+
+.default-text-input {
+  padding: 16px;
+  outline: 1px solid var(--Dark-grey, #878787);
+}
+
+.default-text-input:focus-visible {
+  outline: 1px solid black;
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.form__password-holder {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.default-form {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.default-form__btn-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.default-form__success {
+  color: green;
+  text-align: center;
+}
+
+.default-form__error {
+  color: red;
+  text-align: center;
+}
+
+.default-form__checkbox {
+  -webkit-appearance: none;
+  appearance: none;
+  background-color: #fff;
+  margin: 0;
+  width: 24px;
+  height: 24px;
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.default-form__checkbox::before {
+  content: var(--checkmark);
+}
+
+.default-form__checkbox:checked {
+  background-color: black;
+  color: white;
+}
+
+textarea {
+  outline: 1px solid var(--Dark-grey, #878787);
+  padding: 16px;
+}
+
+textarea:focus-visible {
+  outline: 1px solid black;
+}
+
+.default-form__two-in-line {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.default-form__two-in-line > * {
+  flex: 1;
+}
+
+.flex-1 {
+  flex-grow: 1;
+}
+
+.flex-2 {
+  flex-grow: 1;
+}

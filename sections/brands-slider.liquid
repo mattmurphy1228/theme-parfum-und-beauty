@@ -1,0 +1,76 @@
+<link
+  rel="stylesheet"
+  href="{{ 'marken-slider.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'BrandsSliderModule.js' | asset_url }}"></script>
+
+<section>
+  <div class="marken-slider--mobile">
+    <div class="swiper marken-slider js-brands-slider">
+      <div
+        class="swiper-wrapper marken-swiper-wrapper"
+      >
+        {% for collection in section.settings.vendor_list %}
+          <div class="swiper-slide">
+            <a href="{{ collection.url }}">
+              {% if collection.metafields.custom.vendor_logo_monochrom != blank %}
+                <picture class="marken-slider__marke">
+                  {{
+                    collection.metafields.custom.vendor_logo_monochrom
+                    | image_url: width: 600
+                    | image_tag: class: 'contain'
+                  }}
+                </picture>
+              {% else %}
+                <picture class="marken-slider__marke">
+                  {{ collection.image | image_url: width: 600 | image_tag: class: 'contain' }}
+                </picture>
+              {% endif %}
+            </a>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+
+  <div class="marken-slider--desktop page-width">
+    {% for collection in section.settings.vendor_list %}
+      <a class="marken-slider__marken-holder" href="{{ collection.url }}">
+        {% if collection.metafields.custom.vendor_logo_monochrom != blank %}
+          <picture class="marken-slider__marke">
+            {{
+              collection.metafields.custom.vendor_logo_monochrom
+              | image_url: width: 600
+              | image_tag: class: 'contain'
+            }}
+          </picture>
+        {% else %}
+          <picture class="marken-slider__marke">
+            {{ collection.image | image_url: width: 600 | image_tag: class: 'contain' }}
+          </picture>
+        {% endif %}
+      </a>
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Brands Slider",
+  "settings": [
+    {
+      "type": "collection_list",
+      "id": "vendor_list",
+      "label": "Marken Collectionen"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Brands Slider"
+    }
+  ]
+}
+{% endschema %}

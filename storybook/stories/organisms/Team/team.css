@@ -1,0 +1,42 @@
+.team {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  padding-block: 24px;
+}
+
+.team__header {
+  padding-inline: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  text-align: center;
+}
+
+.team__members {
+  display: grid;
+  grid-template-columns: 1fr;
+  row-gap: 24px;
+}
+
+@media screen and (min-width: 768px) {
+  .team {
+    padding-block: 48px;
+    padding-inline: 20px;
+    gap: 40px;
+  }
+
+  .team__header {
+    padding-inline: 0;
+  }
+
+  .team__members {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 40px;
+    justify-content: space-between;
+    column-gap: 32px;
+  }
+}

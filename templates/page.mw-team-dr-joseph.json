@@ -1,0 +1,101 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/TDJ-x-RUBY_125_Grain-1_jpg.webp",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "TEAM DR JOSEPH",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p><strong>About the Brand</strong><br/><br/>Team Dr. Joseph steht für den harmonischen Einklang von Natur und High-Tech. Seit der Gründung durch Dr. Joseph Franz wurde die Marke zu einem Symbol für die Verbindung traditioneller Kräuterkunde und fortschrittlicher, wissenschaftlicher Hautpflege. Die Philosophie von Team Dr. Joseph basiert auf einer tiefen Wertschätzung für die Natur und dem Wissen um die Wirkstoffe, die sie bietet, um das natürliche Gleichgewicht der Haut zu fördern. Dabei wird großer Wert auf Nachhaltigkeit, biologischen Anbau und eine ressourcenschonende Produktion gelegt, die sowohl die Haut als auch die Umwelt respektiert.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/team-dr-joseph",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+
+        ],
+        "collection": "team-dr-joseph",
+        "take_collection_data": false,
+        "heading": "Besonderen Pflegeprodukte von TEAM DR JOSEPH",
+        "upper_heading": "ENTDECKEN SIE JETZT DIE",
+        "description": "<p>Luxuspflege von Team Dr. Joseph – Innovative Produkte im Einklang mit der „Weisheit der Natur“</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/9878_jpg.webp",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründung durch Dr. Joseph Franz",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Der Gründer Dr. Joseph Franz begann seine Karriere in den 1980er Jahren, inspiriert von einem tiefen Respekt vor der Natur und der Überzeugung, dass innovative Technologien mit der Kraft der Natur kombiniert werden können, um außergewöhnliche Hautpflegeprodukte zu schaffen. Seine Vision ist es, Natur und Forschung in einer Weise zu verbinden, die die Haut in ihrer ursprünglichen Schönheit erstrahlen lässt. Mit einem umfassenden Wissen über botanische Wirkstoffe und einem innovativen wissenschaftlichen Ansatz gelang es Dr. Joseph, Produkte zu entwickeln, die für die Haut eine natürliche Balance ermöglichen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/TDRJ_Facelifting_Step_5_b_1000x1000-1_jpg.webp",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Besonderheiten & Inhaltsstoffe",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Team Dr. Joseph legt besonderen Wert auf natürliche und biologische Inhaltsstoffe, die mit modernster Technologie verarbeitet werden. Jedes Produkt enthält sorgfältig ausgewählte Pflanzenextrakte, die die Haut nähren, schützen und revitalisieren. Zu den wesentlichen Bestandteilen zählen Hyaluronsäure, antioxidative Kräuter und kaltgepresste Pflanzenöle, die das Hautbild nachhaltig verbessern und Feuchtigkeit spenden. Die Produkte sind frei von Parabenen, Silikonen und künstlichen Duftstoffen, um eine sanfte und dennoch wirksame Hautpflege zu gewährleisten. Die Marke setzt auf nachhaltige Beschaffung und umweltfreundliche Produktion, um höchste Qualität und Reinheit zu garantieren.<br/></p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "text_collection_y7hE3k": {
+      "type": "text-collection",
+      "settings": {
+        "heading": "Top 3 Produkte",
+        "main_text": "<p></p><p><strong>Ultra Hydration Serum</strong><br/><br/>Dieses hochkonzentrierte Serum ist eine Intensivkur für dehydrierte und durstige Haut und kann mit einer Kombination aus hoch- und niedermolekularer Hyaluronsäure die Feuchtigkeitsdepots der Haut in der Tiefe wieder auffüllen. Ideal bei Trockenheit, Spannungsgefühl, Irritationen und Trockenheitsfältchen oder als Feuchtigkeits-Boost für sonnengeküsste Haut.<br/><br/><br/><strong>Delicate Cleansing Milk</strong><br/><br/>Diese pflegende Reinigungsmilch mit Feigenkaktus, Heidelbeere und Rosskastanie befreit die Haut sanft von Schmutz und Verunreinigungen, ohne sie auszutrocknen. Die Haut wird bereits während der Reinigung sanft gestärkt und die Hautbarriere geschützt. Ideal für normale, trockene, gestresste, empfindliche und reife Haut.<strong><br/><br/><br/>Fruit Acid Peel</strong><br/><br/>Dieses sanfte Fruchtsäurepeeling sorgt augenblicklich für ein samtig-weiches und spürbar glatteres, ebenmäßiges Hautgefühl. Ideal geeignet bei feinen Linien, Falten, Elastizitätsverlust, Narben und Pigmentierung, trägt diese Formel abgestorbene Hautschüppchen sanft ab und verwandelt ein stumpfes Hautbild in einen strahlenden, rosig-frischen Teint.</p>",
+        "youtube_video": ""
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "text_collection_y7hE3k"
+  ]
+}

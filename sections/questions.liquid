@@ -1,0 +1,66 @@
+{{ 'beauty-routine.css' | asset_url | stylesheet_tag }}
+
+<section class="beauty-routine page-width">
+  <div class="beauty-routine__layout">
+    {% if article.image != blank %}
+      <div class="beauty-routine__image-container">
+        <picture class="beauty-routine__image">
+          {{ article.image | image_url: width: 900 | image_tag: class: 'cover' }}
+        </picture>
+      </div>
+    {% endif %}
+    <div class="beauty-routine__steps">
+      {% for paragraph in article.metafields.custom.blog_post_paragraphs.value %}
+        {% assign content = paragraph.content | metafield_tag %}
+
+        {% render 'step-or-paragraph',
+          heading: paragraph.heading,
+          text: content,
+          product_given: all_products[paragraph.product],
+          no_big_heading: paragraph.small_heading,
+          image: paragraph.image,
+          image_location: paragraph.image_location
+        %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Questions",
+  "blocks": [
+    {
+      "name": "Paragraph",
+      "type": "paragraph",
+      "settings": [
+        {
+          "type": "text",
+          "label": "Heading",
+          "id": "heading"
+        },
+        {
+          "type": "checkbox",
+          "label": "Kleine Überschrift",
+          "id": "small_heading"
+        },
+        {
+          "type": "richtext",
+          "label": "Text",
+          "id": "text"
+        },
+        {
+          "type": "product",
+          "label": "Produkt",
+          "id": "product"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Questions"
+    }
+  ]
+}
+{% endschema %}

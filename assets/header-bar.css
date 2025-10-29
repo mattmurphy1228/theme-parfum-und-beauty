@@ -1,0 +1,140 @@
+.header-bar {
+  background-color: white;
+}
+
+.header-bar__logo{
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+div:has(.header-bar) {
+  background-color: white;
+}
+
+.header-bar--sticky {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  transition: transform 0.3s;
+  box-shadow: 0 -6px 10px 5px rgba(0, 0, 0, 0.5);
+}
+
+.header-bar--move-out {
+  transform: var(--header-move-transform);
+  transition: transform 0.3s;
+}
+
+
+.mobile-header-bar {
+  padding: 16px 24px;
+  height: 93px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.header-bar__flex-stay {
+  flex-shrink: 0;
+}
+
+.desktop-header-bar {
+  display: none;
+}
+
+.mobile-header {
+  display: flex;
+  flex-direction: column;
+}
+
+.header-bar__icon-relative {
+  position: relative;
+}
+
+.header-bar__show-amount {
+  border-radius: 50%;
+  background-color: black;
+  color: white;
+  position: absolute;
+  bottom: -3px;
+  right: -3px;
+  width: 14px;
+  height: 14px;
+  font-size: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobile-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mobile-header__flag-button {
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobile-header__flag-button .locale-selector__flag {
+  border-radius: 2px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Hide the flag button on desktop */
+@media screen and (min-width: 768px) {
+  .header-bar__logo{
+    display: block;
+    position: relative;
+    left: unset;
+    transform: unset;
+  }
+  .mobile-header__flag-button {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .mobile-header-bar {
+    display: none;
+  }
+
+  .mobile-header {
+    display: none;
+  }
+
+  .desktop-header-bar {
+    display: flex;
+    padding-block: 24px;
+    padding-inline: 20px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .desktop-header-bar > * {
+    flex: 1;
+  }
+
+  .desktop-header-bar__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .desktop-header-bar__center {
+    display: flex;
+    justify-content: center;
+  }
+
+  .header-bar__logo {
+    height: 60px;
+  }
+}

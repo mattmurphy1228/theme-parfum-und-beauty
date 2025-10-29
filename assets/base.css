@@ -1,0 +1,189 @@
+:root {
+  --Neutrals-Black: #000;
+  --White: #fff;
+  --Dark-Grey: #878787;
+  --Tags-Black: #161615;
+  --Light-Grey: #f7f7f7;
+  --Rose: #ce1948;
+  --Medium-Grey: #ccc;
+  --Maroon: #9c0b0b;
+  color: var(--Neutrals-Black);
+  /* Body Light */
+  font-family: "Avenir";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 26px; /* 162.5% */
+  scroll-behavior: smooth;
+}
+
+strong {
+  font-weight: 500 !important;
+}
+
+em {
+  font-style: italic !important;
+}
+
+button {
+  cursor: pointer;
+}
+
+.flex-shrink0 {
+  flex-shrink: 0;
+}
+
+input[type="”text”"]:focus-visible {
+  outline: none;
+  border-bottom: 1px solid black;
+  margin-bottom: -1px;
+}
+
+a,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:hover {
+  color: black;
+  cursor: pointer;
+}
+
+p > a {
+  text-decoration: underline;
+}
+
+.cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.contain {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.onlyOnMobile__block {
+  display: block;
+}
+
+.onlyOnDesktop__block {
+  display: none;
+}
+
+.onlyOnMobile__flex {
+  display: flex;
+}
+
+.onlyOnDesktop__flex {
+  display: none;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.opacity-100 {
+  opacity: 100%;
+  transition: opacity ease-in 0.8s;
+}
+
+.opacity-0 {
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+.pointerevents-none {
+  pointer-events: none;
+}
+
+.standard-function-button {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.remove-scrolling {
+  height: 100%;
+  overflow: hidden;
+}
+
+.default-link {
+  position: relative;
+  text-decoration: none;
+}
+
+.default-link::before {
+  content: "";
+  position: absolute;
+  display: block;
+  width: 100%;
+  height: 1px;
+  bottom: 4px;
+  left: 0;
+  background-color: #000;
+  transform: scaleX(0);
+  /* transform-origin: top left; */
+  transition: transform 0.3s ease;
+}
+
+.default-link:hover::before {
+  transform: scaleX(1);
+}
+.page-width {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.base-truncate-5 {
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+}
+
+.margin-top-auto {
+  margin-top: auto;
+}
+
+@media screen and (min-width: 1024px) {
+  .onlyOnMobile__block {
+    display: none !important;
+  }
+
+  .onlyOnDesktop__block {
+    display: block;
+  }
+
+  .onlyOnMobile__flex {
+    display: none;
+  }
+
+  .onlyOnDesktop__flex {
+    display: flex;
+  }
+
+  input[type="”text”"]:focus-visible {
+    border-bottom: 2px solid black;
+    margin-bottom: -2px;
+  }
+}
+
+.lazy__img {
+  -webkit-transition: opacity 0.5s ease, visibility 0.5s ease;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.lazy__img--loading {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.octane-ai-quiz-rendered s {
+  display: none !important;
+}

@@ -1,0 +1,445 @@
+<style>
+  .customer-account-hero {
+    width: 100%;
+    position: relative;
+  }
+
+  .customer-account-hero__image {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: -2;
+  }
+
+  .customer-account-hero::after {
+    content: '';
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: -1;
+  }
+
+  .customer-account-hero__content {
+    padding-block: 12px;
+    padding-inline: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  @media screen and (min-width: 768px) {
+    .customer-account-hero__content {
+      padding-block: 48px;
+      padding-inline: 20px;
+    }
+  }
+
+  .login {
+    padding: 24px;
+    padding-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    max-width: 600px;
+    overflow: hidden;
+  }
+
+  .login__forgor {
+    padding-top: 40px;
+    opacity: 0;
+    max-height: 0;
+    transition: all 1s;
+  }
+
+  .login__header {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .login__register-reminder {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+  }
+
+  @media screen and (min-width: 1024px) {
+    .login__register-reminder {
+      display: inline-flex;
+      flex-direction: row;
+      gap: 8px;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+  .customer-account-page {
+    position: relative;
+    overflow: hidden;
+    max-height: unset;
+    height: 100%;
+    transition: max-height 0.2s;
+  }
+
+  .customer-account-content {
+    position: relative;
+  }
+
+  .account-load-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    background-color: white;
+    z-index: 50;
+    transition: opacity 0.1s;
+    pointer-events: none;
+  }
+
+  @media screen and (min-width: 768px) {
+    .customer-account-page {
+      padding-inline: 20px;
+      padding-block: 48px;
+      display: flex;
+      justify-content: space-between;
+      gap: 120px;
+    }
+
+    .customer-account-content {
+      flex-grow: 2;
+    }
+  }
+  .customer-account-navigation {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    width: 100%;
+    top: 0;
+    left: 0;
+    position: absolute;
+    transform: translateX(-100vw);
+    transition: transform 0.4s;
+    z-index: 10;
+  }
+
+  .customer-account-navigation__item {
+    padding: 16px 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+  }
+
+  .customer-account-navigation__arrow {
+    padding-inline: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .customer-account-navigation.isVisible {
+    transform: none;
+    transition: transform 0.4s;
+  }
+
+  @media screen and (min-width: 768px) {
+    .customer-account-navigation {
+      padding: 0;
+      gap: 17px;
+      width: unset;
+      position: static;
+      justify-content: flex-start;
+      align-items: flex-start;
+      flex-shrink: 0;
+      z-index: 0;
+    }
+
+    .customer-account-navigation__item {
+      text-transform: uppercase;
+      padding: 0;
+      border-bottom: none;
+    }
+
+    .customer-account-navigation__arrow {
+      display: none;
+    }
+
+    .customer-account-navigation__item.isActive span {
+      font-weight: bold;
+    }
+  }
+  .addresses {
+    display: flex;
+    flex-direction: column;
+    padding-inline: 24px;
+    gap: 24px;
+    padding-block: 24px;
+  }
+
+  .addresses__holder {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .addresses__header--mobile {
+    display: flex;
+  }
+
+  .addresses__header--desktop {
+    display: none;
+  }
+
+  .addresses__item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    order: 1;
+  }
+
+  .addresses__default-address {
+    order: 0;
+  }
+
+  .addresses__item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .addresses__svgs > button {
+    display: flex;
+    width: 40px;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .addresses__svgs {
+    display: flex;
+  }
+
+  .addresses__button--mobile {
+    display: block;
+  }
+
+  .addresses__button--desktop {
+    display: none;
+  }
+
+  .addresses__dialog {
+    max-width: 520px;
+    right: 0;
+    left: unset;
+    background-color: white;
+    padding: 24px;
+  }
+
+  @media screen and (min-width: 768px) {
+    .addresses__item {
+      width: 240px;
+    }
+
+    .addresses__header--mobile {
+      display: none !important;
+    }
+
+    .addresses__header--desktop {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .addresses__button--mobile {
+      display: none;
+    }
+
+    .addresses__button--desktop {
+      display: block;
+    }
+
+    .addresses {
+      padding: 0;
+      gap: 40px;
+    }
+
+    .addresses__holder {
+      flex-direction: row;
+      flex-wrap: wrap;
+      column-gap: 160px;
+      row-gap: 40px;
+    }
+
+    .addresses__item-header {
+      gap: 48px;
+    }
+  }
+  .address {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  @media screen and (min-width: 768px) {
+    .address {
+      padding: 0;
+    }
+
+    .address > *:first-child {
+      padding-bottom: 8px;
+    }
+  }
+  .orders {
+    display: flex;
+    flex-direction: column;
+    padding-inline: 24px;
+    padding-block: 24px;
+    position: relative;
+  }
+
+  .orders__header {
+    padding-bottom: 24px;
+    width: 100%;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    background-color: white;
+  }
+
+  .orders__header-svg {
+    height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .orders__content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .orders__content > * {
+    border-bottom: 1px solid #ccc;
+  }
+
+  .orders__content > *:last-child {
+    border-bottom: none;
+  }
+
+  .orders__grid {
+    display: none;
+  }
+  .orders__footer {
+    grid-column: 1/-1;
+    display: flex;
+    justify-content: center;
+  }
+
+  @media screen and (min-width: 768px) {
+    .orders {
+      padding: 0;
+      gap: 40px;
+    }
+
+    .orders__header:active {
+      transform: scale(1);
+    }
+
+    .orders__header:hover {
+      cursor: unset;
+    }
+
+    .orders__header-svg {
+      display: none;
+    }
+
+    .orders__header {
+      padding: 0;
+      position: static;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
+    }
+  }
+
+  @media screen and (min-width: 1024px) {
+    .orders__content {
+      display: none;
+    }
+
+    .orders__grid {
+      padding-block: 24px;
+      padding-inline: 16px;
+      display: grid;
+      grid-template-columns: repeat(7, auto);
+      row-gap: calc(16px * 3);
+      align-items: center;
+    }
+  }
+  .order {
+  }
+
+  .order--mobile {
+    display: flex;
+    padding-inline: 8px;
+    flex-direction: column;
+    gap: 16px;
+    padding-bottom: 24px;
+  }
+
+  .order__item {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .order__item > *:last-child {
+    text-align: right;
+  }
+
+  .order__product-grid {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    column-gap: 4px;
+    row-gap: 8px;
+    margin-left: 16px;
+  }
+
+  .order__image {
+    height: 40px;
+    width: 40px;
+  }
+
+  .order-info__status {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  @media screen and (min-width: 1024px) {
+    .order--mobile {
+      display: none;
+    }
+
+    .order__product-grid {
+      justify-content: unset;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      column-gap: 4px;
+      row-gap: 8px;
+      margin-left: 0;
+    }
+  }
+</style>

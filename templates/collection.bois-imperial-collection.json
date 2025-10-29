@@ -1,0 +1,125 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_kbfXYh": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": true,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Kilian_Paris.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Kilian Paris",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>KILIAN HENNESSY is constantly creating surprising products that epitomise the highest level of sophistication and timeless luxury.<br/><br/>KILIAN PARIS began in 2007 with a body of ten vibrant fragrances that celebrated life's most amazing dualities. Today, KILIAN PARIS offers a menu of fragrances in five olfactory families - The Fresh, The Narcotics, The Cellars, The Smokes and The Liquors.</p>",
+        "verlinkung": "none",
+        "btn_text": "Jetzt entdecken",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "featured_collection_D6G3K3": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "is_vendor_collection": true,
+        "heading": "Trending now",
+        "sub_text": "",
+        "collection_list": [
+          "frauen",
+          "funkelnd",
+          "herren",
+          "frontpage",
+          "hubsch"
+        ]
+      }
+    },
+    "collection_display_Lk9HKw": {
+      "type": "collection-display",
+      "settings": {
+        "custom_collection": ""
+      }
+    },
+    "image_with_text_z6hjgF": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Bois_Imperial_Extrait_de_Parfum.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Bois Impérial – Ein Duft, der alle Sinne berührt",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><a href=\"/products/bois-imperial\" title=\"Bois Imperial\"><strong>Bois Impérial</strong></a> von Essential Parfums ist ein Meisterwerk der Parfumkunst. Mit seiner einzigartigen Mischung aus holzigen und floralen Noten verleiht dieser Duft eine faszinierende Tiefe. Zedernholz und Sandelholz bilden das Herzstück der Komposition, begleitet von zarten Zitrus- und floralen Akzenten, die ihn gleichzeitig frisch und warm machen. Dieses Parfum ist für die anspruchsvolle Persönlichkeit, die einen Duft sucht, der sowohl im Alltag als auch bei besonderen Anlässen begeistert. Das <a href=\"/products/bois-imperial-extrait-de-parfum\" title=\"Bois Imperial Extrait de Parfum\"><strong>Bois Impérial Extrait de Parfum</strong></a> bietet eine noch intensivere, langanhaltendere Erfahrung. Durch die höhere Konzentration an Duftessenzen entfaltet sich eine tiefere, reichhaltigere Version des Parfums. Die holzigen Noten werden verstärkt, was das Extrait besonders für den Abend oder die kühleren Monate zu einer perfekten Wahl macht.</p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_4Fzbbd": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Bois_Imperial_Kerze.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Ein Hauch von Luxus für Ihr Zuhause",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die <a href=\"/products/bois-imperial-kerze\" title=\"Bois Imperial Kerze\"><strong>Bois Impérial Kerze</strong></a> von Essential Parfums bringt die elegante Aura des gleichnamigen Duftes auch in Ihr Zuhause. Mit ihrem warmen, holzigen Duft, verleiht sie jedem Raum eine luxuriöse Atmosphäre. Die sanfte floralen Akzente sorgen für eine perfekte Balance und schaffen eine einladende, entspannte Stimmung. Diese Kerze ist die ideale Wahl für entspannende Momente, bei denen Sie sich nach einem langen Tag zurücklehnen und in den beruhigenden Duft von Bois Impérial eintauchen möchten. Die Bois Impérial Kerze überzeugt nicht nur durch ihren intensiven, langanhaltenden Duft, sondern auch durch ihre edle Optik. In einem eleganten Glasbehälter präsentiert, fügt sich die Kerze perfekt in jedes Ambiente ein und wird so zu einem stilvollen Blickfang in Ihrem Zuhause.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "featured_collection_fbYEd4": {
+      "type": "featured-collection",
+      "settings": {
+        "is_vendor_collection": true,
+        "heading": "Ihr Parfum-Online-Shop für Damen und Herren – exklusive Nischendüfte trägt jeder gern",
+        "sub_text": "<p>Parfum und Beauty sind unsere Passion. Deshalb sind wir stets auf der Suche nach innovativen Parfümeuren:innen und ihren einzigartigen Kreationen, um sie Ihnen aus erster Hand zu präsentieren. Ob leichtes Eau de Toilette, ein langanhaltendes Eau de Parfum oder ein opulenter Oud-Duft, jeder Duft hat seine eigene Spezialität. Als kleine Inspiration stellen wir Ihnen im Folgenden ein paar unserer exklusivsten Marken an Nischendüften für Damen und Herren vor:</p>",
+        "collection_list": [
+          "damen-parfum",
+          "herren-parfum",
+          "unisexduefte"
+        ]
+      }
+    },
+    "text_collection_LApeX4": {
+      "type": "text-collection",
+      "settings": {
+        "heading": "Luxus- und Nischenparfums! Was macht sie so einzigartig?",
+        "main_text": "<p>Purer Luxus ist kein selbstverständliches Gut. Darauf basiert auch das Konzept von Nischendüften, die für gerade jenen Luxus bekannt sind. Die exklusiven Duftkompositionen bestehen jeweils aus handverlesenen Ingredienzen, wobei die Kreationen allein den Visionen des Parfümeurs entspringen. Die besonderen Zusammenstellungen sind quasi einzigartige Schöpfungswerke, die es nur in limitierten Stückzahlen gibt.</p>",
+        "youtube_video": ""
+      }
+    }
+  },
+  "order": [
+    "image_with_text_kbfXYh",
+    "featured_collection_D6G3K3",
+    "collection_display_Lk9HKw",
+    "image_with_text_z6hjgF",
+    "image_with_text_4Fzbbd",
+    "featured_collection_fbYEd4",
+    "text_collection_LApeX4"
+  ]
+}

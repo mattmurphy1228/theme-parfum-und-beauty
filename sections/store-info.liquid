@@ -1,0 +1,69 @@
+<link
+  rel="stylesheet"
+  href="{{ 'store-info.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="store-info page-width">
+  {% render 'heading-text-image',
+    class: 'store-info__left',
+    title: section.settings.heading_left,
+    text: section.settings.text_left,
+    image: section.settings.img_left
+  %}
+
+  <div class="store-info__devider"></div>
+
+  {% render 'visit-store',
+    class: 'store-info__right',
+    button_text: section.settings.btn_text,
+    button_link: section.settings.btn_link,
+    title: section.settings.heading_right,
+    image: section.settings.img_right
+  %}
+</section>
+
+{% schema %}
+{
+  "name": "Store Info",
+  "settings": [
+    {
+      "type": "text",
+      "label": "Heading Left",
+      "id": "heading_left"
+    },
+    {
+      "type": "inline_richtext",
+      "label": "Text left",
+      "id": "text_left"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Button Text"
+    },
+    {
+      "type": "url",
+      "id": "btn_link",
+      "label": "Button Link"
+    },
+    {
+      "type": "image_picker",
+      "label": "Image Left",
+      "id": "img_left"
+    },
+    {
+      "type": "text",
+      "label": "Heading Right",
+      "id": "heading_right"
+    },
+    {
+      "type": "image_picker",
+      "label": "Image Right",
+      "id": "img_right"
+    }
+  ],
+  "presets": [{ "name": "Store Info" }]
+}
+{% endschema %}

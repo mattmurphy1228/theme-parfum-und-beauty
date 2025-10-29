@@ -1,0 +1,375 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/bdk-zusammenfassung-1097px.jpg",
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "BYNACHT",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<h4>Die exklusive Nachtpflege für den schönsten Luxus der Welt: Erholten Schlaf</h4><h4><strong><br/></strong></h4><p>Ein deutsches aufstrebendes Unternehmen hat es sich zum Ziel gesetzt, den <strong>Schönheitsschlaf und die damit verbundene Skincare-Routine zu perfektionieren: BYNACHT</strong>.<br/></p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/bynacht",
+        "less_padding": "none"
+      }
+    },
+    "text_collection_4H8arY": {
+      "type": "text-collection",
+      "settings": {
+        "heading": "",
+        "main_text": "<p>Die Marke aus Hamburg rund um die sympathische Gründerin Jessica Hoyer entwickelt Produkte, die Einschlafprobleme verschwinden lassen und speziell auf die nächtliche Hautphysiologie ausgerichtet sind. <strong>Denn während der Nacht läuft unser Organismus auf Hochtouren</strong>. Im Zuge einer umfassenden Regeneration werden neue Zellen sowie körpereigenes Kollagen gebildet. <strong>Nachts verläuft der Erneuerungsprozess etwa achtmal so schnell wie am Tag</strong>. Daher ist nachts die beste Zeit für die Pflege mit hochwirksamen Inhaltsstoffen – eine qualitativ hochwertige Nachtpflege, die ideal auf die eigenen Hautbedürfnisse abgestimmt ist.</p>",
+        "youtube_video": ""
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+          "bynacht-iconic-reborn-radiant-serum",
+          "bynacht-illuminating-super-c-serum",
+          "bynacht-perfect-nacht-white-noise-balm",
+          "bynacht-summer-skin-radiance-kit",
+          "bynacht-high-moon-firming-decollete-gel",
+          "bynacht-clean-sheets-cleansing-gel"
+        ],
+        "collection": "bynacht",
+        "take_collection_data": false,
+        "heading": "BYNACHT",
+        "upper_heading": "Entdecken Sie jetzt die besonderen Nachtpflegeprodukte von",
+        "description": "<p>Basierend auf den <strong>neusten Erkenntnissen der Schlafforschung </strong>bietet BYNACHT ein großes Sortiment von intensiv pflegenden Cremes, luxuriösen Ölen und effizienten Seren. Alle Produkte haben gemeinsam, dass sie beruhigend wirken und Ihren Schönheitsschlaf optimal fördern.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p><em>„Ich wollte eine Hautpflege, deren Resultate man am nächsten Morgen nicht nur sieht, sondern auch fühlt.“</em></p><p>– <em>Jessica Hoyer</em></p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_XtCYXC": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Das Wort <strong>Schönheitsschlaf</strong> kommt nicht von ungefähr. Das hat auch BYNACHT-Gründerin Jessica Hoyer festgestellt und die Schönheitspflege für die Nacht zu ihrem Fokus gemacht.</p><p>Lange Arbeitstage und viel zu kurze Nächte bestimmten ihre Zeit als Leiterin ihrer eigenen Werbeagentur. Schlaf war nur noch ein viel zu seltener Luxus, ein unerreichbarer Traum. Der Blick in den Spiegel verriet ihr, dass dieser Tag-/Nachtrhythmus sich auf Dauer nicht gut auf ihre Erscheinung und Gesundheit auswirken würde.</p><p>Ihre Mutter absolvierte zu dieser Zeit eine Ausbildung zur Aromatherapeutin und stellte ihrer übernächtigten Tochter ein Schlafbalsam zusammen. <strong>Die Formulierung allein aus ätherischen Ölen brachte Jessica den langersehnten tiefen Schlaf zurück und ließ sie ihre bisherigen Werte überdenken</strong>.</p><p>Hoyer wusste: <strong>Schönheit und Schlaf hängen fest zusammen</strong>. Das Thema ließ sie nicht mehr los. Eine umfassende Recherche und Gespräche mit anerkannten Schlafforschern aus New York, darunter auch die renommierte Schlafdoktorin Dr. Rebecca Robbins sowie Dermatologen und weiteren Aromatherapeuten ließen die BYNACHT-Gründerin immer tiefer in die Materie einsteigen. <em>„Unsere Nächte entscheiden über unsere Tage“</em>, meint die Gründerin von BYNACHT und denkt dabei sowohl an die <strong>Leistungsfähigkeit</strong> als auch an die <strong>Erscheinung</strong>. In Zusammenarbeit mit einem Team aus internationalen Experten erschuf Jessica Hoyer schlussendlich ihre Marke BYNACHT mit der <strong>regenerierenden Premium-Nachtpflege der Aromatherapie</strong>.</p><p><strong>Mit BYNACHT bleibt der Luxus von gutem Schlaf nicht nur ein Traum</strong>.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_XtCYXC"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/bynacht-markenportrait-1097px.jpg",
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Markenportrait",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>Schlaflose Nächte ade! BYNACHT erfüllt den Traum von schönem Schlaf</h4><h4><br/></h4><p><strong>Von schlaflosen Nächten zu erholsamem Schlaf. Erfahren Sie hier alles über die Entstehungsgeschichte der führenden Marke für Nachtpflege BYNACHT.</strong></p><p></p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Es hört sich an, wie der einfachste und komfortabelste Weg zur Schönheit: <strong>tief schlafen und verjüngt wieder wach werden</strong>. Ganz so einfach ist es allerdings nicht. Fakt ist aber, dass der Körper während der Nacht einen <strong>umfassenden Regenerationsprozess</strong> durchläuft und die <strong>Aufnahmefähigkeit für Wirkstoffe deutlich höher ist als am Tag</strong>.</p><p>Die richtige Zusammensetzung aus <strong>effektiven und zielführenden Inhaltsstoffen</strong> ist bei einer exklusiven Nachtpflege also noch entscheidender. Die Experten hinter den Luxus-Pflegeprodukten von BYNACHT haben deshalb jeden einzelnen Inhaltsstoff auf seine Wirksamkeit geprüft, um die bestmögliche Unterstützung der hauteigenen Regenerationsprozesse in der Nacht zu gewährleisten.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_KBz8pz": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Hohe Wirkstoffkonzentrationen & organische Bioprodukte",
+            "content": "<p>In der Aromatherapie kommt es auf die richtige Kombination der Inhaltsstoffe an. <strong>Wenige effektive Inhaltsstoffe</strong>, die<strong>richtige Dosierung</strong>für eine <strong>große Wirkung</strong>.<br/>Beruhigende Klassiker wie Vanille, Lavendel, Hopfen, aber auch Bergamotte und Ylang Ylang machen die luxuriösen Nachtpflegeprodukte von BYNACHT zu einer besonders reinen Formulierung. Die Qualität der ätherischen Öle darf dabei nicht vernachlässigt werden. BYNACHT achtet bei den Inhaltsstoffen ihrer hochwirksamen Pflegeprodukte stets darauf, 100 % reine ätherische Öle zu nutzen, die zwar kostenintensiver sind, aber mit überzeugender Wirkung brillieren.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_LxYez6": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Absolut clean – frei von Parabenen, Silikonen, PEGs und Mineralöl",
+            "content": "<p>Die Gründerin Jessica Hoyer lehnte bewusst die Verwendung von künstlichen Zusätzen wie Silikonen oder Mineralölen ab. Zwar sind sie allgemeinverträglich und scheinen der Haut im ersten Moment einen tollen Nutzen zu erweisen, doch die langfristige Wirkung ist Hoyer wichtiger. Mit synthetischen Zusätzen sei der Haut nicht geholfen. Die natürlich ausgewählten Inhaltsstoffe von höchster Qualität beruhigen mit der Kraft der Natur und unterstützen hauteigene Regenerationsprozesse – für einen erholsamen Schönheitsschlaf und ein strahlendes Erwachen.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_eirERQ": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Top Inhaltsstoffe in den BYNACHT-Produkten",
+            "content": "<p>Was sind die Wirkstoffe, die in der Nacht Ihre Haut mit pflegenden Inhaltsstoffen verwöhnen und sich am nächsten Tag wie ein neuer Mensch fühlen lassen?<br/>Wir haben einzelne für Sie unter die Lupe genommen:</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_qgAiRT": {
+          "type": "content",
+          "settings": {
+            "count": "1.",
+            "heading": "Aloe Bardensis Leaf Juice = Aloe Vera Gel",
+            "content": "<p>Aloe Vera Gel ist aufgrund seiner beruhigenden und wohltuenden Wirkung insbesondere bei trockener und unreiner Haut sehr beliebt. Die in den Wüsten der arabischen Halbinsel und dem Sudan beheimatete Heilpflanze wird schon seit Jahrtausenden wegen ihrer pflegenden Eigenschaften gerne in Kosmetikprodukten eingesetzt. Reichhaltige Vitamine, Proteine, Enzyme und Mineralien tragen zu den kühlenden und extrem feuchtigkeitsspendenden Fähigkeiten bei. Bei allen Hauttypen verträglich, kann das Gel der Heilpflanze gegen Juckreiz, Sonnenbrand, Entzündungen und Trockenheit eingesetzt werden. Und ein Benefit on top: Aloe Vera regt die Kollagenproduktion an und führt zu straffer, praller Haut.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_J96KWx": {
+          "type": "content",
+          "settings": {
+            "count": "2.",
+            "heading": "Albizia Julibrissin Bark Extract = Seidenbaumextrakt",
+            "content": "<p>Gewonnen aus der Rinde des Seidenbaums eignet sich der Extrakt des im südwestlichen und östlichen Asiens beheimatete Baum ideal als Komponente für Nachtpflege. Der Seidenbaum trägt nämlich auch den Namen „Schlafbaum“. Bei trockenem Wetter trägt sich nachts ein besonderes Phänomen zu: Der Seidenbaum klappt in der Nacht seine Blätter ein.<br/>Seine Wirkung unterstützt die hauteigenen Regenerationsprozesse in der Nacht, die sowieso schon um ein Vielfaches gesteigert sind. Die Extrakte des Seidenbaums verbessern die Zellenergien, lindern äußerliche Müdigkeitserscheinungen und sorgen für einen erfrischten und glatten Teint.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_xFnbpY": {
+          "type": "content",
+          "settings": {
+            "count": "3.",
+            "heading": "Cananga Odorata (Ylang Ylang) Flower Oil = Ätherisches Duftöl Ylang Ylang",
+            "content": "<p>Die aus Indonesien und Südostasien stammende Pflanze aus der Familie der Magnoliengewächse wird gerne zur Gewinnung ihres duftenden ätherischen Öls verwendet. Die Blüten von Ylang-Ylang (auch Kananga genannt) werden mithilfe der Wasserdampfdestillation in ein ätherisches Öl verwandelt, das viele positive Eigenschaften für die Haut hat. Intensiv pflegend und hauterneuernd trägt das Öl zu einem frischen und gesunden Erscheinungsbild bei. Die antiseptische Wirkung heilt Entzündungen und kann sogar gegen Insektenstiche helfen. In der Aromatherapie hat das Öl von Ylang-Ylang einen hohen Stellenwert, da es besonders beruhigend und nervenstärkend wird, aber auch eine erotisierende Aura verströmt. Als entspannende Einschlafhilfe ist dieses ätherische Öl allemal zu empfehlen, da es sich positiv bei Depressionen und Angstzuständen auswirkt und Ruhe und Gelassenheit schenkt.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_drPndM": {
+          "type": "content",
+          "settings": {
+            "count": "4.",
+            "heading": "Ascobyl Tetraisopalmitate = Vitamin C + Palmitinsäure",
+            "content": "<p>Die Mischung aus Vitamin C und Palmitinsäure wirkt wie reines Vitamin C – nur besser. Die enthaltene Palmitinsäure ist ein wichtiger Bestandteil des natürlichen Säureschutzmantels der Haut, reguliert die Körperzellenfunktionen und regt die Bildung von Vitamin D im Körper an. Ähnlich wie Vitamin C hat der Wirkstoff eine antioxidative Funktion und unterstützt die hauteigene Regeneration. Hyperpigmentierung wird auf natürliche Weise vorgebeugt, indem die Melaninbildung gehemmt wird. Für den Kollagenaufbau unerlässlich, ist der Wirkstoff besonders in zunehmendem Alter sehr zu empfehlen. Er fördert die Kollagensynthese und schafft einen straffen Teint und weiche Haut.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_4KWeVV": {
+          "type": "content",
+          "settings": {
+            "count": "5.",
+            "heading": "Pyrus Malus (Apple) Fruit Extract = Apfel-Auszug/ Apfel-Extrakt",
+            "content": "<p>Besonders reich an Vitamin A und C wird der Apfel-Extrakt vor allen Dingen aufgrund seiner erfrischenden und belebenden Eigenschaften eingesetzt. Ausgleichend und feuchtigkeitsbindend wirkt die Haut ebenmäßig, straff und samtweich. Eine verbesserte Hautelastizität verleiht der Extrakt des Apfels dank vieler enthaltener Fruchtsäuren, Mineralien und Tanninen, die hauteigene Regenerationsprozesse in der Nacht fördern. Außerdem bewahrt dieser Wirkstoff vor oxidativem Stress.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_BEP8MN": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Das waren nur ein paar der <strong>vielen Multitalente</strong>, die sich hinter komplizierten Namen in den renommierten Luxus-Pflegeprodukten von BYNACHT verstecken. Mit voller <strong>Kraft der Natur </strong>überzeugen die<strong>„Clean Beauty“-Kraftpakete </strong>mit enormen Regenerationsstützen, die zu einem makellosen und gesunden Teint führen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_KBz8pz",
+        "content_LxYez6",
+        "content_eirERQ",
+        "content_qgAiRT",
+        "content_J96KWx",
+        "content_xFnbpY",
+        "content_drPndM",
+        "content_4KWeVV",
+        "content_BEP8MN"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/bynacht-wirkstoffe-1097px.jpg",
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "WIRKSTOFFE & VERARBEITUNG",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>BYNACHTs Formel für den Schönheitsschlaf – ätherische Öle & natürliche Kräuter mit Sofort-Effekt<br/></h4><p><br/>Was ist das Pflegegeheimnis hinter den innovativen Nachtpflegeprodukten von BYNACHT? Hier erfahren Sie mehr über die einzigartigen Formulierungen und Inhaltsstoffe.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Wer kennt die Premium-Produkte von BYNACHT besser als die Gründerin persönlich? Niemand. Deshalb wollen wir Ihnen auch nicht ihre Tipps & Tricks zur richtigen Anwendung der regenerierenden Nachtpflegeprodukte vorenthalten:</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_7KBBCM": {
+          "type": "content",
+          "settings": {
+            "count": "1.",
+            "heading": "",
+            "content": "<p>Für den optimalen Synergie-Effekt und eine gesteigerte Wirksamkeit empfiehlt Jessica Hoyer die <strong>kombinierte Anwendung der BYNACHT-Produkte</strong>. Sie selbst verwendet alle Produkte ihrer Luxus-Pflegelinie und kombiniert sie untereinander, um das Layering-Prinzip, auf dem alle BYNACHT-Produkte basieren, voll auszukosten. So werden die einzelnen Wirkkomplexe verstärkt.<br/>Das Iconic Reborn Radiant Serum vollführt zusammen mit der Nocturnal Signature Anti-Age Cream beispielsweise wahre Wunder in puncto Anti-Age-Pflege. Die beiden Powerpakete sind schon allein eine exzellente Verjüngungskur … Dann stellen Sie sich erst mal die doppelte Wirkung vor!</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_77YtHU": {
+          "type": "content",
+          "settings": {
+            "count": "2.",
+            "heading": "",
+            "content": "<p><strong>Die Schlafbalms sind wahre „Sleep Perfectors“</strong>. Die praktischen Einschlafhilfen sind für alle Hauttypen verträglich und lassen Sie mit balsamischen Texturen und entspannenden Düften sanft in den Schlaf finden. Aufgetragen auf Pulspunkte sowie Brust, Nacken und Fußsohlen entfalten die Entspannungshelfer ihre volle Wirkung.<br/>Die BYNACHT-Gründerin trägt den Schlafbalm jeden Abend auf die Fußsohlen auf. Laut ihr nimmt der Körper den Balsam dort am besten auf und bereitet einen angenehmen Schlaf.<br/>Wussten Sie schon? Warme Füße sind der Insider-Tipp zum Einschlafen! Die Sleeping Balms regen die Durchblutung an, der Körper beginnt sich zu entspannen und ist ideal auf einen guten Schlaf vorbereitet. Hier führt Gründerin Jessica Hoyer die Anwendung persönlich vor:</p>",
+            "text_center": false,
+            "youtube_video": "https://www.youtube.com/watch?v=Nz-6tlUI1pk"
+          }
+        },
+        "content_t48xGR": {
+          "type": "content",
+          "settings": {
+            "count": "3.",
+            "heading": "",
+            "content": "<p>Und zuletzt ein etwas allgemeinerer Tipp, der aber nicht weniger wichtig ist. Neben pflegenden Produkten betont Jessica Hoyer, dass es mindestens genauso essenziell ist, sich <strong>gute Routinen vor dem Zubettgehen</strong> anzugewöhnen. Elektrische Geräte wie Handy, Tablet und Co. Sind zwar gerade im Bett besonders beliebt, stören aber unser Einschlafen gewaltig. Die blauen Wellenlängen, die unsere Elektrogeräte absondern, wirken quasi wie ein Koffeinshot, der alles andere als förderlich ist.<br/>Also Tipp der BYNACHT-Gründerin: Handy beiseite und lieber zu einem guten Buch greifen. Das lässt das lästige Gedankenkarussell erlahmen und den Körper zur Ruhe kommen. Achten Sie außerdem darauf, mindestens sieben Stunden Schlaf zu bekommen. Ihr Körper wird es Ihnen danken.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_fML3b4": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Grundsätzlich gilt für alle Pflegecremes und Seren von BYNACHT:</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_fVFFxm": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Cremes/ Seren/ Öle:",
+            "content": "<p>Nach der Reinigung werden die Cremes und Seren auf das Gesicht aufgetragen und sanft eingetupft. Anwendung Illuminating Super C Serum:</p>",
+            "text_center": false,
+            "youtube_video": "https://www.youtube.com/watch?v=lOTUrsKRaaM"
+          }
+        },
+        "content_4jE7rX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Cleanser:",
+            "content": "<p>Sanft in die angefeuchtete Haut einmassieren und mit lauwarmem Wasser abspülen. Die anschließende Verwendung des Toners von BYNACHT ist für eine umfassende Pflege empfehlenswert.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_fYetdk": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Fruchtsäurepeeling:",
+            "content": "<p>Nach der abendlichen Reinigung eine kleine Menge des Produkts auf das Gesicht auftragen und dabei die Augen- und Mundpartie aussparen. Nach 10 Minuten Einwirkzeit kann das Peeling-Gel mit lauwarmem Wasser abgewaschen werden. Wundern Sie sich nicht über ein leichtes Kribbeln und/oder Rötungen, da das Anzeichen für die Wirksamkeit des Produkts sein können.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_7KBBCM",
+        "content_77YtHU",
+        "content_t48xGR",
+        "content_fML3b4",
+        "content_fVFFxm",
+        "content_4jE7rX",
+        "content_fYetdk"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/bynacht-anwendung-1097px.jpg",
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "ANWENDUNG",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>So gelingt der Schönheitsschlaf mit BYNACHT: Tipps & Tricks von der Gründerin höchstpersönlich</h4><h4><br/></h4><p>Mit den Nachtpflegeprodukten von BYNACHT die Regenerationskraft des eigenen Körpers voll auskosten. Mit diesen Anwendungstipps der Gründerin machen Sie alles richtig.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_jM999U": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/bynacht-pressestimmen-1097px.jpg",
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Pressestimmen",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>YOUR BEAUTY PROFESSIONAL NETWORK</strong><em><br/>„Wie ein regenerierender,</em><em><strong>intensiver Schönheitsschlaf zum Auftragen</strong></em><em>.“</em><br/><a href=\"https://www.ybpn.de/luxury-secrets/bynacht-hauterneuerung-im-schoenheitsschlaf/\" title=\"https://www.ybpn.de/luxury-secrets/bynacht-hauterneuerung-im-schoenheitsschlaf/\">Zur Rezension</a><br/><br/><strong>Bellevue NZZ</strong><br/><em>„</em><em><strong>Alleinstellungsmerkmal</strong></em><em>: Im Gegensatz zu anderen Brands spielt hier nachts die Musik.“</em><br/><a href=\"https://bellevue.nzz.ch/mode-beauty/5-beauty-labels-mit-besonderen-konzepten-wie-all-tigers-ld.1580094\" title=\"https://bellevue.nzz.ch/mode-beauty/5-beauty-labels-mit-besonderen-konzepten-wie-all-tigers-ld.1580094\">Zur Rezension</a></p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "text_collection_4H8arY",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_jM999U"
+  ]
+}

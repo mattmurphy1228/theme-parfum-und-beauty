@@ -1,0 +1,287 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Frederic-Malle-Kollektion.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Frédéric Malle",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Frédéric Malle revolutioniert die Welt der Parfüms durch eine einzigartige Philosophie der kreativen Freiheit. Als „Verleger“ der Parfümkunst gibt er den besten Parfümeuren der Welt die Möglichkeit, ihre Visionen ohne Einschränkungen umzusetzen. Malles Ansatz basiert auf der Idee, dass Parfüms keine Kompromisse eingehen sollten – sie sollen als Kunstwerke verstanden werden. Jedes Parfum wird mit höchsten Ansprüchen an Qualität und Kreativität entwickelt, wobei der Fokus auf der perfekten Balance von Noten und der Vermeidung von Überflüssigem liegt. Malle selbst, als Enkel von Serge Heftler, dem Gründer von Dior, bringt seine tiefe Erfahrung in die Parfümkunst ein. Mit „Editions de Parfums“ schafft er eine Plattform, auf der Parfümeure ihre meisterhaften Kompositionen ohne kommerzielle Zwänge erschaffen können. Diese Philosophie hat Frédéric Malle zu einem der renommiertesten Namen in der Duftwelt gemacht.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/frederic-malle",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "frederic-malle",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten Frédéric Malle Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Frédéric Malles Kollektion umfasst eine Vielzahl von Parfums und Kerzen, die sowohl für Kenner als auch für Neueinsteiger in die Welt der Düfte eine wahre Entdeckung darstellen.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Frédéric Malles Reise in die Welt der Parfümkunst",
+            "content": "<p>1986 trat Frédéric Malle in die Parfüm-Labors von Roure Bertrand Dupont ein, wo er tief in die technischen und kreativen Aspekte der Parfümherstellung eintauchte. Mit dieser Erfahrung im Hintergrund gründete er 2000 „Editions de Parfums Frédéric Malle“, ein Unternehmen, das es Parfümeuren ermöglichte, ihre Ideen ohne Kompromisse zu verwirklichen. Sein Ansatz, das Parfüm als Kunstform zu sehen und zu behandeln, brachte ihm schnell Anerkennung in der Branche.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Frederic-Malle-Gruender.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_CaGrBT": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Kreative Freiheit und Meisterwerke",
+            "content": "<p>Frédéric Malle verfolgt das Ziel, den Parfümeuren völlige kreative Freiheit zu gewähren und ihnen die besten Rohstoffe und die meiste Zeit zur Verfügung zu stellen, die nötig sind, um ein Meisterwerk zu schaffen. Jedes Parfum aus dem Hause Frédéric Malle ist ein Ergebnis dieser Philosophie – es ist ein Kunstwerk, das die olfaktorischen Sinne auf einzigartige Weise anspricht.</p><p>Die Geschichte von Frédéric Malle ist auch eine Geschichte von Tradition und Innovation. Durch seine Verbindungen zur Dior-Familie und seine tiefe Verwurzelung in der Parfümkunst konnte er das Fundament für die nächste Generation von Parfümkreationen legen und dabei eine völlig neue Perspektive auf den Duftmarkt einführen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_CaGrBT"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Frederic-Malle-Founder.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Frédéric Malle wurde 1962 als Enkel von Serge Heftler geboren, dem Gründer von Parfums Christian Dior. Die Welt der Parfüms war für Malle von Anfang an ein vertrautes Terrain. Schon als Kind wurde er von den Düften seiner Familie umgeben und entwickelte eine frühe Leidenschaft für die Kunst der Parfümherstellung. Mit seiner außergewöhnlichen Fähigkeit, Düfte zu „lesen“ und die emotionalen Nuancen von Parfüms zu verstehen, stieg er schnell in die Branche auf und arbeitete nach seinem Abschluss in Wirtschaft und Management bei verschiedenen renommierten Parfümhäusern.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Olfaktorische Malerei: Frédéric Malles Vision",
+            "content": "<p>Frédéric Malle selbst beschreibt den kreativen Prozess als eine Art olfaktorische Malerei, bei der die einzelnen Zutaten wie Farben auf einer Leinwand kombiniert werden, um ein harmonisches Gesamtbild zu erschaffen. Dabei wird jede Note sorgfältig abgewogen, um das gewünschte Gefühl oder die Atmosphäre zu erzeugen, ohne die ursprüngliche Idee des Parfümeurs zu verlieren.</p><p>Der Duft ist für Frédéric Malle nicht nur ein Produkt – er ist ein Erlebnis, das die Persönlichkeit des Trägers unterstreichen soll. Aus diesem Grund werden die Parfums in schlichten, eleganten Flakons präsentiert, die sich bewusst von den überladenen Designs vieler anderer Marken abheben.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Frederic-Malle-Parfum.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Parfumkreation von Frédéric Malles",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Parfums von Frédéric Malle zeichnen sich durch ihre kreative Freiheit und ihre unerschütterliche Hingabe zur Perfektion aus. Anders als in der traditionellen Parfümindustrie, in der oft kommerzielle Interessen die Entwicklung eines Duftes bestimmen, gibt Frédéric Malle seinen Parfümeuren völlige künstlerische Freiheit. Dies bedeutet, dass die Parfümeure mit den besten Zutaten arbeiten können und genügend Zeit haben, um ihre Kompositionen zu verfeinern. Der Entwicklungsprozess eines Parfums dauert oft zwischen sechs und achtzehn Monaten, in denen die Parfümeure mit einer Vielzahl von Zutaten experimentieren, um die perfekte Balance zu finden.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Vielseitige Duftkerzen für jede Atmosphäre und Stimmung",
+            "content": "<p>Die Kollektion umfasst eine Vielzahl von Kreationen, die unterschiedliche Atmosphären und Stimmungen erzeugen. Die Duftkerzen sind sorgfältig abgestimmt, um die perfekte Balance zwischen Intensität und Harmonie zu schaffen, sodass sie sowohl in größeren Räumen als auch in kleineren, intimeren Umgebungen gleichermaßen ihre Wirkung entfalten. Ihre langsame und gleichmäßige Brenndauer sorgt dafür, dass der Duft sanft und kontinuierlich freigesetzt wird, was ein luxuriöses, langanhaltendes Erlebnis garantiert.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Frederic-Malle-Candle.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Kunstvolle Duftkerzen",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Neben den Parfums bietet Frédéric Malle eine exquisite Kollektion von Duftkerzen an, die ebenso wie seine Parfums die gleiche Philosophie von Kreativität und Perfektion widerspiegeln. Diese Kerzen sind nicht nur ein Mittel zur Raumduftgestaltung, sondern ein integraler Bestandteil der Kunst von Frédéric Malle. Jedes Exemplar wird mit derselben Hingabe und Sorgfalt entwickelt, wie man es von den Parfums der Marke gewohnt ist. Die Kerzen werden von den renommiertesten Parfümeuren entworfen, die in der Parfümindustrie für ihre Expertise und Innovationskraft bekannt sind. Wie bei den Parfums liegt der Fokus auf hochwertigen, natürlichen Rohstoffen, um einen langanhaltenden und authentischen Duft zu erzielen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_i6Cpxp": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Frédéric Malles Philosophie der Parfümkreation",
+            "content": "<p>Die Philosophie von Frédéric Malle ist es, den Parfümeuren die Freiheit zu geben, ohne die Zwänge der kommerziellen Parfümindustrie zu arbeiten. Dies bedeutet, dass sie ohne die üblichen Einschränkungen in Bezug auf Zielgruppen oder kommerziellen Druck an ihren Kreationen arbeiten können. Diese Freiheit ermöglicht es ihnen, wahre Kunstwerke zu schaffen, die nicht nur ästhetisch ansprechend sind, sondern auch emotional berühren und eine tiefere Bedeutung haben. Es geht nicht nur um den Duft selbst, sondern auch um die Geschichte, die er erzählt, die Atmosphäre, die er schafft, und die Erinnerungen, die er weckt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Frederic-Malle-Box.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_V8cAiK": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Parfümeure als Künstler aus aller Welt",
+            "content": "<p>Die Parfümeure, mit denen Frédéric Malle zusammenarbeitet, gehören zu den angesehensten und innovativsten Talenten der Branche. Ihre Arbeiten sind nicht nur bei Parfümliebhabern weltweit hochgeschätzt, sondern haben auch die Parfümerie als Kunstform revolutioniert. Ein Beispiel für diese außergewöhnliche Zusammenarbeit ist das Parfum <a href=\"/products/portrait-of-a-lady\" title=\"Portrait Of a Lady\"><strong>„Portrait of a Lady“</strong></a>, das von Dominique Ropion kreiert wurde. Ropion, einer der talentiertesten Parfümeure der Welt, hat hier eine außergewöhnliche Mischung aus floralen, würzigen und holzigen Noten geschaffen, die zu einem kraftvollen und gleichzeitig eleganten Duft führt. Die Komplexität dieses Parfums spiegelt die Art und Weise wider, wie Ropion seine technische Fertigkeit mit einer tiefen emotionalen Ausdruckskraft kombiniert, die für Frédéric Malle so entscheidend ist. Ein weiteres Beispiel ist <a href=\"/products/musc-ravageur\" title=\"Musc Ravageur\"><strong>„Musc Ravageur“</strong></a> von Maurice Roucel, das die klassischen Elemente der Parfümerie mit einem modernen Twist verbindet und dabei die Sinne auf eine ganz neue Weise anspricht.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_i6Cpxp",
+        "content_V8cAiK"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Frederic-Malle-Essential.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "The World's Greatest Perfumers",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Frédéric Malle hat sich als Pionier in der Parfümeriewelt etabliert, indem er eine einzigartige Plattform geschaffen hat, die einige der weltbesten Parfümeure versammelt. Diese kreativen Köpfe, die nicht nur durch ihre außergewöhnlichen Talente, sondern auch durch ihre visionäre Herangehensweise an die Parfümkunst bekannt sind, haben zusammen mit Malle eine Reihe von Düften erschaffen, die weit über das Übliche hinausgehen. Jeder Duft, den Malle kreiert, ist das Ergebnis einer engen und respektvollen Zusammenarbeit mit einem dieser Parfümeure, die ihre einzigartigen Fähigkeiten, ihre Passion und ihre Vision in jedes ihrer Werke einfließen lassen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_AgCCHM": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_Fbxgz8": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Portrait of a Lady",
+            "content": "<p>Eines der bekanntesten und beliebtesten Parfums ist <a href=\"/products/portrait-of-a-lady\" title=\"Portrait Of a Lady\"><strong>„Portrait of a Lady“</strong></a>. Dieser Duft wird von vielen als wahres Meisterwerk angesehen und verkörpert die Essenz einer modernen, selbstbewussten Frau. Mit einer intensiven Rose als Herznote, gepaart mit würzigem Patschuli und einer sinnlichen Basis aus Moschus und Sandelholz, stellt <a href=\"/products/portrait-of-a-lady\" title=\"Portrait Of a Lady\"><strong>„Portrait of a Lady“</strong></a> eine der faszinierendsten und komplexesten Duftkreationen der letzten Jahre dar. Der Duft besticht durch seine Tiefe und die harmonische Balance der einzelnen Noten, die ihn zu einem luxuriösen Erlebnis machen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_6DniWF": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Carnal Flower",
+            "content": "<p><a href=\"/products/carnal-flower\" title=\"Carnal Flower\"><strong>„Carnal Flower“</strong></a> ist ein weiteres ikonisches Parfum. Von Dominique Ropion entworfen, zeichnet es durch die opulente Frische der Tuberose aus. Dieser Duft ist eine wahre Ode an das florale Universum, das durch die Hinzufügung von Bergamot, Jasmin und Ylang-Ylang zu einer sinnlichen, fast berauschenden Kreation wird. Er lässt sich sowohl von Frauen als auch von Männern tragen und besticht durch seine Lebendigkeit und Frische. <a href=\"/products/carnal-flower\" title=\"Carnal Flower\"><strong>„Carnal Flower“</strong></a> ist ein Duft, der sowohl modern als auch zeitlos wirkt und ein intensives Gefühl von Reinheit und Luxus vermittelt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Carnal-Flower.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_FTmRDP": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Vetiver Extraordinaire",
+            "content": "<p><a href=\"/products/vetiver-extraordinaire\" title=\"Vétiver Extraordinaire\"><strong>„Vetiver Extraordinaire“</strong></a> ist die perfekte Wahl für alle, die einen eleganten und maskulinen Duft suchen. Der Duft ist intensiv und erdig, mit einer starken Basisnote aus Vetiver, die durch die Frische von Zitrusfrüchten und die Wärme von Hölzern wunderbar ausgeglichen wird. Dieser Duft vermittelt eine tiefe, erdige Eleganz, die sich sowohl für den Tag als auch für den Abend eignet. Mit seiner einzigartigen Komposition ist <a href=\"/products/vetiver-extraordinaire\" title=\"Vétiver Extraordinaire\"><strong>„Vetiver Extraordinaire“</strong></a> ein echter Klassiker der modernen Parfümkunst.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_yTWx8f": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Musc Ravageur",
+            "content": "<p><a href=\"/products/musc-ravageur\" title=\"Musc Ravageur\"><strong>„Musc Ravageur“</strong></a> ist ein verführerischer Duft, der durch seine warme, moschusartige Intensität besticht. Er ist geheimnisvoll und fesselnd, mit einer Mischung aus Zimt, Vanille, Ambra und Moschus, die eine unwiderstehliche, fast hypnotische Ausstrahlung erzeugt. Dieser Duft ist für die selbstbewusste und sinnliche Persönlichkeit gemacht, die den Mut hat, sich zu zeigen und zu behaupten.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Frederic-Malle-Musc.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_Fbxgz8",
+        "content_6DniWF",
+        "content_FTmRDP",
+        "content_yTWx8f"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Frederic-Malle-Acne.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die Top 4 Parfums",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Düfte von Frédéric Malle sind wahre Meisterwerke der Parfümkunst, die mit ihrer einzigartigen Komplexität und Tiefe weltweit begeistern. Aus der Vielzahl der Kreationen stechen einige besonders hervor und haben sich als echte Favoriten etabliert. Diese vier Parfums repräsentieren die Quintessenz des Frédéric Malle-Ansatzes: Perfekte Handwerkskunst, edelste Zutaten und eine Philosophie der künstlerischen Freiheit. Vom floralen <a href=\"/products/carnal-flower\" title=\"Carnal Flower\"><strong>„Carnal Flower“</strong></a> bis hin zum sinnlichen <a href=\"/products/musc-ravageur\" title=\"Musc Ravageur\"><strong>„Musc Ravageur“</strong></a> – jedes dieser Parfums erzählt eine eigene Geschichte und fängt eine unverwechselbare emotionale Erfahrung ein. Diese Auswahl bietet Ihnen einen Einblick in die Vielfalt und Raffinesse der Marke und ist eine Einladung, die Welt von Frédéric Malle selbst zu entdecken.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_m3Lwyg",
+    "image_with_text_AgCCHM"
+  ]
+}

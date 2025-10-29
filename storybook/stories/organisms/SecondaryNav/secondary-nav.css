@@ -1,0 +1,24 @@
+.secondary-nav {
+  display: none;
+}
+
+@media screen and (min-width: 1024px) {
+  .secondary-nav {
+    display: block;
+    padding-inline: 20px;
+    background: var(--Light-Grey, #f7f7f7);
+  }
+
+  .secondary-nav__content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .secondary-nav__dropdown-holder {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+  }
+}

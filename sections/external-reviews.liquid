@@ -1,0 +1,86 @@
+<link
+  rel="stylesheet"
+  href="{{ 'external-reviews.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="external-reviews page-width">
+  <h2 class="h2 text-black">{{ section.settings.heading }}</h2>
+  <div class="external-reviews__reviews">
+    {% for block in section.blocks %}
+      {% assign review = block.settings %}
+      {% render 'external-review',
+        image: review.company_logo_image,
+        svg: review.company_logo_svg,
+        subtitle: review.subtitle,
+        text: review.text,
+        btn_text: review.btn_text,
+        btn_link: review.btn_link
+      %}
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "External Reviews",
+  "limit": 1,
+  "max_blocks": 3,
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Top bewertet!"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Review",
+      "type": "review",
+      "settings": [
+        {
+          "type": "html",
+          "id": "company_logo_svg",
+          "label": "Company Logo SVG",
+          "info": "Wenn nicht gegeben, nimmt Logo Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "company_logo_image",
+          "label": "Company Logo Image"
+        },
+        {
+          "type": "text",
+          "id": "subtitle",
+          "label": "Subtitle"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text"
+        },
+        {
+          "type": "text",
+          "id": "btn_text",
+          "label": "Button Text"
+        },
+        {
+          "type": "url",
+          "id": "btn_link",
+          "label": "Button Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "External Reviews"
+    }
+  ],
+  "enabled_on": {
+    "groups": ["footer"]
+  }
+}
+{% endschema %}

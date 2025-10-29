@@ -1,0 +1,414 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Dr.-Vranjes-Firenze-Kollektion.jpg",
+        "video": "shopify://files/videos/Dr. Vranjes Firenze.mp4",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Dr. Vranjes Firenze",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Die Essenz italienischer Lebensart, eingefangen in eleganten Glasflakons: Dr. Vranjes Firenze steht für Luxus, Handwerkskunst und olfaktorische Magie. Inspiriert vom Zauber von Florenz und der Wissenschaft der Parfümerie, entstehen hier Düfte, die Geschichten von sonnendurchfluteten Zitrushainen, geheimnisvollen Gewürzmärkten und stillen Momenten purer Harmonie erzählen. Seit über 40 Jahren kombiniert die Marke wissenschaftliches Know-how mit der Leidenschaft für die Kunst der Duftkomposition. Ob Raumduft, Parfum oder Duftkerze: jedes Produkt ist Ausdruck eines raffinierten, sinnlichen und authentisch italienischen Lebensgefühls.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/dr-vranjes-firenze",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "dr-vranjes-firenze",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten Dr. Vranjes Firenze Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>In der Duftwelt von Dr. Vranjes Firenze gibt es einige Kreationen, die weit über die Grenzen Italiens hinaus Kultstatus erreicht haben. Sie stehen für höchste Qualität, feinste Handarbeit und ein einzigartiges Gespür für Balance, Eleganz und Emotion.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Eine florentinische Geschichte aus Duft, Kunst und Forschung.",
+            "content": "<p>Schon als Kind begleitete ihn der Duft von Gewürzen, ätherischen Ölen und pharmazeutischen Tinkturen. Dieses frühe sensorische Erbe führte ihn auf den Weg der Wissenschaft. Dr. Vranjes studierte Chemie, Pharmazie und Kosmetologie und verband diese akademische Strenge mit einer künstlerischen Seele. Was daraus entstand, war ein völlig neuer Ansatz, Düfte zu denken und zu gestalten. Nicht nur als Parfum für die Haut, sondern auch als Ausdruck von Architektur, Licht, Klang und Emotion im Raum.</p><p><br/>1983 gründete er in Florenz, dem Herzen der Toskana, seine eigene Marke. Inspiriert von der Stadt, die einst große Meister der Kunst und Wissenschaft hervorgebracht hatte, verwandelte er seine Duftkreationen in ein Lebensgefühl. Die Villa in der Via San Gallo, in der sich das erste Atelier von Dr. Vranjes befand, wurde schnell zum Treffpunkt für Duftliebhaber aus aller Welt. Hier entstand eine Duftsprache, die bis heute einzigartig ist: komplex, ausbalanciert und voller kultureller Referenzen. Florenz selbst ist dabei nicht nur geografischer, sondern auch kreativer Mittelpunkt. Die Stadt der Medici, der Renaissance und der Schönheit prägt jede Komposition mit ihrem Charme. Inspiration kommt von den toskanischen Hügeln, von den floralen Gärten rund um die Stadt, von der Ästhetik der Architektur und dem Rhythmus des italienischen Alltags. Diese Einflüsse verbinden sich mit der wissenschaftlichen Expertise von Dr. Vranjes zu etwas vollkommen Neuem.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Dr.-Paolo-Vranjes-Raumduefte.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_JmTVXf": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Ein Leben für den Duft – Die Philosophie von Dr. Paolo Vranjes.",
+            "content": "<p>Die Marke Dr. Vranjes Firenze steht seit jeher für die Verbindung von Handwerk und Forschung. Jedes Produkt wird in Florenz von einem Team aus Parfümeuren, Designern und Technikern entwickelt, geprüft und mit größter Sorgfalt abgefüllt. Dabei spielt Nachhaltigkeit ebenso eine Rolle wie Innovation. Traditionelle Herstellungsverfahren werden mit modernen Technologien kombiniert, um höchste Qualität zu garantieren. Glasflakons werden mundgeblasen, Düfte über Monate hinweg verfeinert und abgestimmt, bis jede Nuance perfekt sitzt. Was als kleine Duftmanufaktur begann, ist heute eine international geschätzte Marke mit starker Identität geblieben. Der Anspruch, Emotionen durch Duft zu erzählen, ist unverändert. Ob in Mailand, Paris, Tokio oder New York – wer ein Produkt von Dr. Vranjes Firenze in den Händen hält, spürt sofort die Handschrift seines Gründers. Sie ist geprägt von Eleganz, von künstlerischer Freiheit und von einem tiefen Verständnis für das Wesen des Duftes.</p><p><br/>Auch nach über vier Jahrzehnten ist Dr. Paolo Vranjes aktiv an der Entwicklung seiner Kreationen beteiligt. Für ihn ist ein Duft kein oberflächliches Accessoire, sondern eine Brücke zwischen dem Inneren und dem Äußeren, zwischen Mensch und Raum, zwischen Gefühl und Erinnerung. Mit dieser Haltung hat er eine Marke geschaffen, die weit über das Visuelle hinauswirkt und zu einem festen Bestandteil der modernen Duftkultur geworden ist.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_JmTVXf"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#f5ede8",
+        "main_image": "shopify://shop_images/Dr.-Paolo-Vranjes.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Geschichte von Dr. Vranjes Firenze beginnt mit einer tiefen Leidenschaft für Wissenschaft, Duftkunst und die Magie der toskanischen Lebensart. Im Mittelpunkt steht ein Mann, dessen Vision bis heute jeden einzelnen Flakon der Marke prägt: Dr. Paolo Vranjes. Geboren in Bologna und aufgewachsen in einer traditionsbewussten Familie mit einer besonderen Affinität zur Welt der Parfümerie, entwickelte er früh ein außergewöhnliches Gespür für Gerüche, Farben und Stimmungen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Von mediterranen Gärten bis zum toskanischen Weinkeller.",
+            "content": "<p>Im Zentrum dieser Philosophie steht die Überzeugung, dass ein Duft ein gesamtheitliches Erlebnis ist. Er spricht nicht nur die Nase an, sondern wirkt auf das emotionale Gedächtnis. Die Wahl eines bestimmten Duftes für einen Raum oder den Körper ist daher immer auch Ausdruck von Identität, Stimmung und Lebensstil. Dr. Vranjes Firenze versteht sich als Begleiter in diesen individuellen Entscheidungen und bietet eine Duftwelt, die für jede Facette des Lebens eine olfaktorische Entsprechung bereithält.</p><p><br/>Die Duftkreationen der Marke sind inspiriert von Orten, Momenten und Materialien. So findet man in der Kollektion Kompositionen, die an mediterrane Landschaften erinnern, an orientalische Märkte, an toskanische Villen und an festliche Abende mit gutem Wein. Es geht nicht um das Kopieren dieser Eindrücke, sondern um deren emotionale Übersetzung in Duft. Der Raumduft <a href=\"/products/rosso-nobile-glass-bottle-fragrance\" title=\"Rosso Nobile Glass Bottle Fragrance Diffuser\"><strong>Rosso Nobile</strong></a> zum Beispiel fängt nicht nur den Geruch von Rotwein ein, sondern die Atmosphäre eines geselligen Abends in einem Weinkeller. <a href=\"/products/ginger-lime-diffuser\" title=\"Ginger Lime Diffuser\"><strong>Ginger Lime</strong></a> bringt nicht nur Frische, sondern auch Energie und Lebensfreude in den Raum.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Dr.-Vranjes-Firenze-Geschenk.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_tqrcNj": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Sinnlichkeit für jeden Moment des Tages",
+            "content": "<p>Ein zentrales Konzept der Marke ist die olfaktorische Architektur. Dabei wird ein Raum nicht nur optisch, sondern auch duftend gestaltet. Jeder Raum erfüllt im Alltag eine andere Funktion und benötigt daher auch eine andere Duftkomposition. Arbeitsbereiche profitieren von klaren, zitrischen Noten, die Konzentration fördern. Wohnräume verlangen nach Tiefe, Wärme und Harmonie. Rückzugsorte wie das Schlafzimmer lassen sich mit weichen, pudrigen Akkorden oder feinen Gewürzen in Oasen der Ruhe verwandeln. Dieses Denken in Raum und Funktion ist charakteristisch für Dr. Vranjes Firenze. Die Marke unterscheidet nicht zwischen Alltagsdüften und Luxus. Jeder Moment kann veredelt werden, sei es ein entspannter Abend auf dem Sofa oder das morgendliche Ankommen im Büro. Die Düfte sind Werkzeuge, um das eigene Wohlbefinden zu gestalten. Sie schenken Geborgenheit, Energie, Eleganz oder Sinnlichkeit – immer genau so, wie es der Moment erfordert.</p><p><br/>Besonders bedeutungsvoll ist bei Dr. Vranjes Firenze auch das Schenken von Duft. Die Kunst des Schenkens wird hier auf eine neue Ebene gehoben. Ein Raumduft oder ein Eau de Parfum ist nicht nur ein Geschenk im klassischen Sinne, sondern eine Geste voller Emotion und Wertschätzung. Jeder Flakon ist ein Botschafter für Stil, Sinn und Gefühl. Verpackt in eleganten Boxen und hochwertigen Materialien, wird jeder Duft zu einer Hommage an die Person, die ihn erhält.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_tqrcNj"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Eau-de-Parfum-Intrigo.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die Duftwelt: Emotionen, Orte und Erinnerungen in Duft verwandelt",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Duftwelt von Dr. Vranjes Firenze ist ein Universum der Sinne, das weit über klassische Parfümerie hinausgeht. Hier wird Duft zur Sprache, zur Stimmung, zur Architektur der Emotion. Jede Komposition der Marke ist das Ergebnis einer außergewöhnlichen Verbindung aus wissenschaftlicher Präzision, künstlerischer Intuition und tiefer kultureller Verwurzelung. Düfte werden nicht einfach nur kreiert, sie werden komponiert wie Musik oder gemalt wie ein Gemälde. Ihre Aufgabe ist es nicht nur, gut zu riechen, sondern Geschichten zu erzählen, Räume zu verwandeln und Gefühle zu wecken.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Eau de Parfum Kollektion von Dr. Vranjes Firenze.",
+            "content": "<p>Im Zentrum dieser Kollektion steht das Prinzip, dass ein Parfum mehr sein sollte als bloßer Duft. Es ist ein persönliches Statement, eine tägliche Entscheidung für ein Gefühl, eine Erinnerung oder eine Stimmung. Parfum begleitet uns den ganzen Tag, wird eins mit unserer Haut und beeinflusst, wie wir uns selbst und andere uns wahrnehmen. Aus diesem Verständnis heraus hat Dr. Paolo Vranjes eine Reihe von Eau de Parfums entwickelt, die individuell, charakterstark und gleichzeitig wunderbar tragbar sind. Die Inspiration für jedes Eau de Parfum stammt entweder aus der reichen Welt der Raumdüfte oder wurde völlig neu konzipiert. Ein Beispiel dafür ist Rosso Nobile, ursprünglich eine der ikonischsten Raumduftkompositionen der Marke. Als Parfum interpretiert entfaltet Rosso Nobile seine ganze Komplexität auf der Haut. Dunkle Beeren, edles Holz, ein Hauch von Trauben und florale Noten verschmelzen zu einem Duft, der sowohl sinnlich als auch raffiniert wirkt. Er ist nicht laut, sondern tiefgründig, nicht flüchtig, sondern bleibend.</p><p><br/>Ein weiteres Highlight der Kollektion ist Leather Oud. Diese Komposition vereint die würzige Wärme von Oud mit der rauchigen Tiefe von Leder. Der Duft ist intensiv und kraftvoll, dabei dennoch elegant und klar strukturiert. Er passt perfekt zu selbstbewussten Persönlichkeiten, die Charakter zeigen möchten, ohne laut zu sein. Auch Ambra bietet ein intensives Erlebnis mit seiner Bernsteinbasis und den würzigen Akzenten. Es ist ein Duft, der besonders in den kühleren Monaten seine ganze Wärme und Tiefe entfaltet.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Dr.-Vranjes-Firenze-Parfums.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_VmHeT8": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Von der Flasche bis zur Haut. Parfums mit Anspruch.",
+            "content": "<p>Was alle Parfums von Dr. Vranjes Firenze eint, ist die außergewöhnlich hohe Qualität der verwendeten Rohstoffe. Nur feinste natürliche Essenzen und hochwertigste Duftöle kommen zum Einsatz. Die Formulierungen basieren auf jahrzehntelanger Forschung und Erfahrung und sind so komponiert, dass sie sich harmonisch mit der individuellen Hautchemie verbinden. Dadurch entstehen Düfte, die nicht nur lange halten, sondern sich auch über Stunden hinweg auf faszinierende Weise weiterentwickeln. Die Flakons selbst spiegeln die DNA der Marke wider. Inspiriert von der klassischen florentinischen Architektur, erinnern ihre Formen an elegante Domkuppeln und Renaissance-Gebäude. Die klare Glasoptik, das feine Etikett und der goldene Verschluss machen jedes Eau de Parfum zu einem echten Designobjekt. Es ist ein Luxus, der nicht protzt, sondern durch Schönheit, Handwerk und Geschichte überzeugt.</p><p><br/>Die Parfums eignen sich sowohl für den Alltag als auch für besondere Anlässe. Ihre Vielseitigkeit liegt in der präzisen Balance aus Intensität und Leichtigkeit. Sie wirken niemals aufdringlich, sondern begleiten ihre Trägerin oder ihren Träger wie ein unsichtbares Kleid, das sich mit jeder Bewegung verändert. Wer auf der Suche nach einem Duft ist, der italienischen Stil, Tiefe und Authentizität verkörpert, findet in den Eau de Parfums von Dr. Vranjes Firenze den perfekten Begleiter.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Eau-de-Parfum-Capogiro.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_VmHeT8"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Dr.-Vranjes-Firenze-Perfum.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die Parfums: Italienische Eleganz für die Haut",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Parfums von Dr. Vranjes Firenze sind eine Hommage an die Kunst der feinen Duftkomposition. Während die Marke ursprünglich mit exklusiven Raumdüften internationale Bekanntheit erlangte, war es nur eine Frage der Zeit, bis dieses außergewöhnliche olfaktorische Wissen auch in Form von Parfums für die Haut weiterentwickelt wurde. Das Ergebnis ist eine Kollektion aus Eau de Parfums, die in ihrer Tiefe, Eleganz und Balance einzigartig ist. Jedes Parfum erzählt seine ganz eigene Geschichte und verbindet italienisches Lebensgefühl mit moderner Duftästhetik.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_NDCejL": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Von Florenz in Ihre Räume. Duft als Gestaltungskraft.",
+            "content": "<p>Seit den Anfängen der Marke steht die Entwicklung von Raumdüften im Mittelpunkt. Dr. Paolo Vranjes selbst ist überzeugt davon, dass ein Raum nicht nur durch seine Architektur, sondern vor allem durch seine unsichtbare Stimmung geprägt wird. Der richtige Duft kann diese Stimmung formen, verstärken oder verändern. Mit wissenschaftlicher Präzision und künstlerischem Feingefühl entstehen so Kompositionen, die weit über das klassische Verständnis von Raumparfüm hinausgehen. Jeder Raumduft basiert auf natürlichen Essenzen, feinsten Ölen und einer sorgsam entwickelten Struktur. Das Besondere: Die Konzentration der Duftstoffe ist hoch, ihre Entfaltung kontinuierlich und gleichmäßig. Dafür sorgt das patentierte Stäbchensystem der Marke, das die Düfte durch natürliche Kapillarwirkung gleichmäßig im Raum verteilt. Die eleganten Glasflakons sind inspiriert von florentinischer Architektur und fügen sich harmonisch in jedes Interieur ein – ein visuelles und olfaktorisches Highlight.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Raumduft-Ambra.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_pJVRAF": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Rosso Nobile: Der Duft des Weins",
+            "content": "<p><a href=\"/products/rosso-nobile-glass-bottle-fragrance\" title=\"Rosso Nobile Glass Bottle Fragrance Diffuser\"><strong>Rosso Nobile</strong></a> ist der unangefochtene Star der Raumduftkollektion. Inspiriert vom Duft eines edlen toskanischen Rotweins, vereint diese Komposition Noten von roten Beeren, Trauben, Veilchen und einem Hauch Eichenholz. Der Duft ist samtig, warm und zugleich elegant. Er schafft eine Atmosphäre von Luxus, Gastfreundschaft und Geselligkeit. Ideal für Wohn- und Essbereiche, Bibliotheken oder Räume, in denen man zur Ruhe kommen und genießen möchte. Rosso Nobile ist nicht einfach nur ein Raumduft – er ist ein olfaktorisches Statement.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Raumduft-Oud-Nobile.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_mUqJcV": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Ginger Lime: Die Energie des Südens",
+            "content": "<p><a href=\"/products/ginger-lime-diffuser\" title=\"Ginger Lime Diffuser\"><strong>Ginger Lime</strong></a> ist wie ein mediterraner Sommermorgen: spritzig, klar und voller Lebensfreude. Die frische Limette trifft auf die sanfte Schärfe von Ingwer, ergänzt durch leichte florale und holzige Noten. Der Effekt ist belebend und ausgleichend zugleich. Dieser Duft eignet sich perfekt für Küchen, Büros oder Badezimmer – überall dort, wo man Klarheit und Frische in den Alltag bringen möchte. Ginger Lime ist ein Duft, der aufrichtet, motiviert und den Raum mit positiver Energie auflädt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Raumduft-Velvet-Saffron.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_zVeCq7": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Velvet Saffron: Der Hauch von Verführung",
+            "content": "<p><a href=\"/products/velvet-saffron-fragrance-diffuser\" title=\"Velvet Saffron Fragrance Diffuser\"><strong>Velvet Saffron</strong></a> entführt in eine Welt der Sinnlichkeit. Diese opulente Komposition kombiniert den warmen, würzigen Charakter von Safran mit weichen floralen Akzenten und einem Hauch orientalischer Tiefe. Der Duft wirkt elegant und mystisch, ideal für das Schlafzimmer oder private Rückzugsorte. Velvet Saffron schafft eine Atmosphäre, die einhüllt und beruhigt, ohne je schwer zu wirken. Er ist eine Einladung zum Träumen, zur Entschleunigung und zur Verbindung mit der eigenen Sinnlichkeit.</p><p><br/>Alle Raumdüfte von Dr. Vranjes Firenze sind in verschiedenen Größen erhältlich, sodass sie sich perfekt an die Raumgröße und den persönlichen Bedarf anpassen lassen. Ob als zentrales Element der Raumgestaltung oder als dezenter Akzent – die Düfte entfalten ihre Wirkung mit feiner Selbstverständlichkeit. Besonders harmonisch wirkt es, wenn man die Duftrichtung passend zur Funktion des Raumes auswählt und so ein ganzheitliches Dufterlebnis im gesamten Zuhause schafft.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_NDCejL",
+        "content_pJVRAF",
+        "content_mUqJcV",
+        "content_zVeCq7"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Dr.-Vranjes-Firenze-Raumduefte.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Raumdüfte: Wenn Räume beginnen, zu leben",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Raumdüfte von Dr. Vranjes Firenze sind lebendige Atmosphären, die Räume verwandeln, Emotionen wecken und Erinnerungen in Duftform schenken. Jeder Raum erhält durch einen sorgfältig ausgewählten Duft seine eigene Identität. Ob beruhigend, inspirierend oder belebend, die Kreationen von Dr. Vranjes verwandeln Wohnräume, Büros, Eingangsbereiche oder Badezimmer in sinnliche Erlebniswelten, die wirken, noch bevor ein Wort gesprochen wurde.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_K4a3Aa": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_tfkqUp": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Kerzen, die Wärme und Schönheit verströmen.",
+            "content": "<p>Im Mittelpunkt der Kollektion steht die Verschmelzung von Design, Duft und Handwerkskunst. Die Duftkerzen von Dr. Vranjes Firenze werden in Florenz von Hand gegossen. Verwendet wird dabei ausschließlich hochwertiges Wachs, das eine gleichmäßige und saubere Verbrennung gewährleistet. Jede Kerze ist mit einem speziell entwickelten Docht versehen, der optimal auf die jeweilige Duftformel abgestimmt ist. So entfaltet sich das Dufterlebnis sanft und konstant während der gesamten Brenndauer. Die ikonischen Glasgefäße sind inspiriert von der klassischen florentinischen Architektur. Ihre elegante Form erinnert an Renaissance-Kuppeln und spiegelt damit die toskanische Herkunft der Marke wider. In Kombination mit der warmen Flamme wirken sie wie leuchtende Juwelen im Raum – stilvoll, hochwertig und zeitlos. Erhältlich sind sie in verschiedenen Größen, sodass für jedes Ambiente die passende Variante gefunden werden kann.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Kerze-Gold-Oud-Nobile.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_8emx6P": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Dr. Vranjes Duftkerzen: Für besondere Momente und besondere Menschen.",
+            "content": "<p>Die Duftkerzen von Dr. Vranjes Firenze sind nicht nur für das eigene Zuhause ein Geschenk an die Sinne, sondern auch eine stilvolle Möglichkeit, anderen eine besondere Freude zu bereiten. Sie eignen sich hervorragend als edles Präsent für Freunde, Familie oder Geschäftspartner. Die hochwertige Verpackung unterstreicht den luxuriösen Charakter der Produkte und macht bereits das Auspacken zu einem Erlebnis. Ein weiterer Aspekt, der diese Duftkerzen so besonders macht, ist ihre olfaktorische Vielschichtigkeit. Wie bei den Parfums und Raumdüften der Marke entfalten sich auch die Duftkerzen in Phasen. Kopf-, Herz- und Basisnoten entwickeln sich mit der Zeit und verändern subtil die Raumwirkung. Dadurch bleibt der Duft lebendig, überraschend und faszinierend. Er erzählt eine Geschichte, die sich mit jedem Anzünden weiterentwickelt.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_tfkqUp",
+        "content_8emx6P"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#FFFFFF",
+        "main_image": "shopify://shop_images/Dr.-Vranjes-Firenze-Duftkerzen.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die Duftkerzen: Licht trifft Duft, Stil trifft Sinnlichkeit",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>In den Händen von Dr. Vranjes Firenze werden Duftkerzen zu kleinen Kunstwerken, die alle Sinne ansprechen. Sie verbinden das warme Spiel des Kerzenlichts mit der Eleganz feinster Duftkompositionen. Jede Kerze ist Ausdruck eines stilvollen Lebensgefühls und wurde entworfen, um Räume nicht nur zu verschönern, sondern sie mit Emotionen zu erfüllen. Sie leuchten nicht nur, sie erzählen Geschichten, schaffen Stimmungen und verwandeln alltägliche Momente in Rituale voller Poesie.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_WPrXwG": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_4Ygdm7": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Duftende Handpflege für jeden Hauttyp.",
+            "content": "<p>Die flüssigen Seifen von Dr. Vranjes Firenze verbinden sanfte Reinigung mit feuchtigkeitsspendender Pflege und intensiver Dufterfahrung. Sie wurden entwickelt, um die Haut zu reinigen, ohne sie auszutrocknen. Dafür sorgen pflanzliche Tenside, milde Formulierungen und ein ausgewogenes Verhältnis von Reinigungs- und Pflegewirkung. Die Seifen sind für alle Hauttypen geeignet, auch für empfindliche Hände, die durch häufiges Waschen oder äußere Einflüsse strapaziert sind. Doch was die Handseifen von Dr. Vranjes wirklich besonders macht, ist ihre olfaktorische Qualität. Sie tragen die charakteristischen Duftprofile der Marke in sich. So wird jede Anwendung zu einem kleinen Duftritual, das dem Alltag Sinnlichkeit und Tiefe verleiht. Der Duft bleibt dezent auf der Haut zurück und begleitet durch den Tag, ohne aufdringlich zu sein. Gleichzeitig harmoniert er perfekt mit den Raumdüften und Parfums der Marke und erlaubt es, ein ganzheitliches Duftkonzept im persönlichen Umfeld zu schaffen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Hand-Soap-Cipresso-e-Rosmarino.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_B4xWi7": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Luxuriöse Handseifen im ikonischen Stil der Marke.",
+            "content": "<p>Ein Highlight innerhalb der Kollektion ist die Handseife Rosso Nobile. Sie überträgt die berühmte Duftsignatur des ikonischen Raumduftes in eine luxuriöse Pflegeroutine. Aromen von roten Beeren, Weintrauben, Veilchen und edlem Holz vereinen sich zu einem Duft, der sowohl tief als auch raffiniert ist. Die Seife reinigt sanft, schäumt fein und hinterlässt ein Gefühl von Reinheit, das durch die warme Duftkomposition noch lange nachwirkt. Ideal für Gäste-WCs, das Badezimmer oder die Küche – überall dort, wo Pflege mit einem Hauch Luxus verbunden sein soll. Auch andere Duftvarianten finden sich in der Kollektion, jeweils abgestimmt auf die verschiedenen olfaktorischen Vorlieben und Stimmungen. Ob frisch und zitrisch, blumig und elegant oder würzig und geheimnisvoll – jede Seife trägt den typischen Charakter der Marke in sich. Dabei zeigt sich erneut das Bestreben von Dr. Vranjes Firenze, auch in kleinen Alltagsmomenten Schönheit und Qualität spürbar zu machen.</p><p><br/>Das Design der Flaschen steht dem Inhalt in nichts nach. Inspiriert von der architektonischen Formsprache der Renaissance, erinnern die stilvollen Kunststoffflakons mit ihren facettenreichen Linien an die ikonischen Glasflakons der Raumdüfte. Sie sind nicht nur funktional, sondern setzen auch optisch ein Statement im Badezimmer oder auf dem Waschbeckenrand. Die Pumpflasche sorgt für eine komfortable Anwendung und lässt sich hygienisch und sparsam dosieren.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_4Ygdm7",
+        "content_B4xWi7"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#FFFFFF",
+        "main_image": "shopify://shop_images/Hand-Soap-Miele-e-Limone.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die Handseifen: Pflege, die den Alltag veredelt",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>In der Welt von Dr. Vranjes Firenze ist jedes Produkt eine Einladung zur Schönheit, zur Sinnlichkeit und zur bewussten Auseinandersetzung mit dem Moment. Diese Philosophie gilt nicht nur für Raumdüfte, Parfums oder Kerzen, sondern zeigt sich auch in der Kollektion feiner Handseifen. Was auf den ersten Blick wie ein alltägliches Pflegeprodukt erscheint, wird durch die Handschrift von Dr. Paolo Vranjes zu einem luxuriösen Erlebnis. Die Handseifen der Marke sind nicht nur duftende Begleiter, sondern Ausdruck von Stil, Achtsamkeit und italienischer Eleganz im täglichen Leben.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_ejXTwh": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_BCkg6c": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Nachhaltige Duftpflege mit den Refill-Lösungen von Dr. Vranjes.",
+            "content": "<p>Dr. Vranjes Firenze bietet für alle Raumdüfte passende Nachfüller an, die es ermöglichen, den bestehenden Flakon immer wieder neu zu befüllen. So muss der stilvolle Originalflakon nicht entsorgt werden, sondern bleibt als fester Bestandteil der Raumgestaltung erhalten. Die Nachfüller sind in verschiedenen Größen erhältlich, sodass je nach Raumgröße, Nutzungsintensität und persönlicher Vorliebe die passende Menge gewählt werden kann. Besonders beliebt ist das großzügige Format mit 500 Millilitern, das nicht nur praktisch ist, sondern auch ein attraktives Preis-Leistungs-Verhältnis bietet.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Dr.-Vranjes-Firenze-Raumduefte-Italy.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_c6Cxhm": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Design bewahren, Ressourcen schonen.",
+            "content": "<p>Die Handhabung ist einfach und komfortabel. Jeder Nachfüller wird mit einem neuen Satz Duftstäbchen geliefert, die essenziell für die optimale Duftverteilung im Raum sind. Die alten Stäbchen sollten ausgetauscht werden, da sich mit der Zeit Duftölrückstände und Staub ansammeln können, die die Kapillarwirkung beeinträchtigen. Der Wechsel der Stäbchen sorgt dafür, dass sich der Duft weiterhin gleichmäßig und in voller Intensität entfalten kann.</p><p><br/>Die Nachfüllflaschen selbst bestehen aus hochwertigem, recycelbarem Kunststoff und sind so gestaltet, dass sie sich gut lagern und leicht ausgießen lassen. Sie tragen das elegante Label der Marke und passen sich harmonisch in das Gesamtbild der Dr. Vranjes Produktwelt ein. Auch bei diesem vermeintlich funktionalen Produkt bleibt der ästhetische Anspruch der Marke spürbar. Alles ist durchdacht, klar, hochwertig – eben typisch italienisch. Mit der Entscheidung für einen Nachfüller investiert man nicht nur in die Verlängerung eines geliebten Dufterlebnisses, sondern auch in ein nachhaltiges Konsumverhalten. Dr. Vranjes Firenze setzt auf Langlebigkeit, Wiederverwendbarkeit und Qualität statt Einmalnutzung. Die hochwertigen Flakons, die oft als Designelement in Wohnräumen dienen, sollen nicht ersetzt, sondern bewahrt werden. Das spart Ressourcen, reduziert Abfall und zeigt, dass echter Luxus nicht im Übermaß, sondern in der Achtsamkeit liegt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Raumduft-Rosso-Nobile.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_BCkg6c",
+        "content_c6Cxhm"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#FFFFFF",
+        "main_image": "shopify://shop_images/Dr.-Vranjes-Firenze-Refill.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Nachfüller für Raumdüfte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Raumdüfte von Dr. Vranjes Firenze sind dafür geschaffen, Räume dauerhaft zu verwandeln und ihnen einen unverwechselbaren Charakter zu verleihen. Doch wahre Eleganz zeigt sich nicht nur in der ersten Wirkung, sondern auch in der Art, wie ein Duft gepflegt, bewahrt und verlängert wird. Genau hier setzen die Nachfüller der Marke an. Sie ermöglichen es, den Lieblingsduft immer wieder neu zu erleben, ohne dabei auf Qualität, Ästhetik oder Nachhaltigkeit zu verzichten. Die Nachfüllflaschen sind ein Ausdruck von Verantwortung, Stilbewusstsein und dem Wunsch, Gutes langfristig zu erhalten.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_m3Lwyg",
+    "image_with_text_K4a3Aa",
+    "image_with_text_WPrXwG",
+    "image_with_text_ejXTwh"
+  ]
+}

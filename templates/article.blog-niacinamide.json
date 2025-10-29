@@ -1,0 +1,56 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "magazine_hero": {
+      "type": "magazine-hero",
+      "settings": {
+        "heading": "Das DPAB Magazin",
+        "tagline": "düfte. pflege. leben. luxus"
+      }
+    },
+    "blog_hero_HbzVX8": {
+      "type": "blog-hero",
+      "settings": {
+      }
+    },
+    "default_article_display_YhDf3M": {
+      "type": "default-article-display",
+      "settings": {
+      }
+    },
+    "product_slider_gPNhDN": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+          "the-eye-cream-nomad",
+          "renight-ampoule-bright-smooth",
+          "prestige-lux-face-mask",
+          "intense-moisturizing-mask",
+          "infinity-bio-target-super-boost-serum",
+          "hydramemory-hydra-glow-ampoule",
+          "global-lux-cream",
+          "cleansing-lux-gel"
+        ],
+        "collection": "",
+        "take_collection_data": false,
+        "heading": "Diese Produkte aus unserem Store enthalten Niacinamide",
+        "upper_heading": "",
+        "description": ""
+      }
+    }
+  },
+  "order": [
+    "magazine_hero",
+    "blog_hero_HbzVX8",
+    "default_article_display_YhDf3M",
+    "product_slider_gPNhDN"
+  ]
+}

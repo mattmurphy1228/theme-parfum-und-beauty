@@ -1,0 +1,23 @@
+<link
+  rel="preload"
+  href="{{ 'heading-text-image.css' | asset_url }}"
+  as="style"
+  onload="this.onload = null; this.rel = 'stylesheet' ; "
+>
+
+{% comment %}
+  title,
+  image,
+  text,
+  class
+{% endcomment %}
+
+<article class="heading-text-image {{ class }}">
+  <div class="heading-text-image__text">
+    <h3 class="h3 text-black">{{ title }}</h3>
+    <p class="body-light text-black">
+      {{ text }}
+    </p>
+  </div>
+  <picture class="heading-text-image__image">{{ image | image_url: width: 1028 | image_tag: class: 'cover' }}</picture>
+</article>

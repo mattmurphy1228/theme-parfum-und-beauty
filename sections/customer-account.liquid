@@ -1,0 +1,100 @@
+<link
+  rel="stylesheet"
+  href="{{ 'customer-account.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'customer-account-navigation.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'addresses.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'address.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'orders.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'order.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'AddressesModule.js' | asset_url }}"></script>
+<script defer src="{{ 'OrderInfoModule.js' | asset_url }}"></script>
+<script defer src="{{ 'OrdersModule.js' | asset_url }}"></script>
+<script defer src="{{ 'AccountWishlistModule.js' | asset_url }}"></script>
+
+<script defer src="{{ 'CustomerAccountNavigationModule.js' | asset_url }}"></script>
+
+<section class="customer-account-page js-customer-account-page page-width">
+  <customer-account-navigation class="customer-account-navigation isVisible">
+    <button class="js-orders-opener customer-account-navigation__item isActive">
+      <span class="body-light text-black">{{ 'customer.orders.title' | t }}</span>
+      <div class="customer-account-navigation__arrow">
+        <svg xmlns="http://www.w3.org/2000/svg" width="8" height="16" viewBox="0 0 8 16" fill="none">
+          <path d="M1 0.953125L4 4.45301L7 7.95312L1 14.9531" stroke="black" stroke-width="1.5"></path>
+        </svg>
+      </div>
+    </button>
+    <button class="js-address-opener customer-account-navigation__item">
+      <span class="body-light text-black">{{ 'customer.addresses.title' | t }}</span>
+      <div class="customer-account-navigation__arrow">
+        <svg xmlns="http://www.w3.org/2000/svg" width="8" height="16" viewBox="0 0 8 16" fill="none">
+          <path d="M1 0.953125L4 4.45301L7 7.95312L1 14.9531" stroke="black" stroke-width="1.5"></path>
+        </svg>
+      </div>
+    </button>
+    <button class="customer-account-navigation__item js-wishlist-opener">
+      <span class="body-light text-black">{{ 'customer.wishlist.wishlist' | t }}</span>
+      <div class="customer-account-navigation__arrow">
+        <svg xmlns="http://www.w3.org/2000/svg" width="8" height="16" viewBox="0 0 8 16" fill="none">
+          <path d="M1 0.953125L4 4.45301L7 7.95312L1 14.9531" stroke="black" stroke-width="1.5"></path>
+        </svg>
+      </div>
+    </button>
+    <a href="{{ routes.account_logout_url }}" class="customer-account-navigation__item"
+      ><span class="body-light text-black">{{ 'customer.log_out' | t }}</span>
+      <div class="customer-account-navigation__arrow">
+        <svg xmlns="http://www.w3.org/2000/svg" width="8" height="16" viewBox="0 0 8 16" fill="none">
+          <path d="M1 0.953125L4 4.45301L7 7.95312L1 14.9531" stroke="black" stroke-width="1.5"></path>
+        </svg>
+      </div>
+    </a>
+  </customer-account-navigation>
+  <div class="customer-account-content">
+    <div class="js-customer-account-content"></div>
+    <div class="js-load-overlay account-load-overlay"></div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Customer Account",
+  "presets": [
+    {
+      "name": "Customer Account"
+    }
+  ]
+}
+{% endschema %}

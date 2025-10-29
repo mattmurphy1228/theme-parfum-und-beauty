@@ -1,0 +1,35 @@
+{% comment %}
+  collection,
+  vendorCollection : false / true
+{% endcomment %}
+
+<link
+  rel="stylesheet"
+  href="{{ 'collection-card.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% if vendorCollection %}
+  <article class="collection-card collection-card--vendor">
+    <a href="{{ collection.url }}" class="collection-card__image collection-card__image--vendor">
+      {{ collection.featured_image | image_url: width: 1028 | image_tag: class: 'cover' }}
+    </a>
+    {% assign btn_text = 'misc.shoppen' | t %}
+    {% assign text = collection.description | strip_html %}
+    {% render 'standard-text-with-link',
+      title: collection.title,
+      text: text,
+      btn_text: btn_text,
+      btn_link: collection.url,
+      lessGap: false
+    %}
+  </article>
+{% else %}
+  <article class="collection-card">
+    <a href="{{ collection.url }}" class="collection-card__image">
+      {{- collection.featured_image | image_url: width: 1028 | image_tag: class: 'cover' -}}
+    </a>
+    <a class="button button--underline-link button--small" href="{{ collection.url }}">{{ collection.title }}</a>
+  </article>
+{% endif %}

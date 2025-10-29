@@ -1,0 +1,264 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Luce_di_Sorrento_product_lifestyle_1.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Luce di Sorrento",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<h4>Die exklusive Gesichtspflege mit der natürlichen Kraft der Sorrento-Zitrone: Ihr Geheimnis für jugendlich-strahlende Haut</h4><h4><strong><br/></strong></h4><p>Der ganzheitliche Ansatz von Luce di Sorrento nutzt das <strong>ätherische Zitronenöl aus Sorrento</strong>, das eine intensive neurokosmetische Wirkung mit doppelter <strong>Wirksamkeit sowohl auf die Haut als auch auf den Geist </strong>bietet, um Stress und Angst entgegenzuwirken. Die Kraft der Natur steht im Mittelpunkt des Schönheitskonzepts von Luce di Sorrento, und daher werden in den Produkten und Behandlungen der High-Cosmetics die Sorrento-Zitrone, das native Olivenöl extra aus Sorrento und ausgewählte Inhaltsstoffe mit <strong>100 % natürlichen Wirkstoffen </strong>verwendet.<br/></p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/luce-di-sorrento",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+          "prestige-lux-face-mask",
+          "supreme-lux-eye-cream",
+          "cleansing-lux-gel",
+          "sublime-lux-essence-lotion",
+          "premium-lux-oil",
+          "perfection-lux-serum",
+          "global-lux-cream"
+        ],
+        "collection": "luce-di-sorrento",
+        "take_collection_data": false,
+        "heading": "Luce di Sorrento",
+        "upper_heading": "entdecken sie:",
+        "description": ""
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Giovanna Adelizzi verbrachte zwanzig Jahre in der Lombardei, wo sie eine glänzende Karriere als Generaldirektorin eines Pharmaunternehmens aufbaute. Im Jahr 2019 wurde sie von Forbes zur Frau des Jahres gewählt und erhielt den Women Value Company Award, wodurch sie eine vollständige berufliche Erfüllung erreichte. Dennoch verspürte sie den Wunsch, zu ihren Wurzeln zurückzukehren und sich einem neuen Projekt in ihrer Heimat zu widmen.</p><p>Sie wollte nicht, dass die seit 1923 von ihrer Familie weitergeführte Tradition verloren geht, doch gleichzeitig strebte sie nach Innovation. Das Wissen über die Natur, das von Generation zu Generation in ihrer Familie weitergegeben wurde, inspirierte Giovanna dazu, ein Projekt zu schaffen, das ihre Geschichte, die ihrer Familie und ihrer Herkunft erzählt: Luce di Sorrento. Dieses Nischenprojekt ist das Ergebnis umfangreicher Forschungsarbeit, die auch in Zusammenarbeit mit der akademischen Welt durchgeführt wurde.</p><p>Die Zitronen ihrer Heimat sind in allen Neurokosmetika von Luce di Sorrento enthalten, mit einer exklusiven Komponente: dem ätherischen Öl der Sorrento-Zitrone. Dieses Öl, das sechs Stunden lang dampfdestilliert und in den Labors über Monate gereift wird, ist von höchster Qualität und verfügt über antioxidative Eigenschaften sowie Vorteile für den Geist. Darüber hinaus ist die Produktlinie die erste, die vom Konsortium zum Schutz der Sorrento-Zitrone autorisiert wurde, dessen Ziel es ist, das Gebiet zu bewahren, den Anbau der Sorrento-Zitronen zu fördern und die Biodiversität zu schützen, da die Sorrento-Zitrone im Jahr 2000 die IGP-Auszeichnung erhielt.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Giovanna_Adelizzi.png",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Markenportrait",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>Eine Pflege, die nicht nur gut für die Haut ist, sondern bis tief in die Seele wirkt – Erleben Sie die kraftvolle Schönheit der Natur.<br/><br/></h4><p><em>„The knowledge of nature is something that has been handed down for generations.“</em></p><p>- Gründerin, Giovanna Adelizzi</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Einzigartige Merkmale der Sorrent-Zitrone",
+            "content": "<p>Die Sorrent-Zitrone zeichnet sich durch ihre ovale Form, die dicke, runzlige Schale und ihre leuchtend gelbe Farbe aus. Ihr intensiv aromatischer Duft und der ausgewogene Geschmack des Fruchtfleisches machen sie unverwechselbar. Sie enthält einen hohen Saftgehalt und ist reich an Vitamin C, einem starken Antioxidans, das das Immunsystem unterstützt und gesunde Haut fördert. Das ätherische Öl der Sorrent-Zitrone ist nicht lichtempfindlich und frei von Furocumarinen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_wqy9jR": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Anbaugebiete und historische Bedeutung",
+            "content": "<p>Die Sorrent-Zitrone wird ausschließlich in den Gemeinden der Halbinsel von Sorrent und auf der Insel Capri angebaut. Schon im 4. Jahrhundert n. Chr. wurde sie laut den Aufzeichnungen der Medizinischen Schule von Salerno therapeutisch genutzt, und bis ins 16. Jahrhundert fand sie vorwiegend medizinische Anwendung.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_UcTiXW": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Bedeutung in der Kosmetik und Neurokosmetik",
+            "content": "<p>Das ätherische Öl ist in drei innovativen Komplexen enthalten, die durch die Forschung von Luce di Sorrento entwickelt wurden:</p><p><strong>LemonLux®</strong>: Ein wertvolles Elixier auf Basis von ätherischem Zitronenöl aus Sorrento und nativem Olivenöl extra aus der Halbinsel Sorrent, das die Zellregeneration aktiviert und die Haut in der Tiefe regeneriert, sie auf natürliche Weise zum Strahlen bringt und Gesichts­flecken aufhellt.</p><p><strong>LemonLight®</strong>: Ein Wirkstoff mit wichtigen feuchtigkeitsspendenden und exfolierenden Eigenschaften, der aus der Schale der Sorrento-Zitrone mit natürlichen Enzymen gewonnen wird.</p><p><strong>Light-C® Liposomes</strong>: Für die Erneuerung, Revitalisierung und Regeneration des Teints, um eine perfekte Leuchtkraft zu erzielen.</p><p>Das ätherische Öl der Sorrent-Zitrone, gewonnen durch eine langsame Dampfdestillation von über sechs Stunden, hat vielfältige kosmetische und therapeutische Wirkungen:</p><p><strong>Antibakteriell und heilend</strong>: Ideal für fettige Haut und Akne.</p><p><strong>Aufhellend</strong>: Verbessert die Hautstrahlung und -struktur.</p><p><strong>Natürlicher Peeling-Wirkstoff</strong>: Sanftes Peeling, das auch für empfindliche Haut geeignet ist.</p><p><strong>Antioxidans</strong>: Hohe Konzentration an Vitamin C, die gegen Hautalterung wirkt.</p><p><strong>Aromatherapie</strong>: Beruhigt den Geist und reduziert Stress und Angst.</p><p><strong>Anti-Aging</strong>: Besonders geeignet für die Haut in den Wechseljahren.</p><p><strong>Aufhellend</strong>: Bekämpft Hautflecken.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_gqiFQb": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "",
+            "text_center": true,
+            "youtube_video": "",
+            "video": "shopify://files/videos/Luce_di_Sorrento_spot_video1.mp4"
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_wqy9jR",
+        "content_UcTiXW",
+        "content_gqiFQb"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Luce_modella_2.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Wirktstoffe und Verarbeitung",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Sorrent-Zitrone, bekannt für ihren intensiven Duft, ist ein Symbol der Tradition und Schönheit der Mittelmeerküste Italiens. Ihre Ursprünge reichen bis in den Fernen Osten zurück, wo sie in China, Indien und Mesopotamien wegen ihrer antiseptischen, antirheumatischen und tonischen Eigenschaften geschätzt wurde. Sie wurde von den Griechen ins Mittelmeergebiet eingeführt und fand schließlich ihren Weg nach Kampanien, wo sie seit dem 1. Jahrhundert nach Christus kultiviert wird. Seit 2000 ist die Sorrent-Zitrone durch die geschützte geografische Angabe (g.g.A.) geschützt.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "SCHRITT 1",
+            "content": "<p><a href=\"https://www.dasparfum-beauty.de/luce-di-sorrento/cleansing-lux-gel_7113_7982\"><strong>Sanfter Gelreiniger für Gesicht und Augen</strong></a>, reich an antioxidativen und feuchtigkeitsspendenden Inhaltsstoffen für eine tiefe, schonende Reinigung. Dank der außergewöhnlichen Eigenschaften unseres innovativen Wirkstoffs LemonLight® in Synergie mit Niacinamid und Meerwasser beruhigt, erhellt und hydratisiert er die Haut sanft. Geeignet für empfindliche Haut, auch bei Irritationen, Dermatitis, Ekzemen und Akne.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_4ENexa": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "SCHRITT 2",
+            "content": "<p><a href=\"https://www.dasparfum-beauty.de/luce-di-sorrento/prestige-lux-face-mask_7115_7984\"><strong>Erhellende Gel-Gesichtsmaske</strong></a>, die der Haut sofortige Strahlkraft verleiht, mit einer starken aufpolsternden Wirkung, die hilft, Mimikfalten und Hautunreinheiten zu glätten. Der innovative Komplex Light-C® Liposome wirkt in Synergie mit Niacinamid, um den Teint zu erneuern, zu revitalisieren und zu regenerieren, für einen makellosen Glanz. Der zarte Duft der Sorrento-Zitrone entspannt den Geist und hinterlässt die Haut frisch und revitalisiert.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_mBxGaq": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "SCHRITT 3",
+            "content": "<p><a href=\"https://www.dasparfum-beauty.de/luce-di-sorrento/sublime-lux-essence-lotion_7112_7981\"><strong>Konzentrierte Wasser-Gel-Lotion</strong><span style=\"text-decoration:underline\"><strong> </strong></span></a>mit intensiver aufhellender, feuchtigkeitsspendender und erfrischender Wirkung. Die innovative, schnell einziehende Formulierung ist ein Vorbehandlungsmittel, das die Aufnahme der Wirkstoffe fördert. Dank unseres natürlichen Inhaltsstoffs LemonLight® in Synergie mit 5 Hyaluronsäuren unterschiedlicher Molekulargewichte und Vitamin C wirkt die Haut sofort hydratisiert, strahlend und aufgepolstert. Geeignet für empfindliche, sensible und dehydrierte Haut, auch nach Sonneneinstrahlung.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_iNUB8B": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "SCHRITT 4",
+            "content": "<p><a href=\"https://www.dasparfum-beauty.de/luce-di-sorrento/supreme-lux-eye-cream_7114_7983\"><strong>Luxuriöse Augencreme</strong></a>, formuliert für sichtbar glattere, strahlendere und frischere Augen. Intensive Pflege auf Basis des natürlichen Wirkstoffs LemonLight®, biomimetischer Peptide, Vitamin C, Vitamin E und Hyaluronsäure, die hilft, die Augenpartie zu revitalisieren, kleine Mimikfalten zu reduzieren und effektiv gegen Schwellungen, Augenringe und Tränensäcke wirkt. Auch bei hängenden Augenlidern geeignet.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_PJwrQw": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "SCHRITT 5",
+            "content": "<p>Geben Sie 3-5 Tropfen <a href=\"https://www.dasparfum-beauty.de/luce-di-sorrento/premium-lux-oil_7111_7980\"><strong>Premium Lux Oil </strong></a>in die Handfläche, mischen Sie es mit der Global Lux Cream oder dem Perfection Lux Serum, mischen Sie es mit den Fingern und tragen Sie es auf. Eine Formel, die reich an wertvollen natürlichen Ölen ist und der Hautalterung entgegenwirkt. Eine synergetische Kombination unseres natürlichen Wirkstoffs LemonLux® mit Vitamin E und pflanzlichem Squalen. Eine einzigartige Intensivpflege, die die Haut revitalisiert, regeneriert und zum Strahlen bringt. Tragen Sie das Produkt auch nach Sonneneinstrahlung oder bei Irritationen, Dermatitis und Ekzemen auf Gesicht, Hals und Dekolleté auf. Geeignet für empfindliche, sensible Haut.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_yeGqhY": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "SCHRITT 6",
+            "content": "<p>Ein schnell einziehendes <a href=\"https://www.dasparfum-beauty.de/luce-di-sorrento/perfection-lux-serum_7110_7979\"><strong>Gesichtsserum </strong></a>mit einer leichten, seidigen Textur, basierend auf unserem natürlichen und neurokosmetischen Wirkstoff LemonLux®, Vitamin C, Hyaluronsäure und Meerwasser. Ein super-hydratisierendes Serum mit aufhellendem Effekt, das die Haut vital und strahlend erscheinen lässt. Es hilft, kleine Falten und Mimiklinien zu glätten und verbessert die Elastizität der Haut. Der süße Zitronenduft mit seiner starken revitalisierenden und entspannenden Wirkung wirkt den ganzen Tag über auf Haut und Geist. Auch geeignet für empfindliche und sensible Männerhaut nach der Rasur.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_Qj89DR": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "SCHRITT 7",
+            "content": "<p><a href=\"https://www.dasparfum-beauty.de/pflege/tagespflege/global-lux-cream_7109_7978\"><strong>Globale Anti-Aging Tages- und Nachtcreme</strong></a>, die den neurokosmetischen Wirkstoff LemonLux® mit 5 biomimetischen Peptiden, Niacinamid, Vitamin C und Meerwasser kombiniert. Die innovative, reichhaltige und seidige Textur zusammen mit ätherischem Öl der Sorrento-Zitrone erzeugen eine intensive sensorische Stimulation, die das Schönheitsritual in einen Moment des Genusses und der tiefen Entspannung verwandelt. Auch geeignet für empfindliche Haut, Akne und vergrößerte Poren.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_4ENexa",
+        "content_mBxGaq",
+        "content_iNUB8B",
+        "content_PJwrQw",
+        "content_yeGqhY",
+        "content_Qj89DR"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Luce_modella_2.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Anwendung",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Entdecken Sie die<strong>ideale Hautpflegeroutine für Morgen und Abend</strong>, um die Hydratation zu steigern, die Haut aufzuhellen, die Kollagenproduktion anzuregen und die Hautalterung zu verlangsamen. Zitronenöl ist ein kostbarer Inhaltsstoff, der Frieden und Wohlbefinden fördert. Der Duft der Sorrento-Zitrone beseitigt Stress und Müdigkeit, stimuliert den Geist und verleiht neue Energie.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL"
+  ]
+}

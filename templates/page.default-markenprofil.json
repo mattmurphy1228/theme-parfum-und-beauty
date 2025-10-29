@@ -1,0 +1,259 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/MarkenprofilImg.png",
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Kilian Paris",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>KILIAN HENNESSY kreiert immer wieder überraschende Produkte, die höchste Raffinesse und zeitlosen Luxus verkörpern.</p><p>KILIAN PARIS begann 2007 mit einem Gesamtwerk von zehn lebhaften Düften, die die erstaunlichsten Dualitäten des Lebens zelebrierten. Heute bietet KILIAN PARIS ein Menü von Düften in fünf olfaktorischen Familien an - The Fresh, The Narcotics, The Cellars, The Smokes und The<br/>Liquors.<br/>\t\t</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "#",
+        "less_padding": "none"
+      }
+    },
+    "text_collection_QzRbnC": {
+      "type": "text-collection",
+      "settings": {
+        "heading": "",
+        "main_text": "<p>Die mit Prägungen versehenen Reisesprays, Accessoires mit fast schon talismanischem Charme, sind ebenfalls endlos nachfüllbar. Die Glasfläschen lassen sich schnell und einfach austauschen, um den Duft der jeweiligen Stimmung, Jahreszeit oder dem Reiseziel anzupassen.</p>",
+        "youtube_video": ""
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+
+        ],
+        "collection": "kilian-paris",
+        "take_collection_data": false,
+        "heading": "Besonderen Düfte von Kilian Paris",
+        "upper_heading": "ENTDECKEN SIE JETZT DIE",
+        "description": ""
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Kilian-TheNarcotics.jpg",
+        "image_position": "left",
+        "align_content": "center",
+        "image_shape": "landscape",
+        "heading": "THE NARCOTICS",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Von Rosen über Tuberose, Orangenblüten bis hin zu Gardenien: Die Blumen von KILIAN PARIS sind verführerisch und fesseln jeden.</p>",
+        "verlinkung": "button",
+        "btn_text": "Artikel Ansehen",
+        "btn_link": "shopify://collections/kilian-paris",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_ccikVE": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#FFFFFF",
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "",
+        "verlinkung": "button",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_kdTUkh": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#FFFFFF",
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "",
+        "verlinkung": "button",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_Jyf34k": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#FFFFFF",
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "",
+        "verlinkung": "button",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Lange Arbeitstage und viel zu kurze Nächte bestimmten ihre Zeit als Leiterin ihrer eigenen Werbeagentur. Schlaf war nur noch ein viel zu seltener Luxus, ein unerreichbarer Traum. Der Blick in den Spiegel verriet ihr, dass dieser Tag-/Nachtrhythmus sich auf Dauer nicht gut auf ihre Erscheinung und Gesundheit auswirken würde.<br/><br/>Ihre Mutter absolvierte zu dieser Zeit eine Ausbildung zur Aromatherapeutin und stellte ihrer übernächtigten Tochter ein Schlafbalsam zusammen. Die Formulierung allein aus ätherischen Ölen brachte Jessica den langersehnten tiefen Schlaf zurück und ließ sie ihre bisherigen Werte überdenken.<br/><br/>Hoyer wusste: Schönheit und Schlaf hängen fest zusammen. Das Thema ließ sie nicht mehr los. Eine umfassende Recherche und Gespräche mit anerkannten Schlafforschern aus New York, darunter auch die renommierte Schlafdoktorin Dr. Rebecca Robbins sowie Dermatologen und weiteren Aromatherapeuten ließen die BYNACHT-Gründerin immer tiefer in die Materie einsteigen. „Unsere Nächte entscheiden über unsere Tage“, meint die Gründerin von BYNACHT und denkt dabei sowohl an die Leistungsfähigkeit als auch an die Erscheinung. In Zusammenarbeit mit einem Team aus internationalen Experten erschuf Jessica Hoyer schlussendlich ihre Marke BYNACHT mit der regenerierenden Premium-Nachtpflege der Aromatherapie.<br/><br/>Mit BYNACHT bleibt der Luxus von gutem Schlaf nicht nur ein Traum.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_k4yRT7": {
+          "type": "content",
+          "settings": {
+            "count": "1.",
+            "heading": "Aloe Bardensis Leaf Juice = Aloe Vera Gel",
+            "content": "<p>Purer Luxus ist kein selbstverständliches Gut. Darauf basiert auch das Konzept von Nischendüften, die für gerade jenen Luxus bekannt sind. Die exklusiven Duftkompositionen bestehen jeweils aus handverlesenen Ingredienzen, wobei die Kreationen allein den Visionen des Parfümeurs entspringen. Die besonderen Zusammenstellungen sind quasi einzigartige Schöpfungswerke, die es nur in limitierten Stückzahlen gibt.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_txXgYc": {
+          "type": "content",
+          "settings": {
+            "count": "2.",
+            "heading": "Aloe Bardensis Leaf Juice = Aloe Vera Gel",
+            "content": "<p>Purer Luxus ist kein selbstverständliches Gut. Darauf basiert auch das Konzept von Nischendüften, die für gerade jenen Luxus bekannt sind. Die exklusiven Duftkompositionen bestehen jeweils aus handverlesenen Ingredienzen, wobei die Kreationen allein den Visionen des Parfümeurs entspringen. Die besonderen Zusammenstellungen sind quasi einzigartige Schöpfungswerke, die es nur in limitierten Stückzahlen gibt.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_WWje7W": {
+          "type": "content",
+          "settings": {
+            "count": "3.",
+            "heading": "Aloe Bardensis Leaf Juice = Aloe Vera Gel",
+            "content": "<p>Purer Luxus ist kein selbstverständliches Gut. Darauf basiert auch das Konzept von Nischendüften, die für gerade jenen Luxus bekannt sind. Die exklusiven Duftkompositionen bestehen jeweils aus handverlesenen Ingredienzen, wobei die Kreationen allein den Visionen des Parfümeurs entspringen. Die besonderen Zusammenstellungen sind quasi einzigartige Schöpfungswerke, die es nur in limitierten Stückzahlen gibt.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_k4yRT7",
+        "content_txXgYc",
+        "content_WWje7W"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Kilian-TheCellars.jpg",
+        "image_position": "right",
+        "align_content": "center",
+        "image_shape": "landscape",
+        "heading": "THE CELLARS",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Edle Noten von Sandel- bis Zedernholz, Patschuli und Vetiver <br/>verschmelzen in dieser luxuriösen Kollektion mit Rum, Kaffee, Kakao, Cognac und Whisky – eine Erinnerung an das Erbe Kilian Hennessys.</p>",
+        "verlinkung": "button",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "1.",
+            "heading": "Aloe Bardensis Leaf Juice = Aloe Vera Gel",
+            "content": "<p>Purer Luxus ist kein selbstverständliches Gut. Darauf basiert auch das Konzept von Nischendüften, die für gerade jenen Luxus bekannt sind. Die exklusiven Duftkompositionen bestehen jeweils aus handverlesenen Ingredienzen, wobei die Kreationen allein den Visionen des Parfümeurs entspringen. Die besonderen Zusammenstellungen sind quasi einzigartige Schöpfungswerke, die es nur in limitierten Stückzahlen gibt.</p>",
+            "text_center": false,
+            "list_image": "shopify://shop_images/Kilian3.png",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/istDasKilian.png",
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Anwendung",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Schlaflose Nächte ade! BYNACHT erfüllt den Traum von schönem Schlaf<br/>Von schlaflosen Nächten zu erholsamem Schlaf. Erfahren Sie hier alles über die Entstehungsgeschichte der führenden Marke für Nachtpflege BYNACHT.<br/><br/>„Ich wollte eine Hautpflege, deren Resultate man am nächsten Morgen nicht nur sieht, sondern auch fühlt.“<br/>– Jessica Hoyer<br/><br/>Das Wort Schönheitsschlaf kommt nicht von ungefähr. Das hat auch BYNACHT-Gründerin Jessica Hoyer festgestellt und die Schönheitspflege für die Nacht zu ihrem Fokus gemacht.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_jM999U": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/pressestimmen.png",
+        "image_position": "right",
+        "align_content": "right",
+        "image_shape": "landscape",
+        "heading": "Pressestimmen",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Schlaflose Nächte ade! BYNACHT erfüllt den Traum von schönem Schlaf<br/>Von schlaflosen Nächten zu erholsamem Schlaf. Erfahren Sie hier alles über die Entstehungsgeschichte der führenden Marke für Nachtpflege BYNACHT.<br/><br/>„Ich wollte eine Hautpflege, deren Resultate man am nächsten Morgen nicht nur sieht, sondern auch fühlt.“<br/>– Jessica Hoyer<br/><br/>Das Wort Schönheitsschlaf kommt nicht von ungefähr. Das hat auch BYNACHT-Gründerin Jessica Hoyer festgestellt und die Schönheitspflege für die Nacht zu ihrem Fokus gemacht.</p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "text_collection_QzRbnC",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_ccikVE",
+    "image_with_text_kdTUkh",
+    "image_with_text_Jyf34k",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_jM999U"
+  ]
+}

@@ -1,0 +1,42 @@
+<link
+  rel="preload"
+  href="{{ 'cart-header.css' | asset_url }}"
+  as="style"
+  onload="this.onload = null; this.rel = 'stylesheet' ; "
+>
+
+{% comment %}
+  free shipping: threshold
+{% endcomment %}
+
+{% assign threshold = 2800 %}
+
+<header class="cart-header">
+  <div class="cart-header__head">
+    <h1 class="h1 text-black">{{ 'templates.cart.cart' | t }}</h1>
+    <button class="standard-function-button js-cart-drawer-closer">
+      {% render 'icon-cross' %}
+    </button>
+  </div>
+  <div class="cart-header__body">
+    {% if cart.empty? %}
+      <span class="body-medium text-black">{{ 'sections.cart.empty' | t }}</span>
+    {% elsif cart.total_price < threshold %}
+      <span class="body-medium text-black">
+        {{- 'sections.cart.only' | t }}
+        {{ threshold | minus: cart.total_price | money_without_trailing_zeros }}
+        {{ 'sections.cart.for_free_shipping' | t -}}
+      </span>
+    {% else %}
+      <span class="body-medium text-black">{{ 'sections.cart.free_shipping_unlocked' | t }}</span>
+    {% endif %}
+    {% if cart.total_price > threshold %}
+      {% assign percentage = 100 %}
+    {% else %}
+      {% assign percentage = cart.total_price | times: 100 | divided_by: threshold %}
+    {% endif %}
+    <div class="cart-header__progressbar" style="--progress-cart: {{ percentage }}%">
+      <div class="cart-header__progress"></div>
+    </div>
+  </div>
+</header>

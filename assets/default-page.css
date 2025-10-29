@@ -1,0 +1,59 @@
+.default-page {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: center;
+}
+
+.shopify-policy__title {
+  font-family: "ClassicaPro", sans-serif;
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 50px; /* 125% */
+  letter-spacing: 2px;
+}
+
+.shopify-policy__container {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: center;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.default-page__content  {
+  display: block;
+  align-self: flex-start;
+}
+
+.shopify-policy__body {
+  display: block;
+  align-self: flex-start;
+}
+
+@media screen and (min-width: 1024px) {
+  .default-page {
+    padding-inline: 20px;
+    padding-block: 48px;
+    gap: 40px;
+  }
+
+  .shopify-policy__container {
+    padding-inline: 20px;
+    padding-block: 48px;
+    gap: 40px;
+  }
+
+  .shopify-policy__title {
+    /* H1 */
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 70px; /* 116.667% */
+    letter-spacing: 3px;
+  }
+}

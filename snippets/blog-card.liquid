@@ -1,0 +1,33 @@
+{% comment %} default {% endcomment %}
+
+{% comment %}
+  article
+   size: "normal" "large"
+{% endcomment %}
+
+{% assign image_class = 'blog-card__image' %}
+{% assign content_class = 'blog-card__content' %}
+{% if size == 'large' %}
+  {% assign image_class = image_class | append: ' blog-card__image--large' %}
+  {% assign content_class = content_class | append: ' blog-card__content--large' %}
+{% endif %}
+
+<a class="blog-card" href="{{ article.url }}">
+  <picture class="{{ image_class }}">
+    {{- article.image | image_url: width: 1028 | image_tag: class: 'cover' -}}
+  </picture>
+  <div class="{{ content_class }}">
+    {% if size == 'large' %}
+      <h2 class="h2 text-black">{{ article.title }}</h2>
+    {% else %}
+      <h2 class="h2 text-black blog-card__heading--mobile">{{ article.title }}</h2>
+      <h3 class="h3 text-black blog-card__heading--desktop">{{ article.title }}</h3>
+    {% endif %}
+    <p class="body-light text-black">
+      {{ article.excerpt_or_content }}
+    </p>
+  </div>
+  <button class="button button--underline-link button--small button--no-stretch blog-card__link">
+    {{ 'blogs.article.read' | t }}
+  </button>
+</a>

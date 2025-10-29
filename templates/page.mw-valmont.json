@@ -1,0 +1,516 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Valmont-2.jpg",
+        "video": "shopify://files/videos/Valmont-Das-Parfum-und-Beauty.mp4",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Valmont",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Erleben Sie die Kunst zeitloser Schönheit mit Valmont, einer Marke, die seit über 35 Jahren als Synonym für exklusive Schweizer Anti-Aging-Expertise gilt. Was Valmont so besonders macht, ist die perfekte Symbiose aus hochwirksamer Zellkosmetik, seltener Reinheit alpiner Zutaten und dem Anspruch, Schönheit nicht nur zu bewahren, sondern sie neu zu entfalten. Im Herzen von Valmont steht eine wissenschaftlich fundierte Hautpflege, die mit patentierten DNA- und RNA-Komplexen sowie Gletscherwasser aus den Walliser Alpen arbeitet. Die Texturen sind luxuriös, die Ergebnisse sichtbar. Ob Cremes oder Seren, jedes Produkt wird mit Präzision formuliert, um Hautalterung zu bekämpfen, Vitalität zu schenken und ein Gefühl von Raffinesse und Eleganz zu vermitteln. </p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/valmont",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "valmont",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten Valmont Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>In der Welt von Valmont gibt es einige Produkte, die als wahre Ikonen luxuriöser Hautpflege gelten. Sie vereinen wissenschaftliche Präzision mit sinnlicher Raffinesse und haben sich über Jahre hinweg das Vertrauen von Beauty-Expertinnen und Hautpflege-Liebhabern auf der ganzen Welt verdient. </p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Sophie Vann-Guillon und die Wissenschaft hinter Valmont.",
+            "content": "<p>Sophie Vann-Guillon bringt nicht nur unternehmerisches Talent mit, sondern auch ein feines Gespür für Hautbedürfnisse, Texturen und Innovation. Der wissenschaftliche Durchbruch gelingt mit der patentierten Verwendung von dreifach-DNA und RNA, zwei hauteigenen Molekülen, die in der Zellregeneration eine zentrale Rolle spielen. Diese Wirkstoffe, eingebettet in Formeln von höchster Reinheit, werden zum Markenzeichen von Valmont. Dazu kommt reines Quellwasser aus den Walliser Alpen, das für seine antioxidative und remineralisierende Wirkung geschätzt wird.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Valmont-6.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_CqKNGj": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Pflege trifft Passion: Die Vision der Familie Guillon.",
+            "content": "<p>Valmont ist mehr als nur ein Hautpflegehaus. Mit der Gründung von La Maison Valmont verbinden Sophie und Didier Guillon Beauty mit Kultur. Ausgewählte Boutiquen, die Pflegeprodukte, Parfums und Kunstwerke vereinen, entstehen weltweit von Paris bis Tokio. Didier Guillon selbst kuratiert Kunstprojekte und Installationen, die regelmäßig internationale Anerkennung finden. Die Grenzen zwischen Kosmetik, Kunst und emotionaler Erfahrung werden aufgehoben. Heute steht Valmont für zeitlose Schönheit, getragen von echtem Know-how, authentischer Leidenschaft und kompromissloser Qualität. Die Marke bleibt fest in Familienhand und entwickelt sich stetig weiter, mit dem Blick für Details, die Liebe zur Forschung und dem festen Willen, Hautpflege als Kunstform neu zu definieren.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_CqKNGj"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Valmont-1.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Geschichte von Valmont beginnt nicht in einem Trendlabor, sondern in einer Klinik. Genauer gesagt in der renommierten Clinique Valmont hoch über dem Genfersee, einem Ort der medizinischen Regeneration und Ästhetik, gegründet 1905. Dort wurde der Grundstein gelegt für eine der exklusivsten Hautpflegemarken der Welt. Mit einer tiefen Verankerung in der Zellbiologie und der Schweizer Wissenschaftstradition. Im Jahr 1985 beginnt ein neues Kapitel. Die Unternehmerin und Kunstliebhaberin Sophie Vann-Guillon übernimmt gemeinsam mit ihrem Ehemann Didier Guillon die Leitung von Valmont. Unter ihrer Vision entwickelt sich das Unternehmen von einem medizinisch orientierten Kosmetikhersteller zu einer internationalen Luxusmarke, die Wissenschaft, Kunst und Schönheit in einer unverwechselbaren Handschrift vereint. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Gezielte Augenpflege: Glättung, Feuchtigkeit und neue Frische",
+            "content": "<p>Die Region rund um die Augen zählt zu den anspruchsvollsten Bereichen der Gesichtspflege. Valmont begegnet diesem sensiblen Terrain mit einer Auswahl an High-Performance-Produkten, die nicht nur Feuchtigkeit spenden, sondern auch Fältchen, Schwellungen und dunkle Schatten effektiv mindern. Besonders hervorzuheben ist <a href=\"/products/v-line-lifting-eye-cream\" title=\"V-Line Lifting Eye Cream\"><strong>V-Line Lifting Eye Cream</strong></a>, eine samtige Creme, die die Haut glättet und festigt, ohne zu beschweren. Ergänzt wird sie durch das Eye Instant Stress Relieving Mask-Patch, das in wenigen Minuten einen sichtbaren Frischekick liefert und müde Augenpartien revitalisiert. Ideal für Vielreisende oder intensive Arbeitstage.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Hals_-Lippen_-Augenpflege-11.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_qFKB9K": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Valmonts Lippenpflege: Regeneration mit Luxuskomfort",
+            "content": "<p>Für die Lippenpflege bietet Valmont hochspezialisierte Formulierungen, die nicht nur pflegen, sondern auch sichtbar aufpolstern. <a href=\"/products/prime-lip-repair\" title=\"Prime Lip Repair\"><strong>Prime Lip Repair</strong></a> ist dabei mehr als nur ein klassischer Lippenbalsam: Diese regenerierende Pflege repariert rissige Lippen, stärkt die empfindliche Hautstruktur und lässt die Lippen voller und geschmeidiger wirken. Für alle, die sich jugendliche Lippen mit luxuriösem Komfort wünschen, ist dies ein unverzichtbarer Pflegebegleiter.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Hals_-Lippen_-Augenpflege-3-Valmont.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_FQJj3j": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Luxuspflege für Hals und Dekolleté.",
+            "content": "<p>Auch der oft vernachlässigte Hals- und Dekolletébereich steht bei Valmont im Fokus. Die Haut in diesem Bereich ist besonders dünn, weist weniger Talgdrüsen auf und verliert schneller an Elastizität. Valmont begegnet diesen Herausforderungen mit der <a href=\"/products/v-neck-cream\" title=\"V-Neck Cream\"><strong>V-Neck Cream</strong></a>, einer raffinierten Pflege, die sichtbar liftet, konturiert und glättet – ganz ohne invasiven Eingriff. Die spezielle Formel fördert die Festigkeit der Haut und verbessert die Spannkraft, während feine Linien und ein schlaffes Hautbild reduziert werden. Was alle Produkte dieser Linie vereint, ist die perfekte Balance aus sensorischem Luxus und zielgerichteter Wirksamkeit. Die Texturen sind federleicht, schmelzend und doch intensiv nährend. Sie hinterlassen kein schweres Gefühl, sondern ein gepflegtes, frisches Hautbild.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Hals_-Lippen_-Augenpflege-9-Valmont-10.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_qFKB9K",
+        "content_FQJj3j"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Hals_-Lippen_-Augenpflege-8-Valmont.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Zarte Pflege für die empfindlichsten Zonen: Hals, Lippen & Augen im Fokus",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Haut rund um Augen, Lippen und am Hals ist besonders fein, sensibel und anfällig für frühzeitige Anzeichen der Hautalterung. Sie verdient höchste Aufmerksamkeit und genau hier setzt Valmont mit außergewöhnlicher Expertise an. Die Spezialpflegeprodukte dieser Linie wurden eigens dafür entwickelt, die zartesten Hautpartien mit gezielter Wirkung, luxuriösen Texturen und innovativer Technologie zu versorgen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_8f6D8C": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Moisturizing & Lifting: Tiefenpflege für anspruchsvolle Haut",
+            "content": "<p>Im Zentrum der Kollektion steht die legendäre <a href=\"/products/moisturizing-with-a-cream\" title=\"Moisturizing With a Cream\"><strong>Moisturizing With A Cream</strong></a>. Diese ikonische Pflege bietet sofortige und langanhaltende Feuchtigkeit. Ein echter Durstlöscher für trockene, strapazierte oder gestresste Haut. Ihre seidige Textur verschmilzt förmlich mit der Haut und hinterlässt ein Gefühl von Geschmeidigkeit, Frische und absolutem Komfort. Dank Valmonts patentiertem Triple DNA-Komplex und mineralienreichem Gletscherwasser wirkt sie auf zellulärer Ebene und reaktiviert die Hautbarriere nachhaltig. Für anspruchsvolle Haut, die gezielte Regeneration und Straffung benötigt, ist <a href=\"/products/v-line-lifting-cream\" title=\"V-Line Lifting Cream\"><strong>V-Line Lifting Cream</strong></a> die perfekte Wahl. Sie wurde entwickelt, um Falten zu glätten, die Hautelastizität zu verbessern und dem Gesicht neue Kontur zu verleihen. Ihre Formel enthält biomimetische Peptide, die die Produktion von Kollagen und Elastin stimulieren.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Cremes-13-Valmont.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_gVJAVb": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Intensivpflege für trockene und reife Haut",
+            "content": "<p>Ein weiteres Highlight ist die <a href=\"/products/prime-regenera-ii\" title=\"Prime Regenera II\"><strong>Prime Regenera II</strong></a>, eine besonders reichhaltige Creme für extrem trockene oder reife Haut. Sie ist wie ein schützender Kokon, der nährt, beruhigt und regeneriert. Ideal für kalte Wintertage oder als Nachtpflege, wenn die Haut besonders aufnahmefähig ist. Ihre Wirkung entfaltet sich über Nacht und hinterlässt am Morgen einen sichtbar erholten, vitalisierten Teint. Alle Valmont-Cremes sind so konzipiert, dass sie sich perfekt in individuelle Pflegeroutinen einfügen, sei es als Basispflege, als Abschluss eines anspruchsvollen Rituals oder als Ergänzung zu Seren und Essenzen. Ihre Formulierungen sind hochkonzentriert und dennoch wunderbar verträglich, sodass selbst empfindliche Hauttypen von der Wirkung profitieren können.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Intensivpflege-2-Valmont.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_8f6D8C",
+        "content_gVJAVb"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Cremes-9-Valmont.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Meisterwerke der Feuchtigkeit: Valmont-Cremes für sichtbar vitale Haut",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Valmont-Cremes sind hochwirksame Kompositionen, die Wissenschaft, Natur und sensorischen Luxus miteinander verschmelzen lassen. Ihre tiefgreifenden Formeln wurden entwickelt, um die Haut intensiv zu nähren, ihre natürlichen Funktionen zu stärken und Zeichen der Hautalterung gezielt zu bekämpfen. Dabei stehen nicht nur sichtbare Ergebnisse im Vordergrund, sondern auch das sinnliche Erlebnis bei jeder Anwendung.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Quelle reiner Hautkraft.",
+            "content": "<p>Ein Symbol dieser Reinheit ist der majestätische Arolla-Gletscher, der sich in über 2.000 Metern Höhe in den Schweizer Alpen erhebt. Aus seinem schneebedeckten Herzen entspringt ein Bach mit kristallklarem, mineralienreichem Wasser. Dieses Wasser ist nicht nur außergewöhnlich rein, sondern besitzt eine perfekte physiologische Ausgewogenheit, die ideal mit der Haut harmoniert. Es bildet die Grundlage vieler Valmont-Produkte und versorgt die Haut mit der Energie urzeitlicher Gletscher, für ein gestärktes, vitales Hautbild.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Cremes-3-Valmont.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_Ka9Ezy": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Valmonts alpine Schatzkammer.",
+            "content": "<p>Im Jardin Botanique Flore-Alpe in Champex-Lac widmet sich die Marke der Erforschung und Bewahrung des alpinen Pflanzenerbes. Hier wachsen unter optimalen Bedingungen ikonische Heilpflanzen wie Moschusrose, Echinacea und Sanddorn, die für ihre kosmetischen Wirkstoffe bekannt sind. Sie gedeihen in unterschiedlichen Höhenlagen des Kantons Wallis, durchziehen die Schweizer Böden mit ihrer Kraft und werden auf einem künstlerisch gestalteten Pfad gefeiert. Ihre Extrakte bilden die botanische Signatur vieler Valmont-Formeln. Auch der Schutz der Biodiversität liegt Valmont am Herzen. Seit Jahren engagiert sich die Marke gemeinsam mit erfahrenen Imkerinnen und Imkern für den Erhalt der Bienenpopulation. In enger Zusammenarbeit mit Organisationen wie BeeLife in Europa, Pollinator in Nordamerika oder der Fondation Arche des Abeilles in der Schweiz werden Bienenstöcke gesponsert und nachhaltige Projekte unterstützt. Diese kleinen Bestäuber sind nicht nur unverzichtbar für unser Ökosystem. Sie liefern zudem kostbare Inhaltsstoffe wie Honig, Propolis und Gelée Royale, die insbesondere in der luxuriösen Linie l’Elixir des Glaciers – Essence of Bees verarbeitet werden.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_Ka9Ezy"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Valmont-7.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Im Herzen der Alpen: Die Schweizer Natur als Quelle der Schönheit",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Valmont entspringt der unberührten Schweizer Natur. einer Landschaft, die in ihrer Reinheit, Ursprünglichkeit und Vielfalt weltweit einzigartig ist. Aus dieser Umgebung schöpft Valmont nicht nur Inspiration, sondern auch die Essenz seiner Pflegeformeln. In tiefem Respekt gegenüber dieser perfekt geschützten Umwelt werden die kostbarsten Inhaltsstoffe ausgewählt. Stets mit dem Ziel, das natürliche Schönheitspotenzial der Haut auf sanfte, aber wirksame Weise zu aktivieren.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_AgCCHM": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_UMTqyf": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Sofortwirkung mit Kultstatus: Die Ikonen Prime Renewing Pack und DetO2x Cream.",
+            "content": "<p><a href=\"/products/prime-renewing-pack\" title=\"Prime Renewing Pack\"><strong>Prime Renewing Pack</strong></a>, liebevoll auch als „Happy Mask“ bekannt, ist vielleicht das ikonischste Produkt der Marke. Diese geschmeidige Creme-Maske schenkt dem Teint in nur wenigen Minuten neue Energie, glättet feine Linien und verleiht müder Haut sichtbar mehr Ausstrahlung. Ihre Formel wirkt wie ein Reset-Knopf für die Haut. Perfekt vor Events, nach langen Nächten oder einfach, um sich selbst etwas Gutes zu tun. Kein Wunder, dass dieses Produkt in keiner Beauty-Routine fehlen darf. Ebenso begehrt ist die revolutionäre <a href=\"/products/deto2x-cream\" title=\"DetO2X Cream\"><strong>DetO2x Cream</strong></a>. Diese innovative Sauerstoffpflege verwandelt sich beim Auftragen in eine luftig-leichte Mousse, die Sauerstoffmoleküle direkt an die Haut abgibt. Der Effekt: Ein frischer, praller und sichtbar erholter Teint, der vor Vitalität strahlt. Besonders für Großstadtmenschen, die unter Umwelteinflüssen und Stress leiden, ist sie ein Gamechanger.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Cremes-13-Valmont_39bc7840-efb5-4111-a82d-cc280034cc57.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_q8QHMA": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Hydration und Lifting: Die perfekte Balance für anspruchsvolle Haut.",
+            "content": "<p>Ein weiteres Highlight ist Moisturizing With A Cream, der Liebling für trockene, durstige Haut. Diese intensive Feuchtigkeitspflege auf Basis von Gletscherwasser spendet langanhaltende Hydratation, schützt die Hautbarriere und verleiht sofort ein Gefühl von Komfort und Frische. Ideal für alle Hauttypen, die nach Balance und Pflege in einem suchen. Im Bereich der Anti-Aging-Pflege ragt besonders die <a href=\"/products/v-line-lifting-cream\" title=\"V-Line Lifting Cream\"><strong>V-Line Lifting Cream</strong></a> hervor. Mit ihrer straffenden Wirkung und den glättenden Peptiden unterstützt sie die Hautstruktur, reduziert feine Linien und verleiht dem Gesicht neue Definition. Kombiniert mit der <a href=\"/products/v-line-lifting-eye-cream\" title=\"V-Line Lifting Eye Cream\"><strong>V-Line Lifting Eye Cream</strong></a> entsteht ein effektives Duo gegen die Zeichen der Zeit.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Valmont-4.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_UMTqyf",
+        "content_q8QHMA"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Cremes-5-Valmont.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die Favoriten: Anti-Aging-Bestseller, die Schönheit neu definieren",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>In der Welt von Valmont gibt es Pflegeprodukte, die zu wahren Klassikern avanciert sind. Nicht nur, weil sie außergewöhnlich wirken, sondern weil sie Emotionen auslösen, Rituale schaffen und das Hautbild nachhaltig verbessern. Diese Bestseller stehen für das Herzstück der Marke: kompromisslose Wirksamkeit, luxuriöse Texturen und tief verwurzelte Wissenschaft, die greifbar wird. Weltweit verehrt, vielfach ausgezeichnet und von Beauty-Expertinnen geschätzt. Sie verkörpern die Essenz von Valmont.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_yGVBTa": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_QMhTAt": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Glow and Renewal: Ikonische Masken- und Peelingpflege von Valmont.",
+            "content": "<p>Im Zentrum steht die vielfach gefeierte <a href=\"/products/prime-renewing-pack\" title=\"Prime Renewing Pack\"><strong>Prime Renewing Pack</strong></a>, auch bekannt als „Happy Mask“. Diese ikonische Creme-Maske wirkt wie ein Kurzurlaub für die Haut. Schon nach wenigen Minuten erscheinen Fältchen geglättet, der Teint strahlender, das Hautbild ebenmäßiger. Die cremige Textur schmilzt sanft auf der Haut und lässt sich als klassische Maske, Overnight-Kur oder sogar als tägliche Morgenpflege anwenden. Ein echtes Multitalent und Favorit unter Beauty-Insidern weltweit. Wer seiner Haut eine gründliche Erneuerung gönnen möchte, greift zur <a href=\"/products/face-exfoliant\" title=\"Face Exfoliant\"><strong>Face Exfoliant</strong></a>. Dieses sanfte, aber effektive Peeling entfernt abgestorbene Hautzellen mithilfe von Mikroperlen und enzymatischen Wirkstoffen. Es reinigt porentief, verfeinert das Hautbild und bereitet die Haut optimal auf nachfolgende Pflegeprodukte vor. Trotz seiner kraftvollen Wirkung ist das Peeling besonders hautfreundlich.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Peelings-und-Masken-8-Valmont.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_z3gGtF": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Von Detox bis Feuchtigkeits-Boost.",
+            "content": "<p>Für einen intensiven Detox-Effekt empfiehlt sich die <a href=\"/products/purifying-pack\" title=\"Purifying Pack\"><strong>Purifying Pack</strong></a>. Diese klärende Maske auf Tonerdebasis reinigt die Haut tiefenwirksam, ohne sie auszutrocknen. Unreinheiten werden reduziert, der Teint wirkt klarer, frischer und harmonischer. Besonders geeignet für Mischhaut, fettige Haut oder stressbedingte Hautunreinheiten. Eine völlig andere Dimension von Pflege bietet die <a href=\"/products/moisturizing-with-a-mask\" title=\"Moisturizing With a Mask\"><strong>Moisturizing With A Mask</strong></a>. Diese samtige Feuchtigkeitsmaske versorgt die Haut in kürzester Zeit mit einem Feuchtigkeits-Boost. Gletscherwasser, Aloe Vera und hautidentische Feuchtigkeitsspender wirken in Synergie und hinterlassen die Haut geschmeidig, aufgepolstert und mit neuer Strahlkraft.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Peelings-und-Masken-9-Valmont.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_QMhTAt",
+        "content_z3gGtF"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Peelings-und-Masken-7-Valmont.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Verwandlungsmomente für die Haut: Peelings & Masken von Valmont",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Peelings und Masken sind die geheimen Helden jeder anspruchsvollen Pflegeroutine. Sie schenken der Haut intensive Aufmerksamkeit, wirken sofort sichtbar und lassen die Haut förmlich aufatmen. Valmont versteht diese Produkte nicht als einfache Zusatzpflege, sondern als echte Transformationsmomente, in denen sich Hautpflege zu einem sinnlichen Ritual wandelt. Die Rezepturen verbinden tiefenwirksame Technologien mit luxuriösen Texturen und bieten maßgeschneiderte Lösungen für jede Hautbedürfnis.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_maxnDL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_q3hdz7": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Seren für neue Energie und Kontur. Zwei Wege zur jugendlichen Ausstrahlung.",
+            "content": "<p>Ein Klassiker unter den Seren ist das <a href=\"/products/hydra3-regenetic-serum\" title=\"Hydra3 Regenetic Serum\"><strong>Hydra3 Regenetic Serum</strong></a>. Eine intensive Feuchtigkeitspflege, die auf dreifacher Ebene wirkt: Sie spendet sofortige Hydratation, speichert Feuchtigkeit langfristig in der Haut und unterstützt ihre natürlichen Regenerationsmechanismen. Durch den patentierten DNA-Liposome-Komplex wird die Feuchtigkeitsversorgung tiefgreifend und nachhaltig verbessert. Ideal für müde, fahle oder gestresste Haut, die wieder ins Gleichgewicht gebracht werden soll. Für sichtbare Straffung und Lifting-Effekte sorgt das <a href=\"/products/v-line-lifting-concentrate\" title=\"V-Line Lifting Concentrate\"><strong>V-Line Lifting Concentrate</strong></a>. Dieses Spezialserum wurde für alle entwickelt, die dem Verlust von Elastizität gezielt entgegenwirken möchten. Hochwirksame Peptide und Anti-Falten-Komplexe stimulieren die Hautstruktur, fördern die Kollagenproduktion und definieren die Gesichtskonturen neu. Bereits nach kurzer Zeit wirkt die Haut glatter, fester und jugendlicher.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Seren-Vermont.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_wHyc6k": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Zellintelligenz in ihrer reinsten Form. Präzisionsseren für maximale Regeneration.",
+            "content": "<p>Wenn es um maximale Regeneration und Zellstimulation geht, setzt Valmont mit dem <a href=\"/products/primary-serum\" title=\"Primary Serum\"><strong>Primary Serum</strong></a> neue Maßstäbe. Es stärkt die Hautbarriere, harmonisiert gestresste Hautbilder und verbessert ihre Widerstandskraft. Die leichte, fast wässrige Textur zieht sofort ein und bereitet die Haut optimal auf die nachfolgende Pflege vor. Besonders geeignet für empfindliche Haut oder bei irritierten, anspruchsvollen Hautzuständen. Ein echtes Highlight für intensive Anti-Aging-Wirkung ist das Serum Majestueux Vos Yeux aus der Linie l’Elixir des Glaciers. Dieses luxuriöse Augenserum enthält eine außergewöhnliche Konzentration an Wirkstoffen wie Propolis, Honig und Gelée Royale. Es mindert Tränensäcke, glättet feine Linien und schenkt dem Blick neue Leuchtkraft – ein Meisterwerk der Zellkosmetik mit sensorischem Luxusgefühl. Auch punktuelle Anwendungen kommen bei Valmont nicht zu kurz. Das Clarifying Infusion wirkt gezielt gegen Pigmentflecken und sorgt für einen ebenmäßigen, strahlenden Teint. Es gleicht Farbunregelmäßigkeiten aus und verleiht der Haut mehr Leuchtkraft. Ideal für alle, die unter Lichtalterung oder postinflammatorischen Hautveränderungen leiden.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Primary-Serum-Valmont.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_q3hdz7",
+        "content_wHyc6k"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Reiniger-8-Valmont.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Hochkonzentrierte Kraft: Seren mit Tiefenwirkung",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>In der Welt der Hautpflege gelten Seren als wahre Wirkstoffwunder. Bei Valmont sind sie das Herzstück anspruchsvoller Pflegerituale. Diese hochkonzentrierten Formeln dringen tief in die Haut ein, wirken gezielt auf spezifische Bedürfnisse und entfalten ihre Effekte dort, wo Pflege am meisten gebraucht wird: in den tieferen Hautschichten. Valmont-Seren sind wie flüssige Präzisionsinstrumente, klinisch inspiriert, aber mit der Sinnlichkeit luxuriöser Texturen und der Reinheit alpiner Inhaltsstoffe.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_tNRMpT": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_aVRaPj": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Regenerierende Luxusmasken: Für müde, strapazierte und gestresste Haut.",
+            "content": "<p>Ein ikonisches Produkt dieser Linie ist das Regenerating Mask Treatment, eine luxuriöse Maskenpflege, die nicht nur aufpolstert, sondern die Hautstruktur von Grund auf stärkt. Schon nach der ersten Anwendung fühlt sich die Haut fester, elastischer und strahlender an. Die Kombination aus DNA-Triple-Komplex und Gletscherwasser sorgt dafür, dass selbst müde oder gestresste Haut sichtbar regeneriert wird. Für besonders strapazierte Haut, die unter intensiven Umwelteinflüssen oder saisonalen Schwankungen leidet, bietet Valmont das <a href=\"/products/deto2x-pack\" title=\"DetO2X Pack\"><strong>DetO2x Pack</strong></a>. Diese Sauerstoff-Maske befreit die Haut von Schadstoffen, neutralisiert freie Radikale und schenkt einen vitalisierten Teint, der wie von innen heraus erstrahlt. Dank innovativer Mousse-Textur wird das Auftragen zu einem wahren Erlebnis, das sofort Frische und Leichtigkeit schenkt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Peelings-und-Masken-1-Valmont.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_ffYKJV": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Anti-Aging: Intensivpflege für sichtbar verjüngte Haut.",
+            "content": "<p>Ein weiteres Highlight ist das <a href=\"/products/prime-b-cellular\" title=\"Prime B-Cellular\"><strong>Prime B-Cellular Serum</strong></a>, das speziell für Haut entwickelt wurde, die erste Anzeichen von Alterung zeigt. Mit seiner kraftvollen Mischung aus Anti-Aging-Wirkstoffen wirkt es wie eine Kur, die feine Linien mindert, die Spannkraft verbessert und die Hautstruktur verfeinert. Es ist besonders beliebt, wenn die Haut ein intensives, konzentriertes Pflegeerlebnis benötigt. Für alle, die ihre Haut regelmäßig einem Reset unterziehen möchten, eignet sich die Time Master Intensive Program-Kur. Diese Intensivbehandlung basiert auf einer 28-tägigen Formel, die mit hochdosierten Aktivstoffen wie Peptiden und Liposomen arbeitet. Sie wirkt tief in den Hautschichten, unterstützt die Zellerneuerung und verleiht der Haut ein jugendliches Strahlen, das Wochen anhält. Diese Kur ist der Inbegriff von Valmonts Philosophie: Hautpflege, die wie ein luxuriöses Spa-Erlebnis wirkt, aber klinische Ergebnisse liefert.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Serum-3-Valmont.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_LkEtWH": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Primary Veil: Der unsichtbare Schutzschild für empfindliche Haut.",
+            "content": "<p>Ein besonderes Augenmerk legt Valmont auch auf die Stärkung der Hautbarriere. <a href=\"/products/primary-veil\" title=\"Primary Veil\"><strong>Primary Veil</strong></a>, ein schützendes Serum-Spray, bereitet die Haut optimal auf die Intensivpflege vor, indem es ihr ein Schutzschild gegen Umweltstress bietet. Es fördert die Aufnahmefähigkeit der Haut, beruhigt und schenkt ein Gefühl von reiner Frische.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Serum-4-Valmont.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_aVRaPj",
+        "content_ffYKJV",
+        "content_LkEtWH"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Reiniger-7-Valmont.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Intensive Anti-Aging-Pflege für außergewöhnliche Hautbedürfnisse: Höchste Wirksamkeit, pure Verwöhnmomente",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Manchmal braucht die Haut mehr als eine klassische Pflegeroutine. Sie verlangt nach einer besonders reichhaltigen, gezielten und wirksamen Behandlung. Genau hier setzt die Intensivpflege von Valmont an. Diese Produkte sind wahre Meisterwerke der Formulierungskunst: hochkonzentriert, tiefenwirksam und so konzipiert, dass sie der Haut in kürzester Zeit neue Energie, Frische und Widerstandskraft schenken.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_GGKRbX": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_tgeFMA": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Valmont Cleansers: Vom Gelée zur Balsam-Perfektion.",
+            "content": "<p>Ein beliebter Klassiker ist der Icy Falls Cleanser, eine schmelzende Reinigungsgelée mit erfrischender Wirkung. Die Textur verwandelt sich bei Hautkontakt in eine seidige Emulsion, die Make-up sanft löst und dabei das Hautgefühl angenehm kühl und hydratisiert hinterlässt. Ideal für alle, die Frische und Reinigung in einem suchen. Für Liebhaber reichhaltiger Pflege eignet sich der Wonder Falls Cleanser. Ein zart schmelzender Balsam, der selbst hartnäckiges Make-up entfernt, ohne zu fetten. Die cremige Textur umhüllt die Haut wie ein schützender Schleier und hinterlässt ein Gefühl intensiver Geschmeidigkeit. Besonders geeignet für trockene oder empfindliche Hauttypen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Bestseller-1-Valmont.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_xHC4GM": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Sanft und effektiv: Die Reinigungshelden von Valmont.",
+            "content": "<p>Ebenfalls unverzichtbar, ist das ikonische Bi-Falls, ein 2-Phasen-Make-up-Entferner speziell für die empfindliche Augenpartie. Selbst wasserfeste Produkte werden mühelos entfernt. Seine ultramilde Formel pflegt die Wimpern und beruhigt die Haut, was ihn zu einem Liebling für alle macht, die auf sanfte Reinigung Wert legen. Nach der Reinigung sorgt der Vital Falls Toner für das perfekte Finish. Diese alkoholfreie Lotion entfernt letzte Rückstände, beruhigt die Haut und gleicht den pH-Wert aus. Das Ergebnis ist ein frisches, klares Hautgefühl. Die ideale Vorbereitung für Seren und Cremes. Durch seine beruhigenden Eigenschaften eignet sich Vital Falls auch hervorragend für sensible Haut. Für besonders anspruchsvolle Haut empfiehlt <a href=\"/products/fluid-falls\" title=\"Fluid Falls\"><strong>Valmont Fluid Falls</strong></a>, eine milchige Reinigungsformel mit seidig-leichter Textur. Sie ist so sanft, dass sie selbst bei empfindlichster Haut oder nach dermatologischen Behandlungen verwendet werden kann. Gleichzeitig befreit sie porentief und schenkt ein außergewöhnlich geschmeidiges Hautgefühl.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Reiniger-5-Valmont.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_tgeFMA",
+        "content_xHC4GM"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Reiniger-2-Valmont.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Reinigung als Schönheitsritual: Sanfte Klarheit mit Valmont",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Reinigung ist das Fundament schöner, gesunder Haut. Valmont erhebt diesen oft unterschätzten Teil der Gesichtspflege zur Kunstform. Mit luxuriösen Texturen, hochverträglichen Formeln und kostbaren Inhaltsstoffen verwandeln sich Reiniger, Make-up-Entferner und Toner in ein tägliches Ritual der Klärung und Balance. Im Zentrum steht der Anspruch, die Haut nicht nur zu säubern, sondern sie in ihrem natürlichen Gleichgewicht zu unterstützen. Die Valmont-Cleansing-Produkte entfernen Unreinheiten, Umweltbelastungen und Make-up-Rückstände, ohne die Hautbarriere zu irritieren oder auszutrocknen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_TX3XeL",
+    "image_with_text_m3Lwyg",
+    "image_with_text_RA8fhD",
+    "image_with_text_AgCCHM",
+    "image_with_text_yGVBTa",
+    "image_with_text_maxnDL",
+    "image_with_text_tNRMpT",
+    "image_with_text_GGKRbX"
+  ]
+}

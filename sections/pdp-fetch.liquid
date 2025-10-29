@@ -1,0 +1,25 @@
+<div>
+  {% render 'pdp-product-gallery', product: product %}
+  <div class="pdp__right-side">
+    <div class="product-info__price-info">
+      <h3 class="product-info__price">
+        {{ product.selected_or_first_available_variant.price | money_without_trailing_zeros }} *
+      </h3>
+      {% if product.tags contains '19% Steuern' %}
+        <span class="body-light text-black">{{ 'products.product.taxes_19' | t }}</span>
+      {% elsif product.tags contains '7% Steuern' %}
+        <span class="body-light text-black">{{ 'products.product.taxes_7' | t }}</span>
+      {% else %}
+        <span class="body-light text-black">{{ 'products.product.taxes_0' | t }}</span>
+      {% endif %}
+    </div>
+
+    {% if product.has_only_default_variant == false %}
+      {% render 'variant-selectors', product: product %}
+    {% endif %}
+
+    {% render 'pdp-buy-group', product: product %}
+
+    <span class="js-art-nummer">{{- product.selected_or_first_available_variant.sku }}</span>
+  </div>
+</div>

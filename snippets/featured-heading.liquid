@@ -1,0 +1,34 @@
+{% comment %}
+   **Variables:**
+  - `heading` (String): The main heading text.
+  - `tagline` (String): The subheading or tagline text.
+  - `date` (Date): The date to display, formatted as needed.
+  - `color` (String): Either 'black' or 'white'.
+{% endcomment %}
+
+{% assign tagline_class = 'h4 featured-heading__tagline' %}
+{% if color == 'white' %}
+  {% assign tagline_class = tagline_class | append: ' text-white' %}
+{% else %}
+  {% assign tagline_class = tagline_class | append: ' text-black' %}
+{% endif %}
+{% unless date %}
+  {% assign tagline_class = tagline_class | append: ' featured-heading__tagline--center' %}
+{% endunless %}
+
+<div class="featured-heading">
+  {% if date %}
+    <time
+      class="body-medium text-dark-gray featured-heading__date"
+      datetime="{{ date | date: '%Y-%m-%d' }}"
+    >
+      {{ date | date: '%d.%m.%Y' }}
+    </time>
+  {% endif %}
+
+  <span class="{{ tagline_class }}">
+    {{ tagline }}
+  </span>
+
+  <h1 class="h1 text-white text--center">{{ heading }}</h1>
+</div>

@@ -1,0 +1,35 @@
+<link
+  rel="preload"
+  href="{{ 'simple-dropdown.css' | asset_url }}"
+  as="style"
+  onload="this.onload = null; this.rel = 'stylesheet' ; "
+>
+
+{% comment %}
+  product_option
+{% endcomment %}
+
+<dropdown-click class="dropdown--click">
+  <button class="dropdown-head--click">
+    <span class="body-light text-black">{{ product_option.selected_value }}</span>
+    <picture>
+      <img src="{{ 'icon-arrowDown.svg' | asset_url}}" width="20" height="20" alt="arrow-for-dropdown" class="contain">
+    </picture>
+  </button>
+  <div class="dropdown-content--click">
+    {% for value in product_option.values %}
+      {% if value.name != product_option.selected_value %}
+        {% if value.available %}
+          <button data-variant-id="{{ value.variant.id }}" class="dropdown-item variant-select-btn">
+            <span class="body-light text-black">{{ value }}</span>
+          </button>
+        {% else %}
+          <button data-variant-id="{{ value.variant.id }}" class="dropdown-item variant-select-btn">
+            <span class="body-light text-black">{{ value }} - nicht vorrätig</span>
+          </button>
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+  </div>
+  <div class="dropdown-overlay hidden"></div>
+</dropdown-click>

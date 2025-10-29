@@ -1,0 +1,145 @@
+.herren-text-with-image--parent {
+  background-color: black;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.herren-text-with-image {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-block: 24px;
+  padding-inline: 24px;
+}
+
+.herren-text-with-image--less-padding-bottom {
+  padding-bottom: 12px;
+}
+
+.herren-text-with-image--less-padding-top {
+  padding-top: 12px;
+}
+
+.herren-text-with-image--floating-heading {
+  padding-top: 48px;
+}
+
+.herren-text-with-image__floating-heading {
+  width: 100%;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: -24px;
+}
+
+.herren-text-with-image__image {
+  position: relative;
+}
+
+.herren-text-with-image__image img {
+  aspect-ratio: 1;
+  width: 100%;
+}
+
+.herren-text-with-image__content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  text-align: center;
+}
+
+.herren-text-with-image__banner-heading-container {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-start;
+  position: absolute;
+  top: 24px;
+  left: 0;
+}
+
+.herren-text-with-image__banner-heading-container--bottom {
+  top: unset;
+  bottom: 24px;
+}
+
+.herren-text-with-image__banner-heading-container--right {
+  align-items: flex-end;
+  left: unset;
+  right: 0;
+}
+
+.herren-text-with-image__banner-heading {
+  padding: 4px 8px;
+  background-color: black;
+}
+
+@media screen and (min-width: 768px) {
+  .herren-text-with-image {
+    flex-direction: row;
+    gap: 64px;
+    padding-block: 48px;
+    padding-inline: 20px;
+    align-items: center;
+  }
+
+  .herren-text-with-image--floating-heading {
+    padding-top: 48px;
+  }
+
+  .herren-text-with-image__floating-heading {
+    width: unset;
+    left: 24px;
+    transform: unset;
+    top: -22px;
+  }
+
+  .herren-text-with-image__image img {
+    aspect-ratio: unset;
+  }
+
+  .herren-text-with-image__image {
+    flex: 1;
+    order: 0;
+  }
+
+  .herren-text-with-image__content {
+    flex: 1;
+    text-align: unset;
+    align-items: flex-start;
+    order: 1;
+  }
+
+  .herren-text-with-image--less-padding-bottom {
+    padding-bottom: 20px;
+  }
+
+  .herren-text-with-image--less-padding-top {
+    padding-top: 20px;
+  }
+
+  .herren-text-with-image__image--right {
+    order: 2;
+  }
+
+  .herren-text-with-image__content--right {
+    align-items: flex-end;
+    text-align: right;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .herren-text-with-image--floating-heading {
+    padding-top: 80px;
+  }
+
+  .herren-text-with-image__floating-heading {
+    width: unset;
+    left: 24px;
+    transform: unset;
+    top: -32px;
+  }
+}

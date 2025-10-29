@@ -1,0 +1,75 @@
+{% form 'customer_address', customer.new_address, return_to: routes.account_url, class: 'default-form' %}
+  <div class="cart-header__head">
+    <h1 class="h1 text-black">{{ 'customer.addresses.add_new' | t }}</h1>
+    <button class="standard-function-button js-dialog-closer">
+      {% render 'icon-cross' %}
+    </button>
+  </div>
+  <label class="default-input-group">
+    <span class="body-medium text-black">{{ 'customer.addresses.first_name' | t }}</span>
+    <input
+      class="default-text-input"
+      type="text"
+      placeholder="{{ 'customer.addresses.first_name' | t }}"
+      name="address[first_name]"
+      required
+    >
+  </label>
+  <label class="default-input-group">
+    <span class="body-medium text-black">{{ 'customer.addresses.last_name' | t }}</span>
+    <input
+      class="default-text-input"
+      type="text"
+      placeholder="{{ 'customer.addresses.last_name' | t }}"
+      name="address[last_name]"
+      required
+    >
+  </label>
+  <label class="default-input-group">
+    <span class="body-medium text-black">{{ 'customer.addresses.address1' | t }}</span>
+    <input
+      class="default-text-input"
+      type="text"
+      placeholder="{{ "customer.addresses.address1" | t }}"
+      name="address[address1]"
+      required
+    >
+  </label>
+  <label class="default-input-group">
+    <span class="body-medium text-black">{{ 'customer.addresses.city' | t }}</span>
+    <input
+      class="default-text-input"
+      type="text"
+      placeholder="{{ 'customer.addresses.city' | t }}"
+      name="address[city]"
+      required
+    >
+  </label>
+  <label class="default-input-group">
+    <span class="body-medium text-black">{{ 'customer.addresses.zip' | t }}</span>
+    <input
+      class="default-text-input"
+      type="text"
+      placeholder="{{ 'customer.addresses.zip' | t }}"
+      name="address[zip]"
+      required
+    >
+  </label>
+  <label class="default-input-group">
+    <span class="body-medium text-black">{{ 'customer.addresses.country' | t }}</span>
+    <select class="default-text-input" name="address[country]" required>
+      {{ country_option_tags }}
+    </select>
+  </label>
+  <label class="default-checkbox-with-text">
+    <input
+      style="--checkmark: url('{{ 'icon-checkmark.svg' | asset_url }}');"
+      type="checkbox"
+      class="default-form__checkbox"
+      name="address[default]"
+      value="1"
+    >
+    <span class="body-medium text-black">{{ 'customer.addresses.set_default' | t }}</span>
+  </label>
+  <button type="submit" class="button button--black button--small">{{ 'customer.addresses.add' | t }}</button>
+{% endform %}

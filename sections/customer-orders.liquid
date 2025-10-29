@@ -1,0 +1,75 @@
+<link
+  rel="stylesheet"
+  href="{{ 'orders.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<customer-orders
+  class="orders js-customer-account-content"
+>
+  <button class="orders__header js-orders-closer">
+    <div class="orders__header-svg">
+      <svg xmlns="http://www.w3.org/2000/svg" width="8" height="16" viewBox="0 0 8 16" fill="none">
+        <path d="M7 14.9531L4 11.4532L1 7.95313L7 0.953126" stroke="black" stroke-width="1.5"></path>
+      </svg>
+    </div>
+    <h2 class="h2 text-black">{{ 'customer.orders.title' | t }}</h2>
+  </button>
+  {% if customer.orders.size == 0 %}
+    <h2 class="h2">{{ 'customer.orders.none' | t }}</h2>
+    <a class="button button--black button--small" href="{{ routes.root_url }}">{{ 'misc.shoppen' | t }}</a>
+  {% else %}
+    {% paginate customer.orders by 20 %}
+      <div class="orders__content">
+        {% for order in customer.orders %}
+          {% render 'customer-order', order: order %}
+        {% endfor %}
+        <div class="orders__footer">
+          {% render 'default-pagination', paginate: paginate %}
+        </div>
+      </div>
+      <div class="orders__grid">
+        <span class="body-black text-black">{{ 'customer.orders.products' | t }}</span>
+        <span class="body-black text-black">{{ 'customer.orders.order_number' | t }}</span>
+        <span class="body-black text-black">{{ 'customer.orders.date' | t }}</span>
+        <span class="body-black text-black">{{ 'customer.orders.payment_status' | t }}</span>
+        <span class="body-black text-black">{{ 'customer.orders.fulfillment_status' | t }}</span>
+        <span class="body-black text-black">{{ 'customer.orders.total' | t }}</span>
+        <span class="body-black text-black">{{ 'customer.orders.action' | t }}</span>
+        {% for order in customer.orders %}
+          <div class="order__product-grid">
+            {% for line_item in order.line_items %}
+              {% if line_item.product %}
+                <a href="{{ line_item.url }}" class="order__image">
+                  {{ line_item.image | image_url: width: 100 | image_tag: class: 'contain' }}
+                </a>
+              {% else %}
+                <div class="order__image">
+                  {{ 'product-1' | placeholder_svg_tag }}
+                </div>
+              {% endif %}
+            {% endfor %}
+          </div>
+          <span class="body-light text-black text--underline">#{{ order.order_number }}</span>
+          <span class="body-light text-black">{{ order.created_at | date: format: 'date' }}</span>
+          {% render 'order-state', order: order %}
+          <span class="body-light text-black">{{ order.fulfillment_status_label }}</span>
+          <span class="body-light text-black">{{ order.total_net_amount | money_without_trailing_zeros }}</span>
+          <button
+            data-order-id="{{ order.id }}"
+            class="js-order-info-opener button button--outline-black button--small"
+          >
+            {{ 'customer.orders.show_details' | t }}
+          </button>
+        {% endfor %}
+        <div class="orders__footer">
+          {% render 'default-pagination', paginate: paginate %}
+        </div>
+      </div>
+      {% for order in customer.orders %}
+        {% render 'order-info', order: order %}
+      {% endfor %}
+    {% endpaginate %}
+  {% endif %}
+</customer-orders>

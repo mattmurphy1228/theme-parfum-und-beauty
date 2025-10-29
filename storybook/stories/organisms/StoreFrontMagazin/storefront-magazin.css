@@ -1,0 +1,58 @@
+.store-front-magazin {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-block: 24px;
+}
+
+.store-front-magazin__header {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-inline: 24px;
+  text-align: center;
+}
+
+.store-front-magazin__layout {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media screen and (min-width: 768px) {
+  .store-front-magazin {
+    gap: 24px;
+    padding-block: 48px;
+    gap: 40px;
+    padding-inline: 20px;
+  }
+
+  .store-front-magazin__header {
+    display: flex;
+    flex-direction: row;
+    gap: unset;
+    padding-inline: 0;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .store-front-magazin__layout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 1fr 1fr;
+    gap: 40px;
+    grid-template-areas:
+      "stm-main stm-main stm-main stm-second"
+      "stm-main stm-main stm-main stm-third";
+  }
+
+  .blog-card:nth-child(1) {
+    grid-area: stm-main;
+  }
+  .blog-card:nth-child(2) {
+    grid-area: stm-second;
+  }
+  .blog-card:nth-child(3) {
+    grid-area: stm-third;
+  }
+}

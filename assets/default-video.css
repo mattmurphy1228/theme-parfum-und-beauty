@@ -1,0 +1,36 @@
+.default-video-parent {
+  width: 100%;
+}
+
+.default-video {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-block: 24px;
+}
+
+.default-video__holder {
+  aspect-ratio: 8/5;
+  width: 100%;
+}
+
+.default-video video {
+  aspect-ratio: 8/5;
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .default-video {
+    padding-block: 48px;
+    padding-inline: 20px;
+  }
+  .default-video__holder {
+    aspect-ratio: 5/3;
+    max-width: 1000px;
+  }
+
+  .default-video video {
+    aspect-ratio: 5/3;
+    max-width: 1000px;
+  }
+}

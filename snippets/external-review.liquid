@@ -1,0 +1,29 @@
+<link
+  rel="preload"
+  href="{{ 'external-review.css' | asset_url }}"
+  as="style"
+  onload="this.onload = null; this.rel = 'stylesheet' ; "
+>
+
+{% comment %}
+  image,
+  subtitle,
+  text,
+  btn_text
+  btn_link
+{% endcomment %}
+
+<article class="external-review">
+  {% if svg != blank %}
+    <picture class="external-review__max-height">{{ svg }}</picture>
+  {% else %}
+    <picture class="external-review__max-height">
+      {{- image | image_url: width: 1028 | image_tag: class: 'contain' -}}
+    </picture>
+  {% endif %}
+  <h4 class="body-medium text-black">{{ subtitle }}</h4>
+  <p class="body-light text-black">
+    {{ text }}
+  </p>
+  <a class="button button--black button--small external-review--bottom-align" href="{{ btn_link }}">{{ btn_text }}</a>
+</article>

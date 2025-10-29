@@ -1,0 +1,52 @@
+<link
+  rel="stylesheet"
+  href="{{ 'list-item.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% comment %}
+  heading,
+  contentText,
+  counter (optional),
+  image (optional),
+  video (optional),
+  textCenter : boolean
+{% endcomment %}
+
+<li class="list-item {% if textCenter %} list-item--center{% endif %}">
+  {% if counter == blank %}
+    <h3 class="body-black text-black list-item__heading">{{ heading }}</h3>
+    <div class="body-light text-black richtext">
+      {{ contentText }}
+    </div>
+  {% else %}
+    <div class="list-item__layout {% if textCenter %} list-item--center{% endif %}">
+      <p class="h2 text-black list-item__marker">{{ counter }}</p>
+      <h3 class="body-black text-black list-item__heading">{{ heading }}</h3>
+      <div class="body-light text-black list-item__content richtext">
+        {{ contentText }}
+      </div>
+    </div>
+  {% endif %}
+  {% if image != blank %}
+    <picture class="list-item__image">
+      {{ image | image_url: width: 1028 | image_tag: class: 'cover' }}
+    </picture>
+  {% endif %}
+  {% if eb_video != blank %}
+    <div class="default-video__holder">
+      {{ eb_video | video_tag: controls: true, image_size: '1200x' }}
+    </div>
+  {% elsif yt_video != blank %}
+    <iframe
+      class="default-video__holder"
+      src="https://www.youtube.com/embed/{{- yt_video.id }}"
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+  {% endif %}
+</li>

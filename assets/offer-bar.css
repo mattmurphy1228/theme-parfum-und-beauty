@@ -1,0 +1,19 @@
+.offer-bar {
+  background-color: var(--offer-bar-background-color);
+  padding: 16px 24px;
+}
+
+.offer-bar-content {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  max-width: 1400px;
+  display: flex;
+}
+
+@media screen and (min-width: 1024px) {
+  .offer-bar {
+    padding: 24px 20px;
+  }
+}

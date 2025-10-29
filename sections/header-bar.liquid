@@ -1,0 +1,126 @@
+<link
+  rel="stylesheet"
+  href="{{ 'header-bar.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<header class="header-bar page-width">
+  <div class="mobile-header">
+    <div class="mobile-header-bar">
+      <button class="js-open-mobile-menu-drawer">
+        {% render 'icon-burger' %}
+      </button>
+      {% if settings.logo != blank %}
+        <a href="{{ routes.root_url }}" class="header-bar__logo">
+          {{ settings.logo | image_url: width: 600 | image_tag: class: 'contain', preload: true }}
+        </a>
+      {% else %}
+        <a href="{{ routes.root_url }}" class="header-bar__logo">
+          {% render 'icon-logo' %}
+        </a>
+      {% endif %}
+
+      <div class="mobile-header__actions">
+        <button class="js-locale-modal-button mobile-header__flag-button">
+          <img 
+            src="https://flagcdn.com/w20/{{ localization.country.iso_code | downcase }}.png"
+            srcset="https://flagcdn.com/w40/{{ localization.country.iso_code | downcase }}.png 2x"
+            width="24"
+            height="18"
+            alt="{{ localization.country.name }}"
+            class="locale-selector__flag"
+          >
+        </button>
+
+        <button class="js-cart-drawer-opener header-bar__flex-stay header-bar__icon-relative">
+          {% render 'icon-cart' %}
+          <div class="header-bar__show-amount js-header-bar__show-amount body-black">
+            {{ cart.item_count }}
+          </div>
+        </button>
+      </div>
+    </div>
+    {% render 'search' %}
+  </div>
+  <div class="desktop-header-bar">
+    <div class="">
+      {% render 'search' %}
+    </div>
+    <div class="desktop-header-bar__center">
+      {% if settings.logo != blank %}
+        <a href="{{ routes.root_url }}" class="header-bar__logo">
+          {{ settings.logo | image_url: width: 600 | image_tag: class: 'contain', preload: true }}
+        </a>
+      {% else %}
+        <a href="{{ routes.root_url }}" class="header-bar__logo">
+          {% render 'icon-logo' %}
+        </a>
+      {% endif %}
+    </div>
+
+    <nav class="desktop-header-bar__nav ">
+      <a
+        class="icon-with-text"
+        {% if customer %}
+          href="{{ routes.account_url }}"
+        {% else %}
+          href="{{ routes.account_login_url }}"
+        {% endif %}
+      >
+        <picture class="flex-shrink0 icon-with-text__icon">
+          <img src="{{ 'icon-account.svg' | asset_url }}" width="50" height="50" class="contain"
+        ></picture>
+        <span class="body-light text-black">
+          {% if customer %}
+            {{ 'customer.account.title' | t }}
+          {% else %}
+            {{ 'misc.login' | t }}
+          {% endif %}
+        </span></a
+      >
+      <a class="icon-with-text" href="/pages/wishlist">
+        <div class="flex-shrink0 icon-with-text__icon header-bar__icon-relative">
+          <img src="{{ 'icon-heart-black.svg' | asset_url }}" width="50" height="50" class="contain">
+          <div class="header-bar__show-amount js-header-bar__show-amount-wishlist body-black">0</div>
+        </div>
+        <span class="body-light text-black">{{ 'customer.wishlist.wishlist' | t }}</span>
+        <div class="hidden-wishlist-btn hidden">
+          <a href class="wkh-button">
+            <span class="wkh-icon">
+              <svg viewBox="0 0 64 64">
+                <path d="M32.012,59.616c-1.119-.521-2.365-1.141-3.707-1.859a79.264,79.264,0,0,1-11.694-7.614C6.316,42,.266,32.6.254,22.076,0.244,12.358,7.871,4.506,17.232,4.5a16.661,16.661,0,0,1,11.891,4.99l2.837,2.889,2.827-2.9a16.639,16.639,0,0,1,11.874-5.02h0c9.368-.01,17.008,7.815,17.021,17.539,0.015,10.533-6.022,19.96-16.312,28.128a79.314,79.314,0,0,1-11.661,7.63C34.369,58.472,33.127,59.094,32.012,59.616Z"><path>
+              </svg>
+            </span>
+            <span class="wkh-counter">0</span>
+          </a>
+        </div>
+      </a>
+      <button class="icon-with-text js-cart-drawer-opener">
+        <div class="flex-shrink0 icon-with-text__icon header-bar__icon-relative">
+          {% render 'icon-cart' %}
+          <div class="header-bar__show-amount js-header-bar__show-amount body-black">
+            {{ cart.item_count }}
+          </div>
+        </div>
+        <span class="body-light text-black">{{ 'templates.cart.cart' | t }}</span>
+      </button>
+    </nav>
+  </div>
+
+</header>
+
+{% schema %}
+{
+  "name": "Header Bar",
+  "limit": 1,
+  "presets": [
+    {
+      "name": "Header Bar"
+    }
+  ],
+  "enabled_on": {
+    "groups": ["header"]
+  }
+}
+{% endschema %}

@@ -1,0 +1,17 @@
+.menu-items {
+  display: none;
+  background-color: white;
+  white-space: nowrap;
+}
+
+@media screen and (min-width: 1024px) {
+  .menu-items {
+    display: flex;
+    padding: 16px 68px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    text-transform: uppercase;
+    width: 100%;
+  }
+}

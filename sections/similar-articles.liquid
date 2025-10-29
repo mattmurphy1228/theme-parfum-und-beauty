@@ -1,0 +1,86 @@
+<link
+  rel="stylesheet"
+  href="{{ 'article-list.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% assign render_section = false %}
+
+{% for tag in article.tags %}
+  {% assign skip_articles = article.handle | split: '.....' %}
+  {% for related_article in blog.articles %}
+    {% if related_article.tags contains tag %}
+      {% unless skip_articles contains related_article.handle %}
+        {% assign render_section = true %}
+      {% endunless %}
+    {% endif %}
+  {% endfor %}
+{% endfor %}
+
+{% if render_section %}
+  <section class="article-list">
+    {% if section.settings.title != blank %}
+      <h2 class="text h2 article-list__title text-black">{{ section.settings.title }}</h2>
+    {% endif %}
+    <div class="article-list__articles">
+      {% assign counter = 0 %}
+      {% assign skip_articles = article.handle | split: '.....' %}
+      {% for tag in article.tags %}
+        {% if counter != 3 %}
+          {% for related_article in blog.articles %}
+            {% if related_article.tags contains tag and counter < 3 %}
+              {% unless skip_articles contains related_article.handle %}
+                {%- assign article_content = article.content | split: ' ' %}
+                {% comment %} <!-- Count words in the article --> {% endcomment %}
+                {% assign word_count = article_content | size %}
+                {% comment %} <!-- Calculate reading time by dividing word count by 200 (average words per minute) --> {% endcomment %}
+                {% assign reading_time = word_count | divided_by: 200 | ceil %}
+                {% if reading_time == 0 %}
+                  {% assign reading_time = 3 %}
+                {% endif %}
+                {% comment %} <!-- Round the reading time up to the nearest minute --> {% endcomment %}
+                {% assign lesedauer = 'misc.reading_time' | t %}
+                {% assign reading_time = reading_time | ceil | append: ' min ' | append: lesedauer %}
+                {% assign counter = counter | plus: 1 %}
+                {% assign temp = related_article.handle | split: '.....' %}
+                {% assign skip_articles = skip_articles | concat: temp %}
+                {% assign author_text = related_article.metafields.custom.author.value.text | default: article.author %}
+                {% assign author_url = related_article.metafields.custom.author.value.url %}
+                {% render 'article-card',
+                  image: related_article.image,
+                  date: related_article.created_at,
+                  author: author_text,
+                  author_url: author_url,
+                  title: related_article.title,
+                  reading_time: reading_time,
+                  category: blog.title,
+                  article_url: related_article.url
+                %}
+              {% endunless %}
+            {% endif %}
+          {% endfor %}
+        {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Ähnliche Beiträge",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "Ähnliche Beiträge"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Ähnliche Beiträge"
+    }
+  ]
+}
+{% endschema %}

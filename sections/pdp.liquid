@@ -1,0 +1,271 @@
+<link
+  rel="stylesheet"
+  href="{{ 'pdp.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'product-info.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'PDP.js' | asset_url }}"></script>
+
+{% assign vendor_handle = product.vendor
+  | replace: 'ä', 'ae'
+  | replace: 'ö', 'oe'
+  | replace: 'ü', 'ue'
+  | replace: 'Ä', 'Ae'
+  | replace: 'Ö', 'Oe'
+  | replace: 'Ü', 'Ue'
+  | replace: 'ß', 'ss'
+  | handleize
+%}
+{% assign collection = collections[vendor_handle] %}
+
+<p-d-p class="pdp page-width">
+  <nav class="body-light text-dark-gray pdp__mobile-bread pdp__breadcrumbs"></nav>
+  <div class="pdp__left-side">
+    {% render 'pdp-product-gallery', product: product %}
+  </div>
+  <div class="pdp__right-side">
+    <nav class="body-light text-dark-gray pdp__desktop-bread pdp__breadcrumbs"></nav>
+    {% for block in section.blocks %}
+      {% case block.type %}
+        {% when 'vendor' %}
+          {% if collection != blank %}
+            <a class="product-info__vendor-holder" href="{{ collection.url }}">
+              {% if collection.metafields.custom.vendor_logo_monochrom != blank %}
+                <picture>
+                  {{
+                    collection.metafields.custom.vendor_logo_monochrom
+                    | image_url: height: 100
+                    | image_tag: class: 'product-info__vendor'
+                  }}
+                </picture>
+              {% elsif collection.image != blank %}
+                <picture>
+                  {{ collection.image | image_url: height: 100 | image_tag: class: 'product-info__vendor' }}
+                </picture>
+              {% else %}
+                <h3 class="h3 text-black">{{ product.vendor }}</h3>
+              {% endif %}
+            </a>
+          {% else %}
+            <h3 class="h3 text-black">{{ product.vendor }}</h3>
+          {% endif %}
+
+        {% when 'title' %}
+          <h1 class="h1 text-black">{{ product.title }}</h1>
+
+        {% when 'reviews' %}
+          <div class="product-info__review">
+            <div style="display: flex">
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
+                <path d="M9.44363 14.2778L9.32453 14.2133L9.20543 14.2778L5.09632 16.5044C4.91336 16.6035 4.69645 16.4488 4.7306 16.2436L5.51923 11.5045L5.54028 11.378L5.44981 11.2871L2.09541 7.91703C1.95081 7.77176 2.03286 7.52378 2.23557 7.49342L6.85734 6.80124L6.98851 6.78159L7.04579 6.66196L9.09905 2.37398C9.18973 2.1846 9.45934 2.1846 9.55001 2.37398L11.6033 6.66196L11.6606 6.78159L11.7917 6.80124L16.4135 7.49342C16.6162 7.52378 16.6983 7.77176 16.5537 7.91703L13.1993 11.2871L13.1088 11.378L13.1298 11.5045L13.9185 16.2436C13.9526 16.4488 13.7357 16.6035 13.5527 16.5044L9.44363 14.2778Z" fill="black" stroke="black" stroke-width="0.5"></path>
+              </svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
+                <path d="M9.44363 14.2778L9.32453 14.2133L9.20543 14.2778L5.09632 16.5044C4.91336 16.6035 4.69645 16.4488 4.7306 16.2436L5.51923 11.5045L5.54028 11.378L5.44981 11.2871L2.09541 7.91703C1.95081 7.77176 2.03286 7.52378 2.23557 7.49342L6.85734 6.80124L6.98851 6.78159L7.04579 6.66196L9.09905 2.37398C9.18973 2.1846 9.45934 2.1846 9.55001 2.37398L11.6033 6.66196L11.6606 6.78159L11.7917 6.80124L16.4135 7.49342C16.6162 7.52378 16.6983 7.77176 16.5537 7.91703L13.1993 11.2871L13.1088 11.378L13.1298 11.5045L13.9185 16.2436C13.9526 16.4488 13.7357 16.6035 13.5527 16.5044L9.44363 14.2778Z" fill="black" stroke="black" stroke-width="0.5"></path>
+              </svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
+                <path d="M9.44363 14.2778L9.32453 14.2133L9.20543 14.2778L5.09632 16.5044C4.91336 16.6035 4.69645 16.4488 4.7306 16.2436L5.51923 11.5045L5.54028 11.378L5.44981 11.2871L2.09541 7.91703C1.95081 7.77176 2.03286 7.52378 2.23557 7.49342L6.85734 6.80124L6.98851 6.78159L7.04579 6.66196L9.09905 2.37398C9.18973 2.1846 9.45934 2.1846 9.55001 2.37398L11.6033 6.66196L11.6606 6.78159L11.7917 6.80124L16.4135 7.49342C16.6162 7.52378 16.6983 7.77176 16.5537 7.91703L13.1993 11.2871L13.1088 11.378L13.1298 11.5045L13.9185 16.2436C13.9526 16.4488 13.7357 16.6035 13.5527 16.5044L9.44363 14.2778Z" fill="black" stroke="black" stroke-width="0.5"></path>
+              </svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
+                <path d="M9.44363 14.2778L9.32453 14.2133L9.20543 14.2778L5.09632 16.5044C4.91336 16.6035 4.69645 16.4488 4.7306 16.2436L5.51923 11.5045L5.54028 11.378L5.44981 11.2871L2.09541 7.91703C1.95081 7.77176 2.03286 7.52378 2.23557 7.49342L6.85734 6.80124L6.98851 6.78159L7.04579 6.66196L9.09905 2.37398C9.18973 2.1846 9.45934 2.1846 9.55001 2.37398L11.6033 6.66196L11.6606 6.78159L11.7917 6.80124L16.4135 7.49342C16.6162 7.52378 16.6983 7.77176 16.5537 7.91703L13.1993 11.2871L13.1088 11.378L13.1298 11.5045L13.9185 16.2436C13.9526 16.4488 13.7357 16.6035 13.5527 16.5044L9.44363 14.2778Z" fill="black" stroke="black" stroke-width="0.5"></path>
+              </svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
+                <path d="M9.44363 14.2778L9.32453 14.2133L9.20543 14.2778L5.09632 16.5044C4.91336 16.6035 4.69645 16.4488 4.7306 16.2436L5.51923 11.5045L5.54028 11.378L5.44981 11.2871L2.09541 7.91703C1.95081 7.77176 2.03286 7.52378 2.23557 7.49342L6.85734 6.80124L6.98851 6.78159L7.04579 6.66196L9.09905 2.37398C9.18973 2.1846 9.45934 2.1846 9.55001 2.37398L11.6033 6.66196L11.6606 6.78159L11.7917 6.80124L16.4135 7.49342C16.6162 7.52378 16.6983 7.77176 16.5537 7.91703L13.1993 11.2871L13.1088 11.378L13.1298 11.5045L13.9185 16.2436C13.9526 16.4488 13.7357 16.6035 13.5527 16.5044L9.44363 14.2778Z" fill="black" stroke="black" stroke-width="0.5"></path>
+              </svg>
+            </div>
+            <span class="body-light text-black">4,67 (31)</span>
+          </div>
+
+        {% when 'duftrichtungen' %}
+          {% if product.metafields.custom.duftrichtung %}
+            <span class="product-info__attributes">
+              {% for duft in product.metafields.custom.duftrichtung.value %}
+                {% if forloop.last %}
+                  {{ duft.duftrichtung }}
+                {% else %}
+                  {{ duft.duftrichtung }} ,
+                {% endif %}
+              {% endfor %}
+            </span>
+          {% endif %}
+
+        {% when 'short_description' %}
+          {% if product.metafields.custom.produkt_untertitel %}
+            <p class="body-light text-black">
+              {{ product.metafields.custom.produkt_untertitel }}
+            </p>
+          {% endif %}
+
+        {% when 'price' %}
+          {% render 'price', product: product %}
+
+        {% when 'duftnoten' %}
+          {% if product.metafields.custom.basisnote %}
+            <div class="product-info__notes">
+              <span class="h4 text-black">{{ 'misc.kopfnote' | t }}</span
+              ><span class="body-light text-black">
+                {% for kopfnote in product.metafields.custom.kopfnote.value %}
+                  {{ kopfnote.duftnote -}}
+                  {%- if forloop.last == false -%}, {% endif %}
+                {% endfor %}
+              </span>
+              <span class="h4 text-black">{{ 'misc.herznote' | t }}</span
+              ><span class="body-light text-black">
+                {%- for herznote in product.metafields.custom.herznote.value %}
+                  {{ herznote.duftnote -}}
+                  {%- if forloop.last == false -%}, {% endif %}
+                {% endfor -%}
+              </span>
+              <span class="h4 text-black">{{ 'misc.basisnote' | t }}</span
+              ><span class="body-light text-black">
+                {%- for note in product.metafields.custom.basisnote.value %}
+                  {{ note.duftnote -}}
+                  {%- if forloop.last == false -%}, {% endif %}
+                {% endfor -%}
+              </span>
+            </div>
+          {% endif %}
+
+        {% when 'variant_picker' %}
+          {% if product.has_only_default_variant == false %}
+            {% render 'variant-selectors', product: product %}
+          {% endif %}
+
+        {% when 'buy_logic' %}
+          {% render 'pdp-buy-group', product: product %}
+
+        {% when 'usps' %}
+          {% render 'pdp-usps', usps_text: block.settings.usp_array %}
+
+        {% when 'accordion' %}
+          <div class="pdp__extra-item">
+            {% render 'pdp-accordion', product: product, block: block.settings %}
+          </div>
+
+        {% when 'collection_slider' %}
+          {% if collection != blank %}
+            <div class="pdp__extra-item">
+              {% render 'pdp-collection-suggestion', suggestions: collection.products %}
+            </div>
+          {% endif %}
+      {% endcase %}
+    {% endfor %}
+  </div>
+</p-d-p>
+
+{% schema %}
+{
+  "name": "PDP",
+  "blocks": [
+    {
+      "name": "Vendor",
+      "type": "vendor"
+    },
+    {
+      "name": "Title",
+      "type": "title"
+    },
+    {
+      "name": "Price",
+      "type": "price"
+    },
+    {
+      "name": "Variant Picker",
+      "type": "variant_picker"
+    },
+    {
+      "name": "Buy Logic",
+      "type": "buy_logic"
+    },
+    {
+      "name": "Kurzbeschreibung",
+      "type": "short_description"
+    },
+    {
+      "name": "Duftrichtungen",
+      "type": "duftrichtungen"
+    },
+    {
+      "name": "Duftnoten",
+      "type": "duftnoten"
+    },
+    {
+      "name": "Usps",
+      "type": "usps",
+      "settings": [
+        {
+          "type": "text",
+          "id": "usp_array",
+          "label": "Usps",
+          "info": "das Zeichen | unterteilt die usps",
+          "default": "Kostenloser Versand mit DHL ab 200€ | Gratis Rücklieferungen | Mit Liebe Handverpackt | Inklusive 3 Gratisproben"
+        }
+      ]
+    },
+    {
+      "name": "Accordion",
+      "type": "accordion",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "shippment_text",
+          "label": "Versand Text",
+          "default": "<p>Lieferungen in die Schweiz erfolgen ohne MwSt. - beachten Sie bitte die abweichenden Bedingungen. Für den Versand ins Ausland gelten andere Versandkosten.</p>"
+        }
+      ]
+    },
+    {
+      "name": "Collection Slider",
+      "type": "collection_slider"
+    },
+    {
+      "name": "Reviews",
+      "type": "reviews"
+    }
+  ],
+  "presets": [
+    {
+      "name": "PDP",
+      "blocks": [
+        {
+          "type": "vendor"
+        },
+        {
+          "type": "title"
+        },
+        {
+          "type": "duftrichtungen"
+        },
+        {
+          "type": "short_description"
+        },
+        {
+          "type": "price"
+        },
+        {
+          "type": "duftnoten"
+        },
+        {
+          "type": "variant_picker"
+        },
+        {
+          "type": "buy_logic"
+        },
+        {
+          "type": "usps"
+        },
+        {
+          "type": "collection_slider"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

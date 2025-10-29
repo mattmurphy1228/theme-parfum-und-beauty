@@ -1,0 +1,20 @@
+<link
+  rel="preload"
+  href="{{ 'product-card-search.css' | asset_url }}"
+  as="style"
+  onload="this.onload = null; this.rel = 'stylesheet' ; "
+>
+
+{% comment %}
+  product
+{% endcomment %}
+
+<a href="{{ product.url }}" class="product-card-search">
+  <picture class="product-card-search__image">
+    {{ product.featured_image | image_url: width: 100 | image_tag: class: 'contain' }}
+  </picture>
+  <div class="product-card-search__info">
+    <span class="body-light text-black">{{ product.title }}</span>
+    <span class="body-black text-black">{{ product.price | money_without_trailing_zeros }}</span>
+  </div>
+</a>

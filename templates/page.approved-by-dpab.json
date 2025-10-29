@@ -1,0 +1,66 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "default-page",
+      "disabled": true,
+      "settings": {
+      }
+    },
+    "approved_by_us_7AwHwR": {
+      "type": "approved-by-us",
+      "settings": {
+        "upper_heading": "JAHRELANGE ERFAHRUNG UND LEIDENSCHAFT – FÜR IHR VERTRAUEN.",
+        "heading": "Approved by us",
+        "text": "<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est.</p>"
+      }
+    },
+    "image_with_text_C4agWp": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#FFFFFF",
+        "main_image": "shopify://shop_images/Das_Parfum_und_Beauty_Shop.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "portrait",
+        "heading": "Approved by DPAB",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.   <br/><br/>Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis at vero eros et accumsan et iusto odio dignissim qui blandit praesent luptatum zzril delenit augue duis dolore te feugait nulla facilisi. Lorem ipsum dolor sit amet,</p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_HEPBiJ": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+
+        ],
+        "collection": "",
+        "take_collection_data": false,
+        "heading": "Top approved by DPAB produkte",
+        "upper_heading": "Must-haves",
+        "description": "<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt.</p>"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "approved_by_us_7AwHwR",
+    "image_with_text_C4agWp",
+    "product_slider_HEPBiJ"
+  ]
+}

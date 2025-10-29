@@ -1,0 +1,141 @@
+.addresses {
+  display: flex;
+  flex-direction: column;
+  padding-inline: 24px;
+  gap: 24px;
+  padding-block: 24px;
+}
+
+.addresses__holder {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.addresses__header--mobile {
+  display: flex;
+}
+
+.addresses__header--desktop {
+  display: none;
+}
+
+.addresses__item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  order: 1;
+}
+
+.addresses__default-address {
+  order: 0;
+}
+
+.addresses__item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.addresses__svgs > button {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  justify-content: center;
+  align-items: center;
+}
+
+.addresses__svgs {
+  display: flex;
+  position: relative;
+}
+
+.addresses__button--mobile {
+  display: block;
+}
+
+.addresses__button--desktop {
+  display: none;
+}
+
+.addresses__dialog {
+  max-width: 520px;
+  right: 0;
+  left: unset;
+  background-color: white;
+  padding: 24px;
+}
+
+.addresses__delete-popup {
+  position: absolute;
+  opacity: 0;
+  background-color: white;
+  padding: 16px;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  position: absolute;
+  right: 0;
+  border: 1px solid black;
+  gap: 12px;
+  align-items: start;
+  pointer-events: none;
+}
+
+.addresses__delete-popup-btns {
+  display: flex;
+  gap: 12px;
+}
+
+.addresses__delete-popup--active {
+  opacity: 1;
+  pointer-events: unset;
+  transition: all 0.2s;
+}
+
+@media screen and (min-width: 768px) {
+  .addresses__delete-popup {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .addresses__item {
+    width: 240px;
+  }
+
+  .addresses__header--mobile {
+    display: none !important;
+  }
+
+  .addresses__header--desktop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .addresses__button--mobile {
+    display: none;
+  }
+
+  .addresses__button--desktop {
+    display: block;
+  }
+
+  .addresses {
+    padding: 0;
+    gap: 40px;
+  }
+
+  .addresses__holder {
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: 160px;
+    row-gap: 40px;
+  }
+
+  .addresses__item-header {
+    gap: 48px;
+  }
+}

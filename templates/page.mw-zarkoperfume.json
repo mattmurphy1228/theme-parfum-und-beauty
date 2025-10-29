@@ -1,0 +1,245 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Zarkoperfume_Zusammenfassung.jpg",
+        "preload_image": true,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Zarkoperfume",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<h4>Molekülparfums von Zarkoperfume – Düfte, die niemals gleich riechen</h4><h4><strong><br/></strong></h4><p>Gefertigt in einem Labor in Dänemark werden die <strong>Parfums der Zukunft</strong>, wie die Marke ihre Kreationen selber nennt, hergestellt. Zarkoperfume erschafft exklusive Parfums auf der<strong>Basis von Molekülstrukturen</strong>. Rein synthetisch sind sie gut verträglich, <strong>von allen Geschlechtern universell tragbar </strong>und dabei noch doch <strong>höchst persönlich</strong>. Die Molekülstrukturen entfalten nämlich erst bei dem Zusammenspiel mit der Haut der Trägerin oder des Trägers ihren einzigartigen Duft. Wohlgemerkt ist das bei jeder Person ein <strong>individueller Duft – Ihr ganz persönliches Parfum</strong>.<br/></p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/parfum",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+
+        ],
+        "collection": "parfum",
+        "take_collection_data": false,
+        "heading": "Juliette has a gun",
+        "upper_heading": "Wir verraten Ihnen gerne, welche Geheimwaffe Juliette zu dieser umwerfenden Frau macht:",
+        "description": "<p>Der Gründer von Zarkoperfume <strong>Zarko Ahlmann Pavlov </strong>setzt mit seiner Nischenmarke ein Statement in der Parfumwelt. Seine <strong>experimentelle und innovative Herangehensweise</strong>, Parfums zu kreieren, macht ihn zum Vorreiter unter den Parfumschöpfern, da er sich dem Feld der <strong>Molekularparfümerie </strong>widmet. Zarko Ahlmann Pavlov beschreibt seine Leidenschaft der Parfumkreation selbst als einen grenzenlosen Entwicklungs- und Lernprozess, den er in Form seiner luxuriösen Nischenparfums mit der Welt teilen möchte.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Seine Leidenschaft in Kombination mit seinem Wissen in der Parfumkunst vergleicht er mit einer<strong>„Fusion von komplexen Molekülen mit klassischen Duftölen“</strong>, die in einer <strong>„Alchemie der Düfte“ </strong>gipfelt. Diese besondere Art der Kreation von Parfums entdeckte er durch Experimente mit Molekülen in Gelstruktur, deren Beschaffenheit er für seine Zwecke erprobte. Und das war ein voller Erfolg: Er stieß auf einen Duftstoff, der kombiniert mit Wasser, bei jedem Menschen einen anderen Duft entwickelt – sein <strong>DNA-Molekül</strong>. In reiner Form finden Sie diese Molekülstruktur in seinem Parfum <strong>MOLéCULE 234 38 – Molekularduft durch und durch</strong>, der Sie in den Mittelpunkt des Duftes rückt.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_gUjrQX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p><strong>\"A PERFUME IS NOTHING WITHOUT HUMAN SKIN\", betont Pavlov</strong>.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_LUUrce": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Denn das ist das Motto, nach dem alle Parfums von Zarkoperfume gefertigt werden. <strong>Pavlov macht in seinen Kreationen die Person, die sein Parfum trägt, zum Kunstwerk</strong>. Der Fokus liegt allein auf dem Parfum und dessen Trägerin oder Träger.</p><p>Sie selbst bilden den Ausgangspunkt der Parfumkreation. Die Duftessenz im Flakon ist nämlich noch nicht final ausgereift. Erst bei Hautkontakt entwickelt sich der Duft und entfaltet das höchst intime Parfumerlebnis.<br/><strong>Entdecken Sie die ungemein intime Wirkung von Molekulardüften mit Zarkoperfume. Kaufen Sie jetzt Ihren Molekularduft bei DASPARFUM & Beauty online.</strong></p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_gUjrQX",
+        "content_LUUrce"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Zarkoperfume_Markenportrait2.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "GRÜNDER UND GESCHICHTE",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>Zarko Ahlmann Pavlov: Der erste dänische Parfümeur erschafft persönliche Duftsignaturen<br/><br/></h4><p><strong>Er ist ein Pionier – und das in zweifacher Hinsicht</strong>. Nicht nur der erste und einzige Parfümeur aus Dänemark, sondern auch gleich derjenige, der mit ganz <strong>neuen Parfumtechniken </strong>die Parfumwelt revolutioniert. Die Düfte von Zarkoperfume entspringen alle seiner <strong>Experimentierfreude mit molekularen Duftstoffen</strong>.<br/>Vor seinem Durchbruch mit Zarkoperfume arbeitete Pavlov in der Modebranche. Nach einem fünfjährigen Studium der Parfumkunst hat er seinen Traum zur Realität werden lassen. Die synthetisch hergestellten Düfte ahmen das <strong>skandinavische Lebensgefühl </strong>nach. Mit seinen von den nordischen Ländern geprägten Düften machte Pavlov die Nische der <strong>Molekularparfümerie </strong>bekannt. Mittlerweile auf der ganzen Welt gefragt, sind die einzigartigen <a href=\"https://www.dasparfum-beauty.de/lexikon#molekularduft\" title=\"Molekularduft\"><span style=\"text-decoration:underline\">Moleküldüfte </span></a>kaum noch wegzudenken.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Aufgrund ihrer <strong>rein synthetischen Zusammensetzung</strong> sind die Molekularparfums von Zarkoperfume auch <strong>für Allergiker sehr gut geeignet</strong>, da keine ätherischen Parfumöle verwendet werden, die Allergien hervorrufen könnten. Für Parfumallergiker ist der reine Molekularduft <strong>MOLéCULE 234 38 eine echte Empfehlung</strong>.</p><p>Beruhend auf einer <strong>besonderen Mischung aus synthetischen und natürlichen Inhaltsstoffen</strong>, sind die Parfums von Zarkoperfume einzigartig. Die meisten Molekülstrukturen werden synthetisch im Labor hergestellt und bilden die Schlüsselkomponenten für die außergewöhnlichen Molekulardüfte von Zarkoperfumes. Doch wie gelingt ihm der Zauber mit den Duftmolekülen?</p><p><strong>Die Duftmoleküle in seinen </strong><a href=\"https://www.dasparfum-beauty.de/lexikon#eaudeparfum\" title=\"Lexikon – Eau de Parfum\"><span style=\"text-decoration:underline\"><strong>Eau de Parfums</strong></span></a><strong> reagieren auf ihre Umgebung (Luftdruck und Erdatmosphäre) und verändern dem Wetter entsprechend ihre Farbe und Struktur</strong>. Dafür musste Zarko Ahlmann Pavlov die Oberflächenspannung von Wasser brechen, sodass es über und nicht unter dem Öl schwimmt. Diese besondere Molekularstruktur macht die Empfindlichkeit der Parfums für ihre Umwelt und die Aura der Person, die ihn trägt, aus. Die Molekulardüfte für <a href=\"https://www.dasparfum-beauty.de/parfums/damen\" title=\"Damenparfums\"><span style=\"text-decoration:underline\">Damen</span></a> und <a href=\"https://www.dasparfum-beauty.de/parfums/herren\" title=\"Herrenparfums\"><span style=\"text-decoration:underline\">Herren</span></a> bestehen nicht wie herkömmliche Parfums aus Kopf-, Herz- und Basisnote, sondern nur aus <strong>ein paar wenigen Inhaltsstoffen</strong>, die gleichzeitig und vor allem in Kombination mit Ihrer Haut ihre Duftwirkung entfalten. Individueller kann ein Duft nicht sein.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_98iKLy": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Werfen wir einen genaueren Blick auf drei der Nischendüfte, die alles andere als dem Mainstream entsprechen:</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_LDzhqW": {
+          "type": "content",
+          "settings": {
+            "count": "1.",
+            "heading": "",
+            "content": "<p><a href=\"https://www.dasparfum-beauty.de/zarkoperfume-molecule-234-38_601_1779\" title=\"MOLéCULE 234 38\"><span style=\"text-decoration:underline\"><strong>MOLéCULE 234 38</strong></span></a><br/>Sein ganz persönliches Meisterstück ist der Molekularduft <strong>MOLéCULE 234 38</strong>, in dem sich lediglich <strong>ein Duftmolekül, Alkohol und Wasser</strong> befinden. Sechs Jahre hat ihn die Entwicklung dieses Kunstwerks gekostet, aber es hat sich gelohnt:<br/>Komplett ohne ätherische Duftöle bildet ein großes Molekül, das mit mehreren kleinen verkettet ist, die Basis des Parfums. Dieses Molekül ist in seiner Struktur, jener der Haut und der Umgebung sehr ähnlich. Aufgrund dessen übt unser Körper Einfluss auf die Entwicklung des Duftes aus: Unsere Stimmung oder Zustand, all das wirkt sich auf die Duftvariationen aus, die das Parfum annehmen kann. <strong>Es ist wie eine Liebesbeziehung zwischen Duft und Trägerin oder Träger</strong>.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_jp9Gfh": {
+          "type": "content",
+          "settings": {
+            "count": "2.",
+            "heading": "",
+            "content": "<p><a href=\"https://www.dasparfum-beauty.de/zarkoperfume-pink-molecule-090-09_602_1780\" title=\"PINK MOLéCULE 090 09\"><span style=\"text-decoration:underline\"><strong>PINK MOLéCULE 090 09</strong></span></a><br/>Hier treffen die nordischen Aspekte Skandinaviens auf die Wärme eines pinken Sonnenuntergangs: Ein warmer Frühlingshauch liegt in der Luft, dunkle Bäume werfen schützende Schatten und eine frische Meeresbrise verteilt das Salz der Küste Dänemarks. <strong>Der vorerst saubere und unschuldig wirkende Duft entwickelt sich im Abgang durch sinnliche und intensiv angehauchte Noten</strong> – ein dreidimensionales Empfinden des Duftes.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_UkTGdk": {
+          "type": "content",
+          "settings": {
+            "count": "3.",
+            "heading": "",
+            "content": "<p><a href=\"https://www.dasparfum-beauty.de/parfums/zarkoperfume-cloud-collection-no-1_1730_3584\" title=\"CLOUD COLLECTION NO. 1\"><span style=\"text-decoration:underline\"><strong>CLOUD COLLECTION NO. 1</strong></span></a><br/><strong>Das erste Parfum der Welt, dass Düfte durch bestimmte Duftmoleküle sichtbar macht</strong>. In Reaktion auf die Umwelt und den Körper der Trägerin oder des Trägers vollzieht sich ein ganz besonderes Schauspiel im Flakon von Cloud Collection No. 1. Helle und dunkle Duftakzente mit blumig-holzigen Noten stellen die Parfumwelt auf den Kopf. Das Duftöl schwimmt nämlich wie gewöhnlich nicht über dem Wasser, sondern darunter. Im Wasser selbst befinden sich die Duftmoleküle, die in Kombination mit der Haut den ganz persönlichen Duft entwickeln. Übrigens: Der Duft ist nach vier Sekunden Schütteln auch sehr schön anzuschauen. Nach dem Trennen der zwei Phasen beginnen die Duftmoleküle am Boden des Parfums des Flakons zu glitzern.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_98iKLy",
+        "content_LDzhqW",
+        "content_jp9Gfh",
+        "content_UkTGdk"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Zarkoperfume_Inhaltsstoffe.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "INHALTSSTOFFE & HERSTELLUNG",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>Skandinavische Düfte aus dem Labor: Molekülparfums betonen Ihre Aura so intensiv wie nie<br/></h4><p><br/>In Dänemark produziert, werden alle seine Düfte <strong>von Hand abgefüllt und verpackt</strong>. Die Umverpackung wird sehr minimalistisch designt, da der Fokus eher auf <strong>Nachhaltigkeit und Ressourcenschonung </strong>liegt – ein mattweißer Karton aus recycelten Pappröhren. Auch die Inhaltsstoffe entsprechen dem, was heute als <a href=\"https://www.dasparfum-beauty.de/green-glam\" title=\"Clean Beauty\"><span style=\"text-decoration:underline\">„Clean Beauty“ </span></a>bezeichnet wird. Ausschließlich wenige Ingredienzen und synthetisch hergestellte Inhaltsstoffe, ein verantwortungsvoller Umgang mit der Natur und die Achtung des Tierwohls. <strong>Vollkommen vegan und tierversuchsfrei </strong>greift Zarkoperfume auf Testdurchläufe mit freiwilligen Dufttestern zurück.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Dieser Konzeptfilm fasst die Mission von Zarkoperfume für Sie in Bilder:",
+            "content": "",
+            "text_center": false,
+            "youtube_video": "https://www.youtube.com/watch?v=YkYCdqizDJA"
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Zarkoperfume_Anwendung.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "ANWENDUNG",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>Ein Molekülduft steht jedem! Betonen Sie Ihre Individualität mit Zarkoperfume</h4><h4><br/></h4><p>Zarkoperfume entführt mit seinen<strong>molekularen </strong><a href=\"https://www.dasparfum-beauty.de/parfums/unisex\" title=\"Unisexparfums\"><span style=\"text-decoration:underline\"><strong>Unisexdüften </strong></span></a>in die skandinavischen Länder und bringt uns ihren Lebensstil, das Klima und die Schönheit der Natur näher. Geschaffen für alle lassen sich die exklusiven Molekularparfums in <strong>keine Gender-Schublade </strong>stecken. Denn jeder Mensch bietet den Parfums von Zarkoperfume eine Entfaltungsmöglichkeit – jeweils individuell. <strong>Wenn Sie die Düfte von Zarkoperfume tragen, können Sie einfach Ihre Individualität genießen und Sie selbst sein</strong>.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_jM999U": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Zarkoperfume_Pressestimmen.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "PRESSESTIMMEN",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>ELLE</strong><em><br/>„Nordische Natur trifft auf prickelnden Rosé Champagner: Zarkoperfume-Parfümeur Zarko Ahlmann Pavlov verbindet die Eindrücke seines Heimatlandes mit einem Hauch Extravaganz.“</em><br/><a href=\"https://www.elle.de/molekuel-parfum\" title=\"https://www.elle.de/molekuel-parfum\">Zur Rezension</a><br/><strong><br/>Harper's BAZAAR</strong><br/><em>„Mit Pink Molécule zieht uns der dänische Starparfumeur Zarko Ahlmann Pavlov nun von der Küste weiter ins Landesinnere, wo pinkfarbene Heckenrosen den Weg säumen und der Boden von würzigen Kräutern und Moos bedeckt ist. Duftet dank einer hauchzarten Kombination von Holunder, Aprikose und Orchideen zart und erfrischend zugleich.“</em><br/><a href=\"https://www.harpersbazaar.de/beauty/parfums-sommer-skandinavien\" title=\"https://www.harpersbazaar.de/beauty/parfums-sommer-skandinavien\">Zur Rezension</a><br/><br/><strong>Vogue</strong><br/><em>„Es gibt nun ein Parfum, dessen Optik sich bei jeglichem Wetterwechsel verändert: \"Cloud Collection\" heißt diese faszinierende Duftkreation von Zarkoperfume aus Dänemark.“</em><br/><a href=\"https://www.vogue.de/beauty/beauty-news/wetter-wechsel-parfum-das-label\" title=\"https://www.vogue.de/beauty/beauty-news/wetter-wechsel-parfum-das-label\">Zur Rezension</a></p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_jM999U"
+  ]
+}

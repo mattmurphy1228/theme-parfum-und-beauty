@@ -1,0 +1,37 @@
+{% comment %}
+  menu,
+  in_mega_menu,
+  collection_list,
+  collection_list_title
+{% endcomment %}
+<div class="menu">
+  {% if collection_list != blank %}
+    <div class="menu__parent {% if in_mega_menu %} menu__parent--mega-menu {% endif %}">
+      {% if in_mega_menu %}
+        <h4 class="h4 text-black">{{ collection_list_title }}</h4>
+      {% else %}
+        <span class="body-black text-black">{{ collection_list_title }}</span>
+      {% endif %}
+    </div>
+    {% for collection in collection_list %}
+      <a href="{{ collection.url }}" class="menu__link">
+        <span class="body-light text-black">{{ collection.title }}</span>
+      </a>
+    {% endfor %}
+  {% else %}
+    <a href="{{ menu.url }}" class="menu__parent menu__link {% if in_mega_menu %} menu__parent--mega-menu {% endif %}">
+      {% if in_mega_menu %}
+        <h4 class="h4 text-black">{{ menu.title }}</h4>
+      {% else %}
+        <span class="body-black text-black">{{ menu.title }}</span>
+      {% endif %}
+    </a>
+    {% if menu.levels != 0 %}
+      {% for submenu in menu.links %}
+        <a href="{{ submenu.url }}" class="menu__link">
+          <span class="body-light text-black">{{ submenu.title }}</span>
+        </a>
+      {% endfor %}
+    {% endif %}
+  {% endif %}
+</div>

@@ -1,0 +1,19 @@
+{% comment %}
+  product
+{% endcomment %}
+
+<script defer src="{{ 'VariantSelectorsModule.js' | asset_url }}"></script>
+<script defer src="{{ 'DropdownClickModule.js' | asset_url }}"></script>
+
+<variant-selectors>
+  {% for product_option in product.options_with_values %}
+    <div class="pdp__variant-selectors">
+      <span class="body-medium text-dark-gray">{{ product_option.name }}: </span>
+      {% if product_option.values.size == 1 %}
+        <span class="body-medium text-black">{{ product_option.selected_value }}</span>
+      {% else %}
+        {% render 'variant-selector-dropdown', product_option: product_option %}
+      {% endif %}
+    </div>
+  {% endfor %}
+</variant-selectors>

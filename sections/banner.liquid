@@ -1,0 +1,97 @@
+<link
+  rel="stylesheet"
+  href="{{ 'banner.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'button-group.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<main class="banner">
+  <picture>
+    <source srcset="{{ section.settings.mobile_img | image_url: width: 1920 }}" media="(max-width: 600px)">
+    {{
+      section.settings.desktop_img
+      | image_url: width: 1920
+      | image_tag: class: 'banner__background-image', alt: 'banner__background-image'
+    }}
+  </picture>
+  <div class="banner__holder page-width">
+    <div class="banner__content">
+      <h1 class="h1 text-white">
+        {{ section.settings.heading }}
+      </h1>
+      <p class="body-light text-white">
+        {{ section.settings.text }}
+      </p>
+      <div class="button-group">
+        {% if section.settings.btn1_text != blank %}
+          <a class="button button--white button--small" href="{{ section.settings.btn1_link }}">
+            {{- section.settings.btn1_text -}}
+          </a>
+        {% endif %}
+        {% if section.settings.btn2_text != blank %}
+          <a class="button button--outline-white button--small" href="{{ section.settings.btn2_link }}">
+            {{- section.settings.btn2_text -}}
+          </a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</main>
+
+{% schema %}
+{
+  "name": "Banner",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "mobile_img",
+      "label": "Mobile Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "desktop_img",
+      "label": "Desktop Image"
+    },
+    {
+      "type": "text",
+      "label": "Heading",
+      "id": "heading"
+    },
+    {
+      "type": "textarea",
+      "label": "Text",
+      "id": "text"
+    },
+    {
+      "type": "text",
+      "label": "Button 1 Text",
+      "id": "btn1_text",
+      "info": "Button nur gerendert wenn gesetzt"
+    },
+    {
+      "type": "url",
+      "label": "Button 1 Link",
+      "id": "btn1_link"
+    },
+    {
+      "type": "text",
+      "label": "Button 2 Text",
+      "id": "btn2_text",
+      "info": "Button nur gerendert wenn gesetzt"
+    },
+    {
+      "type": "url",
+      "label": "Button 2 Link",
+      "id": "btn2_link"
+    }
+  ],
+  "presets": [{ "name": "Banner" }]
+}
+{% endschema %}

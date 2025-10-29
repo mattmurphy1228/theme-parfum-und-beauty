@@ -1,0 +1,254 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Kilian-Paris-Parfum_8189f889-dbb4-4d80-bf13-bd6783350dd7.jpg",
+        "video": "shopify://files/videos/Kilian Paris Fragrance.mp4",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Kilian Paris",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Luxus, der begeistert! Die Parfums von Kilian Paris sind wahre Meisterwerke der Kunstfertigkeit. Kilian Hennessy vereint Tradition mit modernen Einflüssen, um Düfte zu schaffen, die Extravaganz und Raffinesse ausstrahlen. Mit Handwerkskunst, Leidenschaft und den edelsten Zutaten entführt Kilian in eine Welt der Exklusivität und Sinnlichkeit. Jeder Flakon erzählt eine eigene Geschichte und spiegelt das Erbe von Kilian Paris wider. Diese Kreationen sind das perfekte Zusammenspiel von modernem Luxus und klassischer Eleganz. Die Düfte hinterlassen unvergessliche Eindrücke und vermitteln außergewöhnliche Raffinesse.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/kilian-paris",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "kilian-paris",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten Kilian Paris Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Mit exklusiven, unisex Duftkreationen, die Ihre Persönlichkeit perfekt ergänzen, lädt Kilian Paris zu einer einzigartigen olfaktorischen Reise ein. Von spritzigen Zitrusnuancen bis hin zu tiefen, holzigen Akkorden – jeder Duft erzählt eine individuelle Geschichte.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Entstehung von Kilian Paris: Luxus, der eine Geschichte erzählt",
+            "content": "<p>Im Jahr 2007 gründete Kilian Hennessy Kilian Paris, mit dem Ziel, die Welt der Parfumerie auf eine neue, luxuriöse Weise zu bereichern. Er wollte Düfte schaffen, die nicht nur die Sinne betören, sondern auch eine Geschichte erzählen und eine emotionale Verbindung zu den Trägern herstellen. Das Besondere an seinen Parfums ist, dass sie nicht nur von der natürlichen Schönheit der Welt inspiriert sind, sondern auch von der Geschichte und der Kultur der Parfümkunst selbst.<br/><br/>Kilian Hennessy brachte einen frischen, modernen Blick auf die Parfümindustrie und revolutionierte die Art und Weise, wie Luxusparfums wahrgenommen werden. Mit seiner Marke wollte er ein Gefühl von Exklusivität und Raffinesse schaffen, das über den Duft hinausgeht und eine neue Art von Luxus definiert, der nicht nur auf äußere Erscheinung, sondern auch auf die innere Haltung und Philosophie eines Menschen abzielt.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_6GRnJ6": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Philosophie von Kilian Paris: Tradition trifft auf Innovation",
+            "content": "<p>Die Philosophie von Kilian Paris ist von Beginn an darauf ausgerichtet, das Beste aus Tradition und Innovation zu vereinen. Jedes Parfum ist ein Meisterwerk der Kunstfertigkeit, sorgfältig komponiert aus den edelsten Zutaten, die in der Parfümindustrie erhältlich sind. Kilian hat nicht nur den Anspruch, hochwertige Parfums zu schaffen, sondern diese auch in exklusiven Flakons zu präsentieren, die ebenso kunstvoll gestaltet sind wie der Duft selbst.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_6GRnJ6"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Killian-Paris-Gruender.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Kilian Hennessy, der visionäre Gründer von Kilian Paris, entstammt der berühmten Hennessy-Dynastie, einem der ältesten und renommiertesten Häuser der Welt, das für seinen exklusiven Cognac bekannt ist. Aufgewachsen in einer Welt des Luxus und der Handwerkskunst, entwickelte Kilian Hennessy schon früh eine Leidenschaft für die Feinheiten und den Reichtum von Aromen. Diese Liebe zum Handwerk und seine Wertschätzung für edelste Materialien führten ihn dazu, Parfumerie als seine wahre Berufung zu erkennen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Vielfalt, Qualität und außergewöhnliche Entwicklung",
+            "content": "<p>Die Kollektionen von Kilian Paris zeichnen sich durch eine bemerkenswerte Vielfalt aus, die dennoch stets den unverkennbaren Stil der Marke widerspiegelt: opulent, raffiniert und einzigartig. Vom ersten Sprühstoß bis zum letzten Hauch entfalten die Düfte eine lange, komplexe und faszinierende Entwicklung. Kilian Hennessy, der Gründer der Marke, arbeitet eng mit erfahrenen Parfümeuren zusammen, um Parfums zu erschaffen, die sowohl modern als auch zeitlos sind und eine eigene Geschichte erzählen.<br/><br/>Ein zentrales Merkmal der Kilian-Parfums ist die Auswahl der edelsten und seltensten Zutaten, die in der Parfümerieindustrie erhältlich sind. Diese Zutaten werden aus der ganzen Welt bezogen – von exotischen Blumen und Gewürzen bis hin zu kostbaren Hölzern und seltenen Harzen. Die Verwendung dieser edlen Materialien garantiert nicht nur eine außergewöhnliche Qualität der Düfte, sondern auch eine außergewöhnliche Haltbarkeit auf der Haut.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Kilian-Paris-Love.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_bg7dUP": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Innovative Luxus-Düfte: Natürlichkeit, Exklusivität und Umweltbewusstsein bei Kilian Paris",
+            "content": "<p>Kilian Paris hebt sich auch durch seine innovative Herangehensweise an Duftkreationen hervor. Die Marke verwendet keine künstlichen Farb- oder Duftstoffe, sondern setzt auf natürliche, handverlesene Zutaten. Diese Philosophie sorgt nicht nur für ein authentisches und luxuriöses Dufterlebnis, sondern steht auch im Einklang mit einem umweltbewussten Ansatz.</p><p>Zusätzlich bietet Kilian Paris eine Reihe von Sondereditionen und limitierten Düften an, die Sammler und Parfümkenner weltweit begeistern. Diese Parfums sind nicht nur olfaktorische Erlebnisse, sondern auch begehrte Kunstwerke, die in exklusiven Flakons präsentiert werden und den wahren Luxus verkörpern.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_bg7dUP"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Kilian-Paris-Parfum-und-Beauty.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Ein Erlebnis von Luxus, Kunstfertigkeit und einzigartigen Duftkreationen",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Parfums von Kilian Paris sind mehr als nur Düfte – sie sind wahre Meisterwerke der olfaktorischen Kunst. Jedes Parfum wird mit größter Präzision und Liebe zum Detail erschaffen, um ein unverwechselbares Erlebnis zu bieten. Die Philosophie hinter Kilian Paris ist es, luxuriöse, unvergessliche Düfte zu kreieren, die nicht nur die Sinne ansprechen, sondern auch eine tiefere emotionale Verbindung zu den Trägern aufbauen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Kunst der Duftentwicklung: Perfekte Balance und langanhaltende Intensität",
+            "content": "<p>Die Kunst der Komposition liegt nicht nur in der Wahl der Zutaten, sondern auch in der Art und Weise, wie diese miteinander harmonieren. Bei Kilian Paris werden die Düfte oft in mehreren Phasen entwickelt – die Kopfnote, die Herznote und die Basisnote – die in einem perfekt abgestimmten Zusammenspiel die Komplexität und Langlebigkeit des Duftes gewährleisten. Die Kopfnote, die sofort wahrnehmbar ist, verfliegt nach kurzer Zeit, während die Herznote, die aus den intensiveren Essenzen besteht, sich langsam entfaltet und die Basisnote, die den Duft am längsten begleitet, ihm Tiefe und Wärme verleiht.</p><p>Ein weiteres einzigartiges Merkmal der Duftkompositionen von Kilian Paris ist der Fokus auf lange Haltbarkeit und tiefgründige Aromen. Im Gegensatz zu vielen modernen Düften, die schnelle, flüchtige Eindrücke hinterlassen, sind Kilian-Düfte dafür bekannt, dass sie sich über Stunden, wenn nicht Tage, entwickeln und ihre ganze Tiefe und Komplexität erst im Laufe der Zeit vollständig offenbaren.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Kilian-Paris-Angel-Share.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Edle Zutaten und komplexe Kompositionen",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Kunst der Parfümkreation bei Kilian beginnt mit einer genauen Auswahl der Inhaltsstoffe. Nur die edelsten und seltensten Materialien finden ihren Platz in den Düften von Kilian. Dabei werden sowohl klassische Zutaten aus der Parfümeriegeschichte als auch ungewöhnliche, moderne Elemente verwendet. Zu den edelsten Inhaltsstoffen gehören unter anderem absolue Rosenöl, feinste Hölzer wie Sandelholz, Tabak, Vanille, Moschus und verschiedene kostbare Blumen- und Gewürznoten. Diese Zutaten werden nicht nur in ihren natürlichen, unverfälschten Formen verwendet, sondern auch in einer Form, die ihre Komplexität und Tiefe voll zur Geltung bringt.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_V8frUK": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Angels' Share Paradis: Eine raffinierte, sinnliche Neuinterpretation edelster Aromen",
+            "content": "<p>„Angels' Share Paradis“ geht jedoch noch einen Schritt weiter und verbindet diese klassischen Aromen mit einer noch reicheren und intensiveren Interpretation. Der Duft öffnet sich mit einer atemberaubend sinnlichen Komposition aus exquisiten, edlen Zutaten wie Vanille, Tonkabohne, karamellisierten Zucker- und Zimtnoten, die in harmonischem Zusammenspiel eine warme, fast betörende Atmosphäre schaffen. Durch die Kombination von weichen, süßen Aromen mit tiefen, holzigen und leicht rauchigen Nuancen entsteht ein unvergesslicher Duft, der sowohl sinnlich als auch würdevoll wirkt.</p><p>Im Gegensatz zum ursprünglichen „Angels' Share“, das mehr den kraftvollen, rauchigen Charakter von Cognac betont, ist „Angels' Share Paradis“ eine subtilere und raffiniertere Kreation, die die Aromen von edlen Spirituosen auf eine sinnliche Weise vertieft. Die Komposition vermittelt das Gefühl von Reife und Finesse, ohne die ursprüngliche Wärme und Intensität des Duftes zu verlieren. Durch die Verwendung von hochwertigen Hölzern und der gekonnten Balance von Süße und Rauch entsteht ein Duft, der sich mit jeder Minute weiter entfaltet und eine luxuriöse, fast paradiesische Stimmung verströmt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Kilian-Paris-Angel-Share-Paradise-Flacon.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_V8frUK"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Kilian-Paris-Angel-Share-Paradise.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Angels' Share Paradis",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Angels' Share Paradis“ ist eine luxuriöse Erweiterung der beliebten Kilian-Parfumlinie „Angels' Share“, die für ihre raffinierte, warm-würzige Duftkomposition bekannt ist und stark von der Welt edelster Spirituosen inspiriert wurde. Dieser Duft ist eine Hommage an den geheimen, mystischen Prozess der Reifung von Cognac, der in den Kellergewölben des Hauses Hennessy stattfindet – einem Erbe, das Kilian Hennessy, der Gründer von Kilian Paris, besonders am Herzen liegt. Das „Angels' Share“ repräsentiert den Anteil eines Cognacs, der während der Reifung im Fass verdunstet – ein flüchtiger Moment, der den Duft von Holz, Vanille und der Geschichte der spirituosen Tradition in sich trägt.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_AgCCHM": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_6xGghw": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Luxuriöse Funktionalität: Die nachfüllbaren Flakons von Kilian Paris",
+            "content": "<p>Das Refill-Programm ist ein integraler Bestandteil der Marke, die sich nicht nur auf exquisiten Luxus, sondern auch auf die Reduzierung von Abfall und die Schonung von Ressourcen konzentriert. Kilian Paris bietet seine Parfums in eleganten, nachfüllbaren Flakons an, die speziell für die Wiederverwendung konzipiert sind. Dies bedeutet, dass Kunden ihre Lieblingsdüfte immer wieder nachfüllen können, ohne neue Flakons kaufen zu müssen – eine Option, die sowohl umweltfreundlich als auch kosteneffizient ist.</p><p>Die Nachfüllflaschen, die Kilian Paris anbietet, sind ebenso luxuriös und hochgradig funktional. Sie werden mit derselben Präzision und Ästhetik gefertigt wie die ursprünglichen Parfumflakons und verfügen über ein praktisches Nachfüllsystem, das das Umfüllen sauber und einfach macht. Diese Flakons sind aus hochwertigem Glas gefertigt und vermitteln weiterhin das Gefühl von Eleganz und Exklusivität, das die Marke auszeichnet.</p><p>Ein weiterer Vorteil des Refill-Systems bei Kilian Paris ist, dass es es den Parfumliebhabern ermöglicht, ihre Lieblingsdüfte in größeren Mengen zu genießen, ohne sich Gedanken über das Entsorgen von Verpackungen machen zu müssen. Die Refills sind in verschiedenen Größen erhältlich, sodass die Kunden ihre Düfte nach Bedarf auffüllen können. Diese Flexibilität fördert nicht nur die Nachhaltigkeit, sondern macht auch den Besitz von Kilian-Düften noch praktischer und lohnenswerter.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Kilian-Paris-Refill-Flasche.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_6xGghw"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Kilian-Paris-Refill.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Nachhaltiger Luxus: Das Refill-System von Kilian Paris für Umweltbewusstsein und Eleganz",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Kilian Paris setzt einen klaren Fokus auf Nachhaltigkeit und Verantwortung, was sich nicht nur in der Qualität der Parfums, sondern auch in den angebotenen Verpackungslösungen widerspiegelt. Das Refill-System von Kilian Paris stellt sicher, dass Luxus und Umweltbewusstsein Hand in Hand gehen, indem es den Verbrauchern ermöglicht, ihre Parfums nachhaltig nachzufüllen und den Lebenszyklus ihrer Flakons zu verlängern.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_m3Lwyg",
+    "image_with_text_AgCCHM"
+  ]
+}

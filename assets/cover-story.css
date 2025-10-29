@@ -1,0 +1,10 @@
+.cover-story {
+  padding-block-end: 24px;
+}
+
+@media screen and (min-width: 1024px) {
+  .cover-story {
+    padding: 48px 20px;
+    background: var(--Light-grey, #f7f7f7);
+  }
+}

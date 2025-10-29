@@ -1,0 +1,55 @@
+<link
+  rel="stylesheet"
+  href="{{ 'image-with-text.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% assign vendor_handle = product.vendor
+  | replace: 'ä', 'ae'
+  | replace: 'ö', 'oe'
+  | replace: 'ü', 'ue'
+  | replace: 'Ä', 'Ae'
+  | replace: 'Ö', 'Oe'
+  | replace: 'Ü', 'Ue'
+  | replace: 'ß', 'ss'
+  | handleize
+%}
+{% assign collection = collections[vendor_handle] %}
+
+{% if collection != blank %}
+  {% if collection.metafields.custom.vendor_banner != blank
+    and collection.metafields.custom.vendor_short_description != blank
+  %}
+    <section class="image-with-text-parent">
+      <div class="image-with-text page-width">
+        <picture class="image-with-text__image">
+          {{ collection.metafields.custom.vendor_banner | image_url: width: 1028 | image_tag: class: 'cover' }}
+        </picture>
+        <div class="image-with-text__text">
+          <h2 class="h2 text-black">
+            {{ collection.title }}
+          </h2>
+          <div class="body-light text-black">
+            {{ collection.metafields.custom.vendor_short_description | metafield_tag }}
+          </div>
+          <a class="button button--black button--small" href="{{ collection.url }}"> Jetzt entdecken </a>
+        </div>
+      </div>
+    </section>
+  {% endif %}
+{% endif %}
+
+{% schema %}
+{
+  "name": "Vendor Intro",
+  "enabled_on": {
+    "templates": ["product"]
+  },
+  "presets": [
+    {
+      "name": "Vendor Intro"
+    }
+  ]
+}
+{% endschema %}

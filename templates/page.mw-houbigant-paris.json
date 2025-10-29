@@ -1,0 +1,255 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Houbigant-Paris-Amber-des-Abyss.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Houbigant Paris",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Seit der Gründung im Jahr 1775 hat Houbigant Paris nicht nur Parfüms kreiert, sondern wahre Meisterwerke der olfaktorischen Kunst erschaffen. Mit einer Geschichte, die fast 250 Jahre zurückreicht, ist das Parfümhaus ein wahres Symbol für die Exzellenz in der Parfümerie. Die Marke verkörpert das, was die französische Kunst der Parfümerie ausmacht: Tradition, Innovation und Leidenschaft für das Handwerk. Was Houbigant Paris einzigartig macht, ist die Fähigkeit, die tief verwurzelte Tradition mit modernen, kreativen Konzepten zu verbinden. Ob klassische Blütennoten oder exotische, holzige Akzente – die Parfüms dieses Hauses sprechen alle Sinne an und lassen ihre Träger in eine Welt voller Luxus und Eleganz eintauchen.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/houbigant",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "houbigant",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten Houbigant Paris Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Jeder dieser Düfte hat sich über Jahre hinweg zu einem Favoriten entwickelt und begeistert durch seine Komplexität und zeitlose Schönheit. Besonders hervorzuheben sind die folgenden Kreationen:</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Kunst der Parfümerie seit 1775",
+            "content": "<p>Jean-François Houbigant brachte die Kunst des Parfüms zu den höchsten gesellschaftlichen Kreisen und lehrte am Hof von Versailles die adligen Damen, ihre Fächer mit den edelsten Düften zu parfümieren. Es war eine Zeit, in der der Duft eines Parfüms ebenso viel über den sozialen Status und den Geschmack eines Menschen aussagte wie sein Kleidungsstil. Als Marie-Antoinette 1793 durch die Guillotine starb, trug sie drei Fläschchen Houbigant-Parfüm in ihrer Korsage, um ihr in ihren letzten Stunden Kraft zu verleihen. Dieser symbolische Moment zeigt eindrucksvoll die tiefe Verbindung zwischen Houbigant und der französischen Königsfamilie.</p><p>Im Laufe der Jahre wuchs das Ansehen von Houbigant weiter. Die Marke wurde zum bevorzugten Parfümeur der königlichen Höhlen in ganz Europa. Josephine, die spätere Kaiserin von Frankreich, war eine der ersten, die die Moschusnoten von Houbigant für sich entdeckte und mit ihrem Stil eine ganze Generation prägte. Houbigants Parfums begleiteten die französische Elite durch Zeiten der Revolution und des Umbruchs, aber auch durch die glanzvollen Jahre des Empire. Sogar während Napoleons Feldzügen, in den sogenannten \"Hundert Tagen\" 1815, zog es ihn immer wieder zu Houbigant, um sich mit den erlesensten Düften zu versorgen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Houbigant-Paris-Vanille.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_mYXc6g": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Internationale Anerkennung und Innovationskraft – Houbigant auf dem Weg zum globalen Parfümeur",
+            "content": "<p>Die Anerkennung von Houbigant blieb nicht auf Frankreich beschränkt. 1829 wurde das Haus zum „Parfümeur Ihrer Königlichen Hoheit, der Prinzessin Adelaide d'Orleans“ ernannt, und 1838 erhielt Houbigant die Lizenz als „Parfümeur Ihrer Majestät, Königin Victoria von England“. Diese königlichen Ernennungen ebneten den Weg für das internationale Wachstum des Hauses. 1890 ernannte Zar Alexander III. Houbigant zum Parfümeur des russischen Kaiserhofes, und das Parfüm „The Czarina Bouquet“, zu Ehren der Zarin Maria Fyodorovna, wurde geschaffen. Auch nach der Thronbesteigung von Zar Nikolaus II. blieb Houbigant als königlicher Parfümeur weiterhin ein gefragter Name in den höchsten Kreisen Europas.</p><p>Im späten 19. Jahrhundert markierte die Zusammenarbeit mit dem Parfümeur Paul Parquet einen Wendepunkt für das Haus Houbigant. 1882 revolutionierte Parquet mit der Kreation von <strong>Fougère Royale</strong> den Parfümmarkt, indem er eine völlig neue Duftfamilie – die der Fougère-Düfte (Farndüfte) – erschuf, die auch heute noch vor allem in der Herrenduftwelt führend ist. Seine Entdeckung, wie man bestimmte Moleküle aus natürlichen Rohstoffen isoliert, prägte nachhaltig die Parfümerie. Unter Parquets Leitung wurde Houbigant zu einer Institution der Parfümerie, die nicht nur auf exklusive Düfte setzte, sondern auch die Wissenschaft und Innovation in der Kunst des Parfümierens vorantrieb.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Houbigant-Paris-Logo-Brand.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_RREn8x": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Tradition, Innovation und zeitlose Eleganz im 21. Jahrhundert",
+            "content": "<p>Zu Beginn des 20. Jahrhunderts setzte sich das Erbe von Houbigant fort. 1912 brachte Parfümeur Bienaimé das ikonische <strong>Quelques Fleurs</strong> auf den Markt – das erste multi-florale Bouquet der Parfümeriegeschichte, das bis heute zu den größten Kreationen von Houbigant zählt. Weitere bemerkenswerte Düfte und die langjährige Zusammenarbeit mit internationalen Größen der Parfümerie bewahrten die Marke vor dem Vergessen und gaben ihr in einer zunehmend globalisierten Welt eine Plattform.</p><p>Nach den Umbrüchen des 20. Jahrhunderts und mehreren Wechseln in der Leitung kam 2005 die Familie Perris auf das Parfümhaus zu. Durch ihre Vision und Leidenschaft gelang es der Familie, das Erbe von Houbigant zu revitalisieren und der Marke zu neuer Sichtbarkeit und Anerkennung zu verhelfen. Die Marke Houbigant erlangte wieder die Bedeutung, die ihr gebührt – als ein Synonym für Luxus, Eleganz und zeitlose Schönheit.</p><p>Heute steht Houbigant Paris für die perfekte Symbiose von Tradition und Innovation. Das Haus bleibt der Kunst des Parfümierens in seiner reinsten Form treu und setzt weiterhin Maßstäbe in der Welt der exklusiven Düfte. Houbigant ist mehr als nur ein Parfümhaus – es ist ein Symbol für Exzellenz, das die Geschichte der Parfümerie mit jedem Tropfen seiner Kreationen weiterführt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Houbigant-Paris-Nomade.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_mYXc6g",
+        "content_RREn8x"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Houbigant-Paris.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Im Jahr 1775 eröffnete der junge Parfümeur Jean-François Houbigant in der legendären Rue du Faubourg Saint-Honoré in Paris sein Geschäft und legte damit den Grundstein für eine der ältesten und angesehensten Parfümmarken der Welt. Mit einem handgemalten Schild, das einen Blumenkorb zierte, zog er die Aufmerksamkeit der Pariser Elite auf sich. Schnell gewann Houbigants Kunstfertigkeit die Gunst der französischen Aristokratie und der Königshöfe Europas. Seine Parfums wurden nicht nur getragen, sie wurden zu Symbolen von Luxus und Raffinesse.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Magie des Orients",
+            "content": "<p>Düfte wie <a href=\"/products/oud-or\" title=\"OUD OR\"><strong>Oud Or</strong></a> und <a href=\"/products/ambre-des-abysses\" title=\"Ambre Des Abysses\"><strong>Ambre des Abysses</strong></a> spiegeln die reiche Kultur und die faszinierenden Geheimnisse des Orients wider. Oud, eines der teuersten und seltensten Materialien in der Parfümerie, ist das Herzstück dieser Kreationen und verleiht den Düften eine tiefe, mystische Intensität. Diese Parfüms sind nicht für jedermann – sie sind für diejenigen, die das Ungewöhnliche suchen und sich auf eine olfaktorische Reise begeben möchten, die sie tief in die Seele des Orients führt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Houbigant-Paris-Ambre.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Houbigant-Paris-Collection.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die Orientale Kollektion: Mystik und Luxus des Orients",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Collection Orientale von Houbigant Paris ist eine Einladung in eine Welt voller Geheimnisse, Luxus und sinnlicher Düfte. Diese Kollektion vereint die mystischen Aromen des Orients und verbindet sie mit der zeitlosen Eleganz von Houbigant. Die intensiven, warmen und tiefen Noten dieser Parfüms entführen in eine ferne, exotische Welt.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_3y4je6": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die sinnliche Wärme des Ambers und die zarten Noten von Rose oder Vanille",
+            "content": "<p>Die warmen, balsamischen Noten von <a href=\"/products/ambre-rubis\" title=\"Ambre Rubis\"><strong>Ambre Rubis</strong></a> verschmelzen perfekt mit floralen und gourmanden Akzenten und erschaffen so einen Duft, der sowohl sanft als auch intensiv ist. <a href=\"/products/vanille-imperiale\" title=\"Vanille Impériale\"><strong>Vanille Impériale</strong></a> wiederum zeigt die süße Seite des Ambers, kombiniert mit der edlen, cremigen Vanille, was zu einer tiefen, betörenden Wärme führt. In dieser Kollektion trifft die sinnliche Wärme des Ambers auf die zarten Noten von Rose, Vanille und anderen erlesenen Zutaten, die die Düfte zu einem ganz besonderen Erlebnis machen. Die Les Ambres Kollektion ist für all diejenigen, die den Winter in einem warmen, luxuriösen Duft einfangen wollen, für diejenigen, die die Tiefe und Komplexität des Ambers lieben und gleichzeitig nach einem Parfüm suchen, das mit seiner Präsenz betört.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Houbigant-Paris-Imperiale.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_3y4je6"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Houbigant-Paris-Perfum.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Les Ambres Kollektion: Wärme und Sinnlichkeit in jedem Tropfen",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Collection Les Ambres von Houbigant Paris ist eine wahre Hommage an den luxuriösen und sinnlichen Duft des Ambers, eines der faszinierendsten Materialien in der Parfümerie. Amber steht für Wärme, für Tiefe und für eine erdige Eleganz, die jeden Duft in dieser Kollektion durchdringt. Diese Parfüms sind emotionale Erlebnisse, die den Träger in eine Welt voller Luxus und Geheimnisse entführen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_AgCCHM": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_mG3Nfg": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die perfekte Gelegenheit, die Welt von Houbigant zu entdecken",
+            "content": "<p>Für viele Parfümliebhaber ist das Discovery-Set der erste Schritt, die Markenwelt von Houbigant zu betreten. Es ist eine Einladung, sich durch die verschiedensten Duftlandschaften zu bewegen, die jeder Houbigant-Duft mit sich bringt. Wer ein besonderes Parfüm sucht oder seine persönliche Duftsignatur finden möchte, wird hier fündig. Das Set ist nicht nur eine Möglichkeit, sich durch die Düfte zu testen, sondern auch ein Erlebnis für die Sinne, das die Neugier weckt und die Entdeckung neuer Lieblingsdüfte ermöglicht. Mit den Discovery-Sets von Houbigant kann man sich auf eine Reise begeben, die weit über das bloße Kennenlernen von Düften hinausgeht.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_mG3Nfg"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Houbigant-Paris-Tester.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die Discovery-Sets",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Discovery-Sets von Houbigant Paris sind eine perfekte Möglichkeit, die ganze Bandbreite der einzigartigen Düfte des Hauses kennenzulernen. Ob als Geschenk oder als eigene Entdeckungsreise, diese Sets bieten eine besondere Gelegenheit, das vielseitige Universum von Houbigant zu erleben. Jedes Set enthält eine sorgfältige Auswahl der besten Parfums der Marke, von floralen über orientalische bis hin zu holzigen und gourmanden Düften.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Recycling bei Houbigant",
+            "content": "<p>Die Flakons von Houbigant bestehen aus hochwertigem Glas, das zu 100% recycelbar ist. Die Verpackungen wurden so gestaltet, dass sie den neuesten umwelttechnischen Standards entsprechen, ohne dabei an Eleganz und Luxus einzubüßen. Houbigant ruft seine Kunden dazu auf, die Verpackungen gemäß den örtlichen Recyclingrichtlinien zu entsorgen, um so einen Beitrag zu einer grüneren Zukunft zu leisten.</p><p>Neben der Verwendung von recycelbaren Materialien setzt Houbigant auch auf eine ressourcenschonende Produktion und die Auswahl nachhaltiger Inhaltsstoffe, wann immer dies möglich ist. Die Marke achtet darauf, dass alle ihre Produkte nicht nur der höchsten Qualität entsprechen, sondern auch mit Respekt vor der Natur und den Menschen hergestellt werden. Houbigant Paris beweist, dass Luxus und Nachhaltigkeit Hand in Hand gehen können und möchte ein Teil der Veränderung zu einer nachhaltigeren Parfümindustrie sein.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Houbigant-Paris-Parfum-Fougere-Royale.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Ein Beitrag zu einer nachhaltigeren Zukunft",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Houbigant Paris geht nicht nur in der Parfümerie neue Wege, sondern setzt sich auch aktiv für eine nachhaltige Zukunft ein. Als traditionsreiches Parfümhaus ist es für Houbigant von großer Bedeutung, Verantwortung für die Umwelt zu übernehmen und mit gutem Beispiel voranzugehen. Aus diesem Grund hat die Marke konsequent Maßnahmen ergriffen, um den ökologischen Fußabdruck ihrer Produkte zu verringern und ihren Kunden nachhaltige Optionen zu bieten.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_m3Lwyg",
+    "image_with_text_AgCCHM",
+    "image_with_text_TX3XeL"
+  ]
+}

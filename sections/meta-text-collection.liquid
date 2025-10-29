@@ -1,0 +1,67 @@
+<link
+  rel="stylesheet"
+  href="{{ 'text-collection.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'meta-tc.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'TextCollectionModule.js' | asset_url }}"></script>
+
+{% if collection.metafields.custom.text_collections != blank %}
+  <section class="page-width meta-tc">
+    {% for text_col in collection.metafields.custom.text_collections.value %}
+      <text-collection class="page-width text-collection meta-tc__no-block-padding">
+        {% if text_col.image != blank %}
+          <picture class="text-collection__image">
+            {{ text_col.image | image_url: width: 1500 | image_tag: class: 'cover' }}
+          </picture>
+        {% endif %}
+        <header class="text-collection__header">
+          <h2 class="h2 text-black">
+            {{ text_col.heading }}
+          </h2>
+          <div class="body-light text-black richtext">
+            {{ text_col.content | metafield_tag }}
+          </div>
+          {% if text_col.video != blank %}
+            <div class="default-video__holder">
+              {{ text_col.video.value | video_tag: controls: true, image_size: '1200x' }}
+            </div>
+          {% endif %}
+          {% if text_col.read_further != blank %}
+            <button class="button button--underline button--small opacity-100 js-text-collection-weiterlesen">
+              {{ 'misc.read_more' | t }}
+            </button>
+          {% endif %}
+        </header>
+        {% if text_col.read_further != blank %}
+          <ul class="text-collection__ordered-list js-hidden-content-tc">
+            {% assign further_text = text_col.read_further | metafield_tag %}
+            {% render 'list-item', contentText: further_text %}
+          </ul>
+        {% endif %}
+      </text-collection>
+    {% endfor %}
+  </section>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Meta Text Collection",
+  "presets": [
+    {
+      "name": "Meta Text Collection"
+    }
+  ],
+  "enabled_on": {
+    "templates": ["collection"]
+  }
+}
+{% endschema %}

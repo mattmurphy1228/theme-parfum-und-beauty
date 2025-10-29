@@ -1,0 +1,49 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "magazine_hero": {
+      "type": "magazine-hero",
+      "settings": {
+        "heading": "Das DPAB Magazin",
+        "tagline": "düfte. pflege. leben. luxus"
+      }
+    },
+    "blog_hero_HbzVX8": {
+      "type": "blog-hero",
+      "settings": {
+      }
+    },
+    "default_article_display_YhDf3M": {
+      "type": "default-article-display",
+      "settings": {
+      }
+    },
+    "product_slider_Vjbm3G": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+
+        ],
+        "collection": "hand-und-lippenpflege-fur-manner",
+        "take_collection_data": false,
+        "heading": "Hand- und Lippenpflege für Männer",
+        "upper_heading": "Unsere Auswahl",
+        "description": "<p>Für Sie haben wir unsere besten Produkte zusammengestellt:</p>"
+      }
+    }
+  },
+  "order": [
+    "magazine_hero",
+    "blog_hero_HbzVX8",
+    "default_article_display_YhDf3M",
+    "product_slider_Vjbm3G"
+  ]
+}

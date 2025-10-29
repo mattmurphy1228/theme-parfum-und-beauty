@@ -1,0 +1,884 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Parfum-Bois-Imperial-1-Essential-Parfums.jpg",
+        "video": "shopify://files/videos/Essential Perfumes.mp4",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Essential Parfums",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Minimalistisch im Design und maximal in der Wirkung. Essential Parfums steht für eine neue Ära der Parfumkunst. Die französische Marke verbindet höchste olfaktorische Handwerkskunst mit einem tiefen Respekt vor Mensch und Natur. Dabei liegt der Fokus nicht auf überladenem Luxus oder opulenter Verpackung, sondern auf dem Wesentlichen, dem Duft selbst. Jedes Parfum ist eine Hommage an die Kreativität weltbekannter Parfümeure, die bei Essential Parfums die volle Freiheit genießen, ihre Visionen kompromisslos umzusetzen. Nachhaltige Inhaltsstoffe, ethisch verantwortungsvolle Produktion und fairer Handel stehen dabei im Mittelpunkt. Die Düfte sind modern, elegant, transparent und erzählen ganz persönliche Geschichten.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/essential-parfums",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "essential-parfums",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten Produkte von Essential Parfums",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Essential Parfums vereint höchste Duftkunst mit einer klaren Vision. Besonders beliebt sind Kreationen wie <a href=\"/products/bois-imperial\" title=\"Bois Imperial\"><strong>Bois Impérial</strong></a> von Parfümeur Quentin Bisch, ein faszinierendes Spiel aus holziger Frische und vibrierender Tiefe. Auch \"Nice Bergamote\" von Antoine Maisondieu begeistert mit seiner sonnigen Leichtigkeit und zitrischen Reinheit. Jeder Duft steht für eine eigene Persönlichkeit, die durch meisterhafte Kompositionen zum Leben erweckt wird.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die kreative DNA von Essential Parfums.",
+            "content": "<p>2018 gründete sie Essential Parfums in Paris. Ihr Ziel war es, außergewöhnlichen Parfümeuren eine Bühne zu bieten und ihnen etwas zu geben, das in der Branche selten geworden war: absolute kreative Freiheit. Jeder Duft entsteht in enger Zusammenarbeit mit einem renommierten Parfümeur, der seine persönliche Vision ohne Einschränkungen verwirklichen kann. Das Ergebnis sind Kompositionen mit Charakter, Tiefe und Seele.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Geraldine-Archambault-1-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_JmTVXf": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Transparenter Luxus: fair, umweltbewusst und verantwortungsvoll",
+            "content": "<p>Dabei setzt die Marke konsequent auf Nachhaltigkeit und Transparenz. Von der Auswahl der Rohstoffe bis zur Produktion wird auf Umweltverträglichkeit geachtet. Die Flakons sind schlicht gehalten und aus recycelbarem Glas gefertigt, die Verpackungen bestehen aus FSC-zertifiziertem Karton, auf unnötige Umverpackungen wird verzichtet. Viele der verwendeten Ingredienzen stammen aus ethisch vertretbaren Quellen, oft über Initiativen wie die Sourcing-Projekte von Firmenich, die eine faire Entlohnung und soziale Unterstützung für Erntegemeinschaften garantieren.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Parfum-3-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_jNyTzA": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Duft als Ausdruck innerer Wahrheit.",
+            "content": "<p>Der Leitgedanke von Essential Parfums zeigt sich auch im Manifest der Marke. Luxus muss nicht laut sein, sondern kann leise, ehrlich und nachhaltig sein. Jeder Duft ist eine Einladung zu einer intimeren, authentischen Verbindung mit der eigenen Persönlichkeit. In einer Welt, in der immer mehr nach Bedeutung gesucht wird, trifft Essential Parfums den Nerv der Zeit. Die Marke vereint moderne Eleganz, hohe Parfumkunst und soziale Verantwortung auf eindrucksvolle Weise und schafft es so, eine neue Generation von Duftliebhabern zu begeistern.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_JmTVXf",
+        "content_jNyTzA"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#fffbf6",
+        "main_image": "shopify://shop_images/Geraldine-Archambault-2-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründerin und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Vision von Essential Parfums begann mit einer klaren Rückbesinnung auf das Wesentliche der Parfumkunst. Gründern Géraldine Archambault, die auf eine langjährige Erfahrung in der Parfumindustrie zurückblickt, war enttäuscht von der zunehmenden Kommerzialisierung der Branche. Statt echter Kreativität bestimmten immer öfter Marketingstrategien und massive Budgets den Markt. Mit Essential Parfums wollte sie einen Gegenpol schaffen, einen Ort, an dem der Duft wieder im Zentrum steht.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Meisterhafte Kompositionen: Parfümeure mit Persönlichkeit",
+            "content": "<p>Anne Flipo begeistert mit floralen Meisterwerken, die durch überraschende Frische und subtiler Kraft geprägt sind. Ihre Kompositionen balancieren Raffinesse und Leichtigkeit. Antoine Maisondieu verleiht seinen Kreationen eine sonnige, mediterrane Eleganz. Er kombiniert französische Nonchalance mit technischer Finesse und erschafft so Düfte voller Lebendigkeit. Calice Becker, eine der angesehensten Persönlichkeiten der Branche, verbindet klassische Kompositionstechniken mit moderner Innovation. Ihre Werke zeichnen sich durch Klarheit und Tiefe aus. Dominique Ropion, bekannt für seine Fähigkeit, Harmonie und Spannung meisterhaft zu vereinen, erschafft Parfums mit markanter Präsenz und poetischer Ausstrahlung. Nathalie Lorson steht für warme, sinnliche Duftwelten mit weichen Übergängen und beruhigenden Akkorden. Natalie Gracia-Cetto wiederum bringt eine spielerische Leichtigkeit und klare Natürlichkeit in ihre Düfte. Olivier Pescheux ist ein Virtuose, wenn es um würzige, holzige Duftlandschaften geht. Seine Parfums verbinden Tradition mit modernen Akzenten. Sophie Labbé entwirft feinsinnige, emotionale Duftbilder, die durch Intuition und Eleganz bestechen. Jede dieser Persönlichkeiten trägt dazu bei, dass Essential Parfums mehr ist als eine Parfummarke. Es ist eine Bühne für echte Duftkunst, getragen von Authentizität, Kreativität und Respekt vor dem Handwerk.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Perfumers-1-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Perfumers-2-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die Parfümeure hinter den Düften von Essential Parfums",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die wahre Seele von Essential Parfums liegt in den Händen der kreativen Köpfe, die hinter jedem Duft stehen. Statt auf große Marketingkampagnen zu setzen, stellt die Marke ihre Parfümeure ins Rampenlicht. Jeder von ihnen bringt seine eigene künstlerische Handschrift, Erfahrung und Philosophie mit ein und verleiht den Kreationen eine unverwechselbare Tiefe.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Der Architekt olfaktorischer Spannung.",
+            "content": "<p>Für Essential Parfums schuf Quentin Bisch mit <a href=\"/products/bois-imperial\" title=\"Bois Imperial\"><strong>Bois Impérial</strong></a> ein Meisterwerk, das seine Handschrift auf eindrucksvolle Weise trägt. Der Duft lebt von einem faszinierenden Spannungsfeld aus Frische und Tiefe. Vibrierender Basilikum, leuchtender Pfeffer und ein Hauch Grapefruit eröffnen die Komposition, die sich dann in eine Herznote aus haitianischem Vetiver und Georgywood entwickelt. Im Fond entfalten sich Patchouli, Ambroxan und Akigalahol zu einer warmen, holzig-mineralischen Aura. Bois Impérial ist das perfekte Beispiel für Bischs Fähigkeit, Kontraste harmonisch zu vereinen und zugleich eine starke olfaktorische Signatur zu hinterlassen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Quentin-Bisch-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_VmHeT8": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Quentin Bischs Parfumkunst.",
+            "content": "<p>Was Bischs Kreationen so besonders macht, ist seine Gabe, Emotionen in Duft zu übersetzen. Er arbeitet intuitiv, fast synästhetisch, und lässt sich von Musik, Kunst und alltäglichen Eindrücken inspirieren. Seine Düfte erzählen Geschichten, sind voller Bewegung und Gefühl. In der Zusammenarbeit mit Essential Parfums konnte er seine kreative Freiheit in vollem Umfang ausschöpfen. Das Ergebnis ist ein Duft, der ebenso modern wie zeitlos wirkt und in der Nischenparfümerie bereits jetzt als Ikone gilt. Quentin Bisch steht für die neue Generation der Parfümerie. Er ist mutig, innovativ und verfügt über ein feines Gespür für ästhetische Harmonie. Mit seiner Arbeit bei Essential Parfums setzt er neue Maßstäbe für kreative Duftkunst, die Emotion, Individualität und Qualität in den Mittelpunkt stellt.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_VmHeT8"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Parfum-Bois-Imperial-3-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Quentin Bisch: Der kreative Kopf hinter dem Duft Bois Impérial",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Quentin Bisch gehört zu den aufregendsten Talenten bei Essential Parfums. Seine Karriere begann zunächst in der Musik und im Theater, ehe ihn seine Leidenschaft für Duftkompositionen auf einen neuen Weg führte. Nach seinem Abschluss an der renommierten Parfumschule ISIPCA in Versailles fand Bisch schnell seinen Platz bei Givaudan, einem der weltweit führenden Dufthäuser. Dort entwickelte er einen Stil, der für seine expressive Energie, seine sinnliche Opulenz und seine kompromisslose Kreativität bekannt wurde.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_NDCejL": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Ein Hauch Côte d’Azur. Der Charme von Nice Bergamote.",
+            "content": "<p>Besonders bemerkenswert ist die Transparenz und Leichtigkeit der Komposition, die an saubere Haut und frische Luft erinnert. Maisondieu kombiniert natürliche Ingredienzen mit einem modernen Duftaufbau, der weder aufdringlich noch flüchtig ist. Abgerundet wird die Kreation durch leichte Holznoten, die dem Duft Struktur und Haltbarkeit verleihen, ohne seine heitere Leichtigkeit zu gefährden. <a href=\"/products/nice-bergamote\" title=\"Nice Bergamote\"><strong>Nice Bergamote</strong></a> ist wie ein Spaziergang entlang der Promenade. Ein perfekter Alltagsduft für alle, die eine moderne, unbeschwerte Duftsignatur suchen, die dennoch Qualität und Raffinesse ausstrahlt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Nice-Bergamote-2-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_NDCejL"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Nice-Bergamote-1-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Nice Bergamote: Leuchtend zitrisch und mediterran",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><a href=\"/products/nice-bergamote\" title=\"Nice Bergamote\"><strong>Nice Bergamote</strong></a> von Antoine Maisondieu ist ein Duft, der sofort an einen mediterranen Sommertag erinnert. Inspiriert von der leuchtenden Küste Südfrankreichs und den sonnenverwöhnten Obstgärten rund um Nizza, verströmt dieser Duft eine unbeschwerte, natürliche Frische, die Lebensfreude pur verkörpert. Im Zentrum steht die kalabrische Bergamotte, ein hochwertiger Inhaltsstoff aus nachhaltigem Anbau, der durch seine zitrische Spritzigkeit und elegante Bitterkeit besticht. Unterstützt wird dieser strahlende Auftakt durch die belebenden Noten von Jasmin und Ylang-Ylang, die dem Duft eine florale Wärme und Tiefe verleihen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_K4a3Aa": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_tfkqUp": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Der Duft für Individualisten.",
+            "content": "<p>Was <a href=\"/products/bois-imperial\" title=\"Bois Imperial\"><strong>Bois Impérial</strong></a> besonders macht, ist sein Spannungsverhältnis zwischen natürlicher Frische und tiefer Sinnlichkeit. Der Duft ist kraftvoll, ohne laut zu sein. Er wirkt wie ein olfaktorischer Maßanzug. Quentin Bisch bringt hier seine ganze kreative Bandbreite ein und schafft ein Parfum, das den Begriff „modernes Holz“ neu definiert. Die verwendeten Inhaltsstoffe stammen aus nachhaltigem Anbau, was die umweltbewusste Haltung von Essential Parfums unterstreicht. Das Bois Impérial ist wie gemacht für Menschen, die mit beiden Beinen im Leben stehen und ihre Einzigartigkeit mit Selbstverständlichkeit tragen. Ein Duft für Individualisten, die Stärke mit Sensibilität verbinden und einen bleibenden Eindruck hinterlassen wollen. </p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Bois-Imperial-2-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_8emx6P": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Bois Impérial in zwei Konzentrationen.",
+            "content": "<p>Das Eau de Parfum von ist das Herzstück der Linie. Mit 100 ml in einem nachfüllbaren Flakon vereint es höchste Duftkunst mit nachhaltigem Design. Für noch intensivere Dufterlebnisse gibt es das <a href=\"/products/bois-imperial-extrait-de-parfum\" title=\"Bois Imperial Extrait de Parfum\"><strong>Extrait de Parfum</strong></a> in 30 ml, das die holzig-mineralischen Nuancen in besonders dichter Form interpretiert. Ideal für jene, die eine stärkere, noch länger anhaltende Präsenz auf der Haut wünschen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Bois-Imperial-4-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_EVmAWR": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Bois Impérial für Haut und Haar.",
+            "content": "<p>Ergänzt wird das Sortiment durch das <a href=\"/products/bois-imperial-hair-body-mist\" title=\"Bois Imperial Hair & Body Mist\"><strong>Hair and Body Mist</strong></a>. Eine leichtere, alltagstaugliche Variante, die Haut und Haar mit dem charakteristischen Duft umhüllt. Die feine Textur ist ideal für ein schnelles Auffrischen unterwegs oder für ein sanftes Duftritual nach dem Duschen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Hair-_-Body-Mist-3-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_ctEkrb": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Handcreme & Duftwäsche im Signature-Aroma.",
+            "content": "<p>Für ein sensorisches Pflegeerlebnis sorgt die <a href=\"/products/bois-imperial-handcreme\" title=\"Bois Imperial Handcreme\"><strong>Bois Impérial Handcreme</strong></a>. Sie pflegt mit einer zarten Textur und hinterlässt gleichzeitig einen dezenten Duft auf der Haut. Perfekt für unterwegs oder im Büro. Selbst die Wäsche lässt sich mit dem Duft von Bois Impérial veredeln. Das exklusive <a href=\"/products/bois-imperial-parfumiertes-waschmittel\" title=\"Bois Imperial Parfümiertes Waschmittel\"><strong>Waschmittel</strong></a> bietet eine elegante Möglichkeit, Textilien in einen Hauch von Luxus zu hüllen. </p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Bois-Imperial-6-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_M6d9eq": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Bois Impérial als Kerze erleben.",
+            "content": "<p>Für die ganz besondere Atmosphäre zu Hause gibt es die <a href=\"/products/bois-imperial-kerze\" title=\"Bois Imperial Kerze\"><strong>Duftkerze</strong></a>. Mit 270 g hochwertigem Wachs erfüllt sie Räume mit der markanten Signatur von Bois Impérial und schafft ein warmes, stilvolles Ambiente. Diese Vielseitigkeit zeigt, dass Bois Impérial weit mehr als nur ein Parfum ist. Ob als Duft, Pflege, Raumparfum oder Accessoire: es bleibt stets raffiniert, modern und unverkennbar.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Bois-Imperial-7-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_tfkqUp",
+        "content_8emx6P",
+        "content_EVmAWR",
+        "content_ctEkrb",
+        "content_M6d9eq"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Bois-Imperial-1-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Bois Impérial: Der Favorit! Holziger Duft mit einer markanten Frische",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><a href=\"/collections/bois-imperial\" title=\"Bois Imperial\"><strong>Bois Impérial</strong></a> von Quentin Bisch ist ein Duft voller Energie, Struktur und Raffinesse. Vom ersten Moment an zieht er die Aufmerksamkeit auf sich. Mit Thai-Basilikum, prickelndem Pfeffer und spritziger Grapefruit, öffnet die belebende Kopfnote des Duftes den Weg für ein intensives Herz aus haitianischem Vetiver und der exklusiven Molekülstruktur Georgywood, die dem Bois Impérial eine moderne, holzige Signatur verleiht. Im Fond sorgen Patchouli, Ambroxan und Akigalahol für eine warme Tiefe und langanhaltende Präsenz auf der Haut.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_WPrXwG": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_4Ygdm7": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Zwischen Seide und Sinnlichkeit.",
+            "content": "<p>In der Herznote begegnen sich Rose Essential™ und Lavandin, während frischer Minztee dem Duft eine subtile Kühle verleiht. Die Basisnoten aus Vanille, Tonkabohne und Zedernholz sorgen für Tiefe und Wärme. Sie lassen <a href=\"/products/rose-magnetic\" title=\"Rose Magnetic\"><strong>Rose Magnetic</strong></a> mit jeder Minute komplexer und verführerischer werden. Es ist ein Duft, der seine Träger umhüllt wie ein kostbares Seidentuch. Sophie Labbé gelingt mit dieser Kreation eine außergewöhnliche Interpretation eines der ikonischsten Duftthemen überhaupt. Ihre Rose ist feminin und modern, süßlich und würzig, klassisch und doch neu gedacht. Rose Magnetic ist ideal für all jene, die das Florale lieben, sich aber gleichzeitig nach einer individuellen und ausdrucksstarken Duftsignatur sehnen. Der Duft zeigt, wie zeitlos die Rose sein kann, wenn sie mit Kreativität und technischem Können in Szene gesetzt wird. Ein modernes Parfum für moderne Romantiker.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Rose-Magnetic-2-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_4Ygdm7"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Rose-Magnetic-1-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Rose Magnetic: Magnetische Blütenpracht mit Poesie",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><a href=\"/products/rose-magnetic\" title=\"Rose Magnetic\"><strong>Rose Magnetic</strong></a> von Sophie Labbé ist ein Duft wie eine sanfte Umarmung, der die klassische Schönheit der Rose in ein modernes, faszinierendes Licht taucht. Die Komposition spielt mit Kontrasten zwischen floraler Romantik und moderner Frische. Im Zentrum steht die Damaszener-Rose, opulent, blumig und sinnlich, doch nie altmodisch. Unterstützt wird sie von prickelnden Litschi- und Grapefruitnoten, die der Kreation Leichtigkeit und Strahlkraft verleihen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_ejXTwh": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_BCkg6c": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Sanfte Präsenz mit tiefer Wirkung.",
+            "content": "<p>Im Auftakt zeigen sich Ingwer und Lavendel mit einer aromatischen Frische, die das Herz sanft einleitet. Dort entfaltet sich die wahre Seele des Dufts: ein weicher, strahlender Moschus, kombiniert mit samtigem Sandelholz und Zedernholz. Blumige Akzente von Rosenblättern und natürlichem Ambrettolid sorgen für eine subtile, fast hautähnliche Wärme. Die Komposition wirkt nie aufdringlich, sondern wie ein zweiter, duftender Atemzug. <a href=\"/products/the-musc\" title=\"The Musc\"><strong>The Musc</strong></a> ist ein Duft für alle, die sich selbst treu bleiben wollen. Er passt sich seiner Trägerin oder seinem Träger an, unterstreicht die Persönlichkeit, ohne sie zu überlagern. Dank seiner modernen Moschusbasis hat er eine langanhaltende Präsenz, ohne jemals schwer zu wirken.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/The-Musc-2-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_BCkg6c"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/The-Musc-1-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "The Musc: Sanftheit mit Tiefe",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><a href=\"/products/the-musc\" title=\"The Musc\"><strong>The Musc</strong></a> von Calice Becker ist eine Hommage an die Haut, ihre Wärme, ihre Intimität. Dieser Duft ist wie ein Flüstern auf der Haut. Er ist dezent, aber spürbar, weich und zugleich vielschichtig. Inspiriert von der Reinheit und Natürlichkeit weißer Moschusnoten, hat Becker eine Komposition erschaffen, die gleichermaßen beruhigend wie verführerisch ist.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_pjrhgK": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_h6Mbhh": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Vanille neu gedacht: sinnlich, würzig, vielschichtig",
+            "content": "<p>Begleitet wird sie von einer spannenden Aromatik aus Zimt, schwarzer Pfeffer und Osmanthus. Sie  verleihen der Kopfnote eine würzige Wärme, die sich harmonisch mit dem Vanille-Herz verbindet. Hinzu kommen Tonkabohne und Benzoeharz, die für eine cremige, leicht rauchige Tiefe sorgen. Im Fond verankern sich Labdanum, Patschuli und Moschus, die dem Duft eine langanhaltende und sinnlich-erdige Basis geben. <a href=\"/products/divine-vanille\" title=\"Divine Vanille\"><strong>Divine Vanille</strong></a> ist eine Duftreise durch verschiedene Texturen und Temperaturen. Von warmen Gewürzen über süße Harze bis zu erdig-holzigen Noten. Olivier Pescheux gelingt mit dieser Kreation ein Spagat zwischen Tradition und Moderne. Der Duft hüllt ein wie ein kostbarer Stoff, hinterlässt einen bleibenden Eindruck und wirkt doch nie schwer oder aufdringlich. Ideal für alle, die Vanille lieben, aber einen vielschichtigen, erwachsenen Duft suchen. Divine Vanille ist ein Parfum voller Charakter, Tiefe und Emotion.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Divine-Vanille-2-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_h6Mbhh"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Divine-Vanille-1-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Divine Vanille: Sinnlich, würzig, orientalisch",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><a href=\"/products/divine-vanille\" title=\"Divine Vanille\"><strong>Divine Vanille</strong></a> von Olivier Pescheux ist ein Duft, der die klassische Vanille in eine neue Dimension hebt. Er ist weit entfernt von der klischeehaften Süße vieler Vanilleparfums. Stattdessen entfaltet sich hier ein tiefgründiger, würzig-warmer Akkord, der sowohl elegant als auch verführerisch wirkt. Die Vanille stammt aus nachhaltigem Anbau in Madagaskar und bildet das Herz der Komposition. Sie zeigt sich hier in ihrer ganzen natürlichen Fülle.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_q4zYxd": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_P87aYa": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Der Zauber der Orangenblüte.",
+            "content": "<p>Die Kopfnote eröffnet mit lebendigem Zitrus und süße Mandarine. Petitgrain sorgen für eine prickelnde Leichtigkeit, die sofort an ein sommerliches Morgenlicht erinnert. In der Herznote entfaltet sich das Neroli in seiner vollen Strahlkraft, begleitet von Orangenblütenwasser und einem Hauch Jasmin. Diese Kombination bringt Transparenz und Sanftheit, ohne an Ausdruckskraft zu verlieren. Die Basis verankert den Duft in warmen, weichen Akkorden von Moschus, Ambroxan und Zedernholz. Sie schenken der Komposition Tiefe und Langlebigkeit, während sie die floralen Facetten elegant abrunden. Das Resultat ist ein strahlender, reiner Duft mit einem Hauch von mediterraner Poesie. <a href=\"/products/neroli-botanica\" title=\"Neroli Botanica\"><strong>Neroli Botanica</strong></a> ist wie geschaffen für alle, die einen frischen, floralen Duft mit einem klaren, modernen Charakter suchen. Anne Flipo zeigt mit dieser Kreation ihr Gespür für Balance und Natürlichkeit. Der Duft wirkt wie ein Lichtstrahl auf der Haut. Eine olfaktorische Flucht in die Sonne, eingefangen in einem minimalistischen, doch kraftvollen Parfum.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Neroli-Botanica-2-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_P87aYa"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Neroli-Botanica-1-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Neroli Botanica: Zitrusblüte mit floraler Frische",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><a href=\"/products/neroli-botanica\" title=\"Neroli Botanica\"><strong>Neroli Botanica</strong></a> von Anne Flipo ist eine sonnige Hommage an die Vielschichtigkeit der Orangenblüte. Inspiriert vom mediterranen Licht, entfaltet dieser Duft eine betörende Balance aus Frische, Leichtigkeit und floraler Tiefe. Im Mittelpunkt steht Neroli aus Marokko, ein kostbarer Extrakt aus den Blüten des Bitterorangenbaums, der durch seine feinherbe und zugleich blumige Aura besticht.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TzCgpp": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_FH9abK": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Mediterraner Morgen: Feige in ihrer sanftesten Form",
+            "content": "<p>Die Eröffnung beginnt mit Mandarine und frischen Feigenblättern, die sofort ein Gefühl von grüner Frische und Lebendigkeit erzeugen. Die Fruchtsüße der Feige bleibt dabei nie schwer, sondern wirkt stets sanft und klar. Im Herzen des Dufts findet sich Orangenblüte, die die cremige Weichheit der Feige unterstreicht, während Jasmin und Freesie florale Leichtigkeit einbringen. Diese zarten Blütenakkorde verleihen dem Duft Tiefe, ohne seine Transparenz zu stören. Die Basisnoten aus Zedernholz, Moschus und einem Hauch von Tee verankern den Duft sanft auf der Haut. Sie schenken ihm eine angenehme, saubere Wärme, die lange anhält und sich weich entfaltet. <a href=\"/products/fig-infusion\" title=\"Fig Infusion\"><strong>Fig Infusion</strong></a> ist kein überladenes Feigenparfum, sondern eine subtile, moderne Interpretation, die in jeder Jahreszeit funktioniert. Besonders im Frühling und Sommer entfaltet der Duft sein ganzes Potenzial. Nathalie Lorson zeigt hier ihr feines Gespür für Balance, Natürlichkeit und Harmonie. Fig Infusion ist ideal für alle, die einen frischen, fruchtig-floralen Duft suchen, der elegant und angenehm unaufdringlich wirkt. Ein Duft wie ein mediterraner Morgen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Fig-Infusion-2-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_FH9abK"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Fig-Infusion-1-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Fig Infusion: Cremige Süße mit grüner Leichtigkeit",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><a href=\"/products/fig-infusion\" title=\"Fig Infusion\"><strong>Fig Infusion</strong></a> von Nathalie Lorson ist ein Parfum voller Leichtigkeit, das die warme Sonne und die sanfte Kühle eines mediterranen Gartens in sich trägt. Im Mittelpunkt steht die saftige und cremige Feige, eingebettet in eine raffinierte Komposition, die Natürlichkeit und moderne Eleganz harmonisch vereint. Der Duft wirkt wie ein Tagtraum unter einem Feigenbaum an der französischen Riviera.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_dkmXxk": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_Hm4WDL": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Zwischen Leichtigkeit und Geborgenheit.",
+            "content": "<p>Das Herz des Dufts wird von feinen Gewürzen wie Basilikum und Tonkabohne getragen. Sie verleihen der Komposition eine aromatische Note und schaffen eine Brücke zwischen dem zitrischen Auftakt und der warmen Basis. Dort entfaltet sich australisches Sandelholz in seiner vollen, cremigen Tiefe. Unterstützt von sanftem Zedernholz und Moschus entsteht ein Gefühl von Geborgenheit und Ruhe. <a href=\"/products/orange-x-santal\" title=\"Orange x Santal\"><strong>Orange X Santal</strong></a> ist ein Duft, der sowohl tagsüber als auch abends funktioniert. Er ist unaufdringlich, aber präsent, elegant und doch voller Energie. Nathalie Gracia-Cetto gelingt es, klassische Duftnoten wie Orange und Sandelholz neu zu denken und ihnen eine moderne, transparente Struktur zu verleihen. Ideal für alle, die sich nach einem unkomplizierten, aber raffinierten Duft sehnen, der sowohl Frische als auch Wärme ausstrahlt. </p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Orange-X-Santal-2-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_Hm4WDL"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Orange-X-Santal-1-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Orange X Santal: Strahlende Zitruswärme",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><a href=\"/products/orange-x-santal\" title=\"Orange x Santal\"><strong>Orange X Santal</strong></a> von Nathalie Gracia-Cetto ist ein Duft, der Gegensätze in perfekter Balance vereint. Es ist Zitrisch und sonnig in der Kopfnote, weich und cremig im Fond. Ein Parfum, das sofort gute Laune macht und dennoch Tiefe besitzt. Im Mittelpunkt steht die leuchtende Orange, begleitet von spritziger italienischer Mandarine und frischer Bergamotte. Diese eröffnende Frische wirkt wie ein warmer Sonnenstrahl, lebendig und einladend.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_abd4me": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_NcE3f4": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Nicht retro, sondern raffiniert: das neue Patchouli",
+            "content": "<p>Die Kopfnote eröffnet mit frischer Geranie und würzigem Tee, die dem Duft sofort eine lebendige und zugleich beruhigende Ausstrahlung verleihen. Im Herzen entfaltet sich das Patchouli, begleitet von Kakao und Iris. Eine ungewöhnliche, aber äußerst harmonische Kombination, die sowohl cremige Tiefe als auch pudrige Eleganz einbringt. Die Basis aus Sandelholz, Tonkabohne und Moschus sorgt für einen sinnlichen Nachhall, der sich wie ein luxuriöser Stoff auf der Haut legt. <a href=\"/products/patchouli-mania-edp-refillable\" title=\"Patchouli Mania\"><strong>Patchouli Mania</strong></a> ist kein Patchouli der alten Schule. Es ist ein Duft für die Gegenwart. Er ist sinnlich, modern und voller Charakter. Fabrice Pellegrin gelingt es, die Wucht dieser ikonischen Ingredienz in ein sanftes, ausdrucksstarkes Parfum zu übersetzen, das sowohl tagsüber als auch abends getragen werden kann. Ideal für alle, die Tiefe und Eleganz suchen, ohne dabei auf Frische und Transparenz zu verzichten. Der Duft ist kraftvoll und zugleich zart, geheimnisvoll und offenherzig.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Patchouli-Mania-2-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_NcE3f4"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Patchouli-Mania-1-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Patchouli Mania: Erdige Tiefe mit moderner Eleganz",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><a href=\"/products/patchouli-mania-edp-refillable\" title=\"Patchouli Mania\"><strong>Patchouli Mania</strong></a> von Fabrice Pellegrin ist ein Duft für Liebhaber von dunkler Eleganz und samtiger Tiefe. Die Kreation zentriert sich um einen nachhaltigen Patchouli-Extrakt aus Indonesien, der durch seine rauchige, holzige Präsenz beeindruckt. Doch statt einer schweren, erdigen Interpretation zeigt Pellegrin ein modernes, raffiniertes Patchouli – weich, warm und verführerisch.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_66BCNA": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_zFGmRH": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Pudrige Eleganz",
+            "content": "<p>Im Auftakt vereinen sich Wacholderbeere und Angelikawurzel zu einer frischen, leicht würzigen Kopfnote, die neugierig macht. Das Herzstück ist geprägt von irisierter Pudrigkeit. Hier entfaltet sich die samtige Textur der Iris, flankiert von Ambrette und Mimose, die florale Wärme und Helligkeit beisteuern. Die Basis besteht aus Tonkabohne, Zedernholz und Cashmeran, die dem Duft seine elegante Tiefe und langanhaltende Struktur verleihen. <a href=\"/products/velvet-iris\" title=\"Velvet Iris\"><strong>Velvet Iris</strong></a> ist kein lauter Duft, sondern eine duftende Handschrift voller Raffinesse. Er umhüllt die Trägerin oder den Träger mit einer fast schwebenden Aura. Die Komposition ist zeitlos und doch modern, subtil und dennoch ausdrucksstark. Dominique Ropion beweist mit Velvet Iris sein Können, komplexe und fein ausbalancierte Düfte zu kreieren, die Emotion und Handwerk auf einzigartige Weise verbinden. Ideal für alle, die Iris lieben oder entdecken möchten. Velvet Iris ist leiser Luxus in Reinform.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Velvet-Iris-2-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_zFGmRH"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Velvet-Iris-1-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Velvet Iris: Pudrige Noblesse und samtige Ruhe",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><a href=\"/products/velvet-iris\" title=\"Velvet Iris\"><strong>Velvet Iris</strong></a> von Dominique Ropion ist eine zarte und zugleich charaktervolle Ode an eine der edelsten Ingredienzen der Parfumkunst: die Iris. Dieser Duft verkörpert Sanftheit, Eleganz und Tiefe. Wie ein feiner Schleier auf der Haut, der sich langsam entfaltet und dabei eine stille, aber eindrucksvolle Präsenz aufbaut.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_EDaUVV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_fDGz7w": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Maskulinität mit Feinsinn.",
+            "content": "<p>Der Duft eröffnet mit frischen Akkorden aus Grapefruit und Wacholderbeere, die eine zitrische Klarheit erzeugen. Basilikum bringt eine aromatische, grüne Note ins Spiel, die das vegetale Profil von Vetiver sanft unterstreicht. Im Herzen zeigt sich das haitianische Vetiver rauchig, erdig und doch fein. Die Basis aus Cashmeran, Lavandin und Patschuli sorgt für einen modernen, leicht holzigen Nachhall, der lange auf der Haut bleibt, ohne zu beschweren. <a href=\"/products/mon-vetiver\" title=\"Mon Vetiver\"><strong>Mon Vetiver</strong></a> wirkt dabei maßgeschneidert, souverän, präzise, aber mit einer entspannten Lässigkeit. Die Komposition ist elegant und markant zugleich, dabei stets zugänglich und ausgewogen. Jovanovic verleiht Vetiver eine neue Stimme, die weniger streng ist, dafür vielseitig und tragbar. Dieser Duft ist ideal für alle, die Klarheit, Tiefe und eine besondere Aura suchen. Mon Vetiver ist subtil maskulin, unaufdringlich modern und bietet eine neue Perspektive auf einen ikonischen Rohstoff.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Mon-Vetive-2-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_fDGz7w"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Mon-Vetive-1-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Mon Vetiver: Klare Frische mit urbaner Struktur",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><a href=\"/products/mon-vetiver\" title=\"Mon Vetiver\"><strong>Mon Vetiver</strong></a> von Bruno Jovanovic ist eine moderne Hommage an das Süßgras Vetiver, eine der edelsten Ingredienzen der Parfümerie. In dieser Kreation verschmilzt klassische Raffinesse mit urbaner Coolness. Jovanovic gelingt es, Vetiver aus Haiti mit lebendigen Kontrasten zu umspielen, ohne den Charakter der natürlichen Essenz zu verlieren.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_HUatwy": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_VVt6aC": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Handcremes von Essential Parfums.",
+            "content": "<p>Die Handcremes sind kleine Pflegewunder für unterwegs. Sie pflegen mit pflanzlichen Inhaltsstoffen wie Sheabutter, Aloe Vera und Süßmandelöl, ziehen schnell ein und hinterlassen einen zarten Hauch des jeweiligen Dufts auf der Haut. Ob <a href=\"/products/bois-imperial-handcreme\" title=\"Bois Imperial Handcreme\"><strong>Bois Impérial</strong></a>, Rose Magnetic oder Divine Vanille – jede Creme ist ein olfaktorisches Statement im Taschenformat.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Handcreme-6-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_XCrmMQ": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Hair & Body Mist",
+            "content": "<p>Das Hair & Body Mist ist ein besonders vielseitiges Produkt. Es umhüllt Haut und Haar mit einem feinen, leichten Duftschleier, der erfrischt, ohne zu beschweren. Ideal für die schnelle Duftauffrischung zwischendurch oder als sanftes Finish nach dem Duschen. Durch den hohen Anteil an natürlichen Inhaltsstoffen ist es auch für empfindliche Haut geeignet.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Hair-_-Body-Mist-2-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_MDFfgy": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Liquid Body und Handseife",
+            "content": "<p>Ein weiteres Highlight ist die Liquid Body & Hand Soap. Diese sanfte, flüssige Seife reinigt die Haut gründlich, ohne sie auszutrocknen. Sie basiert auf pflanzlichen Tensiden, ist pH-hautneutral und hinterlässt einen dezenten Duft, der sich wie ein Hauch des Lieblingsparfums auf der Haut hält. Besonders im täglichen Gebrauch wird sie zum eleganten Begleiter am Waschbecken. Neben ihrer sinnlichen Wirkung überzeugen die Bath & Body Produkte auch durch ihr Design. Die Verpackungen sind minimalistisch, nachhaltig, recycelbar und nachfüllbar.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Handseife-2-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_VVt6aC",
+        "content_XCrmMQ",
+        "content_MDFfgy"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#faf9f7",
+        "main_image": "shopify://shop_images/Nice-Bergamote-5-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Pflege für Körper und Sinne",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Bath & Body Produkte von Essential Parfums vereinen höchste Duftkunst mit luxuriöser Körperpflege. Ein sensorisches Erlebnis, das weit über das klassische Parfum hinausgeht. Jedes Produkt ist inspiriert von den beliebtesten Düften der Marke und überträgt deren Essenz in zart pflegende Texturen. Die Formulierungen sind zu über 98 Prozent natürlichen Ursprungs und kommen ohne Silikone, Parabene oder Farbstoffe aus. Das macht sie nicht nur besonders hautfreundlich, sondern auch nachhaltig im Sinne der Philosophie von Essential Parfums.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_tiWTqt": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_zTPkQX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Luxuriöse Pflege für Ihre Wäsche.",
+            "content": "<p>Besonders innovativ und luxuriös zugleich ist das Laundry Detergent. Ein flüssiges Waschmittel, das den unverwechselbaren Charakter von Bois Impérial, Nice Bergamote oder The Musk auf Textilien überträgt. Die Formel ist hochkonzentriert, biologisch abbaubar und enthält keine Farbstoffe oder optischen Aufheller. Sie basiert auf pflanzlichen Tensiden und ist für Hand- wie Maschinenwäsche gleichermaßen geeignet. Der Duft entfaltet sich beim Waschen auf subtile Weise und verleiht Kleidung, Bettwäsche oder Handtüchern eine feine, elegante Signatur. Das Laundry Detergent macht Alltägliches zu einem Dufterlebnis der besonderen Art und unterstreicht den Anspruch der Marke, Luxus in jede Facette des Lebens zu bringen. </p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/The-Musc-5-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_zTPkQX"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#faf9f7",
+        "main_image": "shopify://shop_images/The-Musc-4-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Duft für Zuhause: Die Home Collection",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Magie der Parfümerie bringt Essential Parfums auch in die eigenen vier Wände. Wie bei den Eau de Parfums steht auch hier die olfaktorische Qualität im Mittelpunkt. Das Herzstück der Linie bilden die Duftkerzen. Sie sind aus natürlichem, europäischem Pflanzenwachs gefertigt, das sauber und gleichmäßig abbrennt. Die Dochte bestehen aus unbehandelter Baumwolle. Jeder Duft basiert auf einer der bekannten Parfumkreationen der Marke. Etwa das Bois Impérial, das Divine Vanille oder das The Musc. Die Kerzen sorgen für Atmosphäre und eine olfaktorische Tiefe und Raffinesse im Raum.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_7zx9bR": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_tqFTYT": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Sommerdüfte von Essential Parfums.",
+            "content": "<p>Die Eau de Parfums zeichnen sich durch eine besonders helle Struktur und eine langanhaltende Frische aus. Sie wirken wie ein olfaktorischer Sonnenschein auf der Haut. Sie sind leicht genug für den Tag, aber dennoch präsent. Ergänzt wird die Kollektion durch die Hair & Body Mists, die für eine sanfte Duftauffrischung zwischendurch sorgen. Diese leichten Nebel hüllen Haut und Haar in einen feinen, sommerlichen Duftschleier, ohne zu beschweren.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Neroli-Botanica-4-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_GGwW83": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Mediterrane Stimmung für Zuhause.",
+            "content": "<p>Ein weiteres Highlight ist die Fig Infusion Duftkerze. Sie entfaltet das mediterrane Flair des Fig Infusion Parfums auf wunderbare Weise. Mit hochwertigem Pflanzenwachs schafft sie ein sanftes, natürlich wirkendes Lichtspiel und verströmt die warme Feigennote über Stunden hinweg. Sie ist eine perfekte Ergänzung zu den leichteren Eau de Parfums und Pflegeprodukten der Linie und macht jeden Raum zum Ort diffuser Sommerentspannung.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_tqFTYT",
+        "content_GGwW83"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#faf9f7",
+        "main_image": "shopify://shop_images/Nice-Bergamote-7-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Sommerliche Frische: Die Summer Essentials",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Summer Essentials von Essential Parfums sind pure Leichtigkeit und Lebensfreude. Sie umfasst ausgewählte Duft- und Pflegeprodukte, die sich ideal für warme Tage eignen – luftig, strahlend und erfrischend. Im Zentrum stehen ikonische Kompositionen wie Nice Bergamote, Neroli Botanica und Fig Infusion.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_iRMV8M": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_DQfNRH": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Originaldüfte im praktischen Travel Spray.",
+            "content": "<p>Alle Travel Sizes enthalten das originale Eau de Parfum in seiner reinen Form. Sei es das holzig-frische Bois Impérial, das leuchtende Nice Bergamote oder die sinnliche Tiefe von Divine Vanille. Die sorgfältig ausgewählten Formulierungen entfalten sich auch im kleinen Format mit voller Strahlkraft und bleiben auf der Haut langanhaltend präsent. Besonders geschätzt werden die Travel Sprays auch als Möglichkeit, verschiedene Düfte auszuprobieren, bevor man sich für einen größeren Flakon entscheidet. Sie eignen sich perfekt zum Layering oder als stilvolles Duftaccessoire im Alltag. Das Format entspricht den gängigen Flugbestimmungen für Handgepäck. Ideal für Vielreisende oder als täglicher Begleiter durch den Großstadtdschungel.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Travel-Size-2-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_DQfNRH"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Travel-Size-1-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Eine Travel Size mit Stil: Das Eau de Parfum für unterwegs",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Essential Parfums bietet all ihre ikonische Düfte auch im handlichen Format als Travel Size. Perfekt für die Urlaubsreise, die Handtasche oder das tägliche Frische-Ritual. Die 10-ml-Sprays sind nicht nur leicht und platzsparend, sondern auch stilvoll verpackt in einem schlanken Glasflakon mit Sprühkopf. Trotz ihrer Größe stehen sie den großen Flakons in nichts nach, weder in der Konzentration noch in der Qualität der Komposition.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_rBeT7A": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_RWR6Ex": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Weniger Verpackung, gleiches Erlebnis.",
+            "content": "<p>Diese Lösung ist nicht nur umweltschonend, sondern auch wirtschaftlich: Wer seinen Lieblingsduft regelmäßig verwendet, spart mit dem Refill-Format nicht nur Verpackungsmüll, sondern auch bares Geld. Gleichzeitig bleibt das Dufterlebnis unverändert intensiv. Die Refills eignen sich für zu Hause ebenso wie für professionelle Anwendungen – etwa im Spa, Studio oder im Hotelbereich. Essential Parfums setzt mit den Refills ein klares Zeichen. Echter Luxus respektiert Ressourcen und fördert Wiederverwendung statt Verschwendung. Ein Statement für stilvollen Konsum mit Verantwortung.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Refill-2-Essential-Parfums.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_RWR6Ex"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Refill-3-Essential-Parfums.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Nachhaltiger Luxus: Die Refills",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Refills von Essential Parfums sind Ausdruck einer Philosophie, die Ästhetik, Umweltbewusstsein und verantwortungsvolle Duftkultur miteinander vereint. Wer sich für einen Duft der Marke entscheidet, investiert nicht nur in ein olfaktorisches Kunstwerk, sondern auch in ein langlebiges Konzept. Denn alle 100-ml-Flakons sind nachfüllbar. Mit den passenden Refills lässt sich die Duftreise ganz einfach fortsetzen. Die Refills enthalten das identische Eau de Parfum wie der Originalflakon. Jeder Refill-Flakon fasst 150 ml und ist aus recyclebarem Aluminium gefertigt. Der praktische Schraubverschluss erleichtert das Umfüllen in den Glasflakon, ohne zu tropfen oder zu verschwenden.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_m3Lwyg",
+    "image_with_text_K4a3Aa",
+    "image_with_text_WPrXwG",
+    "image_with_text_ejXTwh",
+    "image_with_text_pjrhgK",
+    "image_with_text_q4zYxd",
+    "image_with_text_TzCgpp",
+    "image_with_text_dkmXxk",
+    "image_with_text_abd4me",
+    "image_with_text_66BCNA",
+    "image_with_text_EDaUVV",
+    "image_with_text_HUatwy",
+    "image_with_text_tiWTqt",
+    "image_with_text_7zx9bR",
+    "image_with_text_iRMV8M",
+    "image_with_text_rBeT7A"
+  ]
+}

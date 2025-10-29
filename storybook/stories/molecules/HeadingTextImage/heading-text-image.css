@@ -1,0 +1,37 @@
+.heading-text-image {
+  padding-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-align: center;
+}
+
+.heading-text-image__text {
+  padding-inline: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.heading-text-image__image {
+  aspect-ratio: 4/3;
+  height: 240px;
+}
+
+@media screen and (min-width: 1024px) {
+  .heading-text-image {
+    padding-block: 0;
+    gap: 24px;
+    text-align: left;
+    max-width: 440px;
+  }
+
+  .heading-text-image__text {
+    padding-inline: 0;
+  }
+
+  .heading-text-image__image {
+    aspect-ratio: 5/4;
+    height: 100%;
+  }
+}

@@ -1,0 +1,152 @@
+<link
+  rel="stylesheet"
+  href="{{ 'footer.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<footer class="footer page-width">
+  <div class="footer__top">
+    <div class="footer__socials">
+      <picture class="footer__logo"><img src="{{ "logo.svg" | asset_url }}" alt="" class="contain"></picture>
+      {% render 'socials' %}
+    </div>
+    <div class="footer--mobile">
+      <div class="footer__column">
+        <div class="footer-contact">
+          <p class="body-black">DAS PARFUM AND BEAUTY DISTRIBUTION 1912 GMBH</p>
+          <div class="footer-contact__content">
+            <div class="footer-contact__item">
+              <p class="body-light">
+                {{ shop.address.address1 }}
+                <br>
+                {{ shop.address.zip }}
+                {{ shop.address.city }}
+              </p>
+            </div>
+            <div class="footer-contact__item">
+              <span class="body-medium">{{ 'misc.store_owning' | t }}:</span>
+              <p class="body-light">Liljana Turbic-Jasarovska</p>
+            </div>
+            <div class="footer-contact__item">
+              <span class="body-medium">
+                {{- 'misc.telephone' | t }}: <span class="telefon-text">+49 (0) 6196 7668264</span></span
+              >
+            </div>
+            <div class="footer-contact__item">
+              <span class="body-medium">
+                {{- 'recipient.form.email' | t }}: <span class="telefon-text">shop@dasparfum-beauty.de</span></span
+              >
+            </div>
+          </div>
+        </div>
+        {% render 'menu', menu: section.settings.konto_menu.links.first %}
+      </div>
+      <div class="footer__column">
+        <div class="footer-contact__content">
+          <p class="body-black">DPAB STORE</p>
+          <div class="footer-contact__item">
+            <p class="body-light">
+              {{ shop.address.address1 }}
+              <br>
+              {{ shop.address.zip }}
+              {{ shop.address.city }}
+            </p>
+          </div>
+          {% render 'opening-times' %}
+        </div>
+        {% render 'menu', menu: section.settings.onlineshop_menu.links.first %}
+      </div>
+    </div>
+    <div class="footer__column footer--desktop">
+      <div class="footer-contact">
+        <p class="body-black">DAS PARFUM AND BEAUTY DISTRIBUTION 1912 GMBH</p>
+        <div class="footer-contact__content">
+          <div class="footer-contact__item">
+            <p class="body-light">
+              {{ shop.address.address1 }}
+              <br>
+              {{ shop.address.zip }}
+              {{ shop.address.city }}
+            </p>
+          </div>
+          <div class="footer-contact__item">
+            <span class="body-medium">{{ 'misc.store_owning' | t }}:</span>
+            <p class="body-light">Liljana Turbic-Jasarovska</p>
+          </div>
+          <div class="footer-contact__item">
+            <span class="body-medium">
+              {{- 'misc.telephone' | t }}:
+              <a href="tel:{{- shop.phone }}" class="telefon-text">{{ shop.phone }}</a></span
+            >
+          </div>
+          <div class="footer-contact__item">
+            <span class="body-medium">
+              {{- 'blogs.article.email' | t }}:
+              <a href="mailto:shop@dasparfum-beauty.de" class="telefon-text">shop@dasparfum-beauty.de</a></span
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-contact__content">
+        <p class="body-black">DPAB STORE</p>
+        <div class="footer-contact__item">
+          <p class="body-light">
+            {{ shop.address.address1 }}
+            <br>
+            {{ shop.address.zip }}
+            {{ shop.address.city }}
+          </p>
+        </div>
+        {% render 'opening-times' %}
+      </div>
+    </div>
+    <div class="footer--desktop">
+      {% render 'menu', menu: section.settings.onlineshop_menu.links.first %}
+    </div>
+    <div class="footer--desktop">
+      {% render 'menu', menu: section.settings.konto_menu.links.first %}
+    </div>
+  </div>
+  {% render 'payment-and-delivery', blocks: section.blocks %}
+</footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": [
+    {
+      "type": "link_list",
+      "label": "OnlineShopMenu",
+      "id": "onlineshop_menu"
+    },
+    {
+      "type": "link_list",
+      "label": "MeinKontoMenu",
+      "id": "konto_menu"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Banner",
+      "type": "banner",
+      "settings": [
+        {
+          "type": "image_picker",
+          "label": "Banner SVG",
+          "id": "banner_svg"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Footer"
+    }
+  ],
+  "enabled_on": {
+    "groups": ["footer"]
+  }
+}
+{% endschema %}

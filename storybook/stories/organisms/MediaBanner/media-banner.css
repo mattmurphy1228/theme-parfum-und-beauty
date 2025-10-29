@@ -1,0 +1,82 @@
+.media-banner {
+  position: relative;
+  background-color: black;
+}
+
+.media-banner__content--mobile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding-block: 48px;
+  padding-inline: 24px;
+  gap: 16px;
+}
+
+.media-banner__content-heading--mobile {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.media-banner__play-button {
+  display: flex;
+  width: 47px;
+  height: 47px;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+}
+
+.media-banner__background {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  opacity: 0.6;
+}
+
+.media-banner__content--desktop {
+  display: none;
+}
+
+@media screen and (min-width: 768px) {
+  .media-banner {
+    height: 600px;
+  }
+
+  .media-banner__content--mobile {
+    display: none;
+  }
+
+  .media-banner__desktop-parent {
+    max-width: 1440px;
+    margin: 0 auto;
+    position: relative;
+    width: 100%;
+    height: 100%;
+  }
+
+  .media-banner__content--desktop {
+    position: absolute;
+    display: flex;
+    left: 100px;
+    bottom: 80px;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 640px;
+  }
+
+  .media-banner__content-layout {
+    display: flex;
+    gap: 16px;
+  }
+
+  .media-banner__content-text {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 10px;
+  }
+}

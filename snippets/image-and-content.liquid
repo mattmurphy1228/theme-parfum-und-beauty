@@ -1,0 +1,39 @@
+{% comment %}
+  **Variables:**
+  - `image` (Image Object): The source of the image to be displayed.
+  - `is_image_overlapping` (Boolean): Adds an overlap class if true, affecting the layout.
+  - `date` (Date): The date to display, formatted as 'dd.mm.yyyy'.
+  - `tagline` (String): A short tagline to display above the heading.
+  - `heading` (String): The main heading text for the content.
+  - `call_to_action_text` (String): The body content or additional description text to display.
+  - `button_text` (String): The text to be displayed inside the button. If not provided, the button is not rendered.
+{% endcomment %}
+
+{% assign is_image_overlapping = is_image_overlapping | default: false %}
+
+<div class="image-and-content{% if is_image_overlapping %} image-and-content--overlapping{% endif %}">
+  {{ image | image_url: width: 1000 | image_tag: class: 'image-and-content__image' }}
+  <div class="image-and-content__content-wrapper">
+    <div class="image-and-content__content">
+      <div class="image-and-content__content-header">
+        <time
+          class="body-medium text-dark-gray image-and-content__date"
+          datetime="{{ date | date: '%Y-%m-%d' }}"
+        >
+          {{ date | date: '%d.%m.%Y' }}
+        </time>
+        <span class="h4 text-black">{{ tagline }}</span>
+      </div>
+      <h1 class="h2 text-black">{{ heading }}</h1>
+      <span class="body-light text-black">
+        {{ call_to_action_text }}
+      </span>
+      <a
+        href="{{ button_link }}"
+        class="button button--black button--small image-and-content__button"
+      >
+        {{ button_text }}
+      </a>
+    </div>
+  </div>
+</div>

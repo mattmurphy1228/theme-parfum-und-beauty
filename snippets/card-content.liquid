@@ -1,0 +1,47 @@
+{% comment %}
+  **Variables:**
+  - `date` (Date): The publication date of the article, displayed in `dd.mm.yyyy` format.
+  - `author` (String): The name of the article's author.
+  - `title` (String): The title of the article.
+  - `reading_time` (String): The estimated reading time of the article (e.g., "4 min lesedauer").
+  - `category` (String): The category or tag of the article, displayed in a badge.
+  - `description` (String): A short description or summary of the article. Default is an empty string.
+  - `tagline` (String): An optional tagline, displayed under the category badge.
+  - `title_variant` (String): Defines the HTML tag to be used for the title (default is `"h2"`).
+{% endcomment %}
+
+<div class="card-content">
+  <div class="card-content__date-author-badge-wrapper">
+    <div class="">
+      {% if date %}
+        <time class="text body-medium text-dark-gray" datetime="{{ date | date: '%Y-%m-%d' }}">
+          {{ date | date: '%d.%m.%Y' }}
+        </time>
+      {% endif %}
+      <span class="text body-medium text-dark-gray">| </span>
+      <a class="text body-medium text-dark-gray" href="{{ author_url | default: "javascript:void(0)" }}">
+        {{- author -}}
+      </a>
+    </div>
+    <div class="card-content__badge-tagline-wrapper">
+      <div class="badge badge--black">
+        <span>{{ category }}</span>
+      </div>
+      {% if tagline %}
+        <span class="text body-small text-gray">{{ tagline }}</span>
+      {% endif %}
+    </div>
+  </div>
+
+  <{{ title_variant | default: 'h2' }} class="text {{ title_variant | default: "h2" }} text-black">
+    <a href="{{ article_url | default: "#" }}">{{ title }}</a>
+  </{{ title_variant | default: 'h2' }}>
+
+  <a href="{{ article_url | default: "#" }}"
+    ><span class="text body-medium text-dark-gray">{{ reading_time }}</span>
+
+    {% if description %}
+      <span class="text body-light text-dark-gray">{{ description }}</span>
+    {% endif -%}
+  </a>
+</div>

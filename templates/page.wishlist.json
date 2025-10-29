@@ -1,0 +1,38 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "default-page",
+      "disabled": true,
+      "settings": {
+      }
+    },
+    "1730545142b910d16a": {
+      "type": "apps",
+      "blocks": {
+        "wishlist_king_wishlist_page_block_amm4bB": {
+          "type": "shopify://apps/wishlist-king/blocks/wishlist-page-block/194f5011-a43c-4b22-b12e-eaf20dc4506a",
+          "settings": {
+          }
+        }
+      },
+      "block_order": [
+        "wishlist_king_wishlist_page_block_amm4bB"
+      ],
+      "settings": {
+      }
+    }
+  },
+  "order": [
+    "main",
+    "1730545142b910d16a"
+  ]
+}

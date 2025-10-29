@@ -1,0 +1,25 @@
+<link
+  rel="stylesheet"
+  href="{{ 'mobile-menu-header.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<header class="mobile-menu-header">
+  <div class="mobile-menu-header__top">
+    {% if settings.logo != blank %}
+      <a href="{{ routes.root_url }}" class="mobile-menu-header__logo">
+        {{ settings.logo | image_url: width: 600 | image_tag: class: 'contain' }}
+      </a>
+    {% else %}
+      <a href="{{ routes.root_url }}" class="mobile-menu-header__logo">
+        {% render 'icon-logo' %}
+      </a>
+    {% endif %}
+    <button class="button-function js-mobile-menu-header-close">{% render 'icon-cross' %}</button>
+  </div>
+  <div class="mobile-menu-header__bottom">
+    
+  </div>
+</header>
+

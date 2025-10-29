@@ -1,0 +1,27 @@
+.mobile-menu-header {
+  position: sticky;
+  z-index: 10;
+  display: flex;
+  padding-top: 24px;
+  padding-bottom: 8px;
+  flex-direction: column;
+  gap: 10px;
+  border-bottom: 1px solid var(--Medium-Grey, #ccc);
+  margin-bottom: 24px;
+}
+
+.mobile-menu-header__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mobile-menu-header__logo {
+  height: 40px;
+}
+
+.mobile-menu-header__bottom {
+  display: flex;
+  justify-content: flex-start;
+  gap: 8px;
+}

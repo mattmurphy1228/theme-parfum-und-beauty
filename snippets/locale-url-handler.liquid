@@ -1,0 +1,46 @@
+{%- doc -%}
+  Handles URL manipulation for language switching
+  Input variables required:
+  - current_path: The current request path
+  - target_lang: The language code to switch to
+{%- enddoc -%}
+
+{%- liquid
+  # Define supported language prefixes
+  assign language_prefixes = '/de,/en,/fr,/it,/pl,/es' | split: ','
+  
+  # Start with current path
+  assign clean_path = current_path
+  
+  # Determine if we're on .de domain
+  assign domain_parts = shop.domain | split: '.'
+  assign is_german_market = false
+  if domain_parts.last == 'de'
+    assign is_german_market = true
+  endif
+  
+  # Strip existing language prefix if present
+  for prefix in language_prefixes
+    assign prefix_with_slash = prefix | append: '/'
+    if current_path == prefix
+      assign clean_path = '/'
+      break
+    elsif current_path contains prefix_with_slash
+      assign path_parts = current_path | split: prefix_with_slash
+      assign clean_path = '/' | append: path_parts[1]
+      break
+    endif
+  endfor
+  
+  # Build final URL based on target language and domain
+  if target_lang == 'en' and is_german_market == false
+    # English on .com domain doesn't need prefix
+    assign final_url = clean_path
+  elsif target_lang == 'de' and is_german_market == true
+    # German on .de domain doesn't need prefix
+    assign final_url = clean_path
+  else
+    # All other cases need language prefix
+    assign final_url = '/' | append: target_lang | append: clean_path
+  endif
+-%} 

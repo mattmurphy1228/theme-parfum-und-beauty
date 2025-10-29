@@ -1,0 +1,111 @@
+<link
+  rel="stylesheet"
+  href="{{ 'blog-section.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'neuigkeiten.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="blog-section page-width">
+  {% for block in section.blocks %}
+    {% if block.type == 'collection' %}
+    {% assign collection = block.settings.collection_entry %}
+    <article class="neuigkeiten__blog">
+      <a href="{{ collection.url }}">
+      <picture class="neuigkeiten__image">
+        {{ collection.featured_image | image_url: width: 1200 | image_tag: class: 'cover' }}
+      </picture>
+    </a>
+      <div class="neuigkeiten__content">
+        <h4 class="h4">{{ block.settings.upper_heading }}</h4>
+        <h2 class="h2">{{ collection.title }}</h2>
+        <div class="body-light base-truncate-5">
+          {{ collection.description }}
+        </div>
+        <a class="button button--underline-link button--small margin-top-auto" href="{{ collection.url }}">{{ 'misc.shoppen' | t }}</a>
+            </div>
+          </article>
+          {% elsif block.type == 'blog_article' %}
+          {% assign blog = block.settings.blog_entry %}
+          <article class="neuigkeiten__blog">
+            <a href="{{ blog.url }}">
+              <picture class="neuigkeiten__image">
+                {{ blog.image | image_url: width: 1200 | image_tag: class: 'cover' }}
+              </picture>
+            </a>
+            <div class="neuigkeiten__content">
+        <h4 class="h4">{{ block.settings.upper_heading }}</h4>
+        <h2 class="h2">{{ blog.title }}</h2>
+        <div class="body-light base-truncate-5">
+          {{ blog.content }}
+        </div>
+        <a  class="button button--underline-link button--small margin-top-auto" href="{{ blog.url }}">{{ 'misc.shoppen' | t }}</a>
+            </div>
+    </article>
+    {% endif %}
+  {% endfor %}
+</section>
+
+{% schema %}
+{
+  "name": "Blog & Collection",
+  "max_blocks": 2,
+  "blocks": [
+    {
+      "type": "collection",
+      "name": "Collection",
+      "settings": [
+        {
+          "type": "collection",
+          "id": "collection_entry",
+          "label": "Collection"
+        },
+        {
+          "type": "text",
+          "id": "upper_heading",
+          "label": "Upper Heading"
+        },
+        {
+          "type": "text",
+          "id": "link_text",
+          "label": "Link Text",
+          "default": "shoppen"
+        }
+      ]
+    },
+    {
+      "type": "blog_article",
+      "name": " Blog Artikel",
+      "settings": [
+        {
+          "type": "article",
+          "id": "blog_entry",
+          "label": "Blog"
+        },
+        {
+          "type": "text",
+          "id": "upper_heading",
+          "label": "Upper Heading"
+        },
+        {
+          "type": "text",
+          "id": "link_text",
+          "label": "Link Text",
+          "default": "shoppen"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Blog & Collection"
+    }
+  ]
+}
+{% endschema %}

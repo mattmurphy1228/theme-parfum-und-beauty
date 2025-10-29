@@ -1,0 +1,48 @@
+<link
+  rel="stylesheet"
+  href="{{ 'not-found.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="page-width not-found">
+  <picture class="not-found__image">
+    {{ section.settings.image | image_url: width: 1400 | image_tag: class: 'cover', preload: true }}
+  </picture>
+  <div class="not-found__content">
+    <h2 class="h2 text-black">{{ section.settings.heading }}</h2>
+    <div class="body-light text-black">
+      {{ section.settings.text }}
+    </div>
+    {% render 'search' %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "404 Not Found",
+  "settings": [
+    {
+      "type": "text",
+      "label": "Heading",
+      "id": "heading",
+      "default": "404: Seite nicht gefunden"
+    },
+    {
+      "type": "richtext",
+      "label": "Text",
+      "id": "text"
+    },
+    {
+      "type": "image_picker",
+      "label": "Image",
+      "id": "image"
+    }
+  ],
+  "presets": [
+    {
+      "name": "404 Not Found"
+    }
+  ]
+}
+{% endschema %}

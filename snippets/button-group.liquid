@@ -1,0 +1,51 @@
+{% comment %}
+  - `button_list` (String): A comma-separated list of buttons, each with a label and URL (e.g., `Button 1|/link1,Button 2|/link2`).
+  - `gap` (String): The spacing between buttons (default is `16px`).
+  - `aria_label` (String): The accessible label for the button group navigation.
+  - `role` (String): The role attribute for the button group, typically for accessibility (e.g., `navigation`).
+  - `justify_content` (String): The CSS `justify-content` property to align buttons (default is `flex-start`).
+  - `active_button` (Number): The index of the active button (default is `0` for the first button).
+{% endcomment %}
+
+<link
+  rel="stylesheet"
+  href="{{ 'button-group.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% assign gap = gap | default: '16px' %}
+{% assign justify_content = justify_content | default: 'flex-start' %}
+{% assign active_button = active_button | default: 0 %}
+
+<div
+  class="button-group"
+  style="--gap: {{ gap }}; --justify-content: {{ justify_content }};"
+  {% if role %}
+    role="{{ role }}"
+  {% endif %}
+  {% if aria_label %}
+    aria-label="{{ aria_label }}"
+  {% endif %}
+>
+  {% assign buttons = button_list | split: ',' %}
+
+  {% for button in buttons %}
+    {% assign button_data = button | split: '|' %}
+    {% if forloop.index0 == active_button %}
+      {% assign is_active = true %}
+    {% else %}
+      {% assign is_active = false %}
+    {% endif %}
+    {% assign button_class = 'button button--small' %}
+    {% if is_active %}
+      {% assign button_class = button_class | append: ' button--white' %}
+    {% else %}
+      {% assign button_class = button_class | append: ' button--outline-white' %}
+    {% endif %}
+
+    <a class="{{ button_class }}" href="{{ button_data[1] }}">
+      {{ button_data[0] }}
+    </a>
+  {% endfor %}
+</div>

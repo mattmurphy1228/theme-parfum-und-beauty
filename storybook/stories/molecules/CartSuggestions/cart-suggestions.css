@@ -1,0 +1,25 @@
+.cart-suggestions {
+  padding-bottom: 8px;
+  margin-top: auto;
+}
+
+.swiper-scrollbar.cart-suggestions-scrollbar {
+  width: 200px;
+  left: 50%; /* Move the element halfway across the parent container */
+  transform: translateX(-50%);
+  bottom: 0;
+}
+
+.cart-suggestions__title {
+  margin-bottom: 8px;
+}
+
+@media screen and (min-width: 1024px) {
+  .cart-suggestions__title {
+    margin-bottom: 24px;
+  }
+
+  .cart-suggestions {
+    padding-bottom: 16px;
+  }
+}

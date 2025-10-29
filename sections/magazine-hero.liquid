@@ -1,0 +1,57 @@
+<link
+  rel="stylesheet"
+  href="{{ 'magazine-hero.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'button-group.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="magazine-hero">
+  {% assign full_url = request.path %}
+  {% render 'featured-heading', tagline: section.settings.tagline, heading: section.settings.heading, color: 'white' %}
+  <div class="button-group" style="--gap: 12px; --justify-content: center;">
+    {% for link in linklists.blogs.links %}
+      {% assign blog = link.object %}
+      {% if full_url contains blog.handle %}
+        <a class="button button--small button--white" href="{{ blog.url }}">
+          {{ blog.title }}
+        </a>
+      {% else %}
+        <a class="button button--small button--outline-white" href="{{ blog.url }}">
+          {{ blog.title }}
+        </a>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Magazine Hero",
+  "settings": [
+    {
+      "type": "text",
+      "label": "Heading",
+      "id": "heading",
+      "default": "Das DPAB Magazin"
+    },
+    {
+      "type": "text",
+      "label": "Tagline",
+      "id": "tagline",
+      "default": "düfte. pflege. leben. luxus"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Magazine Hero"
+    }
+  ]
+}
+{% endschema %}

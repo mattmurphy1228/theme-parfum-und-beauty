@@ -1,0 +1,79 @@
+{%- comment -%}
+  Renders a beauty routine step or paragraph with optional product details.
+
+  Accepts:
+  - heading: {String} The heading text for the step/paragraph (required)
+  - text: {String} The main content text (required)
+  - product_given: {Object} Product object to display details and link (optional)
+  - no_big_heading: {Boolean} If true, renders heading as h3 instead of h2 (default: false)
+  - image: {Object} Image object to display (optional)
+  - image_location: {String} Location of the image (optional) either "oben" or "unten"
+
+  Usage:
+  {% render 'step-or-paragraph',
+    heading: 'Step 1',
+    text: 'Apply cleanser...',
+    product_given: product,
+    no_big_heading: false
+  %}
+{%- endcomment -%}
+
+{{ 'beauty-routine-step.css' | asset_url | stylesheet_tag }}
+
+<article class="brs">
+  {% assign location = image_location | downcase %}
+  {% if image != blank and location != blank and location == 'oben' %}
+    <div class="brs__image-container">
+      <picture class="brs__image">
+        {{ image | image_url: width: 900 | image_tag: class: 'cover' }}
+      </picture>
+    </div>
+  {% endif %}
+  {% if no_big_heading %}
+    <h3 class="body-black text-black">
+      {{ heading }}
+    </h3>
+  {% else %}
+    <h2 class="h2 text-black">{{ heading }}</h2>
+  {% endif %}
+  <div class="body-light text-black">
+    {{ text }}
+  </div>
+  {% if product_given != blank %}
+    <article class="brs__wrapper--mobile">
+      <picture class="brs__product-image">
+        {{ product_given.featured_image | image_url: width: 300 | image_tag: class: 'contain' }}
+      </picture>
+      <div class="brs__right-side--mobile">
+        <div class="brs__product-info">
+          <span class="body-black text-black text--uppercase">{{ product_given.vendor }}</span
+          ><span class="body-light text-black">{{ product_given.title }}</span
+          ><span class="body-black text-black">{{ product_given.price | money_without_trailing_zeros }}</span>
+        </div>
+        <a href="{{ product_given.url }}" class="button button--outline-black button--small">
+          {{- 'misc.to_product' | t -}}
+        </a>
+      </div>
+    </article>
+    <article class="brs__wrapper">
+      <picture class="brs__product-image">
+        {{ product_given.featured_image | image_url: width: 300 | image_tag: class: 'contain' }}
+      </picture>
+      <div class="brs__product-info">
+        <span class="body-black text-black text--uppercase">{{ product_given.vendor }}</span
+        ><span class="body-light text-black">{{ product_given.title }}</span
+        ><span class="body-black text-black">{{ product_given.price | money_without_trailing_zeros }}</span>
+      </div>
+      <a href="{{ product_given.url }}" class="button button--outline-black button--small brs__btn">
+        {{- 'misc.to_product' | t -}}
+      </a>
+    </article>
+  {% endif %}
+  {% if image != blank and location != blank and location == 'unten' %}
+    <div class="brs__image-container">
+      <picture class="brs__image">
+        {{ image | image_url: width: 900 | image_tag: class: 'cover' }}
+      </picture>
+    </div>
+  {% endif %}
+</article>

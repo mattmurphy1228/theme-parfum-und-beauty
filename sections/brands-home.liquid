@@ -1,0 +1,86 @@
+<link
+  rel="stylesheet"
+  href="{{ 'brands-home.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+{% assign alphabet = 'A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z' | split: ',' %}
+{% assign alphabet = '' %}
+{% for vendor in shop.vendors %}
+  {% assign vendor_handle = vendor
+    | replace: 'ä', 'ae'
+    | replace: 'ö', 'oe'
+    | replace: 'ü', 'ue'
+    | replace: 'Ä', 'Ae'
+    | replace: 'Ö', 'Oe'
+    | replace: 'Ü', 'Ue'
+    | replace: 'ß', 'ss'
+    | handleize
+  %}
+
+  {% assign collection = collections[vendor_handle] %}
+  {% if collection != blank %}
+    {% assign collection_letter = collection.title | truncate: 1, '' | upcase %}
+    {% if forloop.first %}
+      {% assign current_letter = collection_letter %}
+      {% assign alphabet = alphabet | append: collection_letter | append: ',' %}
+    {% endif %}
+    {% if current_letter != collection_letter %}
+      {% assign current_letter = collection_letter %}
+      {% assign alphabet = alphabet | append: collection_letter | append: ',' %}
+    {% endif %}
+  {% endif %}
+{% endfor %}
+{% assign alphabet = alphabet | split: ',' %}
+<section class="page-width brands-home">
+  <h1 class="h1 text-black">{{ 'misc.marken' | t }}</h1>
+  <nav class="brands-home__selectors">
+    {% for letter in alphabet %}
+      <a class="body-medium text-black default-link brands-home__link" href="#{{ letter }}">{{ letter }}</a>
+    {% endfor %}
+  </nav>
+  <div class="brands-home__brands">
+    {% assign current_letter = 'A' %}
+    {% for vendor in shop.vendors %}
+      {% assign vendor_handle = vendor
+        | replace: 'ä', 'ae'
+        | replace: 'ö', 'oe'
+        | replace: 'ü', 'ue'
+        | replace: 'Ä', 'Ae'
+        | replace: 'Ö', 'Oe'
+        | replace: 'Ü', 'Ue'
+        | replace: 'ß', 'ss'
+        | handleize
+      %}
+      {% if forloop.first %}
+        <div class="brands-home__collection" id="{{ current_letter }}">
+          <h2 class="h2 text-black">{{ current_letter }}</h2>
+      {% endif %}
+      {% assign collection = collections[vendor_handle] %}
+      {% if collection != blank %}
+        {% assign collection_letter = collection.title | truncate: 1, '' | upcase %}
+        {% if collection_letter != current_letter %}
+          </div>
+          {% assign current_letter = collection_letter %}
+          <div class="brands-home__collection" id="{{ current_letter }}">
+            <h2 class="h2 text-black">{{ current_letter }}</h2>
+        {% endif %}
+        <a class="body-light text-black default-link" href="{{ collection.url }}">{{ vendor }}</a>
+      {% endif %}
+      {% if forloop.last %}
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Brands Home",
+  "presets": [
+    {
+      "name": "Brands Home"
+    }
+  ]
+}
+{% endschema %}

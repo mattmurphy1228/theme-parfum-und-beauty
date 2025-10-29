@@ -1,0 +1,293 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Das_Parfum_ud_Beauty_Store.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Das Parfum & Beauty: Unser Showroom",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Inmitten der gemütlichen <strong>Fußgängerzone von Bad Soden </strong>finden Sie unseren luxuriöse Showroom. Ein exklusives Shoppingerlebnis zum Stöbern, Entdecken und Wohlfühlen. Bei uns geht es nicht einfach nur um Produkte, sondern um <strong>besondere Düfte, hochwertige Pflege und ehrliche Beratung</strong>. Wir wollen, dass Sie sich bei uns gut aufgehoben fühlen. Ganz gleich, ob Sie auf der Suche nach einem neuen Lieblingsduft sind, eine Pflegeroutine entdecken möchten oder sich einfach etwas Gutes tun wollen. Unser Showroom ist mit viel Liebe zum Detail eingerichtet, stilvoll, aber nicht abgehoben. Bei uns können Sie ganz in Ruhe ankommen und die Produkte in Ihrem eigenen Tempo entdecken. Unser Team kennt sich aus und nimmt sich viel Zeit, um auf Ihre Wünsche einzugehen. Und wer Lust auf eine kleine Auszeit hat, kann in unserem Kosmetikstudio entspannen – bei Behandlungen, die nicht nur der Haut, sondern auch der Seele guttun.</p>",
+        "verlinkung": "none",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/fugazzi",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Ein Ort aus Leidenschaft – wie alles begann.",
+            "content": "<p>Die Idee zu Das Parfum & Beauty entstand aus einem ganz persönlichen Wunsch: Liljana wollte einen Ort schaffen, der mehr ist als ein Store – ein Refugium für alle, die sich etwas Gutes tun möchten. Einen Raum, der Schönheit nicht nur verkauft, sondern auch lebt. 2018 war es dann so weit: Mit einer klaren Vision und viel Mut gründete sie Das Parfum & Beauty.</p><p><br/></p><p>Von Anfang an stand fest: In Ihrem Sortiment soll nicht Masse zählen, sondern Klasse. Liljana wählte jede Marke persönlich aus, basierend auf intensiver Recherche, jahrelanger Erfahrung und dem festen Wunsch, Kundinnen und Kunden nur das Beste zu bieten. Ihre Leidenschaft für seltene Duftkompositionen, luxuriöse Accessoires und hochwertige Pflegeprodukte führte dazu, dass Das Parfum & Beauty heute als eine der besten Adressen für exklusive Nischenmarken gilt, mit einem Angebot, das weltweit Liebhaber hochwertiger Produkte begeistert.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Das_Parfum_ud_Beauty_Bad_Soden.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_rgGwX7": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Erleben statt nur einkaufen – Willkommen im Showroom",
+            "content": "<p>Doch was das Konzept wirklich besonders macht, ist die Verbindung aus individueller Beratung und persönlichem Kontakt. Liljana und ihr Team aus Expertinnen legt großen Wert darauf, dass sich jede Kundin und jeder Kunde gesehen, verstanden und wertgeschätzt fühlt. Ob im Onlineshop, im Kosmetikstudio oder im Showroom. Das Ziel ist immer, ein echtes Erlebnis zu schaffen. Kein schneller Kauf, sondern eine persönliche Reise hin zum perfekten Produkt.</p><p><br/></p><p>Der Showroom in Bad Soden ist dabei das Herzstück dieser Idee geworden. Hier können Kundinnen und Kunden die Produkte nicht nur ansehen, sondern mit allen Sinnen erleben. Liljana hat den Raum mit viel Liebe zum Detail gestaltet: warm, elegant, stilvoll – und doch einladend, bodenständig und voller Persönlichkeit. Jeder Besuch soll sich wie eine kleine Auszeit anfühlen, ein Moment des Innehaltens inmitten des Alltags. Auch das Kosmetikstudio im Showroom trägt diese Handschrift und bietet Behandlungen, die individuell abgestimmt sind und dabei höchste Ansprüche erfüllen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Das_Parfum_ud_Beauty_Liljana_Jasarovka.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_rgGwX7"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#faf9f7",
+        "main_image": "shopify://shop_images/Liljanas_Spring-Favourites.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründerin und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Hinter Das Parfum & Beauty steht eine Frau mit Vision, Herz und einem feinen Gespür für das Besondere: Liljana Jasarovska. Sie ist nicht nur die Gründerin, sondern auch die Seele des Unternehmens – eine erfahrene Beauty-Expertin, die seit über zwei Jahrzehnten in der Branche tätig ist. Als ausgebildete Kosmetikerin, Visagistin und Betriebswirtin bringt sie nicht nur tiefgehendes Fachwissen mit, sondern auch ein unerschütterliches Gespür für Qualität, Ästhetik und Trends.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "die-top-5-unserer-grunderin-liljana",
+        "take_collection_data": true,
+        "heading": "Die Lieblingsprodukte unserer Gründerin",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Liljana Jasarovska, die Gründerin von Das Parfum & Beauty, hat ein gutes Gespür für Qualität und weiß, was Produkte besonders macht. Einige Produkte haben es ihr dabei besonders angetan.</p>"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Raritäten, Geheimtipps und echte Lieblingsstücke",
+            "content": "<p>Das Besondere an unserem Showroom ist nicht nur die Auswahl an Produkten, sondern das gesamte Einkaufserlebnis. Denn bei Das Parfum & Beauty geht es nicht einfach ums Shoppen. Es geht darum, sich selbst etwas Gutes zu tun, Zeit für sich zu nehmen, neue Lieblingsprodukte zu entdecken – und dabei kompetent, ehrlich und herzlich beraten zu werden. Unser erfahrenes Team steht Ihnen zur Seite, nimmt sich Zeit für Ihre Wünsche und begleitet Sie auf dem Weg zu genau dem Produkt, das wirklich zu Ihnen passt.</p><p><br/></p><p>In unserem Sortiment finden Sie eine kuratierte Auswahl an exklusiven Nischenparfums, Pflegeprodukten, Skincare-Highlights, Raumdüften und Accessoires. Jede Marke wurde sorgfältig ausgewählt, jede Kollektion mit Bedacht ins Sortiment aufgenommen. Wir führen nur Produkte, von denen wir selbst überzeugt sind. Viele davon sind in Deutschland nur in wenigen ausgewählten Stores erhältlich. Genau das macht Ihren Besuch bei uns so besonders: Sie finden bei uns Raritäten und Geheimtipps, die es nicht an jeder Ecke gibt. Düfte, die Geschichten erzählen. Pflegeprodukte, die nicht nur wirken, sondern begeistern. Und Schönheitsrituale, die weit über den Mainstream hinausgehen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Das_Parfum_ud_Beauty_Showroom.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_BdigJR": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Echte Beratung. Persönlicher Kontakt. Besondere Erlebnisse.",
+            "content": "<p>Wir glauben daran, dass echte Schönheit nicht nur im Produkt liegt, sondern im Erlebnis drumherum. Deshalb nehmen wir uns bewusst Zeit für Ihre Fragen und Ihre Bedürfnisse. Ob Sie einen neuen Signature-Duft suchen, eine neue Hautpflegeroutine starten wollen oder einfach neugierig auf etwas Neues sind: Wir begleiten Sie mit Expertise und einem offenen Ohr. Dabei ist es uns wichtig, nicht zu überreden, sondern ehrlich zu beraten. Immer mit dem Ziel, dass Sie zufrieden und mit einem guten Gefühl nach Hause gehen.</p><p><br/></p><p>Auch unsere Gründerin, Liljana Jasarovska, ist regelmäßig vor Ort im Store. Sie liebt es, mit Kundinnen und Kunden direkt ins Gespräch zu kommen, ihre Erfahrungen zu teilen und Empfehlungen zu geben. Ihre jahrelange Erfahrung, ihre Leidenschaft für exklusive Beautyprodukte und ihr Gespür für Trends machen sie zu einer wertvollen Ansprechpartnerin.</p><p><br/></p><p>Der Showroom ist aber nicht nur ein Ort für exklusives Shopping, sondern auch ein Treffpunkt. Immer wieder veranstalten wir Events, kleine Aktionen und Thementage, die das Store-Erlebnis noch lebendiger machen. Ob Champagner-Samstag, Duftreisen oder Hautpflege-Workshop: Wir möchten Ihnen nicht nur Produkte vorstellen, sondern besondere Momente schenken. </p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_BdigJR"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Das_Parfum_ud_Beauty_Erlebnis_Store.jpg",
+        "video": "shopify://files/videos/Das Parfum und Beauty Showroom.mp4",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Der Showroom: Ein Ort zum Entdecken, Genießen und Wohlfühlen.",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Hier treffen edle Düfte, außergewöhnliche Beautyprodukte, luxuriöses Interieur auf entspannte Atmosphäre auf persönliche Empfehlungen. Wenn Sie unseren Showroom betreten, merken Sie sofort: Hier ticken die Uhren ein bisschen langsamer. Kein hektisches Kaufhausgefühl, kein Verkaufsdruck. Wir geben Ihnen Raum, um sich umzusehen, zu testen, zu entdecken. Alles ist mit viel Liebe zum Detail gestaltet: warme Farben, edle Materialien, ruhige Musik und ein Designkonzept, das moderne Eleganz mit wohnlicher Gemütlichkeit verbindet. Unser Wunsch ist es, dass Sie sich auf Anhieb wohlfühlen – fast wie bei einem Besuch bei guten Freunden, nur mit einem Hauch mehr Luxus.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Nischendüfte & Skincare – ausgesucht mit Expertise.",
+            "content": "<p>Ein Herzstück unseres Angebots sind die edlen Düfte. Nischendüfte, die nicht an jeder Ecke zu finden sind. Kompositionen, die Geschichten erzählen, Erinnerungen wecken oder neue Stimmungen kreieren. Unsere Duftauswahl reicht von sinnlich-warm über frisch und floral bis hin zu tief, mystisch und avantgardistisch. Ob Damen- oder Herrendüfte, Unisex oder etwas ganz Außergewöhnliches – bei uns finden Sie Kreationen, die nicht nur gut riechen, sondern berühren. Viele unserer Kundinnen und Kunden erzählen uns, dass sie bei uns endlich <em>ihren</em> Duft gefunden haben.</p><p><br/></p><p>Genauso wichtig wie unsere Düfte ist uns die Hautpflege. Auch hier setzen wir konsequent auf Qualität, Innovation und Wirksamkeit. Wir führen nur Marken, hinter denen wir fachlich und ethisch stehen – von traditionsreichen Luxuslinien bis hin zu modernen Clean-Beauty-Konzepten. Unsere Pflegeroutinen sind individuell, deshalb beraten wir persönlich und stellen auf Wunsch maßgeschneiderte Skincare-Routinen zusammen, die zu Ihrem Hauttyp, Ihren Bedürfnissen und Ihrem Alltag passen. Ob Sie nach Anti-Aging-Wirkstoffen, Feuchtigkeitspflege, beruhigenden Produkten oder einem Detox für die Haut suchen, bei uns finden Sie hochwertige Pflege, die hält, was sie verspricht.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Das_Parfum_ud_Beauty_Skincare.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_3wHbnA": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Mehr als Dekoration: Duftkultur für Ihr Zuhause.",
+            "content": "<p>Ein echtes Highlight im Sortiment sind unsere Raumdüfte und Design-Accessoires. Denn auch Ihr Zuhause darf schön duften und inspirieren. Von hochwertigen Duftkerzen über elegante Diffuser bis hin zu edlen Interior-Pieces bieten wir eine liebevoll kuratierte Auswahl an Produkten, die Ästhetik, Design und Duftkultur miteinander verbinden. Perfekt, um sich selbst eine Freude zu machen, oder ein besonderes Geschenk zu finden. </p><p><br/></p><p>All das wäre nichts ohne unser engagiertes Team, das Ihnen beratend zur Seite steht. Viele Produkte lassen sich bei uns vor Ort testen, riechen, fühlen – denn wir möchten, dass Sie wirklich <em>erleben</em>, was Sie kaufen. Unsere Expertinnen nehmen sich Zeit, hören zu, erklären und begleiten Sie auf Ihrer Beauty-Entdeckungsreise. Unser Sortiment wächst dabei behutsam weiter. Wir beobachten Trends, testen neue Marken, holen spannende Produkte aus aller Welt nach Bad Soden – aber wir nehmen nur auf, was wirklich überzeugt. Und was zu unserer Philosophie passt: Exklusivität, Wirksamkeit, Stil und Authentizität. </p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Das_Parfum_ud_Beauty_Raumduft.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_3wHbnA"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Das_Parfum_ud_Beauty_Parfum.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Unser Sortiment: Exklusive Schätze für Haut, Duft und Zuhause.",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Unser Sortiment ist eine Einladung, neue Lieblingsprodukte zu entdecken. Ob Nischenparfums, exklusive Hautpflege, Clean Beauty, Haarpflege, Raumdüfte oder Make-up – bei uns finden Sie Marken, die oft noch echte Geheimtipps sind. Wir führen bewusst kein Massenangebot, sondern konzentrieren uns auf ausgewählte Linien, die höchste Ansprüche erfüllen. Viele Produkte sind in Deutschland nur in wenigen Stores erhältlich, was sie besonders macht und jeden Besuch bei uns zu einem Erlebnis.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_HVpfRY": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Hydrafacial: Effektiv. Sanft. Sofort sichtbar.",
+            "content": "<p>Ein Highlight unserer Behandlungspalette ist das Hydrafacial – eine moderne, nicht-invasive Methode, die Ihre Haut tiefgehend reinigt, peelt, mit Feuchtigkeit versorgt und schützt. Diese Behandlung ist besonders sanft und effektiv zugleich, sie ist schmerzfrei und erfordert keine Ausfallzeit. Das macht sie perfekt, wenn Sie sich schnell eine Hautkur gönnen möchten, die nachhaltig strahlt. Unsere erfahrenen Kosmetikerinnen passen das Hydrafacial individuell an Ihre Hautbedürfnisse an. Ob trockene Haut, feine Linien, Unreinheiten oder ein fahl wirkender Teint, wir finden gemeinsam die optimale Pflege.</p><p><br/></p><p>Darüber hinaus bieten wir klassische Gesichtsbehandlungen an, die je nach Wunsch und Hauttyp individuell gestaltet werden. Ob Anti-Aging, intensive Feuchtigkeitspflege oder beruhigende Behandlungen, bei uns stehen Sie mit Ihren Bedürfnissen im Mittelpunkt. Viele unserer Kundinnen berichten, dass sie nach einem Besuch bei uns nicht nur besser aussehen, sondern sich auch spürbar entspannter fühlen. Auch an Männer denken wir – mit speziell auf die Bedürfnisse der männlichen Haut abgestimmten Behandlungen. Denn Pflege kennt kein Geschlecht, und ein gesunder, gepflegter Teint ist für alle wichtig.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Das_Parfum_ud_Beauty_Kosmetikkabine.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_CkE9PR": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Individuelle Behandlungen für Gesicht und Körper.",
+            "content": "<p>Neben der Gesichtspflege bieten wir auch Körperbehandlungen an. Besonders beliebt ist unsere B-Tonic+ Behandlung, eine innovative, nicht-invasive Methode zur Körperformung. Dabei werden Fett reduziert und Muskeln gestrafft, während Sie bequem liegen. Ob Bauch, Beine, Po oder Arme – diese Behandlung hilft, Ihre Silhouette zu definieren und sorgt für ein gutes Körpergefühl. Unser Kosmetikstudio versteht sich als Ort der Erneuerung und des Wohlbefindens. Unsere Kosmetikerinnen sind bestens ausgebildet, erfahren und immer auf dem neuesten Stand der Beauty-Trends und Technologien. Sie beraten Sie ehrlich und kompetent und nehmen sich Zeit für Ihre Fragen und Wünsche. So können Sie sicher sein, dass jede Behandlung nicht nur angenehm, sondern auch effektiv ist.</p><p></p><p><a href=\"https://kosmetik-bad-soden.de\" title=\"https://kosmetik-bad-soden.de\"><strong>Jetzt Termin buchen</strong></a></p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_HVpfRY",
+        "content_CkE9PR"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Das_Parfum_ud_Beauty_Kosmetikkabine_Behandlung.jpg",
+        "video": "shopify://files/videos/Das Parfum und Beauty Kosmetikkabine.mp4",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Das Kosmetikstudio: Moderne Beauty-Behandlungen für jeden Hauttyp.",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Im hektischen Alltag ist es wichtig, sich immer wieder kleine Momente der Ruhe und Pflege zu gönnen. Genau dafür steht unser <a href=\"https://kosmetik-bad-soden.de\" title=\"https://kosmetik-bad-soden.de\"><strong>Kosmetikstudio</strong></a><strong> </strong>im Das Parfum & Beauty Showroom in Bad Soden. Hier dürfen Sie loslassen, durchatmen und sich ganz auf sich selbst konzentrieren. Das Herzstück unseres Kosmetikstudios sind die individuellen Behandlungen, die wir Ihnen anbieten. Die Auswahl unserer ausgewählter Nischen-Beauty-Marken umfasst renommierte Labels wie Valmont, Comfort Zone, Augustinus Bader und Tata Harper. Diese Marken zeichnen sich durch exklusive Wirkstoffkombinationen aus, die Ihre Haut spürbar und sichtbar verbessern.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_AgCCHM": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_Gh8MMW": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Themenabende, Workshops, Event-Highlights",
+            "content": "<p>Solche Events sind perfekt, um sich Zeit für sich selbst zu nehmen, die Seele baumeln zu lassen und dabei vielleicht auch mal ein neues Lieblingsprodukt zu finden. Darüber hinaus veranstalten wir immer wieder Beauty-Workshops, bei denen wir unser Wissen teilen und Ihnen praktische Tipps geben, wie Sie Ihre Hautpflege-Routine optimieren können. Diese Workshops sind interaktiv gestaltet und laden zum Mitmachen ein. Sie bieten eine tolle Gelegenheit, tiefer in die Welt der Pflege einzutauchen, neue Trends zu entdecken und sich mit Gleichgesinnten auszutauschen. </p><p><br/></p><p>Ein weiterer wichtiger Bestandteil unseres Eventkalenders sind Themenabende, die wir in Kooperation mit lokalen Partnern gestalten. Diese Abende verbinden Beauty mit Lifestyle, Genuss und Kultur. Gemeinsam mit Partnern wie dem Breuninger MTZ, dem Porsche Zentrum Frankfurt oder der internationalen Gin-Marke Quarantini schaffen wir besondere Erlebnisse, die weit über den klassischen Beauty-Event hinausgehen. Bei solchen Events können Sie nicht nur exklusive Produkte entdecken, sondern auch besondere Genussmomente erleben.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Das_Parfum_ud_Beauty_Events.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_jxnFri": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Exklusive MasterClasses & besondere Kooperationen.",
+            "content": "<p>Wir sind stolz auf diese vielfältigen Kooperationen, die es uns ermöglichen, unser Angebot immer wieder neu zu gestalten und frische Impulse zu setzen. Die Zusammenarbeit mit renommierten Marken und Unternehmen öffnet Türen zu neuen Zielgruppen und bringt frischen Wind in unseren Showroom. So verbinden wir geschickt Mode, Beauty und Lifestyle auf eine Weise, die Spaß macht und Mehrwert schafft. Unsere Kunden schätzen diese Events nicht nur wegen der Produkte, sondern vor allem wegen der besonderen Atmosphäre, die dadurch entsteht.</p><p><br/></p><p>Auch MasterClasses gehören zu unserem Event-Portfolio. Hier bieten wir exklusive Schulungen und Workshops, die sich an alle richten, die tiefer in die Welt der Schönheit eintauchen möchten. Ob Beauty-Profis, Influencer oder einfach Beauty-Interessierte – diese MasterClasses sind eine spannende Plattform, um Neues zu lernen, sich zu vernetzen und sich inspirieren zu lassen. Unsere Expertinnen und Partner teilen ihr Wissen praxisnah und anschaulich. Das macht diese Veranstaltungen besonders wertvoll und einzigartig.</p><p><br/></p><p>Außerhalb unseres Stores sind wir ebenfalls aktiv. Pop-up-Stores, Events auf Rooftop-Bars oder in Boot-Restaurants am Main sind nur einige Beispiele, wie wir unsere Markenwelt zu Ihnen bringen. Diese flexiblen, temporären Events bieten die perfekte Gelegenheit, Das Parfum & Beauty an besonderen Orten zu erleben.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Das_Parfum_ud_Beauty_Popup_Store.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_Gh8MMW",
+        "content_jxnFri"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Das_Parfum_ud_Beauty_Masterclasses.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Exklusive Events: Von Champagner-Samstagen bis MasterClasses.",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Wir lieben es, besondere Momente zu schaffen, bei denen Sie in entspannter Atmosphäre Neues entdecken, exklusive Produkte kennenlernen und sich einfach rundum wohlfühlen können. Unser Showroom in Bad Soden wird dabei zum lebendigen Ort für Begegnungen, Genuss und Austausch. Hier verschmilzt Schönheit mit Lebensfreude, und genau das möchten wir mit unseren Events vermitteln. Wir veranstalten regelmäßig verschiedene Events, die unterschiedliche Facetten unserer Markenwelt erlebbar machen. Die sogenannten Champagner-Samstage sind zum Beispiel ein echtes Highlight. An diesen besonderen Tagen laden wir Sie ein, in lockerer Stimmung bei einem Glas Champagner unsere neuesten Düfte und Beautyprodukte zu entdecken.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "image_with_text_hiMqbV",
+    "product_slider_NRcnFr",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_m3Lwyg",
+    "image_with_text_AgCCHM"
+  ]
+}

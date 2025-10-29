@@ -1,0 +1,65 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "brands_header_ibpmip": {
+      "type": "brands-header",
+      "settings": {}
+    },
+    "meta_video_n8P4ia": {
+      "type": "meta-video",
+      "settings": {}
+    },
+    "collection_display_Lk9HKw": {
+      "type": "collection-display",
+      "settings": {
+        "custom_collection": ""
+      }
+    },
+    "image_with_text_r3DRR3": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Killian-Paris-Gruender.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer: Kilian Hennessy",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Der Name Hennessy ist in der Welt des Luxus und der Genusskultur kein Unbekannter. Kilian Hennessy, der visionäre Gründer von Kilian Paris, entstammt der berühmten Hennessy-Dynastie, einem der ältesten und renommiertesten Häuser der Welt, das für seinen exklusiven Cognac bekannt ist. Gegründet im Jahr 1765 und heute weltweit führend, ist Hennessy seit ihrer Fusion im Jahr 1971 mit dem Champagnerhersteller Moët und 1987 mit dem Lederhaus Louis Vuitton Teil des mächtigen LVMH-Imperiums.</p>",
+        "verlinkung": "button",
+        "btn_text": "Markenwelt öffnen",
+        "btn_link": "shopify://pages/kilian-paris",
+        "less_padding": "none"
+      }
+    },
+    "brands_text_with_image_wjcghE": {
+      "type": "brands-text-with-image",
+      "settings": {
+        "is_featured": false
+      }
+    },
+    "meta_text_collection_AyjCxd": {
+      "type": "meta-text-collection",
+      "settings": {}
+    }
+  },
+  "order": [
+    "brands_header_ibpmip",
+    "meta_video_n8P4ia",
+    "collection_display_Lk9HKw",
+    "image_with_text_r3DRR3",
+    "brands_text_with_image_wjcghE",
+    "meta_text_collection_AyjCxd"
+  ]
+}

@@ -1,0 +1,47 @@
+<link
+  rel="stylesheet"
+  href="{{ 'customer-account-hero.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="customer-account-hero">
+  <picture class="customer-account-hero__image">
+    {% if section.settings.hero_img != blank %}
+      {{ section.settings.hero_img | image_url: width: 2000 | image_tag: class: 'cover', preload: true }}
+
+    {% else %}
+      <img
+        src="https://cdn.shopify.com/s/files/1/0890/5316/7957/files/accountHero.png?v=1728855984"
+        alt="hero-banner"
+        width="2000"
+        height=""
+        class="cover"
+      >
+    {% endif %}
+  </picture>
+  <div class="customer-account-hero__content page-width">
+    <h2 class="h2 text-white">
+      Hallo {{ customer.first_name }}
+      {{ customer.last_name }}!
+    </h2>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Account Hero",
+  "settings": [
+    {
+      "type": "image_picker",
+      "label": "Bild",
+      "id": "hero_img"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Account Hero"
+    }
+  ]
+}
+{% endschema %}

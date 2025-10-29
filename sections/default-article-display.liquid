@@ -1,0 +1,39 @@
+<link
+  rel="stylesheet"
+  href="{{ 'beauty-routine.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'default-blog-post.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="beauty-routine page-width">
+  <div class="beauty-routine__layout">
+    {% if article.image != blank %}
+      <div class="beauty-routine__image-container">
+        <picture class="beauty-routine__image">
+          {{ article.image | image_url: width: 900 | image_tag: class: 'cover' }}
+        </picture>
+      </div>
+    {% endif %}
+    <div class="default-blog-post richtext">
+      {{ article.content }}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Default Blog Post",
+  "presets": [
+    {
+      "name": "Default Blog Post"
+    }
+  ]
+}
+{% endschema %}

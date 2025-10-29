@@ -1,0 +1,12 @@
+.call-to-action {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+@media (min-width: 1024px) {
+  .call-to-action {
+    text-align: center;
+    gap: 24px;
+  }
+}

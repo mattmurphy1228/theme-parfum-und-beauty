@@ -1,0 +1,45 @@
+.richtext p {
+  margin-bottom: 10px;
+}
+
+.richtext li {
+  margin-bottom: 6px;
+  margin-left: 16px;
+}
+
+.image-with-text-parent .richtext ul {
+  list-style-type: disc;
+}
+
+.richtext ul {
+  margin-bottom: 10px;
+}
+
+.richtext ol {
+  margin-bottom: 10px;
+}
+
+.default-blog-post.richtext h1,
+.default-blog-post.richtext h2,
+.default-blog-post.richtext h3,
+.default-blog-post.richtext h4 {
+  margin-top: 48px;
+  margin-bottom: 12px;
+}
+
+.default-page__content.richtext h1,
+.default-page__content.richtext h2,
+.default-page__content.richtext h3,
+.default-page__content.richtext h4 {
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
+.richtext > *:first-child {
+  margin-top: 0;
+}
+
+.default-blog-post.richtext > *:first-child,
+.default-page__content.richtext > *:first-child {
+  margin-top: 0;
+}

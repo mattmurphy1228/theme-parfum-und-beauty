@@ -1,0 +1,51 @@
+<link
+  rel="stylesheet"
+  href="{{ 'cover-story.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<div class="cover-story">
+  {% render 'image-and-content',
+    image: section.settings.article.image,
+    is_image_overlapping: section.settings.pic_under_text,
+    date: section.settings.article.updated_at,
+    tagline: section.settings.tagline,
+    heading: section.settings.article.title,
+    call_to_action_text: section.settings.article.excerpt,
+    button_text: section.settings.button_text,
+    button_link: section.settings.article.url
+  %}
+</div>
+
+{% schema %}
+{
+  "name": "Cover Story",
+  "settings": [
+    { "type": "article", "label": "Article", "id": "article" },
+    {
+      "type": "text",
+      "label": "Tagline",
+      "id": "tagline",
+      "default": "coverstory"
+    },
+    {
+      "type": "text",
+      "label": "Button Text",
+      "id": "button_text",
+      "default": "lesen und shoppen"
+    },
+    {
+      "type": "checkbox",
+      "label": "Bild unter Text",
+      "id": "pic_under_text",
+      "default": false
+    }
+  ],
+  "presets": [
+    {
+      "name": "Cover Story"
+    }
+  ]
+}
+{% endschema %}

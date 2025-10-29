@@ -1,0 +1,9 @@
+{% comment %}
+  order
+{% endcomment %}
+
+{% if order.cancelled %}
+  <span class="body-light text-black">Storniert</span>
+{% else %}
+  <span class="body-light text-black">{{ order.financial_status_label }}</span>
+{% endif %}

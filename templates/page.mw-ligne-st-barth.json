@@ -1,0 +1,512 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Beauty-5-LigneStBarth.jpg",
+        "video": "shopify://files/videos/Ligne St Barth.mp4",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Ligne St Barth",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Ein Hauch Karibik auf der Haut! Ligne St Barth ist eine Einladung in eine Welt voller Sinnlichkeit, Leichtigkeit und karibischer Lebensfreude. Inspiriert vom üppigen Reichtum der Insel Saint-Barthélemy verbindet die Marke seit über vierzig Jahren traditionelle Pflanzenkunde mit moderner Kosmetikforschung. Die Formulierungen sind geprägt von der einzigartigen Natur der Karibik. Exotische Früchte, feuchtigkeitsspendende Öle und belebende Blüten sorgen für ein luxuriöses Hautgefühl und einen unverwechselbaren Duft. Jedes Produkt erzählt von Sonne, Salz auf der Haut und dem warmen Wind, der durch die Palmen weht. Ob sinnliches Pflegeöl, zarter Duft oder erfrischendes Duschgel, Ligne St Barth bringt ein Stück Paradies in den Alltag. Authentisch. Hochwertig. Tropisch.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/ligne-st-barth",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "ligne-st-barth",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten Ligne St Barth Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Wer Ligne St Barth einmal erlebt hat, versteht schnell, warum so viele Kundinnen und Kunden immer wieder zu denselben Produkten greifen. Sie sind tropische Ikonen, die mit sinnlichen Texturen, paradiesischen Düften und unvergleichlicher Pflegewirkung überzeugen. In ihnen steckt die Essenz von Sonne, Meer, Wärme und Natürlichkeit.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Seele von Ligne St Barth. Inselinspiration trifft Ästhetik.",
+            "content": "<p>Bereits in den 1980er-Jahren erkannte das Paar das enorme Potenzial der tropischen Pflanzenwelt ihrer Heimatinsel Saint-Barthélemy. Inspiriert von der überlieferten Kräuterkunde der Karibik, entwickelten sie Pflegeprodukte, die nicht nur auf natürlichen Inhaltsstoffen basierten, sondern auch das Lebensgefühl der Insel einfangen sollten. Birgit Brin, mit deutschen Wurzeln und einem feinen Gespür für Qualität und Ästhetik, wurde zur treibenden Kraft hinter der Philosophie der Marke.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Founder-3-LigneStBarth.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_3M6AN9": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Vom Küchentisch zur Kultmarke.",
+            "content": "<p>Was als kleine Produktion in der heimischen Küche begann, wurde bald zu einer internationalen Erfolgsgeschichte. Die ersten Kunden waren Freunde, Nachbarn, Hotelgäste. Menschen, die von der Wirkung und der unverwechselbaren Duftwelt der Produkte sofort begeistert waren. Der Durchbruch kam mit dem Avocado-Öl und dem Aloe Vera Gel, das bald weltweit für seine wohltuenden Eigenschaften bekannt wurde. Inzwischen umfasst das Sortiment Pflegeprodukte für Gesicht, Körper, Haar, Sonne und Duft. Alle liebevoll hergestellt, mit Respekt vor Natur, Mensch und Umwelt. Ligne St Barth ist bis heute ein unabhängiges Familienunternehmen geblieben. Diese Unabhängigkeit erlaubt es der Marke, ihrer Vision treu zu bleiben: kompromisslose Qualität, transparente Herstellungsprozesse und eine tiefe Verbundenheit mit der Herkunft.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Founder-1-LigneStBarth.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_py4396": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Karibischer Luxus mit Verantwortung.",
+            "content": "<p>Die Werte von Ligne St Barth spiegeln sich in jedem Produkt wider. Respekt vor der Natur, Verantwortung gegenüber der Gemeinschaft und Pflege als sinnliches Ritual. Die Marke verwendet ausschließlich hochwertige, pflanzliche Rohstoffe, viele davon aus kontrolliertem Anbau, und verzichtet konsequent auf Tierversuche, Parabene und überflüssige Zusatzstoffe. Stattdessen steht jedes Produkt für ehrliche Wirksamkeit, tropische Leichtigkeit und luxuriöse Pflege auf sanfte Weise. Doch Ligne St Barth geht noch weiter. Mit Initiativen zum Umweltschutz, Investitionen in nachhaltige Produktionsmethoden und Bildungsprojekten auf der Insel engagiert sich die Marke aktiv für den Erhalt des einzigartigen karibischen Ökosystems. Das Unternehmen arbeitet mit lokalen Partnern zusammen, stärkt die Wirtschaft vor Ort und schützt traditionelle Wissensformen, die ansonsten verloren gehen könnten.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Beauty-10-LigneStBarth.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_3M6AN9",
+        "content_py4396"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Founder-2-LigneStBarth.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Was heute als eine der renommiertesten Nischenmarken für natürliche Luxuspflege gilt, begann mit einer kleinen Idee auf einer sonnenverwöhnten Insel mitten im türkisblauen Karibischen Meer. Die Geschichte von Ligne St Barth ist untrennbar mit der Familie Brin verbunden. Genauer gesagt mit Birgit und Hervé Brin, die aus Tradition und Leidenschaft ein echtes Herzensprojekt erschufen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Sanfte Reinigung und Pflege, die mehr kann als nur Feuchtigkeit spenden.",
+            "content": "<p>Ob als Start in den Tag oder als pflegender Abschluss nach dem Sonnenbad, die Dusch- und Badeprodukte von Ligne St Barth sind wie eine tropische Brise auf der Haut. Das <a href=\"/products/mildes-duschgel\" title=\"Mildes Duschgel\"><strong>Shower Gel Vetiver</strong></a> überzeugt mit seinen holzigen, leicht erdigen Noten und verleiht der Haut ein erfrischtes, gepflegtes Gefühl. Die sanfte Formel reinigt gründlich, verzichtet auf aggressive Tenside und bewahrt die natürliche Balance der Haut. Nach der Reinigung folgt die Pflege. Und hier zeigt Ligne St Barth, was es bedeutet, Natürlichkeit und Luxus zu verbinden. Die <a href=\"/products/feuchtigkeitsspendende-bodylotion-vanille\" title=\"Bodylotion Vanille\"><strong>Body Lotion mit Vanille</strong></a> oder mit <a href=\"/products/feuchtigkeitsspendende-bodylotion-liilie\" title=\"Bodylotion Lilie\"><strong>Lilie</strong></a> zieht schnell ein, hinterlässt keinen Film und schenkt ein intensives Pflegegefühl mit betörendem Duft. Die Texturen sind leicht, fast flüssig, und dennoch hochwirksam. Exotische Öle, natürliche Feuchtigkeitsspender und pflanzliche Extrakte nähren die Haut langanhaltend.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Bad-und-Koerper-2-LigneStBarth.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_rmnFFR": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Tiefenpflege mit pflanzlichen Ölen und Peeling für streichelzarte Haut.",
+            "content": "<p>Ein echtes Highlight der Körperpflege sind die pflanzlichen Luxusöle. Besonders das <a href=\"/products/avocado-oel\" title=\"Avocado Öl\"><strong>Avocado-Öl</strong></a> und das <a href=\"/products/kokos-oel\" title=\"Kokos Öl\"><strong>Kokosöl</strong></a> gelten als wahre Multitalente. Sie spenden nicht nur intensiv Feuchtigkeit, sondern stärken auch die Hautbarriere und verbessern die Elastizität. Beide Öle eignen sich hervorragend zur Massage, als Badezusatz oder zur Pflege von Haarspitzen. Ein Stück Spa-Feeling für Zuhause. Für eine glatte, geschmeidige Haut sorgt das sanfte <a href=\"/products/peeling-duschcreme-mit-papaya\" title=\"Peeling Duschcreme mit Papaya\"><strong>Papaya-Peeling</strong></a>. Es kombiniert natürliche Peelingkörper aus pflanzlicher Zellulose mit Enzymen der tropischen Frucht, um abgestorbene Hautzellen sanft zu entfernen und die Haut zum Strahlen zu bringen. Der Duft von reifer Papaya wirkt dabei stimmungsaufhellend.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Beauty-13-LigneStBarth.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_HADnHJ": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Der Duft des Südens. Für jeden Hauttyp geeignet!",
+            "content": "<p>Was alle Produkte dieser Kategorie eint, ist ihre sensorische Raffinesse. Die Düfte Mango, Kokos, Vanille, Frangipani oder Vetiver, sind nicht aufdringlich, sondern umspielen sanft die Sinne. Sie begleiten dezent durch den Tag, wirken belebend, beruhigend oder sinnlich. Dabei bleibt der Duft auf der Haut und erinnert lange an das tropische Pflegeerlebnis. Die Körperpflegeprodukte von Ligne St Barth sind für alle Hauttypen geeignet, auch für sehr empfindliche Haut. Sie enthalten weder Parabene noch Silikone, sind frei von Mineralölen. Viele Formulierungen sind vegan und basieren auf natürlichen, biologisch abbaubaren Rohstoffen. So kann man sich mit gutem Gewissen rundum wohlfühlen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_rmnFFR",
+        "content_HADnHJ"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Bad-und-Koerper-1-LigneStBarth.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Tropische Verwöhnmomente: Bad- und Körperpflege von Ligne St Barth",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Produkte für Bad und Körper von Ligne St Barth sind eine Hommage an das sinnliche Lebensgefühl der Karibik. Sie verwandeln alltägliche Pflegerituale in einen Moment des Genusses voller Leichtigkeit, Natürlichkeit und Exotik. Dabei verbinden sie sanfte Texturen mit raffinierten Düften und sorgfältig ausgewählten pflanzlichen Inhaltsstoffen, um die Haut auf ganzheitliche Weise zu verwöhnen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Avocado-Öl: Das grüne Gold der Karibik.",
+            "content": "<p>Das <a href=\"/products/avocado-ol-haut-haarpflege-originals\" title=\"Avocado Öl Haut & Haarpflege &quot;Originals&quot;\"><strong>Avocado-Öl </strong></a>ist vielleicht das berühmteste Produkt aus dem Hause Ligne St Barth. Es wird kaltgepresst aus sonnengereiften Avocados und enthält eine Vielzahl an ungesättigten Fettsäuren, Vitaminen und Antioxidantien. Das Öl nährt, schützt und regeneriert – und das auf so sanfte Weise, dass es selbst bei empfindlicher oder zu Trockenheit neigender Haut zum Einsatz kommt. Es eignet sich für Gesicht, Körper und Haar, lässt sich wunderbar als Badezusatz oder Massageöl verwenden und hinterlässt einen samtigen Schimmer auf der Haut. Besonders bei Schwangerschaftsstreifen, Narben oder zur Pflege reifer Haut wird es geschätzt.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_LrbDjg": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Erfrischung und Regeneration pur mit dem Aloe Vera Gel.",
+            "content": "<p>Dieses klare, kühlende Gel ist ein echter Allrounder. Die Kombination aus feuchtigkeitsspendendem Aloe Vera-Saft und belebender Minze beruhigt irritierte Haut sofort. Ideal nach dem Sonnenbad, nach der Rasur oder bei kleineren Hautreizungen. Das Gel zieht schnell ein, hinterlässt keinen Film und duftet angenehm frisch. Besonders beliebt ist es im Sommer oder als Feuchtigkeitspflege bei gestresster Großstadthaut.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Originals-2-LigneStBarth.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_nYzRXW": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Der tropische Feuchtigkeitsbooster und das Herzstück der Marke.",
+            "content": "<p>Natürlich, unverfälscht und köstlich duftend. Das reine Kokosöl von Ligne St Barth ist Pflege in ihrer ursprünglichsten Form. Es wird traditionell gewonnen, ohne Raffinierung oder Zusätze. Kokosöl schützt die Haut vor dem Austrocknen, stärkt die natürliche Hautbarriere und wirkt entzündungshemmend. Auch für die Haarpflege ist es ein echter Geheimtipp: einfach in die Spitzen geben oder als nährende Maske anwenden. Sein Duft ist wie ein Spaziergang durch eine Kokosplantage im Sonnenuntergang. Die Originals erzählen von den Anfängen von Ligne St Barth, als Birgit und Hervé Brin erste Rezepturen entwickelten. Diese Produkte sind bis heute unverändert in ihrer Formulierung. Ein Zeichen für Qualität und Authentizität. Wer die Originals nutzt, spürt sofort: Hier geht es um echte Wirksamkeit, um eine tiefe Verbindung zur Natur und um ein ehrliches Produkt ohne überflüssigen Schnickschnack.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_LrbDjg",
+        "content_nYzRXW"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Originals-1-LigneStBarth.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die Originals: Ikonen karibischer Hautpflegekunst",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Manche Produkte sind nicht einfach nur Teil eines Sortiments, sie sind das Fundament, auf dem eine ganze Marke ruht. Bei Ligne St Barth tragen diese Klassiker den stolzen Namen „Originals“. Sie verkörpern die Philosophie der Marke in ihrer reinsten Form. Natürliche Inhaltsstoffe, inspiriert von karibischer Pflanzenheilkunde, kombiniert mit einem luxuriösen Anspruch an Pflege und Sinnlichkeit. Seit den Anfängen begleiten die Originals treue Fans auf der ganzen Welt.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_hFYGEX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Legendäre Bräunungspflege und Sonnensprays.",
+            "content": "<p>Ein echter Kultklassiker ist das <a href=\"/products/roucou-sonnenoel\" title=\"Roucou Sonnenöl SPF 6\"><strong>Körperöl Roucou mit Lichtschutzfaktor 6</strong></a>. Roucou, auch Annatto genannt, ist eine karibische Pflanze, deren Samen seit Jahrhunderten als natürlicher Sonnenschutz verwendet werden. Das rötlich-goldene Öl fördert eine gleichmäßige, langanhaltende Bräune, schützt vor dem Austrocknen und verleiht der Haut einen warmen Schimmer. Besonders beliebt bei sonnengewöhnten Hauttypen, ist es der Inbegriff von karibischem Lebensgefühl in Flaschenform. Für alle, die sich einen unkomplizierten, modernen Sonnenschutz wünschen, bietet Ligne St Barth zwei <a href=\"/products/roucou-tanning-oil-lsf-15\" title=\"Roucou Tanning Oil LSF 15\"><strong>Sonnensprays mit mittlerem (SPF 15)</strong></a> und <a href=\"/products/roucou-sonnenoel-spf-30\" title=\"Roucou Sonnenöl SPF 30\"><strong>hohem Schutz (SPF 30)</strong></a>. Die Formulierungen basieren auf pflanzlichen Ölen und natürlichen Filtern, ziehen schnell ein und hinterlassen keinen klebrigen Film. Ideal für Gesicht und Körper, auch bei empfindlicher Haut.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Sonnenschutz-1-LigneStBarth.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_fPJF7Y": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Regeneration mit Aloe Vera und Minze.",
+            "content": "<p>Nach dem Sonnenbad braucht die Haut besondere Zuwendung. Das <a href=\"/products/aloe-vera-gel-mit-minze\" title=\"Aloe Vera Gel mit Minze\"><strong>Aloe Vera Gel mit Minze</strong></a> wirkt kühlend, beruhigend und intensiv feuchtigkeitsspendend. Es hilft, leichte Rötungen zu lindern, unterstützt die Regeneration und sorgt für ein angenehmes Hautgefühl. Besonders an heißen Tagen ein absoluter Favorit. Für noch mehr Pflege kann das Gel mit dem <a href=\"/products/avocado-oel\" title=\"Avocado Öl\"><strong>Avocado-Öl</strong></a> kombiniert werden. Eine nährende Kur nach einem langen Tag in der Sonne. Die Sonnenschutzprodukte von Ligne St Barth enthalten keine Nanopartikel, keine Parabene und keine synthetischen Duftstoffe. Sie sind korallenfreundlich formuliert, biologisch abbaubar und respektieren das empfindliche Ökosystem von Meer und Küste. Gerade in der Karibik weiß man, wie eng Mensch und Natur miteinander verbunden sind.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Sonnenschutz-2-LigneStBarth.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_hFYGEX",
+        "content_fPJF7Y"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Sonnenschutz-5-LigneStBarth.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Sonnenschutz à la Saint-Barth: Pflege, Bräune & tropische Leichtigkeit",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Sonne ist in der Karibik allgegenwärtig und voller Lebensenergie. Auf Saint-Barthélemy weiß man, wie wichtig es ist, sich vor ihrer intensiven Strahlung zu schützen, ohne auf das herrliche Gefühl von Wärme auf der Haut zu verzichten. Ligne St Barth hat genau dafür eine Sonnenschutzlinie entwickelt, die nicht nur schützt, sondern auch pflegt, verwöhnt und mit sinnlichen Düften begeistert. Während viele Sonnenschutzprodukte rein funktional formuliert sind, geht Ligne St Barth einen Schritt weiter. Hochwertige Pflanzenöle, natürliche Wirkstoffe und pflegende Texturen machen aus dem täglichen Eincremen ein sinnliches Ritual.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_AgCCHM": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_nBWLHV": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Frische für Körper und Sinne.",
+            "content": "<p>Im Mittelpunkt der Sea-Breeze-Linie steht die Idee, Hautpflege so rein, belebend und klar zu gestalten wie eine frische Brise am Ozean. Es geht um Leichtigkeit, Energie und ein Gefühl von Freiheit auf der Haut. Bereits unter der Dusche beginnt dieses maritime Erlebnis mit dem <a href=\"/products/sea-breeze-blue-lagoon-duschgel\" title=\"Sea Breeze Blue Lagoon Duschgel\"><strong>Blue Lagoon Duschgel</strong></a>. Seine kristallklare Textur und die aquatisch-frische Duftkomposition erinnern an das sanfte Spiel der Wellen. Es reinigt die Haut besonders sanft, belebt die Sinne und schafft ein Gefühl von Klarheit. Wie ein Sprung in türkisblaues Wasser an einem heißen Sommertag. Als vitalisierender Zwischenschritt oder als erfrischendes Finish eignet sich das <a href=\"/products/sea-breeze-sunsplash-gesichts-und-koerperwasser\" title=\"Sea Breeze Sunsplash\"><strong>Sunsplash Gesicht- & Körperwasser</strong></a>. Der feine Sprühnebel kühlt, hydratisiert und tonisiert. Mit seinem zarten, leicht zitrischen Duft schenkt es ein Gefühl von Frische und Ausgleich. Für den krönenden Abschluss sorgt das Premium Care Oil. Ein besonders edles Trockenöl, das Haut und Haar pflegt, nährt und schützt, ohne zu fetten. Es verleiht einen seidigen Schimmer und einen dezenten Duft, der die maritime Linie abrundet. Ob nach der Dusche, nach der Rasur oder als After-Sun-Pflege.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Sea-Breeze-1-LigneStBarth.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_nBWLHV"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Sea-Breeze-2-LigneStBarth.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Sea Breeze: Die Kraft des Ozeans auf deiner Haut",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Meer, Wind, salzige Luft und die unverwechselbare Frische. Genau diese Elemente fängt die Pflegelinie Sea Breeze von Ligne St Barth ein. Sie ist eine Hommage an das Zusammenspiel von Sonne, Wasser und Haut. Entwickelt für alle, die sich nach Leichtigkeit, Vitalität und einem Gefühl wie nach einem Tag am Meer sehnen. Die Produkte der Sea-Breeze-Serie sind klar, puristisch und energetisierend. Sie vereinen Reinigung, Pflege und Duft zu einem ganzheitlichen Erlebnis.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_EQqqcc": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_d6p6U3": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Reinigung mit Charakter. Der perfekte Start in den Tag.",
+            "content": "<p>Die tägliche Pflege beginnt mit einem Moment der Klarheit, ein erfrischender Neustart, der Körper und Geist in Einklang bringt. Besonders Männer schätzen Pflege, die unkompliziert ist, aber dennoch Wirkung zeigt. Genau hier setzt <a href=\"/products/duschgel\" title=\"Duschgel Homme\"><strong>das Duschgel Homme</strong></a> von Ligne St Barth an. Mit seiner modernen Duftkomposition aus frischen und würzigen Noten ist es mehr als nur Reinigung. Die Haut fühlt sich nach dem Duschen nicht nur sauber, sondern auch belebt und ausgeglichen an.</p><p>Im Anschluss sorgt das <a href=\"/products/feuchtigkeitsspendender-gesichtsfluid-homme\" title=\"Feuchtigkeitsspendender Gesichtsfluid Homme\"><strong>Feuchtigkeitsspendende Gesichtsfluid Homme</strong></a> für den idealen Pflegeausgleich. Die leichte Textur zieht schnell ein, ohne zu glänzen, und versorgt die Haut mit intensiver Feuchtigkeit. Perfekt für den Alltag, nach dem Sport oder als beruhigende Pflege nach der Rasur. Die Formulierung stärkt die Hautbarriere, unterstützt ein klares Hautbild und hinterlässt ein frisches, gepflegtes Gefühl .</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Maenner-2-LigneStBarth.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_xGj6wi": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Das Eau de Toilette Vetiver und ein Multitalente für Haut und Haar.",
+            "content": "<p>Wer einen klaren, erdigen und zugleich frischen Duft liebt, findet im <a href=\"/products/eau-de-parfum-vetiver\" title=\"Eau de Parfum VETIVER\"><strong>Eau de Parfum Vetiver</strong></a> ein Signature-Parfum mit Understatement. Die Komposition aus Vetiverwurzel, Zitrus, grünen Noten und einem Hauch Moschus wirkt elegant und gleichzeitig unaufgeregt. Es ist ein natürlicher, kultivierter und unabhängiger Duft für Männer. Er begleitet den Tag, ohne ihn zu dominieren, und entfaltet sich auf der Haut mit einer authentischen Leichtigkeit. Die Klassiker der Marke, wie das Avocado-Öl, sind auch bei Männern äußerst beliebt, ob als Aftershave-Ersatz, Bartpflege oder beruhigende Kur nach dem Sonnenbad. Ebenso eignet sich das Aloe Vera Gel mit Minze hervorragend zur Anwendung nach der Rasur oder bei gereizter Haut.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_d6p6U3",
+        "content_xGj6wi"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Maenner-1-LigneStBarth.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Maskuline Pflege: Die Männerlinie von Ligne St Barth",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Männerpflege war lange Zeit ein nüchterner, funktionaler Bereich. Reduziert auf Zweckmäßigkeit und oft ohne Sinnlichkeit oder Verwöhnmoment. Ligne St Barth hat das geändert. Die Männerprodukte der Marke vereinen alles, was moderne Pflege heute braucht: hochwertige Wirkstoffe, raffinierte Texturen und zeitlose Düfte. Sie sind für Männer gemacht, die bewusst leben, ihren Stil pflegen und auf Natürlichkeit ebenso viel Wert legen wie auf Qualität.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_Gx4Qkk": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_XVC3K9": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Feuchtigkeit als Schlüssel zur Ausstrahlung.",
+            "content": "<p>Feuchtigkeit ist die Grundlage jeder gesunden Hautpflege. Besonders das Gesicht verlangt nach einer nährenden, aber ausgewogenen Versorgung. Eine zentral pflegende Rolle spielt dabei eine <a href=\"/products/mangobutter-creme\" title=\"Mangobutter Creme\"><strong>feuchtigkeitsspendende Creme wie die Mangobutter von Ligne St Barth</strong></a>. Ihre seidige Textur schenkt der Haut langanhaltende Hydration und ein angenehm geschmeidiges Hautgefühl. Sie eignet sich ideal als tägliche Basispflege, beruhigt trockene Stellen und unterstützt die natürliche Hautbalance. Ein oft unterschätzter Bereich ist die empfindliche Lippenpartie. Auch hier ist gezielte Pflege unverzichtbar, besonders bei Wind und Sonne. Der <a href=\"/products/lippenbalsam-mit-zuckerrohrextrakt\" title=\"Lippenbalsam mit Zuckerrohrextrakt\"><strong>Lippenbalsam mit Zuckerroh</strong></a><strong>r</strong> schützt zuverlässig vor dem Austrocknen, wirkt reparierend und sorgt für eine wunderbar glatte, gepflegte Oberfläche. Die Formel ist angenehm cremig, ohne zu kleben, und hinterlässt einen zarten Glanz.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Gesicht-1-LigneStBarth.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_ggtWYP": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Weniger ist mehr – bewusste Schönheitspflege.",
+            "content": "<p>Die Gesichtspflegeprodukte von Ligne St Barth verzichten konsequent auf reizende Inhaltsstoffe wie Alkohol, synthetische Duftstoffe, Parabene oder Mineralöle. Stattdessen vertraut die Marke auf das, was die Natur zu bieten hat: hochwertige Pflanzenextrakte, naturbelassene Öle und Aloe Vera in Reinform. Dadurch sind die Produkte besonders gut verträglich, auch bei sensibler oder zu Allergien neigender Haut.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Beauty-12-LigneStBarth.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_XVC3K9",
+        "content_ggtWYP"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Gesicht-2-LigneStBarth.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gesichtspflege wie eine frische Brise",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Das Gesicht ist unsere Visitenkarte und verdient besondere Aufmerksamkeit. Doch Gesichtspflege muss nicht kompliziert sein, um wirksam zu sein. Ligne St Barth verfolgt auch hier einen klaren Ansatz. Die Produkte für die Gesichtspflege setzen auf die Kraft natürlicher Inhaltsstoffe, kombiniert mit seidigen Texturen und subtilen Düften. Eine gesunde Haut beginnt mit der Reinigung. Die <a href=\"/products/reinigungsmilch-mit-frangipaniblueten\" title=\"Reinigungsmilch mit Frangipaniblüten\"><strong>Reinigungsmilch mit Frangipani</strong></a> ist der erste Schritt zu einem klaren, strahlenden Teint. Ihre cremige Textur entfernt Make-up, Talg und Unreinheiten gründlich, ohne die Haut zu reizen. Gleichzeitig verwöhnt sie mit dem zarten, leicht blumigen Duft der Frangipani-Blüte.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_WF8ane": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_6nqAm4": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Vanille West Indies: süß, sinnlich, ikonisch",
+            "content": "<p>Ein echter Klassiker ist <a href=\"/products/vanille-west-indies\" title=\"Vanille West Indies\"><strong>Vanille West Indies</strong></a>, das beliebteste Eau de Toilette der Marke. Es kombiniert die wohlig-warme Süße echter Bourbon-Vanille mit einer leichten, fast hautnahen Eleganz. Kein aufdringlicher Gourmand-Duft, sondern eine subtile Umarmung aus Exotik und Geborgenheit. Ideal für alle, die sich in Duft hüllen möchten wie in weiche Baumwolle nach einem Tag in der Sonne.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_MNMwtq": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "L’Original: der stilvolle Klassiker für den modernen Mann",
+            "content": "<p>Das elegante <a href=\"/products/eau-de-parfum-l-original\" title=\"Eau de Parfum L´ORIGINAL\"><strong>Eau de Parfum L'Original</strong></a> ist eine intensivere Neuinterpretation des ikonischen L’Homme-Duftes. Mit seiner würzig-zitronigen Kopfnote aus Lavendel, Rosmarin und Limette öffnet er wie ein klarer Sonnenstrahl am Morgen. Im Herzen offenbaren Orangeblüte und Anis eine elegante Tiefe, während die Basis aus feuchtem Farn, Moos und Heu dem Duft eine herbe, beinahe nostalgische Wärme verleiht. L’Original strahlt kultivierte Selbstsicherheit und zeitlose Eleganz aus.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Parfum-2-LigneStBarth.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_rKfkwd": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Islander: Sehnsucht nach ferne Küsten und Abenteuer",
+            "content": "<p>Mit <a href=\"/products/eau-de-parfum-islander\" title=\"Eau de Parfum ISLANDER\"><strong>Eau de Parfum Islander</strong></a> greift Ligne St Barth die lebendige Tradition des Bay Rum auf und versieht sie mit moderner Würze. Noten von Limette, Vetiver und Westindischem Lorbeer treffen auf einen Herzakkord aus Guatemaltekischem Kardamom, während die Basis aus Tabak, Zeder und tropischem Guajakholz einen warmen, rauchigen Schimmer verleiht. Gestützt durch einen Hauch von Martinique-Rum, erinnert Islander an wilde Ozeane, berauschende Tropennächte und den Geist kühner Entdecker.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_6nqAm4",
+        "content_MNMwtq",
+        "content_rKfkwd"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Parfum-1-LigneStBarth.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Düfte von Ligne St Barth: Karibische Träume in Parfumform",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Ein Duft kann uns an einen Ort bringen, an eine Erinnerung, an ein Gefühl. Die Parfums von Ligne St Barth sind olfaktorische Reisen in die Seele der Karibik. Sie erzählen Geschichten von weißen Sandstränden, tropischen Blüten, wärmender Sonne und salziger Meeresluft. Mal sinnlich und tiefgründig, mal luftig und verspielt. Die Düfte von Ligne St Barth folgen nicht dem klassischen Parfum-Mainstream. Stattdessen sind sie Ausdruck eines Lebensgefühls. Sie spielen mit natürlichen Akkorden, lassen Raum zum Atmen und entfalten sich auf der Haut wie eine warme Brise im Wind.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_frp4f7": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_Bdqr7U": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Roucou, Kokosöl, Frangipani und Tiaré",
+            "content": "<p>Ein Highlight unter den Wirkstoffen ist Roucou, auch als Annattosamen bekannt. Die Ureinwohner der Karibik nutzten es bereits vor Jahrhunderten als natürlichen Sonnenschutz. Ligne St Barth setzt das kostbare Öl in seiner Sonnenpflege ein, nicht nur wegen seiner photoprotektiven Eigenschaften, sondern auch wegen seines hohen Beta-Carotin-Gehalts, der die Bräunung fördert und die Hautstruktur stärkt. Auch das reine, kaltgepresstes Kokosöl gehört zu den Basiswirkstoffen vieler Produkte. Es ist reich an Laurinsäure, wirkt antibakteriell und schützt die Haut vor Feuchtigkeitsverlust. Der zarte Duft und die samtige Textur machen es zu einem echten Pflegeliebling in Lotionen, Duschgelen oder pur als Körperöl. Auch die floralen Noten stammen nicht aus dem Labor, sondern aus echten Extrakten. Frangipani, die sinnliche Blüte des Tempelbaums, wirkt hautberuhigend und verleiht Produkten wie der Reinigungsmilch ihren charakteristischen Duft. Tiaré, die berühmte Südsee-Blume, ist nicht nur olfaktorisch betörend, sondern besitzt auch entzündungshemmende Eigenschaften und wird in traditionellen Schönheitsritualen als wertvolles Pflegeelixier verwendet.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Beauty-7-LigneStBarth.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_Bdqr7U"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Inhaltsstoffe-1-LigneStBarth.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die Essenz der Karibik: Natürliche Inhaltsstoffe mit Wirkung",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>In jedem Produkt von Ligne St Barth steckt nur das Beste aus der Natur. Die Marke vereint traditionelles Pflanzenwissen mit moderner Kosmetikforschung. Jeder Inhaltsstoff wird sorgfältig ausgewählt, nach höchsten Qualitätsstandards verarbeitet und mit größtem Respekt gegenüber Mensch und Umwelt eingesetzt. Viele der verwendeten Rohstoffe stammen direkt aus der Region Saint-Barthélemy oder dem karibischen Raum. Exotische Früchte, nährende Pflanzenöle und kraftvolle Extrakte bilden das Herz der Formulierungen. Besonders beliebt ist das Avocado-Öl, das mit seinem hohen Anteil an ungesättigten Fettsäuren, Vitamin E und Lecithin die Haut intensiv pflegt und schützt.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_m3Lwyg",
+    "image_with_text_AgCCHM",
+    "image_with_text_EQqqcc",
+    "image_with_text_Gx4Qkk",
+    "image_with_text_WF8ane",
+    "image_with_text_frp4f7"
+  ]
+}

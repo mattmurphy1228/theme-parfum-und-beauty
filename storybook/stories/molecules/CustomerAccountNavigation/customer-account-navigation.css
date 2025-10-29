@@ -1,0 +1,48 @@
+.customer-account-navigation {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  width: 100%;
+  position: absolute;
+}
+
+.customer-account-navigation__item {
+  padding: 16px 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+}
+
+.customer-account-navigation__arrow {
+  padding-inline: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+  .customer-account-navigation {
+    padding: 0;
+    gap: 17px;
+    width: unset;
+    position: static;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+
+  .customer-account-navigation__item {
+    text-transform: uppercase;
+    padding: 0;
+    border-bottom: none;
+  }
+
+  .customer-account-navigation__arrow {
+    display: none;
+  }
+
+  .customer-account-navigation__item.isActive span {
+    font-weight: bold;
+  }
+}

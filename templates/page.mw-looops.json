@@ -1,0 +1,300 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Looops-Produkte-3.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Looops",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Looops bringt die Schönheit der Natur in Ihr Zuhause – mit handgefertigten Duftkerzen aus pflanzlichem Wachs und 100 % naturreinen ätherischen Ölen. Die stilvollen Kerzen mit einem Holzdeckel aus gebeizter Eiche sind nachfüllbar und vereinen Nachhaltigkeit mit zeitlosem Design.</p><p>Ob das Flackern der Kerze oder dezente Raumdüfte, Looops schafft Momente der Entspannung und Wohlbefinden. Die natürlichen Duftstäbchen aus nachhaltigem Papier sorgen über Wochen für harmonische Aromen und unterstützen Ihr Wohlbefinden durch Aromatherapie.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/looops",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "looops",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten Looops Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Inspiriert von der Salzburger Natur setzt Looops auf nachhaltige Zutaten und eine Fertigung im Einklang mit der Umwelt – für Düftekerzen und Raumdüfte, die Sie mit gutem Gewissen genießen können.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Eine echte Manufaktur – Qualität aus Handarbeit.",
+            "content": "<p>In der Manufaktur von Looops wird nichts dem Zufall überlassen. Jedes Produkt entsteht in aufwändiger Handarbeit: von der Auswahl feinster, naturreiner Zutaten über das Kreieren der Duftmischungen bis hin zur Fertigung der Produkte. Die Zeit, die sich das Team für jeden Arbeitsschritt nimmt, macht den Unterschied. Duftkompositionen werden so lange verfeinert, bis sie perfekt harmonieren, und die Kerzen dürfen ruhen, bevor sie bereit sind, in Ihrem Zuhause für gemütliche Momente zu sorgen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Looops_Manufakur-1.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_KXqFgq": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Natur als Inspiration und Grundlage.",
+            "content": "<p>Für Looops ist die Natur mehr als nur Inspiration – sie ist die Grundlage jedes Produkts. Mit viel Sorgfalt werden nur die besten Rohstoffe verarbeitet: pflanzliches Wachs, Bio-Alkohol und 100 % naturreine ätherische Öle. Jede Duftkreation basiert auf den eigenen Rezepturen der Manufaktur, die mit Leidenschaft entwickelt, verworfen und verfeinert werden, bis sie das Wesen der Natur in ihrer reinsten Form widerspiegeln.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_QfBx4K": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Düfte, die Geschichten erzählen.",
+            "content": "<p>Looops Düfte sind wie kleine Reisen – sie erzählen Geschichten von Sehnsuchtsorten und beleben Ihre Sinne. Ob der erdige Duft nach einem Regenschauer im Wald oder die frische Leichtigkeit eines sonnigen Frühlingsmorgens: Jede Kreation bringt ein Stück Natur in Ihr Zuhause und hilft Ihnen, eine harmonische Verbindung zu Ihrer eigenen Natur herzustellen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_qAkYUN": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Gründer mit Leidenschaft für das Wesentliche.",
+            "content": "<p>Julia und Markus leben ihre Vision auch privat: Gemeinsam mit ihrer Tochter verbringen sie viel Zeit in der Natur, stets auf der Suche nach neuen Ideen für ihre Düfte. In ihrer Manufaktur setzen sie auf Ästhetik, Reduktion und Klarheit – Werte, die sich in den puristischen Designs und natürlichen Zutaten der Produkte widerspiegeln.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Looops_Gruender-1.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_KXqFgq",
+        "content_QfBx4K",
+        "content_qAkYUN"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Looops_Gruender-2.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Seit 2014 steht Looops für naturreine Duftkreationen, die mit Liebe zum Detail und viel Handarbeit entstehen. Die Gründer Julia Schliefsteiner und Markus Niederfriniger, ein Duftenthusiasten-Paar aus Elixhausen bei Salzburg, haben es sich zur Aufgabe gemacht, die Essenz der Natur in ihre Produkte einzufangen. Inspiriert von der Schönheit der Salzburger Wälder, von frischen Frühlingswiesen oder der Wärme eines Sommertages, entstehen bei Looops einzigartige Düfte, die Ihr Zuhause in einen Ort der Harmonie und Entspannung verwandeln.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Verschiedene Düfte für Ihre Stimmung.",
+            "content": "<p>Jede Duftkerze erzählt eine Geschichte. Der beruhigende Duft von Lavendel in „<em>Mußezeit“</em> lädt zum Abschalten ein, während die spritzige Frische von Bergamotte und Zitrone in „<em>Sonnenstund“</em> Ihre Stimmung hebt. Warme Gewürznoten wie Zimt und Nelke in <em>Abendgold</em> oder <em>Sternenzelt</em> sind perfekt für gemütliche Abende – und machen die Kerzen zu einer beliebten Geschenkidee. Der waldfrische Duft von „<em>Bergluft“</em> zählt zu den Bestsellern und bringt die Natur direkt in Ihre vier Wände.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Looops_Mood.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_nNjWef": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Längere Brenndauer und Tipps für ein langes Kerzenleben.",
+            "content": "<p>Die hochwertigen Looops-Duftkerzen überzeugen mit einer längeren Brenndauer: Große Kerzen und Refills brennen etwa 55 Stunden, kleine Kerzen rund 25 Stunden. Damit Sie lange Freude an Ihrer Kerze haben, beachten Sie diese Tipps:</p><p><strong>1. </strong>Lassen Sie die Kerze beim ersten Anzünden so lange brennen, bis die gesamte Oberfläche flüssig ist.</p><p><strong>2. </strong>Kürzen Sie den Baumwolldocht vor jedem Anzünden auf etwa 5 Millimeter, um eine optimale Flammengröße zu gewährleisten.</p><p><strong>3. </strong>Große Kerzen sollten mindestens zwei, aber höchstens vier Stunden brennen. Kleine Kerzen mindestens eine und maximal drei Stunden.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Looops_Bergluft-Durftkerze-2.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_qLBGxJ": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Natürliche Zutaten für nachhaltigen Genuss.",
+            "content": "<p>Looops setzt bewusst auf umweltfreundliches pflanzliches Wachs und verzichtet auf Paraffin oder synthetische Duftstoffe. Die Düfte basieren ausschließlich auf naturreinen ätherischen Ölen, die schonend aus Pflanzen gewonnen werden. Alle Produkte sind vegan, tierversuchsfrei und frei von Gentechnik.</p><p>Jede Looops-Duftkerze wird in liebevoller Handarbeit gefertigt. Das sorgfältig abgestimmte Zusammenspiel aus Wachs, Duft und Docht sorgt für ein gleichmäßiges Abbrennen und einen langanhaltenden, angenehmen Raumduft. Abgerundet werden die Kerzen durch ein dekoratives Glasdesign und den praktischen Holzdeckel, der vor Staub schützt und Ihre Oberflächen schont. Entdecken Sie jetzt die natürliche Schönheit und das unvergleichliche Wohlfühlerlebnis der Looops-Duftkerzen bei DasParfum-Beauty.de – für Ihre ganz persönlichen Momente der Ruhe und Entspannung.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Looops_Essenzen.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_FhF9yW": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Oft gestellte Fragen zu den Duftkerzen von Looops.",
+            "content": "<p><em>Was sind natürliche Duftkerzen und worauf muss ich achten?</em></p><p>Natürliche Duftkerzen bestehen aus natürlichem Wachs. Ihr Duft kommt von 100 % naturreinen ätherischen Ölen. Sie sind besser umwelt- und gesundheitsverträglich als Duftkerzen aus Paraffin und Palmöl sowie Duftkerzen mit künstlichen Duftstoffen. </p><p>_______________</p><p><em>Sind die Duftkerzen von Looops vegan?</em></p><p>Ja, die Kerzen sind vegan und natürlich auch tierversuchsfrei. Sie bestehen aus gentechnikfreiem Raps- und Sojawachs. Außerdem verwendet Looops seit jeher kein Paraffin (Erdölprodukt) und auch kein Palmwachs.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_nNjWef",
+        "content_qLBGxJ",
+        "content_FhF9yW"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Looops_Manufakur-3.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die Natur eingefangen in einer Duftkerze",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Jede Kerze wird aus pflanzlichem Wachs und 100 % naturreinen ätherischen Ölen gefertigt und besticht durch einen eleganten Holzdeckel aus gebeizter Eiche. Die Duftkerzen sind nicht nur ästhetisch ansprechend, sondern auch umweltfreundlich – dank nachhaltiger Nachfülloptionen.</p><p>Das warme Flackern der Looops-Duftkerzen schafft eine entspannte Atmosphäre, die perfekt ist, um den Alltag hinter sich zu lassen. Der sinnliche Duft und das sanfte Licht machen das Anzünden der Kerze zu einem persönlichen Ritual – ob alleine oder gemeinsam mit Ihren Liebsten. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Individuelle Duftwelten für Ihre Bedürfnisse.",
+            "content": "<p>Die Diffuser bieten fünf Duftkategorien, die auf verschiedene Bedürfnisse abgestimmt sind:</p><p><strong>Energie: </strong>Frische und belebende Düfte, ideal für Ihren Arbeitsplatz oder um sich zu fokussieren.</p><p><strong>Entspannung: </strong>Beruhigende Aromen, die Gelassenheit in Wohn- und Schlafzimmer bringen.</p><p><strong>Erdung: </strong>Warme und erdige Noten für Balance und innere Ruhe.</p><p><strong>Frohsinn: </strong>Zitrusfrische Düfte, die Leichtigkeit und Freude verbreiten.</p><p><strong>Balance: </strong>Harmonische Düfte, die ein Gefühl von Einklang und Wohlbefinden schaffen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Looops_Bergluft_DuftstaebchenBergluft-Duftstaebchen-2.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_rtjPkp": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Anwendung der Duftstäbchen.",
+            "content": "<p><strong>1.</strong> Geben Sie bis zu acht der beigelegten Papierstäbchen in den Flakon, sodass sie sich mit der Duftflüssigkeit vollsaugen können.</p><p><strong>2. </strong>Wenden Sie die Stäbchen und lassen Sie die getränkten Enden nach oben zeigen. </p><p><strong>3. </strong>Für ein langanhaltendes Dufterlebnis drehen Sie die Stäbchen gelegentlich um.</p><p><br/>Die Intensität des Dufts lässt sich individuell steuern: <br/>Je mehr Stäbchen Sie verwenden, desto intensiver wird der Duft.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Looops_Bergluft-Duftstaebchen-5.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_QdWJRg": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Perfekt für jeden Raum und nachhaltig.",
+            "content": "<p>Die Looops Diffuser sind ideal für Wohn- und Schlafzimmer, wo ein langanhaltender, aber zurückhaltender Duft gewünscht ist. Zitrus- und kräuterfrische Düfte passen besonders gut in Arbeits- und Büroräume, während einladende Aromen im Eingangsbereich für ein Gefühl von Gastfreundschaft sorgen.<br/></p><p>Wie alle Produkte von Looops bestehen auch die Diffuser aus natürlichen Zutaten, ohne synthetische Inhaltsstoffe. Die nachhaltigen Papierstäbchen und naturreinen ätherischen Öle machen sie nicht nur umweltfreundlich, sondern auch besonders verträglich.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Looops_Bergluft-Duftstaebchen-7.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_j8pwQ9": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Oft gestellte Fragen zu unseren Duftstäbchen.",
+            "content": "<p><em>Wie kann ich die Duftintensität regulieren?</em></p><p>Die Intensität des Dufts können Sie ganz einfach anpassen: Je mehr Stäbchen Sie verwenden, desto intensiver entfaltet sich der Duft. Gleichzeitig gilt: Je größer der Raum, desto mehr Stäbchen benötigen Sie. In kleinen Räumen reichen weniger Duftstäbchen aus, um eine angenehme Atmosphäre zu schaffen.</p><p>_______________</p><p><em>Wie lange halten Duftstäbchen?</em></p><p>Die Diffuser von Looops verströmen ihren angenehmen Duft in der Regel etwa zwei Monate lang. Die genaue Dauer hängt von der Anzahl der verwendeten Stäbchen und der gewählten Duftmischung ab. Düfte mit leichteren, flüssigeren ätherischen Ölen verflüchtigen sich etwas schneller als solche mit dickflüssigeren Bestandteilen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_rtjPkp",
+        "content_QdWJRg",
+        "content_j8pwQ9"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Looops_Bergluft-Duftstaebchen-4.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Diffuser – Natürlicher Raumduft für Ihr Zuhause",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Mit den Diffusern von Looops holen Sie sich eine wohltuende und einladende Atmosphäre in Ihr Zuhause. Die hochwertigen Duftstäbchen bestehen aus nachhaltigem Papier und sind mit 100 % naturreinen ätherischen Ölen angereichert. Sie sorgen für ein langanhaltendes Dufterlebnis von bis zu zwei Monaten und bringen durch ihre natürliche Aromatherapie-Wirkung Balance und Harmonie in Ihre Räume.<br/></p><p>Die Diffuser zeichnen sich durch ihre dezente, aber tiefgehende Wirkung aus. Die natürlichen Düfte entfalten sich leise und gleichmäßig, schaffen Behaglichkeit und unterstützen Ihr Wohlbefinden.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_FtNVGi": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Essenzen",
+            "content": "<p><strong>Bergamotte</strong> – Herb-süß und zitronenfrisch: Ein zitrischer Duft, der Frische und Eleganz vereint.</p><p><strong>Lavendel</strong> – Blumig-krautig und beruhigend: Der Klassiker für Gelassenheit und Ruhe.</p><p><strong>Pfefferminz</strong> – Krautig-frisch und belebend: Perfekt für klare Gedanken und neue Energie.</p><p><strong>Rosmarin</strong> – Würzig-krautig und stärkend: Ein Duft, der belebt und Fokus schafft.</p><p><strong>Wacholder</strong> – Würzig-fruchtig und holzig: Ein facettenreicher Duft für tiefe Entspannung.</p><p><strong>Zirbe</strong> – Waldig-frisch und beruhigend: Der Duft der Alpen für pure Erdung.</p><p><strong>Zitrone</strong> – Spritzig und belebend: Ein Hauch von sommerlicher Frische.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Looops_Natur.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_FtNVGi"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Looops_Manufakur-4.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Looops Essenzen",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Looops verwendet naturreine Düfte, die ausschließlich aus 100 % ätherischen Ölen bestehen. Ohne synthetische Zusätze und unverändert in ihrem pflanzlichen Ursprung entfalten diese Öle ihre wohltuende aromatherapeutische Wirkung und bringen die Kraft der Natur direkt in Ihr Zuhause.</p><p>Jede Kreation kombiniert sorgfältig ausgewählte ätherische Öle, um Stimmungen zu erzeugen, die Körper und Geist gleichermaßen ansprechen. Von belebend-frisch bis beruhigend-erdend.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_m3Lwyg"
+  ]
+}

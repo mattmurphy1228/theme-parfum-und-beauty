@@ -1,0 +1,33 @@
+.store-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.store-info__devider {
+  display: none;
+}
+
+@media screen and (min-width: 1024px) {
+  .store-info {
+    flex-direction: row;
+    padding-inline: 20px;
+    padding-block: 48px;
+    justify-content: space-between;
+    gap: 80px;
+  }
+
+  .store-info__devider {
+    display: block;
+    width: 1px;
+    background-color: var(--Medium-Grey);
+    flex-shrink: 0;
+  }
+
+  .store-info__left {
+    width: 30%;
+  }
+
+  .store-info__right {
+    width: 60%;
+  }
+}

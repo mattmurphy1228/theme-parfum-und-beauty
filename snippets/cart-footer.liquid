@@ -1,0 +1,23 @@
+<link
+  rel="preload"
+  href="{{ 'cart-bottom.css' | asset_url }}"
+  as="style"
+  onload="this.onload = null; this.rel = 'stylesheet' ; "
+>
+
+<footer class="cart-footer {% if cart.empty? %} hidden {% endif %}">
+  <div class="cart-footer__content">
+    <span class="body-black text-black">{{ 'sections.cart.headings.total' | t }}</span
+    ><span class="body-black text-black">{{ cart.total_price | money_without_trailing_zeros }}</span>
+  </div>
+  <form class="cart-footer__checkout" action="{{ routes.cart_url }}" method="post">
+    <div class="hidden">
+      {% for item in cart.items %}
+        {{ items }}
+      {% endfor %}
+    </div>
+    <button type="submit" name="checkout" value="Checkout" class="button button--black button--large">
+      {{ 'sections.cart.save_to_checkout' | t }}
+    </button>
+  </form>
+</footer>

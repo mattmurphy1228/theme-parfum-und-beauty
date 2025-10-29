@@ -1,0 +1,64 @@
+.product-info {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.product-info__vendor {
+  height: 48px;
+  object-fit: contain;
+}
+
+.product-info__review {
+  display: flex;
+  align-items: center;
+  height: 21px;
+  gap: 9px;
+}
+
+.product-info__attributes {
+  color: black;
+  font-family: "Avenir";
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+.product-info__price {
+  color: black;
+  font-family: "ClassicaPro";
+  font-size: 26px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 35px; /* 134.615% */
+  text-transform: uppercase;
+}
+
+.product-info__price-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.product-info__notes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.product-info__note {
+  display: flex;
+  gap: 16px;
+}
+
+@media screen and (min-width: 1024px) {
+  .product-info__attributes {
+    font-size: 12px;
+  }
+
+  .product-info__note {
+    gap: 24px;
+  }
+}

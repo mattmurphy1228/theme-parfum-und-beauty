@@ -1,0 +1,43 @@
+.search {
+  position: relative;
+  padding: 16px 24px;
+  background-color: white;
+  width: 100%;
+}
+
+.search__field {
+  position: relative;
+  background: var(--Light-Grey, #f7f7f7);
+  padding: 12px 24px;
+  width: 100%;
+}
+
+.search__lupe {
+  position: absolute;
+  top: 32px;
+  right: 48px;
+  vertical-align: middle;
+  pointer-events: none;
+}
+
+@media screen and (min-width: 1024px) {
+  .search {
+    padding: 0;
+    width: unset;
+  }
+
+  .search__field {
+    background: transparent;
+    padding: 16px 8px;
+    border: none;
+    border-bottom: 1px solid black;
+  }
+
+  .search__lupe {
+    position: absolute;
+    top: 20px;
+    right: 8px;
+    vertical-align: middle;
+    pointer-events: none;
+  }
+}

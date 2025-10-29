@@ -1,0 +1,164 @@
+<link
+  rel="stylesheet"
+  href="{{ 'collection-display.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'search-placeholder.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+<script defer src="{{ 'DropdownClickModule.js' | asset_url }}"></script>
+
+<script defer src="{{ 'FilterMenuMobileModule.js' | asset_url }}"></script>
+<script defer src="{{ 'FilterModule.js' | asset_url }}"></script>
+<script defer src="{{ 'FilterCollectionModule.js' | asset_url }}"></script>
+<script defer src="{{ 'FilterAndSortModule.js' | asset_url }}"></script>
+<script defer src="{{ 'ProductGridModule.js' | asset_url }}"></script>
+
+{% assign in_search_mode = false %}
+{% if search.performed %}
+  {% for filter in search.filters %}
+    {% if filter.active_values.size > 0 %}
+      {% assign in_search_mode = true %}
+    {% endif %}
+    {% if filter.type == 'price_range' %}
+      {% if filter.min_value.value != '' and filter.max_value.value != '' %}
+        {% assign in_search_mode = true %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+  {% if in_search_mode or search.results_count > 0 %}
+    {% assign in_search_mode = true %}
+  {% endif %}
+{% endif %}
+
+{% if search.performed and in_search_mode %}
+  <filter-and-sort>
+    <section class="page-width collection-display">
+      <h2 class="h2 text-black collection-display--search__heading">
+        {{ 'templates.search.title' | t }}: {{ search.terms }}
+      </h2>
+      <div class="collection-display__content">
+        <div class="collection-display__left-side">
+          {% render 'filter-collection', filters: search.filters, radio: 'desktop' %}
+        </div>
+        <div class="collection-display__right-side">
+          <div class="collection-display__header">
+            <button class="collection-display__filter-opener js-collection-display__filter-opener">
+              {% render 'icon-filter' %}
+              <span class="body-light text-black">{{ 'products.facets.filter_button' | t }}</span>
+            </button>
+            <dialog class="js-mobile-filter-menu base-dialog slide-in mobile-filter-menu">
+              {% render 'filter-collection', filters: search.filters, radio: 'mobile' %}
+            </dialog>
+            <span class="body-light text-black collection-display__amount">
+              {{- search.results_count }}
+              {{ 'templates.search.products' | t -}}
+            </span>
+            <dropdown-click class="dropdown--click js-sorting-dropdown">
+              {%- assign sort_by = search.sort_by -%}
+              <div class="dropdown-head--click js-collection-grid-sort" data-sort-option="{{ sort_by }}">
+                {% for option in search.sort_options %}
+                  {% if option.value == sort_by %}
+                    {% assign sort_by = option.name %}
+                  {% endif %}
+                {% endfor %}
+                <span class="body-light text-black">{{ sort_by }}</span>
+                <picture>
+                  <img
+                    src="{{ 'icon-arrowDown.svg' | asset_url}}"
+                    width="20"
+                    height="20"
+                    alt="arrow-for-dropdown"
+                    class="contain"
+                  >
+                </picture>
+              </div>
+              <div class="dropdown-content--click">
+                {% for sorting in search.sort_options %}
+                  {% if sorting.name != sort_by %}
+                    <button class="dropdown-item" data-sort-option="{{ sorting.value }}">
+                      <span class="body-light text-black">{{ sorting.name }}</span>
+                    </button>
+                  {% endif %}
+                {% endfor %}
+              </div>
+              <div class="dropdown-overlay hidden"></div>
+            </dropdown-click>
+          </div>
+          {% render 'collection-grid', search: search %}
+        </div>
+      </div>
+    </section>
+  </filter-and-sort>
+{% else %}
+  <section class="search-placeholder page-width">
+    <div class="search-placeholder__header">
+      <h1 class="h1 text-black">{{ section.settings.heading }}</h1>
+      <span class="body-light text-black">{{ section.settings.subheading }}</span>
+    </div>
+
+    <div class="search-placeholder__cards">
+      {% for collection in section.settings.placeholder_collections %}
+        <article class="search-placeholder__card">
+          <picture class="search-placeholder__card-image">
+            {{ collection.featured_image | image_url: width: 1000 | image_tag: class: 'cover' }}
+          </picture>
+          <div class="search-placeholder__card-content">
+            <h2 class="h2 text-black">{{ collection.title }}</h2>
+            {% if collection.description != blank %}
+              <div class="body-light text-black search-placeholder__description">
+                {{ collection.description }}
+              </div>
+            {% endif %}
+            <a href="#" class="button button--black button--small button--no-stretch search-placeholder__margin-top">
+              {{- section.settings.btn_text -}}
+            </a>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Search Display",
+  "settings": [
+    {
+      "type": "text",
+      "label": "Heading",
+      "id": "heading",
+      "default": "Ihre Suche war nicht erfolgreich?"
+    },
+    {
+      "type": "text",
+      "label": "Subheading",
+      "id": "subheading",
+      "default": "Schauen Sie sich gern in unserem Shop um!"
+    },
+    {
+      "type": "text",
+      "label": "Button Text",
+      "id": "btn_text",
+      "default": "zur kategorie"
+    },
+    {
+      "type": "collection_list",
+      "limit": 6,
+      "id": "placeholder_collections",
+      "label": "Platzhalter collections",
+      "info": "Wenn die suche unerfolgreich war, werden diese Kollektionen angezeigt."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Search Display"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,177 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_kbfXYh": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": true,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Kilian_Paris.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Kilian Paris",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>KILIAN HENNESSY is constantly creating surprising products that epitomise the highest level of sophistication and timeless luxury.<br/><br/>KILIAN PARIS began in 2007 with a body of ten vibrant fragrances that celebrated life's most amazing dualities. Today, KILIAN PARIS offers a menu of fragrances in five olfactory families - The Fresh, The Narcotics, The Cellars, The Smokes and The Liquors.</p>",
+        "verlinkung": "none",
+        "btn_text": "Jetzt entdecken",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "featured_collection_D6G3K3": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "is_vendor_collection": true,
+        "heading": "Trending now",
+        "sub_text": "",
+        "collection_list": [
+          "frauen",
+          "funkelnd",
+          "herren",
+          "frontpage",
+          "hubsch"
+        ]
+      }
+    },
+    "collection_display_Lk9HKw": {
+      "type": "collection-display",
+      "settings": {
+        "custom_collection": ""
+      }
+    },
+    "image_with_text_z6hjgF": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Byredo-Blanche-Collection.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Der Duft von Frische und Wohlgefühl",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Blanche Kollektion von Byredo ist eine Ode an den Duft der Frische. Sie fängt die Atmosphäre ein, die entsteht, wenn man sich in frisch gewaschene Bettwäsche hüllt oder wenn der Duft von sauberer, getrockneter Wäsche die Luft erfüllt. Blanche ist nicht nur ein Duft, sondern ein Gefühl von Reinheit und Wohlgefühl, das die Sinne umschmeichelt. Der zarte Duft von Aldehyden verschmilzt mit der Eleganz von Rosen, während die Basisnoten von Sandelholz und Moschus eine subtile Intimität verleihen. Diese perfekt komponierte Mischung weckt Erinnerungen an das Gefühl von reiner Haut und sanften Berührungen.</p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_4Fzbbd": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_k8CTx8": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Blanche Absolu de Parfum: Eine luxuriöse Neuinterpretation von Byredos Klassiker",
+            "content": "<p>Blanche Absolu de Parfum ist ideal für all jene, die sich eine intensivere Version von Byredos ikonischem Duft wünschen – perfekt für besondere Anlässe oder als luxuriöse Wahl für den Alltag. Der neu gestaltete Flakon ergänzt die texturierte Tiefe des Duftes und ist inspiriert von traditionellen japanischen Holzbrenntechniken. Der haptische Verschluss und der edel gestaltete Zerstäuber, verziert mit goldenen und silbernen Ringen, bilden einen edlen Kontrast zu den natürlichen Formen des Flakons und symbolisieren das kunstvolle Zusammenspiel von Handwerkskunst und Emotion.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_k8CTx8"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Byredo-Blanche-Absolu-Parfum.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Byredo - Blanche Absolu de Parfum",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Das <a href=\"/products/blanche-absolu-de-parfum\" title=\"Blanche Absolu de Parfum\"><strong>Byredo Blanche Absolu de Parfum</strong></a> ist eine intensivere, raffiniertere Interpretation des Originals. Es verführt mit einer klaren Duftkomposition, die treu zu den wesentlichen Elementen des Blanche Parfums bleibt. Die Aldehyd-Komposition tritt deutlicher hervor und verstärkt die Präsenz von Moschus. Eine blumige Herznote wird durch schwarzen Pfeffer in der Kopfnote und reichhaltige Amber Wood Noten ergänzt, die dem Duft zusätzliche Tiefe verleihen. Der perfekte Kontrast zwischen Reinheit und Stärke – ein olfaktorisches Eintauchen in eine tröstende Umarmung.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_nUX9RV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_DC7mDt": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Eine Hommage an Reinheit und klassische Schönheit",
+            "content": "<p>„Wie der Name vermuten lässt, ist Blanche aus meiner Wahrnehmung der Farbe Weiß heraus entstanden. Zum ersten Mal habe ich einen Duft für eine ganz bestimmte Person komponiert. Ich wollte ihre unschuldige und makellose Seite mit einem Parfum einfangen, das nahezu transparent ist. Blanche ist zudem eine Hommage an die klassische Schönheit. Der Duft besitzt eine reine und schlichte Struktur, kombiniert mit einer ausgeprägten Persönlichkeit.“ - Ben Gorham, Gründer von Byredo.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Byredo-Founder.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_DC7mDt"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#FFFFFF",
+        "main_image": "shopify://shop_images/Byredo-Gel-Douche.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Blanche Duschgel",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Das Blanche Duschgel von Byredo ist mehr als nur ein Reinigungserlebnis – es ist eine verwöhnende Verwischung von Frische und Luxus. Die sanfte Formel reinigt Ihre Haut gründlich, während sie sie gleichzeitig mit Feuchtigkeit versorgt und den subtilen, langanhaltenden Blanche Duft hinterlässt. Die Kombination aus reinigenden und pflegenden Inhaltsstoffen sorgt dafür, dass Ihre Haut nicht nur sauber, sondern auch weich und geschmeidig bleibt. Erleben Sie die Frische und Eleganz von Blanche in Ihrer täglichen Pflegeroutine und genießen Sie das Gefühl von Luxus schon bei der Dusche.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "featured_collection_fbYEd4": {
+      "type": "featured-collection",
+      "settings": {
+        "is_vendor_collection": true,
+        "heading": "Ihr Parfum-Online-Shop für Damen und Herren – exklusive Nischendüfte trägt jeder gern",
+        "sub_text": "<p>Parfum und Beauty sind unsere Passion. Deshalb sind wir stets auf der Suche nach innovativen Parfümeuren:innen und ihren einzigartigen Kreationen, um sie Ihnen aus erster Hand zu präsentieren. Ob leichtes Eau de Toilette, ein langanhaltendes Eau de Parfum oder ein opulenter Oud-Duft, jeder Duft hat seine eigene Spezialität. Als kleine Inspiration stellen wir Ihnen im Folgenden ein paar unserer exklusivsten Marken an Nischendüften für Damen und Herren vor:</p>",
+        "collection_list": [
+          "damen-parfum",
+          "herren-parfum",
+          "unisexduefte"
+        ]
+      }
+    },
+    "text_collection_LApeX4": {
+      "type": "text-collection",
+      "settings": {
+        "heading": "Luxus- und Nischenparfums! Was macht sie so einzigartig?",
+        "main_text": "<p>Purer Luxus ist kein selbstverständliches Gut. Darauf basiert auch das Konzept von Nischendüften, die für gerade jenen Luxus bekannt sind. Die exklusiven Duftkompositionen bestehen jeweils aus handverlesenen Ingredienzen, wobei die Kreationen allein den Visionen des Parfümeurs entspringen. Die besonderen Zusammenstellungen sind quasi einzigartige Schöpfungswerke, die es nur in limitierten Stückzahlen gibt.</p>",
+        "youtube_video": ""
+      }
+    }
+  },
+  "order": [
+    "image_with_text_kbfXYh",
+    "featured_collection_D6G3K3",
+    "collection_display_Lk9HKw",
+    "image_with_text_z6hjgF",
+    "image_with_text_4Fzbbd",
+    "image_with_text_nUX9RV",
+    "featured_collection_fbYEd4",
+    "text_collection_LApeX4"
+  ]
+}

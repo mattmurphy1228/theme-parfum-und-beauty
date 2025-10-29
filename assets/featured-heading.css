@@ -1,0 +1,32 @@
+.featured-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.featured-heading__date,
+.featured-heading__tagline {
+  align-self: flex-start;
+}
+
+.featured-heading__tagline--center {
+  align-self: center;
+}
+
+.featured-heading__date {
+  margin-bottom: 4px;
+}
+
+.featured-heading__tagline {
+  margin-bottom: 16px;
+}
+
+@media (min-width: 1024px) {
+  .featured-heading__date {
+    margin-bottom: 8px;
+  }
+
+  .featured-heading__tagline {
+    margin-bottom: 24px;
+  }
+}

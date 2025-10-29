@@ -1,0 +1,13 @@
+<link
+  rel="stylesheet"
+  href="{{ 'default-page.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="default-page page-width">
+  <h1 class="h1 text-black text--center">{{ page.title }}</h1>
+  <div class="default-page__content richtext">
+    {{ page.content }}
+  </div>
+</section>

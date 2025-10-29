@@ -1,0 +1,81 @@
+<style>
+  .magazine-hero {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px;
+    background: #000000;
+  }
+
+  @media (min-width: 1024px) {
+    .magazine-hero {
+      gap: 24px;
+      padding: 48px 20px;
+    }
+  }
+  .button-group {
+    display: flex;
+    gap: var(--gap, 16px);
+    flex-wrap: wrap;
+    justify-content: var(--justify-content, flex-start);
+  }
+
+  .cover-story {
+    padding-block-end: 24px;
+  }
+
+  @media screen and (min-width: 1024px) {
+    .cover-story {
+      padding: 48px 20px;
+      background: var(--Light-grey, #f7f7f7);
+    }
+  }
+  .blog-hero {
+    padding-block: 24px;
+  }
+
+  @media screen and (min-width: 1024px) {
+    .blog-hero {
+      padding-block: 48px;
+      padding-inline: 20px;
+    }
+  }
+
+  .card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+    padding-inline: 24px;
+    max-width: 1000px;
+  }
+
+  .card-content__date-author-badge-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+  }
+
+  .card-content__badge-tagline-wrapper {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+  }
+
+  @media screen and (min-width: 1024px) {
+    .card-content__date-author-badge-wrapper {
+      flex-direction: row;
+      justify-content: space-between;
+      align-self: stretch;
+    }
+
+    .card-content {
+      padding-inline: 0;
+    }
+
+    .card-content--blog-hero .card-content__date-author-badge-wrapper {
+      flex-direction: column;
+    }
+  }
+</style>

@@ -1,0 +1,62 @@
+.stwi {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-bottom: 24px;
+}
+
+.stwi__image {
+  width: 100%;
+  aspect-ratio: 16/11;
+}
+
+.stwi__content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-inline: 24px;
+  text-align: center;
+  align-items: center;
+}
+
+.stwi__signature {
+  color: var(--Neutrals-Black, #000);
+  text-align: center;
+  font-family: "Northwell";
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 1.6px;
+}
+
+@media screen and (min-width: 768px) {
+  .stwi {
+    flex-direction: row;
+    gap: 64px;
+    padding-inline: 20px;
+    padding-block: 48px;
+    align-items: center;
+  }
+
+  .stwi__image {
+    aspect-ratio: unset;
+    flex: 1;
+  }
+
+  .stwi__content {
+    flex: 1;
+    gap: 24px;
+    padding-inline: 0px;
+    text-align: unset;
+    align-items: flex-start;
+  }
+
+  .stwi__signature {
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 50px; /* 125% */
+    letter-spacing: 2px;
+  }
+}

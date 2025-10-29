@@ -1,0 +1,267 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Baobab_All_Seasons_1._Zusammenfassung.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "portrait",
+        "heading": "BAOBAB COLLECTION",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p><strong>Design-Raumdüfte von Baobab COLLECTION: Ein zeitloser Genuss für ein schönes Zuhause</strong><br/><br/>Eine afrikanische Savanne getaucht in das rotgoldene Licht eines überwältigend-schönen Sonnenuntergangs. In diesem idyllischen Szenario erhebt sich majestätisch und stolz ein 25 m hoher <strong>Baobab</strong>.</p><p>Benannt nach dem <strong>afrikanischen Affenbrotbaum</strong>, Baobab entspringt die Leidenschaft der Nischenmarke Baobab COLLECTION der besonderen <strong>Ästhetik und Anmut </strong>dieser mächtigen Bäume Afrikas. Die imposante Größe sowie die ungewöhnliche Erscheinung inspirierten die belgische Gründerin von Baobab COLLECTION zu den <strong>außergewöhnlich großen und originellen Kerzendesigns</strong>.</p><p>Ihre besonderen Raumdüfte in Form von Diffusern und formschönen Duftkerzen passen in jedes Zuhause und veredeln jeden Raum mit den exotischen Düften und Designs.</p><p>Verzichten auch Sie nicht auf die<strong>wilde Schönheit des afrikanischen Kontinents</strong>mit den besonderen Duftkerzen der einzigartigen Nischenmarke Baobab COLLECTION.<strong>Erfreuen Sie sich an einer großen Auswahl an einmaligen Raumdüften von Baobab COLLECTION.</strong></p><p>Jetzt bei DASPARFUM & Beauty online shoppen: Die 6 Kollektionen von Baobab COLLECTION –<strong>Pearls, Les Exclusives, Stones, Nirvana, All Seasons und Les Prestigieuses</strong>.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/baobab",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+
+        ],
+        "collection": "baobab",
+        "take_collection_data": true,
+        "heading": "",
+        "upper_heading": "ENTDECKEN SIE JETZT",
+        "description": ""
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Ihren Werten bleibt die Marke dabei stets treu. Sie fördern besondere <strong>Handwerksqualitäten</strong> und spiegeln das bei der Auswahl ihrer Rohstoffe und Produktionsverfahren wider. Alle Luxuskerzen und Premium-Duftverteiler sind Unikate in der Fertigung und werden mit dem <strong>Wahrzeichen der Marke</strong> versehen: eine Schleife aus einem edlen schwarzen Band.</p><p>Originell und zugleich modern wecken die besonderen Designs der belgischen Nischenmarke Baobab COLLECTION <strong>weltweit Aufmerksamkeit</strong> – darunter auch die von Innenarchitekten und Parfumliebhabern. Die besonders kunstvolle Kombination aus olfaktorischen Erlebnissen mit atemberaubenden Designobjekten schaffen eine einzigartige Identität der Nischenmarke Baobab COLLECTION.</p><p>Über die ganze Welt verteilt – von Brüssel, nach London bis nach Antwerpen – die einzigartige Nischenmarke für Duftkerzen und Raumdüfte ist weltweit gefragt. Was Baobab COLLECTION so besonders macht? <strong>Das Streben nach höchster Qualität</strong> führt sie an die verschiedensten Orte der Welt und trägt das Beste aus allen Erlebnissen zusammen.</p><p>Lassen auch Sie sich von den Weltenbummler-Geschichten der <strong>besonderen Unikate von Baobab COLLECTION</strong> begeistern und bestellen Sie sie online bei DASPARFUM & Beauty. <strong>Mehr Komfort und Zufriedenheit mit schönen Luxusstücken im eigenen Interieur</strong>.</p><p><strong>Fun Fact</strong>: Der Namensgeber der besonderen Nischenmarke für Raumdüfte und Duftkerzen ist ein wahres Allround-Talent. Die Blätter des Affenbrotbaumes Baobab helfen bei zahlreichen Infektionskrankheiten wie Asthma, Zahnschmerzen, Fieber und Entzündungen des Magen-Darm-Traktes. Auch seine Samen haben eine heilende Wirkung: sie stärken Herz und Leber.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Baobab_Les_Exclusives_2._Markenportrait.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "MARKENPORTRAIT",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Afrikanischer Flair x belgischer Stil – die Geburt von zeitlosen Raumduft-Designs mit Baobab COLLECTION</strong><br/><br/>Seit 2002 bereichert uns Valerie Bietlot, die Gründerin von Baobab COLLECTION, mit einzigartigen Designs, inspiriert von der <strong>außerordentlichen Landschaft Tansanias</strong>. Reich an intensiver Farbenpracht und besonderen Düften ist der afrikanische Kontinent das ideale Vorbild.</p><p>Die afrikanischen Inspirationen verwandelt die Gründerin in ihrer Heimat Belgien, der Stadt für schicke und minimalistische Deko-Objekte, in <strong>elegante Kunstobjekte, die in jedes Zuhause passen</strong>. Mit Baobab COLLECTION erfreuen Sie sich nicht nur an besonderen Raumdüften. Die luxuriösen Duftkerzen und Diffuser nehmen Sie mit auf eine Sinnesreise – ein Erlebnis voller Ästhetik und Olfaktorie.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<ul><li><strong>DEUTSCHLAND:</strong> Das Wachs aller Baobab COLLECTION Duftkerzen besteht aus <strong>Mineralwachs</strong> (Paraffin). Dieses weist eine überdurchschnittlich gute Brennqualität auf und wurde aufgrund dieser Eigenschaft ausgewählt. Die Dochte der besonderen Baobab Duftkerzen bestehen aus ägyptischer Baumwolle aus Deutschland.</li><li><strong>GRASSE:</strong> Die <strong>einzigartigen Düfte</strong> der Raumdüfte von Baobab COLLECTION werden alle in der Welthauptstadt für Parfum persönlich kreiert – Grasse.</li><li><strong>BELGIEN:</strong> Die Duftkerzen und Duftverteiler von Baobab COLLECTION selbst werden im Stilbüro der Marke entworfen. Belgien ist wohlgemerkt bekannt für seine besonders <strong>kreativen Schöpfungen</strong> aus dem Bereich der Dekoration für ein schönes Zuhause.</li></ul>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_37KtEx": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Clean, stilvoll, elegant: Baobab COLLECTION verschönert jedes Zuhause",
+            "content": "<p>Somit vereinen alle Kunstwerke von Baobab COLLECTION gleich zwei imposante Vorteile: <strong>Duft und Ästhetik für ein schönes Heim</strong>.</p><p>Die handgefertigten Dekorationsobjekte werden von den besten europäischen Kunsthandwerkern in den Ateliers der Nischenmarke <strong>von Hand gegossen</strong>. Dies benötigt nämlich ein gewisses Know-how: Mehrere Gießphasen gewährleisten ein <strong>gleichmäßiges Abbrennen</strong> und ein <strong>qualitativ hochwertiges Produkt</strong>.</p><p>Die puristischen Verpackungen, clean und stilvoll werden in Belgien, der Heimat der Nischenmarke Baobab COLLECTION entworfen und gefertigt.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_mr3tVA": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Was steckt in den Luxuskerzen von Baobab COLLECTION?",
+            "content": "<p>Zu <strong>90 % aus reinstem Paraffin</strong>besteht das Wachs aller Baobab Luxuskerzen. Die hochgradige Raffinierung des Kerzenwachses extrahiert so viele schädliche Stoffe wie möglich, um Ihnen ein gesundes Dufterlebnis zu bescheren. Baobab COLLECTION ließ eine Studie von einem unabhängigen, zertifizierten Labor durchführen, das bestätigte, dass<strong>beim Abbrennen der Baobab Duftkerzen keine giftigen Stoffe wie Benzol, Formaldehyd und Acrolein freigesetzt werden</strong>. Das Abbrennen geht bei Duftkerzen von Baobab COLLECTION sogar langsamer von statten, sodass Sie lange Freude an Ihrer Luxusduftkerze haben.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_37KtEx",
+        "content_mr3tVA"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/augustinus-bader-wirkstoffe-1097px.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Wirkstoffe & Verarbeitung",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Duftkerzen von Baobab COLLECTION: ein europäisches Kunsthandwerk der Extraklasse</strong><br/><br/>Für die feinen Formulierungen der stilvollen Duftkerzen und Raumdüfte bezieht Baobab COLLECTION<strong>alle Rohstoffe aus Europa</strong>.</p><ul><li><strong>POLEN</strong>: Die <strong>mundgeblasenen Kerzengläser</strong> lässt die belgische Nischenmarke in Polen anfertigen. Polen als Land voller Glashandwerkskünstler sichert damit die hohen Standards und Werte die Baobab COLLECTION vertritt. Das Design vereint die afrikanischen Inspirationen mit dem belgischen Purismus – elegant, modern und zeitlos fallen die Raumdüfte und Kerzen ins Auge.</li></ul>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "1.",
+            "heading": "Pearls",
+            "content": "<p>Die Pearls Kollektion besticht mit besonderer <strong>Anmut und Eleganz</strong>. In der kleinsten Edition Max One, die es bei Baobab COLLECTION selbst nicht mehr zu kaufen gibt, setzen die Duftkerzen feine Akzente in schwarz-weiß und rosa-weiß. <a href=\"/products/max-one-white-pearls\" title=\"Max One White Pearls\">White Pearls</a> beinhaltet die Duftnoten von weißem Moschus und blumigen Jasmin. Black Pearl vereint die schwarze Rose mit einem Hauch Ingwer.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_DDhimh": {
+          "type": "content",
+          "settings": {
+            "count": "2.",
+            "heading": "Les Exclusives",
+            "content": "<p>Die Max One und Max 10 Platinum Duftkerzen sowie der Platinum Lodge Fragrance aus der Kollektion Les Exclusives sind an Exklusivität kaum zu überbieten. Der starke metallische Glanz in einem hellen Platin wirkt äußerst zeitlos und modern. Die frischen Grapefruit-Noten vermischen sich mit den tiefen von Ambra und ergeben ein sinnliches Dufterlebnis.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_zJemWD": {
+          "type": "content",
+          "settings": {
+            "count": "3.",
+            "heading": "Stones",
+            "content": "<p>Die Duftkerzen und Mini Totem-Diffuser der Stones Kollektion bestechen mit Erdtönen, Marmor-Strukturen und einer soliden Ästhetik. Marble mit herben Lederakzenten, feiner Tuberose und Beeren riecht fruchtig-aromatisch. Lazuli hingegen ist sehr blumig und sinnlich durch Kardamom, Fleur de Sel, Moschus und einer frischen Brise Meeressalz. Genießen Sie den geheimnisvoll, aquatischen Duft von <a href=\"/products/max-10-stones-lazuli\" title=\"Max 10 Stones Lazuli\"><span style=\"text-decoration:underline\">Max 16 Stones Lazuli </span></a>und dem <a href=\"/products/totem-stones-marble-luxury-bottle-diffuser-mini\" title=\"Totem Stones Marble Luxury Bottle Diffuser Mini\"><span style=\"text-decoration:underline\">Totem Stones Marble Mini-Diffuser</span></a>, der in schöner Geschenkbox geliefert wird.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_7jymgm": {
+          "type": "content",
+          "settings": {
+            "count": "4.",
+            "heading": "Nirvana",
+            "content": "<p>Mundgeblasen und von Hand gefüllt verzaubern die Duftkerzen Holy aus der Nirvana-Kollektion<span style=\"text-decoration:underline\"> </span>mit Braun- und Safrantönen. Das gefärbte Glas wird außerdem von blauen Farben unterbrochen und schafft eine frische und gleichzeitig besinnliche Atmosphäre in Ihren Räumen. Entdecken Sie die stolze Max 16 Holy Duftkerze von Baobab Collection und kaufen Sie das großartige Accessoire online bei DASPARFUM & Beauty.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_fMhWC7": {
+          "type": "content",
+          "settings": {
+            "count": "5.",
+            "heading": "All Seasons",
+            "content": "<p>Die All Seasons Kollektion besticht mit schlichter Einfachheit. Sanfte Wachsfarben unterstreichen die angenehmen Düfte und veredeln Ihre Räume auf dezente Art und Weise. Serengeti Plains mit verführerischer Rose und Bergamotte sowie White Rhino mit Noten von Sandelholz und Vetiver greifen die alljährliche Schönheit des afrikanischen Kontinents auf.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_jjfagm": {
+          "type": "content",
+          "settings": {
+            "count": "6.",
+            "heading": "Les Prestigieuses",
+            "content": "<p>Die Kerzen mit Prestige: Bei DASPARFUM & Beauty erhalten Sie online zu kaufen die Encre de Chine Duftkerze in sanftmütigem Schwarz. Ebenso sanft und betörend wirkt der Duft aus feinen Noten der Jasminblüte und sinnlichem Ebenholz. Erlangen Sie Prestige mit Baobabs Max 10 Encre de Chine und dem passenden <a href=\"/products/lodge-fragrance-encre-de-chine\" title=\"Lodge fragrance Encre de Chine\"><span style=\"text-decoration:underline\">Lodge Fragrance Encre de Chine</span></a>.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_bAYiEn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Kerzen der Kollektionen gibt es in verschiedenen Größen bei DASPARFUM & Beauty:",
+            "content": "<ul><li>Max One, 190 g mit 1 Docht & einer erwarteten Brenndauer von bis zu 30 Stunden</li><li>Max 10, 500 g mit 4 Dochten & einer erwarteten Brenndauer von bis zu 60 Stunden</li><li>Max 16, 1,1 kg mit 4 Dochten & einer erwarteten Brenndauer von bis zu 150 Stunden</li></ul><p>Und auch die Diffuser gibt es entweder als Mini Diffuser (250 ml) oder als Lodge Fragrance mit 500 ml.</p><p>Baobab COLLECTION informiert Sie auf ihrer Seite <a href=\"https://www.baobabcollection.com/de/content/6-Die-Kunst-des-Brennens\" title=\"„Die Kunst des Brennens“\"><span style=\"text-decoration:underline\">„Die Kunst des Brennens“</span></a> sehr ausführlich über die <strong>richtige Pflege und Nutzung Ihrer Luxuskerze</strong>. So steht dem Vergnügen nichts mehr im Weg. Die richtige Handhabung ist auch in jedem Produkt von Baobab COLLECTION beigelegt.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_DDhimh",
+        "content_zJemWD",
+        "content_7jymgm",
+        "content_fMhWC7",
+        "content_jjfagm",
+        "content_bAYiEn"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Baobab_Nirvana_4._Anwendung.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "ANWENDUNG",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Baobab COLLECTION: Das sind die 6 Kollektionen der Nischenmarke für Raumdüfte</strong><br/><br/>Der Facettenreichtum der Duftkerzen und Diffuser von Baobab COLLECTION hinsichtlich Design und Duft lässt jeden Raum auf eigene Art und Weise erstrahlen.<strong>Lernen Sie die besonderen Kollektionen von Baobab COLLECTION kennen, die Sie online bei DASPARFUM & Beauty kaufen können:</strong></p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_jM999U": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Baobab_Pearls_5._Pressestimmen.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Pressestimmen",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>exklusiv münchen.de</strong><em><br/></em><em><strong>„</strong></em><em>Wenn Kerzen mehr können als nur duften!</em><em><strong>“</strong></em><br/><a href=\"https://www.exklusiv-muenchen.de/wohnen/baobab-macht-duftkerzen-zu-stilvollen-wohnaccessoires-49894\" title=\"https://www.exklusiv-muenchen.de/wohnen/baobab-macht-duftkerzen-zu-stilvollen-wohnaccessoires-49894\">Zur Rezension</a><br/><br/><strong>Sara Bow</strong><br/><em>„Ich bekomme ständig von meinem Besuch Komplimente für meinen Raumduft, was nur für die Kerze spricht.“</em><br/><a href=\"https://sarabow.de/baobab-collection-pearls-emerald-kerze/\" title=\"https://sarabow.de/baobab-collection-pearls-emerald-kerze/\">Zur Rezension</a></p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_jM999U"
+  ]
+}

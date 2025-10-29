@@ -1,0 +1,76 @@
+<link
+  rel="stylesheet"
+  href="{{ 'default-pagination.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% comment %}
+  paginate,
+  scroll_to_section
+{% endcomment %}
+{% assign scroll_to = '' %}
+{% if scroll_to_section != blank %}
+  {% assign scroll_to = '#' | append: scroll_to_section %}
+{% endif %}
+
+<div class="default-pagination">
+  {% if paginate.current_page == 1 %}
+    <div class="default-pagination__first-page">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="12" viewBox="0 0 13 12" fill="none">
+        <path d="M12.2363 0.691162L6.97266 5.95312L12.2363 11.2151" stroke="grey" stroke-width="1.5"/>
+        <path d="M7.23633 0.691162L1.97266 5.95312L7.23633 11.2151" stroke="grey" stroke-width="1.5"/>
+      </svg>
+    </div>
+    <div class="default-pagination__previous">
+      <svg xmlns="http://www.w3.org/2000/svg" width="8" height="12" viewBox="0 0 8 12" fill="none">
+        <path d="M6.5 0.691162L1.23633 5.95312L6.5 11.2151" stroke="grey" stroke-width="1.5"/>
+      </svg>
+    </div>
+  {% else %}
+    <a href="{{ paginate.parts.first.url }}{{ scroll_to }}" class="default-pagination__first-page js-pagination-link">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="12" viewBox="0 0 13 12" fill="none">
+        <path d="M12.2363 0.691162L6.97266 5.95312L12.2363 11.2151" stroke="black" stroke-width="1.5"/>
+        <path d="M7.23633 0.691162L1.97266 5.95312L7.23633 11.2151" stroke="black" stroke-width="1.5"/>
+      </svg>
+    </a>
+    <a href="{{ paginate.previous.url }}{{ scroll_to }}" class="default-pagination__previous js-pagination-link">
+      <svg xmlns="http://www.w3.org/2000/svg" width="8" height="12" viewBox="0 0 8 12" fill="none">
+        <path d="M6.5 0.691162L1.23633 5.95312L6.5 11.2151" stroke="black" stroke-width="1.5"/>
+      </svg>
+    </a>
+  {% endif %}
+
+  <span>
+    {{ 'general.pagination.page_label' | t }}
+    {{ paginate.current_page }}
+    {{ 'general.pagination.of' | t }}
+    {{ paginate.pages }}
+  </span>
+
+  {% if paginate.current_page == paginate.pages %}
+    <div class="default-pagination__next">
+      <svg xmlns="http://www.w3.org/2000/svg" width="8" height="12" viewBox="0 0 8 12" fill="none">
+        <path d="M1.5 11.2151L6.76367 5.95312L1.5 0.691162" stroke="grey" stroke-width="1.5"/>
+      </svg>
+    </div>
+    <div class="default-pagination__last-page">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="12" viewBox="0 0 13 12" fill="none">
+        <path d="M0.763672 11.2151L6.02734 5.95312L0.763672 0.691162" stroke="grey" stroke-width="1.5"/>
+        <path d="M5.76367 11.2151L11.0273 5.95312L5.76367 0.691162" stroke="grey" stroke-width="1.5"/>
+      </svg>
+    </div>
+  {% else %}
+    <a href="{{ paginate.next.url }}{{ scroll_to }}" class="default-pagination__next js-pagination-link">
+      <svg xmlns="http://www.w3.org/2000/svg" width="8" height="12" viewBox="0 0 8 12" fill="none">
+        <path d="M1.5 11.2151L6.76367 5.95312L1.5 0.691162" stroke="black" stroke-width="1.5"/>
+      </svg>
+    </a>
+    <a href="{{ paginate.parts.last.url }}{{ scroll_to }}" class="default-pagination__last-page js-pagination-link">
+      <svg xmlns="http://www.w3.org/2000/svg" width="13" height="12" viewBox="0 0 13 12" fill="none">
+        <path d="M0.763672 11.2151L6.02734 5.95312L0.763672 0.691162" stroke="black" stroke-width="1.5"/>
+        <path d="M5.76367 11.2151L11.0273 5.95312L5.76367 0.691162" stroke="black" stroke-width="1.5"/>
+      </svg>
+    </a>
+  {% endif %}
+</div>

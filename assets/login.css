@@ -1,0 +1,39 @@
+.login {
+  padding: 24px;
+  padding-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  max-width: 600px;
+  overflow: hidden;
+}
+
+.login__forgor {
+  padding-top: 40px;
+  opacity: 0;
+  max-height: 0;
+  transition: all 1s;
+}
+
+.login__header {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.login__register-reminder {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+@media screen and (min-width: 1024px) {
+  .login__register-reminder {
+    display: inline-flex;
+    flex-direction: row;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+  }
+}

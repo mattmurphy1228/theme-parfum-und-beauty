@@ -1,0 +1,137 @@
+<link
+  rel="stylesheet"
+  href="{{ 'image-with-text.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'meta-twi.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'ImageWithTextModule.js' | asset_url }}"></script>
+
+{% if collection.metafields.custom.text_with_image_list != blank
+  or collection.metafields.custom.featured_text_with_image != blank
+  and section.settings.is_featured
+%}
+  <section
+    class="meta-twi"
+    {% if collection.metafields.custom.vendor_color != blank and section.settings.is_featured %}
+      style="--meta-iwt-background-color: {{ collection.metafields.custom.vendor_color }};"
+    {% else %}
+      style="--meta-iwt-background-color: #FFFFFF"
+    {% endif %}
+  >
+    <div class="meta-twi__container page-width">
+      {% if section.settings.is_featured %}
+        {% if collection.metafields.custom.featured_text_with_image != blank %}
+          {% assign twi_item = collection.metafields.custom.featured_text_with_image.value %}
+          {% assign image_class = 'image-with-text__image' %}
+          {% assign main_class = 'image-with-text' %}
+          {% assign text_class = 'image-with-text__text' %}
+
+          <text-with-image class="meta-twi">
+            <article class="{{ main_class }} meta-twi__no-padding">
+              <picture class="{{ image_class }}">
+                {{ twi_item.image | image_url: width: 1028 | image_tag: class: 'cover' }}
+              </picture>
+              <div class="{{ text_class }}">
+                <h2 class="h2 text-black">
+                  {{ twi_item.heading }}
+                </h2>
+                <div class="body-light text-black richtext">
+                  {{ twi_item.content | metafield_tag }}
+                </div>
+                {% if twi_item.read_further_text != blank %}
+                  <button class="button button--underline button--small image-with-text__text--align-start js-twi-weiterlesen-btn">
+                    {{ 'misc.read_more' | t }}
+                  </button>
+                {% endif %}
+              </div>
+            </article>
+            {% if twi_item.read_further_text != blank %}
+              <ul class="image-with-text__hidden-content js-twi-hidden-content">
+                {% assign further_text = twi_item.read_further_text | metafield_tag %}
+                {% render 'list-item', contentText: further_text %}
+              </ul>
+            {% endif %}
+          </text-with-image>
+        {% endif %}
+      {% else %}
+        {% for twi_item in collection.metafields.custom.text_with_image_list.value %}
+          {% assign image_class = 'image-with-text__image image-with-text__no-padding-top image-with-text__no-padding-bottom' %}
+          {% assign main_class = 'image-with-text' %}
+          {% assign text_class = 'image-with-text__text' %}
+
+          {% assign even_round = forloop.index0 | modulo: 2 %}
+          {% if even_round == 1 %}
+            {% assign text_class = text_class | append: ' image-with-text__text--right' %}
+            {% assign image_class = image_class | append: ' image-with-text__image--right' %}
+          {% endif %}
+
+          <text-with-image class="meta-twi">
+            <article class="{{ main_class }} meta-twi__no-padding">
+              <picture class="{{ image_class }}">
+                {{ twi_item.image | image_url: width: 1028 | image_tag: class: 'cover' }}
+              </picture>
+              <div class="{{ text_class }}">
+                <h2 class="h2 text-black">
+                  {{ twi_item.heading }}
+                </h2>
+                <div class="body-light text-black richtext">
+                  {{ twi_item.content | metafield_tag }}
+                </div>
+                {% if twi_item.read_further_text != blank %}
+                  <button class="button button--underline button--small image-with-text__text--align-start js-twi-weiterlesen-btn">
+                    {{ 'misc.read_more' | t }}
+                  </button>
+                {% endif %}
+                {% if twi_item.button_text != blank %}
+                  <a
+                    class="button button--black button--small image-with-text__text--align-start"
+                    href="{{ twi_item.button_link }}"
+                  >
+                    {{ twi_item.button_text }}
+                  </a>
+                {% endif %}
+              </div>
+            </article>
+            {% if twi_item.read_further_text != blank %}
+              <ul class="image-with-text__hidden-content js-twi-hidden-content">
+                {% assign further_text = twi_item.read_further_text | metafield_tag %}
+                {% render 'list-item', contentText: further_text %}
+              </ul>
+            {% endif %}
+          </text-with-image>
+        {% endfor %}
+      {% endif %}
+    </div>
+  </section>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Meta Text/Image",
+  "settings": [
+    {
+      "type": "checkbox",
+      "label": "Ist Featured Text with image",
+      "id": "is_featured",
+      "default": false,
+      "info": "Wenn gesetzt wird befühlt mit featured text with image aus der collection"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Meta Text/Image"
+    }
+  ],
+  "enabled_on": {
+    "templates": ["collection"]
+  }
+}
+{% endschema %}

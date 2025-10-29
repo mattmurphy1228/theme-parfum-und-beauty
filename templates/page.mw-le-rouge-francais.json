@@ -1,0 +1,543 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Le-Rouge-Francais-Le-Rouge-Francais-Make-Up-3.jpg",
+        "video": "shopify://files/videos/Le-Rouge-Français-Das-Parfum-und-Beauty.mp4",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Le Rouge Français",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Le Rouge Français ist das, was moderne Clean‑Beauty‑Träume wahr werden lässt: Vegane, intensive Farbpigmente, gewonnen aus historischen Pflanzen wie Krapp, Achiote, Hibiskus und Damaskus-Rose. Mit einem streng kontrollierten, patentierten Prozess stellt Gründerin Élodie Carpentier sicher, dass jedes Produkt rein, hautfreundlich und hochwirksam ist. Die vollständige Formulierungsphilosophie verzichtet auf Erdölprodukte, Titaniumdioxid und künstliche Farbstoffe. Das Ergebnis sind transparente Beauty-Produkte, die nicht nur schützen, sondern auch pflegen. Jedes <a href=\"/products/rouge-tinctorial-le-rouge-francais\" title=\"Rouge Tinctorial Lippenstift\"><strong>Lippenstift-Etui</strong></a> aus Pflanzenöl-Verbundmaterial ist nachfüllbar, um nachhaltigen Konsum zu ermöglichen.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/le-rouge-francais",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "le-rouge-francais",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten Le Rouge Français Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Le Rouge Français verbindet botanische Wissenschaft, französisches Design und ökologische Verantwortung. Die Marke begeistert mit einer Auswahl luxuriöser, pflanzenbasierter Make-up-Produkte, die Clean Beauty auf höchstem Niveau verkörpern.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Élodie Carpentier und die Geschichte von Le Rouge Français.",
+            "content": "<p>Nach über 15 Jahren in der pharmazeutischen Industrie, einem Bereich, der sich mit den komplexen Zusammenhängen zwischen Inhaltsstoffen, Hautverträglichkeit und Gesundheit beschäftigt, wurde für Élodie ein neuer Lebensabschnitt eingeläutet: die Geburt ihrer ersten Tochter. Dieser Moment war für sie ein Wendepunkt. Sie stellte sich die Frage, welche Produkte sie künftig auf ihre Haut, und vor allem auf die Haut ihres Kindes, lassen würde. In der konventionellen Kosmetikbranche dominiert bis heute der Einsatz synthetischer Pigmente, petrochemischer Inhaltsstoffe und bedenklicher Rohstoffe wie Mica, das häufig unter fragwürdigen Bedingungen abgebaut wird. Statt Kompromisse einzugehen, entschied sie sich für einen radikal neuen Weg. Sie wollte dekorative Kosmetik schaffen, die zu 100 % auf pflanzlichen Pigmenten basiert. Kompromisslos rein, ethisch korrekt, wirksam und wunderschön.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Le-Rouge-Francais-Le-Rouge-Francais-Make-Up-1.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_3M6AN9": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Drei Jahre Forschung und ein Durchbruch.",
+            "content": "<p>Gemeinsam mit ihrem Mann Salem Ghezaili, einem Ingenieur mit Expertise in Biotechnologie, begann sie eine dreijährige Forschungsreise. Ziel war es, ein Verfahren zu entwickeln, das es ermöglicht, pflanzliche Farbstoffe so zu extrahieren, dass sie in dekorativer Kosmetik stabil, farbintensiv und pflegend eingesetzt werden können. Das Ergebnis dieser Arbeit ist ein weltweit einzigartiges, patentiertes Herstellungsverfahren. Es nutzt Pflanzen wie Färberkrapp, Indigo, Achiote, Hibiskus, Damaszener-Rose und Sorghum bicolor. Allesamt Pflanzen mit langer kulturhistorischer Bedeutung. Sie wurden früher zur Textilfärbung, in der Medizin oder als Ritualelemente verwendet. In den Händen von Le Rouge Français erleben sie nun eine Wiedergeburt in luxuriösen Lippenstiften, Foundations und Mascaras.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Le-Rouge-Francais-Le-Rouge-Francais-Make-Up-4.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_py4396": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Vom Pariser Atelier in die Welt.",
+            "content": "<p>2019 war es dann so weit. Le Rouge Français wurde offiziell gegründet. Ein Herzensprojekt, das wissenschaftliche Innovation, historische Schönheitstraditionen und französisches Design miteinander verbindet. Seitdem wächst die Marke stetig. Sie ist heute in den besten Green-Beauty-Stores weltweit vertreten und gilt als Vorreiterin in Sachen pflanzenbasierter Dekorativkosmetik. Und trotz aller Erfolge ist Élodie sich selbst treu geblieben. In Interviews beschreibt sie sich nicht nur als CEO, sondern vor allem als Mutter mit Verantwortung. Bioethik ist für sie kein Marketingversprechen, sondern ein gelebter Anspruch. Mit Le Rouge Français zeigt Élodie Carpentier, dass Luxus und Nachhaltigkeit kein Widerspruch sind. Ihre Marke steht für:</p><p></p><p>- 100 % pflanzliche Pigmente statt synthetischer Farbstoffe</p><p>- nachfüllbare Verpackungen aus Pflanzenöl-Verbundstoffen</p><p>- zero Petrochemie, zero Titanoxid, zero Mica</p><p>- wissenschaftlich fundierte, klinisch getestete Hautverträglichkeit</p><p>- eine Rückbesinnung auf die Schönheit und Kraft der Natur</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Le-Rouge-Francais-Le-Rouge-Francais-Make-Up-6.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_3M6AN9",
+        "content_py4396"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Elodie-Carpentier-Le-Rouge-Francais-Make-Up.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Hinter der eleganten Pariser Marke Le Rouge Français steht eine Frau mit Vision, Mut und Herz: Élodie Carpentier. Mutter, Unternehmerin, Wissenschaftlerin und vor allem eine Verfechterin von Transparenz und Nachhaltigkeit in der Kosmetikbranche. Ihr Weg zur Gründung von Le Rouge Français war keine spontane Idee, sondern das Ergebnis einer tiefen persönlichen und beruflichen Transformation.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Kraft pflanzlicher Pigmente.",
+            "content": "<p>Im Zentrum jedes Lippenstifts von Le Rouge Français steht ein hochwirksames Farbpigment, die aus Pflanzen gewonnen werden, die teils seit Jahrtausenden in Textilfärbung, Heilkunde oder Ritualen verwendet wurden. Zum Einsatz kommen <strong>Krappwurzel</strong> (Rubia tinctorum), ein warmes, antikes Rot mit hohem Symbolwert. <strong>Achiote</strong> (Bixa orellana), welches bekannt für sein leuchtendes Orange bis Terrakotta ist. <strong>Hibiskus</strong>, der einen kühle Rottöne mit violettem Unterton erzeugt. <strong>Sorghum bicolor</strong>, welches eine afrikanische Getreidepflanze ist und deren intensive Farbe eine spannende Alternative zu synthetischen Pigmenten bietet. <strong>Indigo</strong> schafft tiefe, geheimnisvolle Blauschwarztöne und <strong>Damaszener-Rose</strong> erzeugt sanfte Rosénuancen mit romantischer Note. All diese Pflanzenpigmente werden mithilfe eines patentierten Verfahrens extrahiert, das ihre Farbintensität, Lichtstabilität und Hautverträglichkeit garantiert.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Lippenstift-Le-Rouge-Francais-Make-Up-2.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_rmnFFR": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Pflege, Schutz und Performance.",
+            "content": "<p>Doch die Lippenstifte von Le Rouge Français überzeugen nicht nur durch ihre Farben, sondern auch durch ihre hochwirksamen Pflegeeigenschaften. Sheabutter und Kakaobutter spenden intensive Feuchtigkeit und machen die Lippen geschmeidig. Jojobaöl unterstützt die Hautelastizität. Sonnenblumen- und Aprikosenkernöl wirken regenerierend und glättend. Carnaubawachs und Candelillawachs sorgen für Halt und eine angenehme, nicht klebende Textur. Das Finish reicht je nach Nuance von samtigem Satin über dezenten Schimmer bis hin zu modernem Semi-Matt. Die Textur ist leicht aufbaubar, ohne die Lippen auszutrocknen. Perfekt für Alltagslooks ebenso wie für elegante Auftritte.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Lippenstift-Le-Rouge-Francais-Make-Up-6.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_HADnHJ": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Clean Beauty",
+            "content": "<p>Le Rouge Français steht für eine kompromisslose Clean-Beauty-Philosophie. In den Lippenstiften der Marke finden Sie garantiert keine synthetischen Farbstoffe, kein Titandioxid (CI 77891), keine petrochemischen Derivate, kein Mica, das häufig aus ethisch problematischen Quellen stammt, und keine Duftstoffe. Stattdessen setzen die Produkte auf 100 Prozent natürliche, pflanzenbasierte Farben, bio-zertifizierte Inhaltsstoffe sowie eine vegane und tierversuchsfreie Herstellung. Alle Formulierungen sind dermatologisch getestet und frei von bekannten Allergenen. So vereint Le Rouge Français höchste Verträglichkeit mit einem bewusst nachhaltigen Anspruch.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Lippenstift-Le-Rouge-Francais-Make-Up-1.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_rmnFFR",
+        "content_HADnHJ"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Lippenstift-Le-Rouge-Francais-Make-Up-4.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Lippenstifte mit Seele: Was Le Rouge Français so besonders macht",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die <a href=\"/products/rouge-tinctorial-le-rouge-francais\" title=\"Rouge Tinctorial Lippenstift\"><strong>Lippenstifte</strong></a> von Le Rouge Français sind nicht einfach dekorative Kosmetik. Sie sind Ausdruck einer Haltung, einer Vision und einer echten botanischen Revolution. Jedes einzelne Produkt dieser Kategorie ist das Ergebnis langjähriger Forschung, pflanzenbasierter Innovation und der Überzeugung, dass Schönheit nicht auf Kosten der Natur oder unserer Gesundheit entstehen darf.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die clevere Idee hinter dem Refill-System.",
+            "content": "<p>Jeder Lippenstift von Le Rouge Français besteht aus zwei Komponenten. Erstens: Ein hochwertiges, wiederverwendbares Lippenstiftetui. Gefertigt aus einem innovativen, pflanzenbasierten Verbundmaterial. Dieses Material sieht aus wie hochglanzpoliertes Metall oder Kunststoff, besteht aber vollständig aus nachwachsenden Rohstoffen. Zum Beispiel aus Maisstärke oder Zuckerrohr. Zweitens: Ein austauschbarer Refill-Einsatz. Die eigentliche Lippenstiftfarbe ist als Refill separat erhältlich. Mit einem einfachen „Click“-Mechanismus lässt sich die Kartusche auswechseln. Ganz ohne Werkzeug, ohne Müll, ohne Einbußen in der Qualität. Das Refill-System wurde mit dem Anspruch entwickelt, nicht nur Abfall zu reduzieren, sondern auch einen neuen Standard für nachhaltiges, ästhetisches Packaging zu setzen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Refill-Le-Rouge-Francais-Make-Up-1.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_LrbDjg": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Refill trifft Individualität",
+            "content": "<p>Dank dieses Systems entstehen im Vergleich zu herkömmlichen Lippenstiften 80 % weniger Verpackungsmüll, 100 % Wiederverwendbarkeit des Etuis und 0 % Plastik in der Nachfüllkartusche. Zudem sind alle Verpackungen FSC-zertifiziert, recycelbar und frei von toxischen Beschichtungen. Die Produktion erfolgt CO₂-bewusst in Frankreich, unter Einhaltung strengster Umweltstandards. Wer die Refill-Lippenstifte nutzt, profitiert auch von Flexibilität: Das Etui ist bewusst universell konzipiert. Es passt zu allen Lippenstiftfarben der Kollektion. So können Sie je nach Saison, Stimmung oder Outfit die Farbe wechseln, während Ihr stilvolles Signature-Etui bleibt. Ob knalliges Rot im Sommer oder gedecktes Rosenholz im Herbst. Ihr Lieblingsgehäuse begleitet Sie treu durch das Jahr. Die Lippenstiftetuis von Le Rouge Français sind minimalistisch-elegant gestaltet. Ihre matte Oberfläche liegt angenehm in der Hand, die Form erinnert an ikonische Pariser Chic-Objekte. Sie sind damit nicht nur nachhaltiger als klassische Verpackungen, sondern auch luxuriöser.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Refill-Le-Rouge-Francais-Make-Up-3.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_LrbDjg"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Refill-Le-Rouge-Francais-Make-Up-4.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Refill. Reduce. Re-Rouge: Alles über die Nachfüllbarkeit Lippenstifte von Le Rouge Français",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Nachhaltigkeit ist mehr als ein Trend. Sie ist eine Haltung. Le Rouge Français lebt diese Haltung mit einem Produktkonzept, das Umweltschutz und Luxus vereint: <a href=\"/products/rouge-tinctorial-refill\" title=\"Rouge Tinctorial Lippenstift Refill\"><strong>nachfüllbare Lippenstifte</strong></a>. Was auf den ersten Blick wie ein elegantes Designobjekt wirkt, ist in Wahrheit ein innovatives System, das Ressourcen spart, CO₂ reduziert und dabei keinen Hauch an Ästhetik einbüßt.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_hFYGEX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Hautpflege und Foundation in einem",
+            "content": "<p>Die Foundation ist angereichert mit einer Vielzahl an pflegenden Inhaltsstoffen. Das Bio-Hibiskusextrakt wirkt antioxidativ, glättet und schützt die Hautbarriere. Das Kokosnussöl & Squalan pflanzlichen Ursprungs spenden Feuchtigkeit, verbessern die Hautelastizität und sorgen für ein seidiges Finish. Das Zuckerrübenextrakt reguliert die Feuchtigkeitsbalance der Haut und das Vitamin E neutralisiert freie Radikale und schützt vor Umwelteinflüssen. Sie werden sofort spüren, wie sich Ihre Haut weicher, ausgeglichener und strahlender anfühlt.</p><p><br/></p><p>Im Einklang mit der Philosophie der Marke basiert auch die flüssige Foundation auf pflanzlichen Pigmenten. Das bedeutet: kein Titandioxid, keine synthetischen Farbstoffe, keine Petrochemie. Die Nuancen reichen von sehr hell (mit neutralen, warmen oder kühlen Untertönen) bis hin zu dunkleren Hauttönen, dabei immer transparent, niemals pastös. So wirkt der Teint nie „angemalt“, sondern wie Ihre Haut. Das Finish ist natürlich-satiniert. Es mattiert sanft, ohne stumpf zu wirken, und lässt Ihre Haut lebendig durchscheinen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Fluide-de-Teint-Le-Rouge-Francais-Make-Up-2.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_fPJF7Y": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Für alle Hauttypen geeignet.",
+            "content": "<p>Die „Fluide de Teint“ passt sich Ihren Bedürfnissen an, egal oh ob Mischhaut, trockene oder empfindliche Haut. Sie verstopft die Poren nicht, ist nicht komedogen und wurde dermatologisch getestet. Selbst bei zu Irritationen neigender Haut ist sie eine wohltuende, hautberuhigende Option. Und weil sie frei von Duftstoffen, Allergenen und irritierenden Zusätzen ist, eignet sie sich auch hervorragend für sensible Hauttypen. Ihre luftige Textur verbindet sich mit perfekter Deckkraft und hinterlässt ein natürliches, atmungsaktives Finish. Pflanzliche Pigmente ersetzen synthetische Farbstoffe und sorgen für ein lebendiges, harmonisches Hautbild. Gleichzeitig pflegt die Foundation mit feuchtigkeitsspendenden und antioxidativen Inhaltsstoffen. Sie ist vegan, tierversuchsfrei und kommt in einem nachhaltigen, edel gestalteten Packaging.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Fluide-de-Teint-Le-Rouge-Francais-Make-Up-1.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_hFYGEX",
+        "content_fPJF7Y"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Fluide-de-Teint-Le-Rouge-Francais-Make-Up-3.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Natürlich strahlend: Alles über die Flüssige Foundation",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die <a href=\"/products/fluide-de-teint\" title=\"Fluide de Teint\"><strong>flüssige Foundation</strong></a> von Le Rouge Français ist ein botanisches Meisterwerk, das Ihre Haut nicht nur perfektioniert, sondern gleichzeitig pflegt und schützt. Entwickelt für alle, die keine Kompromisse eingehen möchten. Weder bei der Inhaltsstoffqualität noch beim Tragekomfort oder der ökologischen Verantwortung. Die „Fluide de Teint“ verbindet eine schwerelose Textur mit leistungsstarken Wirkstoffen natürlichen Ursprungs. Das Ergebnis ist ein frischer, lebendiger Teint mit mittlerer Deckkraft, die sich je nach Bedarf aufbauen lässt.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_AgCCHM": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_nBWLHV": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Pflanzliche Pigmente für einen natürlichen Glow.",
+            "content": "<p>Wie alle Produkte der Marke basieren auch die Kompaktpuder auf rein pflanzlichen Pigmenten. Das Ergebnis ist eine Auswahl fein nuancierter Farbwelten, die niemals künstlich wirken, sondern mit dem natürlichen Hautton verschmelzen. So entstehen zarte Rosé-, Beige- und Goldnuancen, die Ihrem Teint Frische und Ausstrahlung verleihen. Die Textur des Puders ist federleicht und seidig. Sie legt sich kaum spürbar über Ihre Haut, reduziert Glanz gezielt dort, wo Sie es wünschen und verleiht ein samtig-mattes Finish, das Ihre Foundation ideal fixiert. Gleichzeitig bleibt der Teint lebendig und natürlich. Anders als viele herkömmliche Puder hinterlässt die „Poudre Compacte“ kein stumpfes, mehliges Hautgefühl, sondern lässt Ihre Haut gleichmäßig, ausgeglichen und gepflegt erscheinen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Poudre-Compacte-Le-Rouge-Francais-Make-Up-1.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_DXkrjU": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Pflege trifft Performance.",
+            "content": "<p>Die Formel ist reich an pflegenden Wirkstoffen. Reispuder wirkt sanft mattierend und hautberuhigend. Perfekt auch für empfindliche Hauttypen. Kakaobutter spendet intensive Feuchtigkeit und unterstützt die Hautglättung, während pflanzliches Squalan die Hautbarriere stärkt und ein geschmeidiges Hautgefühl hinterlässt. Vitamin E schützt zusätzlich vor freien Radikalen und Umwelteinflüssen. So wird das Puder zu einem echten „Make-up-Care“-Produkt. Ganz gleich, ob Sie normale, fettige oder besonders empfindliche Haut haben, die Kompaktpuder von Le Rouge Français passen sich Ihren individuellen Bedürfnissen an. Die allergenfreie, parfumfreie Formulierung wurde dermatologisch getestet und ist selbst für reaktive Hauttypen hervorragend verträglich. </p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_nBWLHV",
+        "content_DXkrjU"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Poudre-Compacte-Le-Rouge-Francais-Make-Up-2.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Samtig, rein, pariserisch: Die Kompaktpuder",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Der letzte Schliff für Ihren Teint? Ein Puder, das nicht nur mattiert, sondern zugleich schützt, pflegt und Ihre Haut atmen lässt. Mit den „<a href=\"/products/poudre-compacte-aitutaki\" title=\"Poudre Compacte 888 Aitutaki\"><strong>Poudres Compactes</strong></a>“ hat Le Rouge Français ein Produkt erschaffen, das Clean Beauty in seiner reinsten und zugleich stilvollsten Form verkörpert: zart, wirkungsvoll, pflanzenbasiert und voller französischer Eleganz.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_EQqqcc": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_d6p6U3": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Farbintensität aus Pflanzenextrakten.",
+            "content": "<p>Le Rouge Français nutzt auch bei Mascaras und Wimpernprimern die berühmten tinctorialen Pflanzenpigmente, die das Herzstück aller Produkte der Marke bilden. Für die Farbpigmentierung der Mascara wird unter anderem Indigofera tinctoria, also echter Indigo, verwendet. Eine tiefblaue bis nahezu schwarze Pflanze, die seit Jahrhunderten zum Färben edler Stoffe genutzt wird. Das Resultat ist eine tiefschwarze, natürliche Farbe, die Ihre Wimpern sofort definierter und dichter wirken lässt. Dabei bleibt die Farbe intensiv und lichtstabil, aber hautfreundlich und vollständig pflanzlich.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Mascara_Le_Rouge_Francais_Make-Up-3.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_xGj6wi": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Pflege für jede einzelne Wimper.",
+            "content": "<p>Die Mascara ist ein echter Pflegebooster. Ihre Formulierung ist angereichert mit Bio-Sheabutter, die die Wimpern vor Brüchigkeit schützt, sowie Jojobaöl und Pflanzenwachse, die das Wachstum sanft unterstützen und die Wimpern geschmeidig halten. Gleichzeitig sorgen diese Inhaltsstoffe dafür, dass die Textur nicht austrocknet und sich leicht auftragen lässt. Der Wimpern-Primer ergänzt das Pflegekonzept auf ideale Weise. Er wird vor der Mascara aufgetragen und nährt die Wimpern mit pflanzlichen Aktivstoffen, stärkt ihre Struktur und bereitet sie optimal auf die Farbe vor. Das Ergebnis ist noch mehr Volumen, noch mehr Schwung und langfristig gesündere, kräftigere Wimpern. Beide Produkte lassen sich mit der speziell geformten Bürste präzise und kontrolliert auftragen. Die Texturen sind leicht cremig, lassen sich wunderbar schichten und trocknen zügig. Ideal auch für empfindliche Augen oder Kontaktlinsenträgerinnen. </p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Mascara_Le_Rouge_Francais_Make-Up-2.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_d6p6U3",
+        "content_xGj6wi"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Mascara_Le_Rouge_Francais_Make-Up-1.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Ausdrucksstarke Augen, auf pflanzliche Weise: Mascaras & Primer",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Ein intensiver Blick beginnt mit einem ehrlichen Versprechen. Kein Mikroplastik, keine synthetischen Farbstoffe, keine bedenklichen Inhaltsstoffe, nur die reine Kraft der Natur. Die <a href=\"/products/mascara-le-noir-cassiopee\" title=\"Mascara Le Noir Cassiopée\"><strong>Mascaras</strong></a> und Primer von Le Rouge Français vereinen botanische Wissenschaft mit französischem Stilbewusstsein und setzen ein klares Zeichen für ausdrucksstarke Augenblicke, die genauso natürlich wie wirkungsvoll sind.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_Gx4Qkk": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_XVC3K9": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Eine neue Generation von Rouge.",
+            "content": "<p>Das „Blush Crème Tinctorial“ basiert, wie alle Produkte von Le Rouge Français, auf rein pflanzlichen Pigmenten, die mit einem patentierten Verfahren aus traditionellen Färberpflanzen gewonnen werden. Diese Farben wirken nie plakativ oder künstlich, sondern verschmelzen mit dem Hautton. Das Rouge lässt sich zart auftupfen oder je nach Stimmung, Hauttyp oder Anlass intensivieren. Das Creme-Rouge ist eine echte Skin-Care-Formel mit einer cremigen, seidigen und ultraleichten Textur. Beim Auftragen verwandelt sie sich in ein samtiges Finish, das nicht fettet, nicht klebt und die Haut atmen lässt. Enthalten sind feuchtigkeitsspendende Pflanzenöle wie Jojobaöl und Aprikosenkernöl, die die Haut glätten und ihr Elastizität schenken. Dazu kommen regenerierende Inhaltsstoffe wie Sheabutter und antioxidatives Vitamin E, die für zusätzlichen Schutz sorgen und Hautstress mildern.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Blush-Creme-Cremerouge-Le-Rouge-Francais-Make-Up-1.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_ggtWYP": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Einfach in der Anwendung, vielfältig im Einsatz.",
+            "content": "<p>Das Rouge lässt sich unkompliziert mit den Fingern, einem Pinsel oder einem Beauty-Blender auftragen. Es eignet sich für Wangen, aber auch für Lippen oder sogar Augenlider. Ob auf ungeschminkter Haut oder über Foundation, das Blush fügt sich nahtlos ein und verleiht ein natürliches Leuchten von innen heraus. Dank der aufbaubaren Pigmentierung kann der Effekt ganz nach Wunsch variiert werden. Wie alle Produkte von Le Rouge Français ist auch das Creme-Rouge vegan, dermatologisch getestet und vollständig frei von synthetischen Zusatzstoffen. Auch beim Packaging bleibt Le Rouge Français seiner Philosophie treu. Die Blush-Dosen bestehen aus nachhaltigen, recycelbaren Materialien, die wertig und gleichzeitig umweltbewusst gestaltet sind. Das Creme-Rouge ist zudem nachfüllbar. So bleibt das edle Etui dauerhaft erhalten, während Sie lediglich die Farbpatrone austauschen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Blush-Creme-Cremerouge-Le-Rouge-Francais-Make-Up-8.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_XVC3K9",
+        "content_ggtWYP"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Blush-Creme-Cremerouge-Le-Rouge-Francais-Make-Up-6.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Creme-Rouge mit pflanzlicher Seele: Farbe, Pflege und Glow in einem",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Ein Hauch Frische auf den Wangen, ein lebendiger Teint wie nach einem Spaziergang im Frühling. Das ist die Wirkung des <a href=\"/products/blush-creme\" title=\"Blush Crème\"><strong>Creme-Rouges</strong></a> von Le Rouge Français. Doch dieses Rouge kann mehr als Farbe. Es pflegt, schützt und verschmilzt dank seiner pflanzlichen Inhaltsstoffe vollkommen natürlich mit Ihrer Haut. Ideal für alle, die Natürlichkeit schätzen und dabei nicht auf Strahlkraft verzichten wollen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_WF8ane": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_6nqAm4": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Ein Lack wie kein anderer.",
+            "content": "<p>Der klassische Nagellack ist oft ein Cocktail synthetischer Lösungsmittel, Petrochemie und bedenklicher Zusätze. Le Rouge Français geht auch hier einen völlig neuen Weg. Die Formulierung der Nagellacke basiert zu 84 % auf natürlichen Inhaltsstoffen pflanzlichen Ursprungs. Zum Beispiel aus Zuckerrohr, Maniok, Baumwolle, Mais oder Weizen. Diese „Bio-basierten“ Komponenten ersetzen klassische Lösungsmittel und Kunstharze, ohne die Leistungsfähigkeit zu beeinträchtigen. Das Ergebnis ist ein Nagellack, der sich genauso leicht auftragen lässt, genauso lange hält und genauso brillant glänzt, aber viel haut- und umweltfreundlicher ist.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Nail-Polish-Le-Rouge-Francais-Make-Up-13.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_MNMwtq": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Pflege und Schutz, auch für empfindliche Nägel.",
+            "content": "<p>Neben der Optik punktet die Nagellacklinie auch durch ihre pflegenden Eigenschaften. Die Formel ist atmungsaktiv, was bedeutet, Ihre Nägel werden nicht „versiegelt“, sondern können weiter Luft und Feuchtigkeit aufnehmen. Ein echter Pluspunkt für die Nagelgesundheit. Außerdem ist sie angereichert mit pflanzlichen Wirkstoffen, die brüchige Nägel stärken und vor äußeren Einflüssen schützen. So wird das Lackieren nicht zur Belastung, sondern zur Pflege-Routine mit ästhetischem Mehrwert. Wie konsequent Le Rouge Français Clean Beauty lebt, zeigt sich in der sorgfältig zusammengestellten „Free-from“-Formel der Nagellacke. Sie sind frei von Formaldehyd, Toluol, Dibutylphthalat (DBP), Xylol, synthetischen Duftstoffen und petrochemischen Bestandteilen. Darüber hinaus sind sie vegan und tierversuchsfrei. Auch auf UV-Lampen oder chemische Härter kann vollständig verzichtet werden. Die Performance steht der herkömmlicher Produkte in nichts nach.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Nail-Polish-Le-Rouge-Francais-Make-Up-12.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_6nqAm4",
+        "content_MNMwtq"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Nail-Polish-Le-Rouge-Francais-Make-Up-7.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Nagellacke mit botanischer DNA: Die pflanzenbasierten Lacke von Le Rouge Français",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><a href=\"/products/vernis-a-ongles-nail-polish\" title=\"Vernis à Ongles Nail Polish\"><strong>Nagellack</strong></a> und Natur: zwei Welten, die bisher kaum zusammenfanden. Doch Le Rouge Français beweist eindrucksvoll, dass beides möglich ist. Stilvolle Farben, luxuriöser Glanz und beeindruckende Haltbarkeit können einen pflanzlichem Ursprung haben. Die Nagellacke von Le Rouge Français sind kleine Meisterwerke zwischen High-End-Beauty und nachhaltiger Innovation, die Ihre Hände auf schönste Weise in Szene setzen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_frp4f7": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_Bdqr7U": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Hochwertig, vegan und professionell.",
+            "content": "<p>Ganz gleich, ob Sie Foundation, Puder, Blush oder Lidschatten auftragen möchten. Die Pinsel sind präzise auf ihre jeweilige Aufgabe abgestimmt und ermöglichen ein makelloses Ergebnis mit wenig Produktverlust. Die dichten, flexiblen Fasern sorgen für ein gleichmäßiges Verblenden und ein professionelles Finish. Die Griffe der Pinsel bestehen aus biobasiertem Kunststoff, der aus pflanzlichen Rohstoffen wie Mais oder Rizinusöl gewonnen wird. Diese innovative Materialwahl verbindet Nachhaltigkeit mit Stabilität und einer angenehm samtigen Haptik. Der Schaft ist ergonomisch geformt, liegt leicht und sicher in der Hand. Auch das Design bleibt der DNA von Le Rouge Français treu und ist minimalistisch, matt, mit klaren Linien und fein abgestimmten Proportionen. </p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Brush-Le-Rouge-Francais-Make-Up-3.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_Bdqr7U"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Brush-Le-Rouge-Francais-Make-Up-4.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Werkzeuge mit Verantwortung: Die Make-up-Pinsel",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Ein gutes Make-up beginnt nicht nur mit exzellenten Produkten, sondern auch mit den richtigen Werkzeugen. Die <a href=\"/products/pinceau-brush\" title=\"Pinceau - Brush\"><strong>Pinselkollektion</strong></a> von Le Rouge Français wurde mit dem gleichen Anspruch entwickelt wie alle Produkte der Marke: ästhetisch, effektiv und nachhaltig. Die Make-up-Pinsel von Le Rouge Français bestehen aus ultrafeinen synthetischen Fasern, die in ihrer Haptik und Leistungsfähigkeit echtem Haar in nichts nachstehen. Sie sind hypoallergen, extrem langlebig und besonders sanft zur Haut. So gelingt selbst empfindlicher Haut ein müheloses Auftragen ohne Reizungen oder Irritationen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_8DX3kB": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_xaadjB": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Reine Pflanzenöle",
+            "content": "<p>Die Lippenöle enthalten unter anderem Bio-Aprikosenkernöl, das die Haut mit Feuchtigkeit versorgt und zart glättet. Das Bio-Jojobaöl fügt sich besonders gut in die Hautstruktur ein und unterstützt die natürliche Barrierefunktion. Das Sonnenblumenöl ist reich an Vitamin E und wirkt antioxidativ. Diese luxuriöse Mischung zieht sanft ein, ohne ein klebriges Gefühl zu hinterlassen. Perfekt für den täglichen Gebrauch, sei es pur oder als glänzendes Finish über Ihrem Lieblingslippenstift. Die Lippenöle lassen sich vielseitig einsetzen. Als Pflege für trockene Lippen, als feuchtigkeitsspendende Base unter dem Lippenstift oder als schimmerndes Top-Coat für zusätzliches Volumen und Glanz. Durch ihre nicht-okklusive Textur kann die Haut weiter atmen, was sie ideal für empfindliche oder zu Trockenheit neigende Lippen macht. Der praktische Applikator ermöglicht ein präzises, müheloses Auftragen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Lippenpflege-Nectar-Le-Rouge-Francais-Make-Up-6.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_xaadjB"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Lippenpflege-Nectar-Le-Rouge-Francais-Make-Up-4.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Pflege, Glanz und pflanzliche Poesie: Die Lippenöle",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Wenn Lippenpflege auf botanische Wissenschaft trifft, entsteht etwas ganz Besonderes. Die <a href=\"/products/nectar-des-levres\" title=\"Nectar des Lèvres\"><strong>Lippenöle</strong></a> von Le Rouge Français sind ein pflegendes Elixier aus reinen, pflanzenbasierten Wirkstoffen, das Ihre Lippen nährt, schützt und zum Strahlen bringt. Entwickelt für alle, die sich intensive Feuchtigkeit, luxuriösen Glanz und vollkommen natürliche Inhaltsstoffe wünschen. Im Zentrum der Formulierung steht eine Komposition aus erlesenen, kaltgepressten Pflanzenölen, die sorgfältig ausgewählt wurden, um die empfindliche Lippenhaut zu regenerieren und geschmeidig zu halten.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_m3Lwyg",
+    "image_with_text_AgCCHM",
+    "image_with_text_EQqqcc",
+    "image_with_text_Gx4Qkk",
+    "image_with_text_WF8ane",
+    "image_with_text_frp4f7",
+    "image_with_text_8DX3kB"
+  ]
+}

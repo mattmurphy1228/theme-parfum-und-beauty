@@ -1,0 +1,73 @@
+<link
+  rel="stylesheet"
+  href="{{ 'featured-article-section.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="featured-article-section">
+  <div class="featured-article-section__container">
+    <h2 class="text h1 text-white text--uppercase featured-article-section__title">{{ section.settings.heading }}</h2>
+    <div class="featured-article-section__article-wrapper">
+      {% for block in section.blocks %}
+        {% assign article = block.settings.article %}
+        {%- assign article_content = article.content | split: ' ' %}
+        {% comment %} <!-- Count words in the article --> {% endcomment %}
+        {% assign word_count = article_content | size %}
+        {% comment %} <!-- Calculate reading time by dividing word count by 200 (average words per minute) --> {% endcomment %}
+        {% assign reading_time = word_count | divided_by: 200 | ceil %}
+        {% if reading_time == 0 %}
+          {% assign reading_time = 3 %}
+        {% endif %}
+        {% comment %} <!-- Round the reading time up to the nearest minute --> {% endcomment %}
+        {% assign lesedauer = 'misc.reading_time' | t %}
+        {% assign reading_time = reading_time | ceil | append: ' min ' | append: lesedauer %}
+        {% assign author_text = article.metafields.custom.author.value.text | default: article.author %}
+        {% assign author_url = article.metafields.custom.author.value.url %}
+        {% render 'article-card',
+          image: article.image,
+          date: article.created_at,
+          author: author_text,
+          author_url: author_url,
+          title: article.title,
+          reading_time: reading_time,
+          category: blog.title,
+          article_url: article.url,
+          variant: 'black'
+        %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Featured Articles",
+  "settings": [
+    {
+      "type": "text",
+      "label": "Heading",
+      "id": "heading"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "article",
+      "name": "Beitrag",
+      "limit": 4,
+      "settings": [
+        {
+          "type": "article",
+          "label": "Beitrag",
+          "id": "article"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Featured Articles"
+    }
+  ]
+}
+{% endschema %}

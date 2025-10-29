@@ -1,0 +1,88 @@
+<link
+  rel="stylesheet"
+  href="{{ 'addresses.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'address.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'AddressesModule.js' | asset_url }}"></script>
+
+<customer-addresses class="addresses js-customer-account-content">
+  <dialog class="js-add-address-dialog base-dialog addresses__dialog slide-in--right">
+    {% render 'form-add-address', customer: customer %}
+  </dialog>
+  <button class="js-addresses-closer orders__header addresses__header--mobile">
+    <div class="orders__header-svg">
+      <svg xmlns="http://www.w3.org/2000/svg" width="8" height="16" viewBox="0 0 8 16" fill="none">
+        <path d="M7 14.9531L4 11.4532L1 7.95313L7 0.953126" stroke="black" stroke-width="1.5"></path>
+      </svg>
+    </div>
+    <h2 class="h2 text-black">{{ 'customer.addresses.title' | t }}</h2>
+  </button>
+  <header class="addresses__header--desktop">
+    <h2 class="h2 text-black">{{ 'customer.addresses.title' | t }}</h2>
+    <button class="button button--black button--small addresses__button--desktop js-add-address">
+      {{ 'customer.addresses.add_new' | t }}
+    </button>
+  </header>
+  <button class="button button--black button--small addresses__button--mobile js-add-address">
+    {{ 'customer.addresses.add_new' | t }}
+  </button>
+  <div class="addresses__holder">
+    {% if customer.addresses_count == 0 %}
+      <h2 class="h2">{{ 'customer.addresses.no_addresses' | t }}</h2>
+    {% else %}
+      {% for address in customer.addresses %}
+        <div class="addresses__item {% if address == customer.default_address %} addresses__default-address {% endif %}">
+          <div class="addresses__item-header">
+            {% if address == customer.default_address %}
+              <span class="body-black text-black">{{ 'customer.addresses.default' | t }}</span>
+            {% else %}
+              <span class="body-black text-black">{{ 'customer.addresses.address' | t }}</span>
+            {% endif %}
+            <div class="addresses__svgs">
+              <button class="js-edit-address">
+                {% render 'icon-edit-address' %}
+              </button>
+              <dialog class="js-edit-address-dialog base-dialog addresses__dialog slide-in--right">
+                {% render 'form-edit-address', address: address, customer: customer %}
+              </dialog>
+              <button class="js-delete-address-opener" data-address-id="{{ address.id }}">
+                {% render 'icon-delete-address' %}
+                <input type="hidden" name="_method" value="delete">
+              </button>
+              <form
+                class="addresses__delete-popup"
+                method="post"
+                action="/account/addresses/{{ address.id }}"
+              >
+                <p>{{ 'customer.addresses.sure_to_delete_text' | t }}</p>
+                <div class="addresses__delete-popup-btns">
+                  <button
+                    type="submit"
+                    class="button button--black button--small js-delete-address"
+                    data-address-id="{{ address.id }}"
+                  >
+                    <input type="hidden" name="_method" value="delete">
+                    {{ 'misc.yes' | t }}
+                  </button>
+                  <button type="button" class="button button--outline-black button--small js-close-delete">
+                    {{ 'misc.no' | t }}
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+          {% render 'customer-address', address: address %}
+        </div>
+      {% endfor %}
+    {% endif %}
+  </div>
+</customer-addresses>

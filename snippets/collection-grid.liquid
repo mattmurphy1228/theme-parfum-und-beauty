@@ -1,0 +1,117 @@
+<link
+  rel="stylesheet"
+  href="{{ 'collection-grid.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% comment %}
+  collection,
+  search
+{% endcomment %}
+{% assign set_desktop = false %}
+{% assign set_mobile = false %}
+
+{% if collection != blank %}
+  <product-grid class="collection-grid">
+    {% if collection.products_count == 0 %}
+      <div class="collection-display__filter-no-results-container">
+        <div>
+          <p class="body-black text-black text--center">{{ 'products.facets.filter_no_result' | t }}</p>
+          <p class="body-light text-black text--center">{{ 'products.facets.filter_use_less' | t }}</p>
+        </div>
+        <button class="js-filter-delete-grid button button--black button--small">
+          {{ 'products.facets.clear' | t }}
+        </button>
+      </div>
+    {% else %}
+      {% paginate collection.products by 12 %}
+        {% for product in collection.products %}
+          {% render 'product-card', mobileLarge: false, product: product %}
+          {% if forloop.index == 6 %}
+            <div class="collection-grid--mobile-ad">
+              {% render 'collection-banner-ad' %}
+              {% assign set_mobile = true %}
+            </div>
+          {% endif %}
+          {% if forloop.index == 12 %}
+            <div class="collection-grid--desktop-ad">
+              {% render 'collection-banner-ad' %}
+              {% assign set_desktop = true %}
+            </div>
+          {% endif %}
+        {% endfor %}
+        {% if set_mobile == false %}
+          <div class="collection-grid--mobile-ad">
+            {% render 'collection-banner-ad' %}
+          </div>
+        {% endif %}
+        {% if set_desktop == false %}
+          <div class="collection-grid--desktop-ad">
+            {% render 'collection-banner-ad' %}
+          </div>
+        {% endif %}
+        <footer class="collection-grid__footer">
+          {% render 'default-pagination', paginate: paginate %}
+          <span class="body-light text-dark-gray">{{ 'products.product.taxes_general' | t }}</span>
+        </footer>
+      {% endpaginate %}
+    {% endif %}
+    <div class="collection-grid__overlay hidden">
+      <div class="loading-spinner__center">
+        <div class="loading-spinner"></div>
+      </div>
+    </div>
+  </product-grid>
+{% elsif search != blank %}
+  <product-grid class="collection-grid">
+    {% if search.results_count == 0 %}
+      <div class="collection-display__filter-no-results-container">
+        <div>
+          <p class="body-black text-black text--center">{{ 'products.facets.filter_no_result' | t }}</p>
+          <p class="body-light text-black text--center">{{ 'products.facets.filter_use_less' | t }}</p>
+        </div>
+        <button class="js-filter-delete-grid button button--black button--small">
+          {{ 'products.facets.clear' | t }}
+        </button>
+      </div>
+    {% else %}
+      {% paginate search.results by 12 %}
+        {% for product in search.results %}
+          {% render 'product-card', mobileLarge: false, product: product %}
+          {% if forloop.index == 6 %}
+            <div class="collection-grid--mobile-ad">
+              {% render 'collection-banner-ad' %}
+              {% assign set_mobile = true %}
+            </div>
+          {% endif %}
+          {% if forloop.index == 12 %}
+            <div class="collection-grid--desktop-ad">
+              {% render 'collection-banner-ad' %}
+              {% assign set_desktop = true %}
+            </div>
+          {% endif %}
+        {% endfor %}
+        {% if set_mobile == false %}
+          <div class="collection-grid--mobile-ad">
+            {% render 'collection-banner-ad' %}
+          </div>
+        {% endif %}
+        {% if set_desktop == false %}
+          <div class="collection-grid--desktop-ad">
+            {% render 'collection-banner-ad' %}
+          </div>
+        {% endif %}
+        <footer class="collection-grid__footer">
+          {% render 'default-pagination', paginate: paginate %}
+          <span class="body-light text-dark-gray">{{ 'products.product.taxes_general' | t }}</span>
+        </footer>
+      {% endpaginate %}
+    {% endif %}
+    <div class="collection-grid__overlay hidden">
+      <div class="loading-spinner__center">
+        <div class="loading-spinner"></div>
+      </div>
+    </div>
+  </product-grid>
+{% endif %}

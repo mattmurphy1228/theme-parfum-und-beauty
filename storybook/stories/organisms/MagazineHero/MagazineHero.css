@@ -1,0 +1,14 @@
+.magazine-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  background: #000000;
+}
+
+@media (min-width: 1024px) {
+  .magazine-hero {
+    gap: 24px;
+    padding: 48px 20px;
+  }
+}

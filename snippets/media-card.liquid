@@ -1,0 +1,28 @@
+<link
+  rel="stylesheet"
+  href="{{ 'media-card.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% comment %}
+  article
+{% endcomment %}
+
+<a href="{{ article.url }}" class="media-card">
+  <picture class="media-card__video">
+    {{ article.image | image_url: width: 1000 | image_tag: class: 'cover' }}
+    <button class="media-card__video-svg">
+      {% render 'icon-play-btn' %}
+    </button>
+  </picture>
+  <div class="media-card__content">
+    <div class="media-card__info">
+      <span class="body-medium text-dark-gray">{{ article.created_at | date: format: 'date' }}</span>
+      <h3 class="h3 text-black">{{ article.title }}</h3>
+    </div>
+    <div class="media-card__banner">
+      {{ blog.title }}
+    </div>
+  </div>
+</a>

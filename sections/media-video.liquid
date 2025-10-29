@@ -1,0 +1,70 @@
+<link
+  rel="stylesheet"
+  href="{{ 'media-video.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="media-video page-width">
+  {% if article != blank %}
+    {% if article.metafields.custom.shopify_hosted %}
+      <div class="media-video__container">
+        {{ article.metafields.custom.shopify_hosted.value | video_tag: controls: true, image_size: '1400x' }}
+      </div>
+    {% else %}
+      {% comment %} We assume that we have the youtube video in form of URL {% endcomment %}
+      {% assign video_url = article.metafields.custom.youtube_embed.value %}
+
+      {% comment %} First of all, we get last part of the URL that's supposedly the Youtube Video ID {% endcomment %}
+      {% assign video_id = video_url | split: '/' | last %}
+
+      {% comment %} but we need strip any extra URL params {% endcomment %}
+      {% assign video_id = video_id | split: '?' | last %}
+
+      {% comment %} Finally, remove any hash string {% endcomment %}
+      {% assign video_id = video_id | split: '#' | first %}
+
+      {% comment %} Finally, remove any hash string {% endcomment %}
+      {% assign video_id = video_id | split: '=' | last %}
+
+      {% if video_id != blank %}
+        <iframe
+          class="media-video__container"
+          src="https://www.youtube.com/embed/{{- video_id }}"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      {% endif %}
+    {% endif %}
+  {% else %}
+    {% if section.settings.video %}
+      <div class="media-video__container">
+        {{ section.settings.video | video_tag: controls: true, image_size: '1400x' }}
+      </div>
+    {% else %}
+      <iframe
+        class="media-video__container"
+        src="https://www.youtube.com/embed/{{- section.settings.youtube_video.id }}"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+    {% endif %}
+  {% endif %}
+</section>
+
+{% schema %}
+{
+  "name": "Blog Post Video",
+  "presets": [
+    {
+      "name": "Blog Post Video"
+    }
+  ]
+}
+{% endschema %}

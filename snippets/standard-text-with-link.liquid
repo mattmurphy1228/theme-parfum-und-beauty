@@ -1,0 +1,33 @@
+<link
+  rel="preload"
+  href="{{ 'standard-text-with-link.css' | asset_url }}"
+  as="style"
+  onload="this.onload = null; this.rel = 'stylesheet' ; "
+>
+
+{% comment %}
+  title,
+  text,
+  btn_text,
+  btn_link
+  lessGap true/false,
+  extra_class
+{% endcomment %}
+
+{% if lessGap %}
+  <div class="standart-text-with-image standart-text-with-image--less-gap body-light text-black {{ extra_class }}">
+    <h3 class="h3 text-black stwi__heading">{{ title }}</h3>
+    <div class="stwi__text">
+      {{ text }}
+    </div>
+    <a class="button button--underline-link button--small button--no-stretch" href="{{ btn_link }}">{{ btn_text }}</a>
+  </div>
+{% else %}
+  <div class="standart-text-with-image body-light text-black {{ extra_class }}">
+    <h3 class="h3 text-black stwi__heading">{{ title }}</h3>
+    <div class="stwi__text">
+      {{ text }}
+    </div>
+    <a class="button button--underline-link button--small button--no-stretch" href="{{ btn_link }}">{{ btn_text }}</a>
+  </div>
+{% endif %}

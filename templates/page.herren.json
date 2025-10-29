@@ -1,0 +1,150 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_PV4MLL": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Herren_116d73f7-64b2-4f81-8b4a-1f715450f554.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Herrendüfte - Finden Sie Ihren Duft",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Nischendüfte für Herren – unsichtbar, aber unwiderstehlich!</p><p></p>",
+        "verlinkung": "button",
+        "btn_text": "jetzt shoppen",
+        "btn_link": "shopify://collections/herrendufte",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_77FQ7j": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "manner-gesichtspflege",
+        "take_collection_data": false,
+        "heading": "Exklusive Neuheiten",
+        "upper_heading": "MännerGesichtspfelge",
+        "description": "<p>Hochwertige Produkte für intensive Feuchtigkeit, frische Ausstrahlung und eine gepflegte Haut – abgestimmt auf die Bedürfnisse der Männerhaut.</p>"
+      }
+    },
+    "blog_section_TqtQdc": {
+      "type": "blog-section",
+      "blocks": {
+        "blog_article_kzkyQG": {
+          "type": "blog_article",
+          "settings": {
+            "blog_entry": "magazin/ligne-st-barth-for-men",
+            "upper_heading": "",
+            "link_text": "Story lesen"
+          }
+        },
+        "blog_article_fnQKNG": {
+          "type": "blog_article",
+          "settings": {
+            "blog_entry": "magazin/herrenparfums-fruehling-und-sommer",
+            "upper_heading": "",
+            "link_text": "Story lesen"
+          }
+        }
+      },
+      "block_order": [
+        "blog_article_kzkyQG",
+        "blog_article_fnQKNG"
+      ],
+      "settings": {}
+    },
+    "herren_text_with_image_nKFebL": {
+      "type": "herren-text-with-image",
+      "settings": {
+        "main_image": "shopify://shop_images/Interior-fuer-den-Mann.jpg",
+        "heading": "Interior für den Mann",
+        "text": "<p>Edle Duftkerzen, feine Raumsprays und andere großartige Raumduftsysteme machen aus Ihrem zu Hause einen ganz besonderen Ort. Lassen Sie sich von den Düften inspirieren, auf ferne Reisen schicken oder einfach nur zum Entspannen verführen.</p>",
+        "button_link": "shopify://collections/interior-fur-den-mann",
+        "image_position": "left",
+        "floating__heading": "INSPIRATION",
+        "text_on_image_top": "",
+        "text_on_image_bottom": "",
+        "banner_heading_position_vertical": "top",
+        "banner_heading_position_horizontal": "left",
+        "less_padding": "bottom"
+      }
+    },
+    "herren_text_with_image_jx3cwV": {
+      "type": "herren-text-with-image",
+      "settings": {
+        "main_image": "shopify://shop_images/Hand--und-Lippenpflege-fuer-Maenner.jpg",
+        "heading": "Hand- und Lippenpflege für Männer",
+        "text": "<p>In der Männerpflege haben Hand- und Lippenpflege mittlerweile ihren festen Platz, denn gepflegte Hände und Lippen sind nicht nur ein Zeichen von Achtsamkeit, sondern auch essenziell für Wohlbefinden und Ausstrahlung. Besonders, wenn Haut und Lippen durch Kälte, trockene Luft und häufiges Händewaschen strapaziert werden, ist die richtige Pflege unverzichtbar.</p>",
+        "button_link": "shopify://collections/hand-und-lippenpflege-fur-manner",
+        "image_position": "right",
+        "floating__heading": "",
+        "text_on_image_top": "Entdecken Sie unsere",
+        "text_on_image_bottom": "Pflegeprodukte",
+        "banner_heading_position_vertical": "top",
+        "banner_heading_position_horizontal": "left",
+        "less_padding": "both"
+      }
+    },
+    "product_slider_gxgydA": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "haar-und-korperpflege-fur-herren",
+        "take_collection_data": false,
+        "heading": "Haar und Körperpflege",
+        "upper_heading": "Beauty",
+        "description": "<p>Von Shampoos und Conditionern bis hin zu luxuriösen Körperölen – unsere Produkte sorgen für gesundes Haar und gepflegte Haut. </p>"
+      }
+    },
+    "neuigkeiten_gmGyQp": {
+      "type": "neuigkeiten",
+      "blocks": {
+        "blog_article_Xy8V4K": {
+          "type": "blog_article",
+          "settings": {
+            "blog_entry": "magazin/das-fur-rasurol-pflege-und-schutz-in-einem",
+            "tagline": ""
+          }
+        },
+        "blog_article_P3tDXc": {
+          "type": "blog_article",
+          "settings": {
+            "blog_entry": "magazin/hautpflege-routine-mann-fruehling-sommer",
+            "tagline": ""
+          }
+        }
+      },
+      "block_order": [
+        "blog_article_Xy8V4K",
+        "blog_article_P3tDXc"
+      ],
+      "settings": {
+        "heading": "Neuigkeiten",
+        "btn_text": "mehr news",
+        "btn_link": "shopify://blogs/magazin"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_PV4MLL",
+    "product_slider_77FQ7j",
+    "blog_section_TqtQdc",
+    "herren_text_with_image_nKFebL",
+    "herren_text_with_image_jx3cwV",
+    "product_slider_gxgydA",
+    "neuigkeiten_gmGyQp"
+  ]
+}

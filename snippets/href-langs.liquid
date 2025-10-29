@@ -1,0 +1,74 @@
+{% doc %}
+  This snippet is used to generate the hreflangs for the website.
+{% enddoc %}
+
+{% assign de_path = 'https://www.dasparfum-beauty.de' %}
+{% assign en_path = 'https://www.dasparfum-beauty.com' %}
+{% assign fr_path = 'https://www.dasparfum-beauty.com/fr' %}
+{% assign pl_path = 'https://www.dasparfum-beauty.com/pl' %}
+{% assign es_path = 'https://www.dasparfum-beauty.com/es' %}
+{% assign it_path = 'https://www.dasparfum-beauty.com/it' %}
+
+{% if template contains 'product'
+  or template contains 'article'
+  or template contains 'page'
+  or template contains 'collection'
+%}
+  {% assign translations = null %}
+  {% if template contains 'product' %}
+    {% assign translations = product.metafields.custom.locale_handle_list.value %}
+    {% assign path_prefix = '/products/' %}
+  {% elsif template contains 'page' %}
+    {% assign translations = page.metafields.custom.locale_handle_list.value %}
+    {% assign path_prefix = '/pages/' %}
+  {% elsif template contains 'collection' %}
+    {% assign translations = collection.metafields.custom.locale_handle_list.value %}
+    {% assign path_prefix = '/collections/' %}
+  {% elsif template contains 'article' %}
+    {% assign translations = article.metafields.custom.locale_handle_list.value %}
+    {% assign path_prefix = '/blogs/' | append: blog.handle | append: '/' %}
+  {% endif %}
+
+  {% if translations != blank %}
+    {% assign de_url = de_path | append: path_prefix | append: translations.de %}
+    {% assign en_url = en_path | append: path_prefix | append: translations.en %}
+    {% assign fr_url = fr_path | append: path_prefix | append: translations.fr %}
+    {% assign pl_url = pl_path | append: path_prefix | append: translations.pl %}
+    {% assign es_url = es_path | append: path_prefix | append: translations.es %}
+    {% assign it_url = it_path | append: path_prefix | append: translations.it %}
+  {% endif %}
+{% elsif template contains 'index' %}
+  {% assign de_url = de_path %}
+  {% assign en_url = en_path %}
+  {% assign fr_url = fr_path %}
+  {% assign pl_url = pl_path %}
+  {% assign es_url = es_path %}
+  {% assign it_url = it_path %}
+{% else %}
+  {% assign path_parts = request.path | split: '/' %}
+  {% assign clean_path = '' %}
+  {% for part in path_parts %}
+    {% unless part == 'fr' or part == 'pl' or part == 'es' or part == 'it' %}
+      {% if clean_path == blank and part != blank %}
+        {% assign clean_path = part %}
+      {% elsif part != blank %}
+        {% assign clean_path = clean_path | append: '/' | append: part %}
+      {% endif %}
+    {% endunless %}
+  {% endfor %}
+  {% assign de_url = de_path | append: '/' | append: clean_path %}
+  {% assign en_url = en_path | append: '/' | append: clean_path %}
+  {% assign fr_url = fr_path | append: '/' | append: clean_path %}
+  {% assign pl_url = pl_path | append: '/' | append: clean_path %}
+  {% assign es_url = es_path | append: '/' | append: clean_path %}
+  {% assign it_url = it_path | append: '/' | append: clean_path %}
+{% endif %}
+
+
+<link rel="alternate" hreflang="x-default" href="{{ de_url }}" />
+<link rel="alternate" hreflang="de" href="{{ de_url }}" />
+<link rel="alternate" hreflang="en" href="{{ en_url }}" />
+<link rel="alternate" hreflang="fr" href="{{ fr_url }}" />
+<link rel="alternate" hreflang="pl" href="{{ pl_url }}" />
+<link rel="alternate" hreflang="es" href="{{ es_url }}" />
+<link rel="alternate" hreflang="it" href="{{ it_url }}" />

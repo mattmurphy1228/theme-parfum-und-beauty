@@ -1,0 +1,20 @@
+.collection-banner-ad {
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-block: 24px;
+  text-align: center;
+  align-items: center;
+  width: 100%;
+}
+
+.collection-banner-ad__super-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.collection-banner-ad--italic {
+  font-style: italic;
+}

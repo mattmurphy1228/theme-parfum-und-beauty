@@ -1,0 +1,105 @@
+<link
+  rel="stylesheet"
+  href="{{ 'collection-display.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'simple-dropdown.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'DropdownClickModule.js' | asset_url }}"></script>
+
+<script defer src="{{ 'FilterMenuMobileModule.js' | asset_url }}"></script>
+<script defer src="{{ 'FilterModule.js' | asset_url }}"></script>
+<script defer src="{{ 'FilterCollectionModule.js' | asset_url }}"></script>
+<script defer src="{{ 'FilterAndSortModule.js' | asset_url }}"></script>
+<script defer src="{{ 'ProductGridModule.js' | asset_url }}"></script>
+
+{% if collection.all_products_count == 0 %}
+  <section class="page-width collection-display">
+    <h2 class="h2">Keine Produkte in dieser Kollektion</h2>
+  </section>
+
+{% else %}
+  <filter-and-sort>
+    <section class="page-width collection-display">
+      <h2 class="h2 text-black">{{ 'sections.collection_template.discover' | t }}: {{ collection.title }}</h2>
+
+      <div class="collection-display__content">
+        <div class="collection-display__left-side">
+          {% render 'filter-collection', filters: collection.filters, radio: 'desktop' %}
+        </div>
+        <div class="collection-display__right-side">
+          <div class="collection-display__header">
+            <button class="collection-display__filter-opener js-collection-display__filter-opener">
+              {% render 'icon-filter' %}
+              <span class="body-light text-black">{{ 'products.facets.filter_button' | t }}</span>
+            </button>
+            <dialog class="js-mobile-filter-menu base-dialog slide-in mobile-filter-menu">
+              {% render 'filter-collection', filters: collection.filters, radio: 'mobile' %}
+            </dialog>
+            <span class="body-light text-black collection-display__amount">
+              {{- collection.products_count }}
+              {{ 'templates.search.products' | t -}}
+            </span>
+            <dropdown-click class="dropdown--click js-sorting-dropdown">
+              {%- assign sort_by = collection.sort_by | default: collection.default_sort_by -%}
+              <div class="dropdown-head--click js-collection-grid-sort" data-sort-option="{{ sort_by }}">
+                {% for option in collection.sort_options %}
+                  {% if option.value == sort_by %}
+                    {% assign sort_by = option.name %}
+                  {% endif %}
+                {% endfor %}
+                <span class="body-light text-black">{{ sort_by }}</span>
+                <picture>
+                  <img
+                    src="{{ 'icon-arrowDown.svg' | asset_url}}"
+                    width="20"
+                    height="20"
+                    alt="arrow-for-dropdown"
+                    class="contain"
+                  >
+                </picture>
+              </div>
+              <div class="dropdown-content--click">
+                {% for sorting in collection.sort_options %}
+                  {% if sorting.name != sort_by %}
+                    <button class="dropdown-item" data-sort-option="{{ sorting.value }}">
+                      <span class="body-light text-black">{{ sorting.name }}</span>
+                    </button>
+                  {% endif %}
+                {% endfor %}
+              </div>
+              <div class="dropdown-overlay hidden"></div>
+            </dropdown-click>
+          </div>
+          {% render 'collection-grid', collection: collection %}
+        </div>
+      </div>
+    </section>
+  </filter-and-sort>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Collection Display",
+  "settings": [
+    {
+      "type": "collection",
+      "id": "custom_collection",
+      "label": "Spezifische Collection",
+      "info": "Zu erst wird dieses Feld gecheckt. Falls nicht gesetzt, bezieht es sich auf die Collection der Page"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Collection Display"
+    }
+  ]
+}
+{% endschema %}

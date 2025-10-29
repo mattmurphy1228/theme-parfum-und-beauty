@@ -1,0 +1,9 @@
+.opening-times-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.opening-times-layout--span-margin {
+  margin-right: 8px;
+}

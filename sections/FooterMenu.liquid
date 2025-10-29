@@ -1,0 +1,81 @@
+<link
+  rel="stylesheet"
+  href="{{ 'footer-menu.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'FooterDistribution.js' | asset_url }}"></script>
+
+<footer class="footer-menu page-width">
+  <div class="footer-menu__holder--mobile">
+    {% assign column_mobile = 2 %}
+    {% assign range = column_mobile | minus: 1 %}
+    <div class=" js-footer-menus hidden">
+      {% for menu in section.settings.menu.links %}
+        {% render 'menu', menu: menu %}
+      {% endfor %}
+    </div>
+
+    {% for column in (0..range) %}
+      <div class="footer-menu__column"></div>
+      {% comment %}
+        <div class="footer-menu__column">
+          {% for menu in section.settings.menu.links %}
+            {% assign index = forloop.index0 | modulo: column_mobile %}
+            {% if index == column %}
+              {% render 'menu', menu: menu %}
+            {% endif %}
+          {% endfor %}
+        </div>
+      {% endcomment %}
+    {% endfor %}
+  </div>
+  <div class="footer-menu__holder--desktop">
+    {% assign column_desktop = 6 %}
+    {% assign range = column_desktop | minus: 1 %}
+    <div class=" js-footer-menus hidden">
+      {% for menu in section.settings.menu.links %}
+        {% render 'menu', menu: menu %}
+      {% endfor %}
+    </div>
+
+    {% for column in (0..range) %}
+      <div class="footer-menu__column"></div>
+      {% comment %}
+        <div class="footer-menu__column">
+          {% for menu in section.settings.menu.links %}
+            {% assign index = forloop.index0 | modulo: column_desktop %}
+            {% if index == column %}
+              {% render 'menu', menu: menu %}
+            {% endif %}
+          {% endfor %}
+        </div>
+      {% endcomment %}
+    {% endfor %}
+  </div>
+  <p class="body-light text-black text--center onlyOnMobile__block">{{ 'products.product.taxes_general' | t }}</p>
+  <p class="body-light text-black onlyOnDesktop__block">{{ 'products.product.taxes_general' | t }}</p>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer Menu",
+  "limit": 1,
+  "settings": [
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menu"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Footer Menu"
+    }
+  ],
+  "enabled_on": {
+    "groups": ["footer"]
+  }
+}
+{% endschema %}

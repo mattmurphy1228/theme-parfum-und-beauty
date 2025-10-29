@@ -1,0 +1,30 @@
+.mobile-menu-child-top {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.mobile-menu-child-back {
+  display: flex;
+  padding-inline: 16px;
+  height: 40px;
+  justify-content: center;
+  align-items: center;
+}
+
+.mobile-menu-child-image {
+  display: flex;
+  height: 40px;
+  justify-content: center;
+  align-items: center;
+}
+
+.mobile-menu-child--no-border {
+  border-bottom: none;
+}
+
+.mobile-menu-child-parent-link {
+  padding-block: 16px;
+  border-bottom: 1px solid var(--Medium-Grey, #ccc);
+}

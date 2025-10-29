@@ -1,0 +1,54 @@
+<link
+  rel="stylesheet"
+  href="{{ 'blog-hero.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'card-content.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="blog-hero page-width">
+  <div class="card-content card-content--blog-hero">
+    <div class="card-content__date-author-badge-wrapper">
+      <div class="">
+        <time class="text body-medium text-dark-gray" datetime="{{- article.created_at | date: '%d.%m.%Y' }}">
+          {{- article.created_at | date: '%d.%m.%Y' }}
+        </time>
+        <span class="text body-medium text-dark-gray">| </span>
+        <a
+          class="text body-medium text-dark-gray"
+          href="{{ article.metafields.custom.author.value.url | default: "javascript:void(0)" }}"
+        >
+          {{- article.metafields.custom.author.value.text | default: article.author -}}
+        </a>
+      </div>
+      <div class="card-content__badge-tagline-wrapper">
+        <div class="badge badge--black">
+          <span>{{ blog.title }}</span>
+        </div>
+        <span class="text h4 text-black text--uppercase">{{ 'misc.coverstory' | t }}</span>
+      </div>
+    </div>
+    <h2 class="text h1 text-black">{{ article.title }}</h2>
+    <p class="text body-medium text-black">
+      {{ article.excerpt }}
+    </p>
+    <p class="text body-medium text-dark-gray">4 min lesedauer</p>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Blog Hero",
+  "presets": [
+    {
+      "name": "Blog Hero"
+    }
+  ]
+}
+{% endschema %}

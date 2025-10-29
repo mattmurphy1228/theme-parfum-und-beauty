@@ -1,0 +1,81 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_XQNc9p": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_4grNNc": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Unsere Expertinnen im Bereich Parfum, Beauty und Skincare begleiten Sie mit Hingabe und Expertise. Jede Beratung wird zu einer individuellen Entdeckungsreise, bei der wir uns dem Ziel widmen, genau das Produkt zu finden, das Ihren Bedürfnissen und Wünschen entspricht. Dabei sind wir nicht nur ein Anbieter – wir sind Ihr verlässlicher Begleiter auf dem Weg zu Ihren neuen Lieblingsprodukten. Unser Engagement und unser Anspruch an höchste Kundenzufriedenheit machen jeden Besuch bei uns zu einem Erlebnis, das weit über den Kauf hinausgeht.<br/><br/>Erleben Sie die Kunst der Beratung und lassen Sie sich von unserer exklusiven Auswahl verzaubern – bei uns, wo Qualität, Authentizität und außergewöhnlicher Service stets im Vordergrund stehen.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_4grNNc"
+      ],
+      "custom_css": [],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Ostern-Geschenke.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Unsere Early Rabbit Aktion zum Frühlingsauftakt",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Nur an diesem Wochenende (28. bis 30. März 2025):</p>",
+        "verlinkung": "button",
+        "btn_text": "Aktionscode: EarlyRabbit2025",
+        "btn_link": "https://www.dasparfum-beauty.de/discount/EarlyRabbit2025",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_A8zib8": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "",
+        "verlinkung": "button",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "text_collection_DPn39B": {
+      "type": "text-collection",
+      "settings": {
+        "heading": "20 % Rabatt auf fast alle Produkteab 150 € Bestellwert",
+        "main_text": "<p>Produkte von Diptyque, Byredo, Montale, Augustinus Bader und Team Dr Joseph sind von dieser Aktion ausgenommen. <br/><br/>Aber keine Sorge: Es bleiben noch zahlreiche Highlights, bei denen sich das Zugreifen lohnt. <br/>Zum Beispiel <a href=\"/collections/kilian-paris\" title=\"Kilian Paris\"><strong>Kilian Paris</strong></a>, <a href=\"/pages/borntostandout\" title=\"BORNTOSTANDOUT\"><strong>BORNTOSTANDOUT</strong></a>, <a href=\"/pages/fugazzi\" title=\"Fugazzi\"><strong>Fugazzi</strong></a>, <a href=\"/collections/bdk\" title=\"BDK Parfums\"><strong>BDK</strong></a>, <a href=\"/pages/xerjoff\" title=\"Xerjoff\"><strong>Xerjoff</strong></a>, <a href=\"/collections/oribe\" title=\"ORIBE\"><strong>Oribe</strong></a>, <a href=\"/collections/ligne-st-barth\" title=\"Ligne St Barth\"><strong>Ligne St Barth</strong></a> oder <a href=\"/pages/cire-trudon\" title=\"Cire Trudon\"><strong>Cire Trudon</strong></a>, um nur einige zu nennen.<br/><br/>Sind Sie noch auf der Suche nach einem passenden Ostergeschenk oder möchten Sie sich einfach selbst eine Freude machen? Dann werfen Sie einen Blick auf unsere handverlesene Auswahl an <a href=\"/collections/frohe-ostern\" title=\"Duftende Osterideen für Sie und Ihn\"><strong>Frühlingshighlights</strong></a>. Vielleicht ist genau das Richtige für Sie oder Ihre Liebsten dabei.</p>",
+        "youtube_video": ""
+      }
+    }
+  },
+  "order": [
+    "image_with_text_XQNc9p",
+    "image_with_text_A8zib8",
+    "text_collection_DPn39B"
+  ]
+}

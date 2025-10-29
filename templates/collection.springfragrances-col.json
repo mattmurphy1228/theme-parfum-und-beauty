@@ -1,0 +1,181 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_r7dwJn": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": true,
+        "background_color": "#ffffff",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "meta_video_n8P4ia": {
+      "type": "meta-video",
+      "settings": {}
+    },
+    "brands_text_with_image_LcWPmj": {
+      "type": "brands-text-with-image",
+      "settings": {
+        "is_featured": true
+      }
+    },
+    "collection_display_Lk9HKw": {
+      "type": "collection-display",
+      "settings": {
+        "custom_collection": ""
+      }
+    },
+    "image_with_text_rpEGhQ": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/BDK-Parfums-Bouquet-de-Hongrie.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "BDK Parfums: Bouquet de Hongrie",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Bouquet de Hongrie von BDK Parfums ist ein opulentes, florales Meisterwerk, das die Essenz eines prachtvollen Gartens einfängt. Die zarten Akkorde von Rosen und Jasmin verschmelzen mit sinnlichen Noten von Moschus und Patchouli. Ein Hauch von Hölzern und Gewürzen bringt Tiefe und Wärme in den Duft. Ideal für den Frühling, verströmt dieses Parfum eine elegante, romantische Aura und verleiht Ihnen eine bezaubernde Präsenz, die sowohl tagsüber als auch am Abend fasziniert.</p>",
+        "verlinkung": "button",
+        "btn_text": "JETZT SHOPPEN",
+        "btn_link": "shopify://products/bouquet-de-hongrie",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_tWgxML": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#FFFFFF",
+        "main_image": "shopify://shop_images/Diptyque-Paris-Philosykos-Eau-de-Toilette.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Diptyque Paris: Philosykos Eau de Toilette",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Philosykos von Diptyque ist eine olfaktorische Reise in die mediterrane Landschaft. Frisch und grün, weckt dieser Duft Erinnerungen an die warmen Winde, die durch Feigenbäume wehen. Die Hauptnoten von Feige, Blättern und Zedernholz verleihen ihm eine erdige, aber dennoch spritzige Frische. Ein raffinierter Duft, der die Verbindung von Natur und Luxus perfekt widerspiegelt – ideal für die Frühlingstage, an denen man sich mit der Natur eins fühlt.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt Shoppen",
+        "btn_link": "shopify://products/philosykos-eau-de-toilette",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_R3P4Ab": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#FFFFFF",
+        "main_image": "shopify://shop_images/Fugazzi-Orange-Crush-Eau-de-Parfum.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Fugazzi: Orange Crush Eau de Parfum",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Orange Crush von Fugazzi ist ein lebendiger, spritziger Duft, der die Energie und Frische der Zitrusfrüchte in perfekter Balance einfängt. Mit einer intensiven Kopfnote aus saftigen Orangen und Grapefruit sorgt dieser Duft für sofortige Erfrischung. Im Herzen vereinen sich florale Nuancen mit einem Hauch von Vanille, während die Basis aus Moschus und leichtem Holz die frische Leichtigkeit des Duftes perfekt abrundet. Ideal für den Frühling, bringt Orange Crush eine belebende Frische, die den Frühling in die Luft zaubert und die Sinne erfrischt.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt Shoppen",
+        "btn_link": "shopify://products/orange-crush-eau-de-parfum",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_jGV4Gn": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Nishane--Ambra-Calabria.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Nishane: Ambra Calabria",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Ambra Calabria von Carthusia ist ein luxuriöser, intensiver Duft, der die Kraft und Schönheit des Südens Italiens verkörpert. Die Kopfnote aus Zitrusfrüchten trifft auf die warme, sinnliche Herznote von Amber, während die Basisnoten von Sandelholz und Moschus für eine langanhaltende, tiefgründige Wärme sorgen. Dieser Duft ist ein wahres olfaktorisches Erlebnis – perfekt für den Frühling, wenn die Tage länger und die Nächte einladend sind.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt Shoppen",
+        "btn_link": "shopify://products/ambra-calabria",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_9c4FGR": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#FFFFFF",
+        "main_image": "shopify://shop_images/Fruehlingsduefte-Lieblingsduft.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Parfums für den Frühling – Die perfekte Parfum-Kollektion für die Saison",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Entdecken Sie die besten Frühlingsdüfte in unserer exklusiven Kollektion! Hier finden Sie die Lieblingsparfums unseres Teams, die die Frische und Leichtigkeit des Frühlings perfekt widerspiegeln. Unsere handverlesene Auswahl umfasst Parfums, die mit floralen, fruchtigen und zarten holzigen Noten die Sinne betören. Von blumigen Kreationen über erfrischende Zitrusnoten bis hin zu sinnlichen Amber-Düften – diese Kollektion bietet für jeden Geschmack das passende Parfum. Ideal für sonnige Tage und laue Frühlingsabende, bringen diese Düfte frische Eleganz und unvergessliche Momente.</p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "featured_collection_LMQJFn": {
+      "type": "featured-collection",
+      "settings": {
+        "is_vendor_collection": true,
+        "heading": "Ihr Parfum-Online-Shop für Damen und Herren – exklusive Nischendüfte trägt jeder gern",
+        "sub_text": "<p>Parfum und Beauty sind unsere Passion. Deshalb sind wir stets auf der Suche nach innovativen Parfümeuren:innen und ihren einzigartigen Kreationen, um sie Ihnen aus erster Hand zu präsentieren. Ob leichtes Eau de Toilette, ein langanhaltendes Eau de Parfum oder ein opulenter Oud-Duft, jeder Duft hat seine eigene Spezialität. Als kleine Inspiration stellen wir Ihnen im Folgenden ein paar unserer exklusivsten Marken an Nischendüften für Damen und Herren vor:</p>",
+        "collection_list": [
+          "damen-parfum",
+          "herren-parfum",
+          "unisexduefte"
+        ]
+      }
+    },
+    "text_collection_6Xchz7": {
+      "type": "text-collection",
+      "settings": {
+        "heading": "Luxus- und Nischenparfums! Was macht sie so einzigartig?",
+        "main_text": "<p>Purer Luxus ist kein selbstverständliches Gut. Darauf basiert auch das Konzept von Nischendüften, die für gerade jenen Luxus bekannt sind. Die exklusiven Duftkompositionen bestehen jeweils aus handverlesenen Ingredienzen, wobei die Kreationen allein den Visionen des Parfümeurs entspringen. Die besonderen Zusammenstellungen sind quasi einzigartige Schöpfungswerke, die es nur in limitierten Stückzahlen gibt.</p>"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_r7dwJn",
+    "meta_video_n8P4ia",
+    "brands_text_with_image_LcWPmj",
+    "collection_display_Lk9HKw",
+    "image_with_text_rpEGhQ",
+    "image_with_text_tWgxML",
+    "image_with_text_R3P4Ab",
+    "image_with_text_jGV4Gn",
+    "image_with_text_9c4FGR",
+    "featured_collection_LMQJFn",
+    "text_collection_6Xchz7"
+  ]
+}

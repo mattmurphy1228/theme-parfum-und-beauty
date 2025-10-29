@@ -1,0 +1,298 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Carner_Barcelona__Zusammenfassung.jpg",
+        "preload_image": true,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "CARNER BARCELONA",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<h4>Die Luxusparfums von Carner Barcelona tragen das Herz der spanischen Großstadt in sich</h4><h4><strong><br/></strong></h4><p>Enge Gassen mit verträumten Balkonen, von denen exotische Hängepflanzen wachsen. Eine entspannte Atmosphäre umfasst das geschäftige Treiben Barcelonas. <strong>Der unverwechselbare Charakter einer Großstadt eingefangen in olfaktorischen Momentaufnahmen dank der exklusiven Marke für Nischenparfums Carner Barcelona</strong>.<br/></p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/carner-barcelona",
+        "less_padding": "none"
+      }
+    },
+    "text_collection_4H8arY": {
+      "type": "text-collection",
+      "settings": {
+        "heading": "",
+        "main_text": "<p>Wir befinden uns nur ein paar Schritte entfernt vom Passeig de Gracia, dem Prachtboulevard des l’Esquerra de l‘Eixamples, einem wunderschönen Stadtteil der Planstadt, der sich durch viele lokale Geschäfte und zahlreiche Gebäude mit prächtigen Innengärten auszeichnet. Von Nachbarn zu einem der beliebtesten Orte gewählt, der die Seele der Stadt am besten verkörpert. In direkter Nachbarschaft zur kreativen „Fàbrica Lehmann“, dem urbanen Garten „l’Espai Germanetes“ sowie dem beliebten Markt „Mercat des Ninot“ hat sich Sara Carner mit ihrer Boutique für Luxusparfums niedergelassen, um die Seele ganz Barcelonas in ihren Parfums einzufangen.</p>",
+        "youtube_video": ""
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+          "carner-barcelona-cuirs-edp-50ml",
+          "carner-barcelona-tardes-edp-50ml",
+          "carner-barcelona-d600-edp-50ml",
+          "carner-barcelona-latin-lover-edp-50ml",
+          "carner-barcelona-costarela-edp-50ml",
+          "carner-barcelona-botafumeiro-edp-50ml"
+        ],
+        "collection": "carner-barcelona",
+        "take_collection_data": false,
+        "heading": "CARNER BARCELONA",
+        "upper_heading": "Entdecken Sie",
+        "description": "<p>Individuell, besonders, urban und doch so frei sind die exquisiten Parfums von Carner Barcelona Parfum ein olfaktorischer Fußabdruck einer der schönsten Großstädte der Welt.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Die Passion für Parfum entwickelte sich bereits in ihrer Kindheit, denn Carner war <strong>leidenschaftliche Sammlerin von Duftkerzen und Parfumflakons</strong>. Ihr Doppelstudium Jura und BWL führte sie nach New York, wo sie an der Columbia University ihren Master machte und sich mit Marketing- und Brandingthemen auseinandersetzte. Sie fasste mit Shiseido Fuß im internationalen Kosmetikbusiness und knüpfte Verbindungen mit angesehenen Leuten in der Beauty-Branche. Im Herzen trug sie stets die Erinnerung an ihre Heimat, ihre Kindheit in Barcelona, die heute so ausschlaggebend für die Kreation ihrer Parfums ist. <strong>Der Wunsch, ihre Heimat mit ihrer Passion der Parfumkunst zu verbinden, wurde mit Carner Barceolna Parfum zu einer Traumerfüllung.</strong></p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_XtCYXC": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p><em>“Barcelona; its rich culture and the Mediterranean lifestyle is an unstoppable source of inspiration” </em></p><p>—<em> Sara Carner</em></p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_yCpTkB": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Die Gründerin sieht ihre <strong>Heimat</strong>, die Großstadt Barcelona als <strong>größte Quelle der Inspiration </strong>an, die niemals versiegt und immer wieder außergewöhnliche Impulse für neue Duftkreationen liefert. Ihre einzigartigen Nischenparfums stehen seit der Gründung von Carner Barcelona im Jahr 2010 für den unermüdlichen <strong>Facettenreichtum der Großstadt</strong>. Obwohl jeder Duft für sich steht, ergeben alle Kompositionen in ihrer Gesamtheit ein Bild von Barcelona, das Sara Carner uns mit ihren Eau de Parfums vermitteln möchte:</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_kcDYBc": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Die <strong>Unisex-Düfte für Individualisten und Liebhaber von besonderem Luxus</strong> fangen die Essenz Barcelonas ein. Das geschäftige Treiben, der unbeschwerte Lebensstil der Spanier, aber auch bedeutenden Einzelbegegnungen und Erinnerungen an das Aufwachsen in Barcelona von Sara Carner persönlich.</p><p>Die gesamte mediterrane Seele Barcelonas von der beeindruckenden Architektur und Kultur bis hin zur Verschmelzung der Geschichte der Stadt mit dem modernen Leben von heute vereinen die einmaligen Düfte von Carner Barcelona Parfum in einem <strong>lebendigen Dufterlebnis</strong> und tragen es mit ihrer eigenen Persönlichkeit hinaus in die Welt.</p><p>Dabei kombiniert Sara Carner in ihren Parfums die <strong>Expertise lokaler Hersteller</strong> mit der <strong>Tradition der Handwerkskunst ihrer Familie</strong> und den <strong>weltbekanntesten „Nasen“ von Meister-Parfümeur:innen</strong>, um die Seele Barcelonas einzufangen. Sie weiß, das geht nur mit der Stadt und den Einheimischen selbst.</p><p><strong>Die absoluten Bestseller finden Sie auch bei DASPARFUM & Beauty</strong>. Entschwinden Sie nach Barcelona mit den eindrucksvollen Düften <strong>Cuirs, Tardes, D600, Bo-Bo, Costarela, Latin Lover und Salado von Carner Barcelona</strong>. Übrigens: Auch die Namensgebung ist komplett an der Großstadt Barcelona orientiert. D600 bezieht sich auf die Avenida Diagonal 600, die Adresse ihres Wohnhauses.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_XtCYXC",
+        "content_yCpTkB",
+        "content_kcDYBc"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/carner-barcelona-markenportrait-1097px.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "MARKENPORTRAIT",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>Sara Carner schafft mit Carner Barcelona olfaktorische Parfum-Portraits ihrer Heimat</h4><h4><br/></h4><p>Aufgewachsen mit fünf Geschwistern in Katalonien stammt Sara Carner aus einer traditionsreichen Familie von Lederfabrikanten. Sie lernte schon früh, ihre Grenzen auszuloten und mit Mut für ihre Leidenschaften einzustehen.</p><p></p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Alle Parfums der <strong>fünf Parfumlinien</strong> von Carner Barcelona sind <strong>frei von Sulfaten, Parabenen und Phtalaten</strong>. In den Duftkompositionen werden nur hochwertige Ingredienzen von lokalen Herstellern zu einzigartigen Nischenparfums verarbeitet. Ein sehr hoher Parfumölgehalt sowie eine konzentrierte Dosis der Inhaltsstoffe verleihen den exklusiven Parfums von Carner Barcelona ihren <strong>langanhaltenden, intensiven Duft</strong>.</p><p>Die fünf Kollektionen mit Parfums für Damen und Herren bieten alle ein Dufterlebnis der besonderen und ganz eigenen Art:</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_KBz8pz": {
+          "type": "content",
+          "settings": {
+            "count": "1.",
+            "heading": "Original/Woody Collection:",
+            "content": "<p>Die Düfte der ersten Kollektion, der Woody Collection sind an ihrem durchsichtigen Glasflakon mit dem schwarzen Holzverschluss erkennbar. Die Parfums sind alle durchweg elegant. Sie greifen Situationen und Sinneseindrücke Barcelonas auf und verpacken sie olfaktorisch: Der blumig-holzige Duft der spanischen Nachmittage, die in den Abend übergehen <strong>(Tardes)</strong>, das Dufterlebnis voller frischer Früchte, Blumen und Gewürze eines spanischen Marktes <strong>(D600)</strong>oder die frisch-salzige Meeresbrise, die leicht vorbeischwebt <strong>(Costarela)</strong>. Wie der Name der Kollektion schon besagt, sind die Parfums alle von holzigen Noten geprägt.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_eReaYE": {
+          "type": "content",
+          "settings": {
+            "count": "2.",
+            "heading": "Love Collection:",
+            "content": "<p>Die Parfums der Love Collection von Carner Barcelona umhüllen wie die Umarmung der liebsten Person und wecken die Sehnsucht und das Verlangen. Sinnlich-blumig umfangen die Duftnoten von <strong>Latin Lover </strong>mit einem reichen Blumenbouquet aus Magnolie, Veilchen, Jasmin, Maiglöckchen, Patschuli und Moschus.<strong>Sweet William </strong>kommt etwas würziger daher mit Aromen von Zimt, Ingwer, Kardamom, Vanille, Ambra, Rose und Ylang-Ylang. <strong>Besos </strong>liebkost wie ein leidenschaftlicher Kuss mit verführerischen Akkorden der Mandarine, Jasmin und Pfeffer, die Männer und Frauen stehen. Optisch unterscheiden sich die Düfte durch den weißen Holzverschluss.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_njPeMx": {
+          "type": "content",
+          "settings": {
+            "count": "3.",
+            "heading": "History Collection:",
+            "content": "<p>Mit der History Collection tauchen Sie ab in die Vergangenheit. Paläste voller Prunk und Adel werden repräsentiert von den Parfums mit dem Verschluss in einem dunkleren Holzton und typischer Maserung. Eine Hommage an das alte Reich der Römer mit ihren luxuriösen Baderitualen verkörpert <strong>Megalium </strong>mit weichen und würzigen Noten von Zimt, Beeren, Rose und Calamus, kombiniert mit Weihrauch und Myrrhe. <strong>Botafumeiro </strong>ist eine gute Mischung aus blumigen und würzigen Komponenten: Bergamotte mit rosa Pfeffer und Muskatnuss, Maiglöckchen und Patschuli mit Moschus und Harzen. Genauso aromatisch und würzig kommt auch <strong>Ambar del Sur </strong>daher: Jasmin, Sandelholz und Amber vereinen sich mit Myrrhe und einer zarten Vanille. Durchweg aromatisch, würzig und mit einem Hauch des Orients.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_AYHdWh": {
+          "type": "content",
+          "settings": {
+            "count": "4.",
+            "heading": "Mediterranean Collection:",
+            "content": "<p>Für die Mediterranean Collection ist der helle Holzverschluss mit türkisfarbener Gravur charakteristisch. Frisch, leicht und sinnlich erheben die maritim angehauchten Düfte das Gemüt. Würzig und fruchtig-zart zugleich umfängt <strong>Fig Man </strong>mit Bergamotte, Feige, maritimen Akkorden und Guajak-Holz. <strong>Bo-Bo </strong>ist genauso lebenslustig wie der gleichnamige Folklore-Tanz: Mandarine, Orangenblüte, Jasmin, Moschus und Vetiver. <strong>Salado </strong>wirkt belebend mit den Aromen von Gurke, salzigen Akkorden, Treibholz, pinken Pfeffer und etwas Moschus.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_DdJMiP": {
+          "type": "content",
+          "settings": {
+            "count": "5.",
+            "heading": "Black Collection:",
+            "content": "<p>Die Black Collection entspricht auch vom Äußeren ihrem Namen. Komplett in Schwarz gehüllt wirkt diese Kollektion mit ihren würzig-holzigen Aromen hypnotisierend, dunkel und verführerisch. <strong>Black Calamus </strong>weckt mit seinen holzig-balsamischen Noten das Temperament: Koriander, Pfeffer, Rose und Vanille. Sinnlich und würzig betört <strong>Rose & Dragon </strong>mit einem Tanz aus Safrankomponenten mit Erdbeere und Zimt, Weihrauch, etwas Leder und der bulgarischen und türkischen Rose. <strong>Sandors 70’s </strong>kombiniert derbe Lederakkorde und Tabak mit Zedernholz, Vanille, Patschuli und Balsam aus Peru. <strong>Volcano </strong>ist eine aromatische Duftexplosion: Holzig und harzig mit einem lieblichen Hauch und der Schärfe von rotem Ingwer aus Laos. Weihrauch mischt sich mit Rose, Muskatnuss, Vetiver und Patschuli.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_KBz8pz",
+        "content_eReaYE",
+        "content_njPeMx",
+        "content_AYHdWh",
+        "content_DdJMiP"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/carner-barcelona-wirkstoffe-1097px.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "WIRKSTOFFE & VERARBEITUNG",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>Etwas Carner, etwas Barcelona und fertig ist das olfaktorische Luxuserlebnis<br/></h4><p><br/>Bei Carner Barcelona Parfum wird nichts dem Zufall überlassen.<strong>Von den Duftkreationen bis hin zum Design der Flakons spiegelt sich die DNA der Marke in jedem Detail wider</strong>. Die minimalistische Erscheinung des Flakons strahlt<strong>Purismus, Klarheit, Leichtigkeit und Eleganz</strong>aus. Der edle quadratische Glaskubus mit seinen klaren Linien und der einheitlichen Farbgebung sowie der aus Holz handgefertigte Verschluss des Parfums vereint die Handwerkstradition mit der Moderne.<strong>Nachhaltig gewonnen aus europäischen Wäldern</strong>wird das hochwertige Buchenholz direkt in Barcelona mit der Gravur versehen. Auf der Innenseite der Parfumboxen befindet sich je Parfum eine<strong>individuelle Nachricht</strong>, die das Gefühl eines jeden Duftes perfekt beschreibt.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Nischenparfums sind sehr <strong>intensiv</strong>. Daher bedarf es nur sehr wenig der Parfumessenz, um bereits eine <strong>große Wirkung</strong> zu entfalten. Wir empfehlen Ihnen, einen Spritzer Ihres Lieblingsparfums von Carner Barcelona auf ein bis zwei Körperstellen aufzutragen, die gut durchblutet sind (Handgelenke, Ohrläppchen, Hals, Armbeugen). Dort entfaltet sich der Duft durch die <strong>Körpertemperatur</strong> nämlich am besten.</p><p><strong>Doch der größte und beste Duftträger sind die Haare</strong>. Praktisch, dass es die exklusiven Parfums von Carner Barcelona nun auch als Haarparfum gibt. Entdecken Sie die Düfte von Bo-Bo, Latin Lover, Tardes und Costarela noch einmal ganz neu, extra zugeschnitten für Ihre Haare. Wo der Unterschied zu den normalen Parfums liegt?</p><p>In den Haarparfums von Carner Barcelona wird ein viel geringerer Anteil an Alkohol verwendet, damit Ihre Haare weich bleiben, wenn Sie die luxuriösen Düfte tragen. Extra für das Haar konzipiert sind Haarparfums also eine schonendere Alternative. Die angenehmen Düfte der Parfums legen sich sanft auf die Haare und hinterlassen sie geschmeidig weich und gut duftend.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/bynacht-anwendung-1097px.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "ANWENDUNG",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>Luxusparfums gezielt einsetzen: Carner Barcelona als Parfum & Haarparfum</h4><h4><br/></h4><p>Die einzigartigen Parfums von Carner Barcelona verbreiten dank des <strong>hoch konzentrierten Duftölgehalts </strong>einen ganzen Tag und darüber hinaus ihren wohligen Duft. Wir geben Ihnen hier noch ein paar weitere Tipps, mit denen Sie Ihr Luxusparfum noch besser genießen können. <strong>Kennen Sie außerdem schon die neuen Haarparfums von Carner Barcelona?</strong></p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_ENyEMy": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+          "carner-barcelona-tardes-hair-perfume",
+          "carner-barcelona-bo-bo-hair-perfume",
+          "carner-barcelona-costarela-hair-perfume",
+          "carner-barcelona-latinlover-hair-perfume"
+        ],
+        "collection": "carner-barcelona",
+        "take_collection_data": false,
+        "heading": "Probieren Sie die neue Art, Parfum zu tragen mit gutem Gewissen und einer strahlend-gesunden Haarmähne.",
+        "upper_heading": "",
+        "description": ""
+      }
+    },
+    "image_with_text_jM999U": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/carner-barcelona-pressestimmen-1097px.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "PRESSESTIMMEN",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Kafkaesque-Blog</strong><em><br/>„From what I’ve observed, there seems to be a lot of love for Tardes out there in the perfume world. I’m constantly hearing raves about the scent, and I’ve noticed that one vendor of Carner Barcelona, the Osswald boutique in New York, often seems to run out of stock.“</em><br/><a href=\"https://kafkaesqueblog.com/2014/06/15/carner-barcelona-tardes/\" title=\"https://kafkaesqueblog.com/2014/06/15/carner-barcelona-tardes/\">Zur Rezension</a><br/><strong><br/>SCENTBIRD NEW YORK</strong><br/><em>„After some time, I had a clear vision: I wanted to create a perfume collection that could connect with me, my memories and emotions. I wanted to connect it to my beloved Barcelona, and I wanted to use the best available ingredients and materials from local suppliers.“</em><br/><a href=\"https://www.scentbird.com/blog/scented-story-sara-carner-founder-carner-barcelona/\" title=\"https://www.scentbird.com/blog/scented-story-sara-carner-founder-carner-barcelona/\">Zur Rezension</a></p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "text_collection_4H8arY",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "product_slider_ENyEMy",
+    "image_with_text_jM999U"
+  ]
+}

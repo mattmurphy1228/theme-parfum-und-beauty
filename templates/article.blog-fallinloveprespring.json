@@ -1,0 +1,45 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "magazine_hero": {
+      "type": "magazine-hero",
+      "settings": {
+        "heading": "Das DPAB Magazin",
+        "tagline": "düfte. pflege. leben. luxus"
+      }
+    },
+    "blog_hero_HbzVX8": {
+      "type": "blog-hero",
+      "settings": {}
+    },
+    "product_slider_Ejnwax": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "fall-in-love-with-the-pre-spring",
+        "take_collection_data": false,
+        "heading": "Die komplette Kollektion",
+        "upper_heading": "Lassen Sie sich von Frühlingsdüften verzaubern",
+        "description": "<p>Parfums mit leichten, blumigen und frischen Noten.</p>"
+      }
+    },
+    "questions_pp9wfz": {
+      "type": "questions",
+      "settings": {}
+    }
+  },
+  "order": [
+    "magazine_hero",
+    "blog_hero_HbzVX8",
+    "questions_pp9wfz",
+    "product_slider_Ejnwax"
+  ]
+}

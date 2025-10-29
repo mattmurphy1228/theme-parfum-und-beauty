@@ -1,0 +1,49 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "magazine_hero": {
+      "type": "magazine-hero",
+      "settings": {
+        "heading": "Das DPAB Magazin",
+        "tagline": "düfte. pflege. leben. luxus"
+      }
+    },
+    "blog_hero_HbzVX8": {
+      "type": "blog-hero",
+      "settings": {
+      }
+    },
+    "default_article_display_YhDf3M": {
+      "type": "default-article-display",
+      "settings": {
+      }
+    },
+    "product_slider_GXWxAx": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+
+        ],
+        "collection": "herbstliche-pflege-fur-wolle-kaschmir-seide",
+        "take_collection_data": false,
+        "heading": "für Wolle, Kaschmir & Seide",
+        "upper_heading": "Unsere Auswahl",
+        "description": ""
+      }
+    }
+  },
+  "order": [
+    "magazine_hero",
+    "blog_hero_HbzVX8",
+    "default_article_display_YhDf3M",
+    "product_slider_GXWxAx"
+  ]
+}

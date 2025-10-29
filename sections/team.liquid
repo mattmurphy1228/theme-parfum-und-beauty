@@ -1,0 +1,78 @@
+<link
+  rel="stylesheet"
+  href="{{ 'team.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="team page-width">
+  <header class="team__header">
+    <h1 class="h1 text-black">{{ section.settings.heading }}</h1>
+    <div class="body-light text-black">{{ section.settings.sub_heading }}</div>
+  </header>
+  <div class="team__members">
+    {% for block in section.blocks %}
+      {% assign member = block.settings %}
+      {% render 'team-card',
+        image: member.image,
+        job: member.job,
+        full_name: member.full_name,
+        btn_link: member.btn_link
+      %}
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Team",
+  "settings": [
+    {
+      "type": "text",
+      "label": "Überschrift",
+      "id": "heading",
+      "default": "Unser Team für ihre Einzigartigkeit"
+    },
+    {
+      "type": "richtext",
+      "label": "Untertitel",
+      "id": "sub_heading",
+      "default": "<p>Treffen Sie das Team in unserem Store in Bad Soden am Taunus.</p>"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Mitglied",
+      "type": "member",
+      "settings": [
+        {
+          "type": "image_picker",
+          "label": "Portrait",
+          "id": "image"
+        },
+        {
+          "type": "text",
+          "label": "Zuständigkeit",
+          "id": "job"
+        },
+        {
+          "type": "text",
+          "label": "Vollständiger Name",
+          "id": "full_name"
+        },
+
+        {
+          "type": "url",
+          "label": "Button Link",
+          "id": "btn_link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Team"
+    }
+  ]
+}
+{% endschema %}

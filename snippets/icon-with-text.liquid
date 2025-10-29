@@ -1,0 +1,11 @@
+{% comment %}
+  svg,
+  label,
+  url
+{% endcomment %}
+
+<a class="icon-with-text" href="{{ url }}"
+  ><picture class="flex-shrink0 icon-with-text__icon"
+    ><img src="{{ svg | asset_url }}" width="50" height="50" class="contain"></picture
+  ><span class="body-light text-black">{{ label }}</span></a
+>

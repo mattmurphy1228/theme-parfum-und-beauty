@@ -1,0 +1,200 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Fugazzi_Fragrances_Produket_5.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Marvis",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>MarvisMarvisMarvisMarvisMarvis<br/>MarvisMarvisMarvisMarvisMarvis<br/>MarvisMarvisMarvisMarvisMarvis <br/>MarvisKariesMarvisMarvisMarvis<br/>MarvisMarvisMarvisMarvisMarvis</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/fugazzi",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "marvis",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten Marvis Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Marvis Marvis Marvis Marvis  Marvis Marvis Marvis Marvis Marvis Marvis Marvis Marvis </p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Fugazzi – Ein Statement für Individualität und Luxus",
+            "content": "<p>Der Name \"Fugazzi\" ist eine Anspielung auf das Wort \"Fake\", das in den 1970er-Jahren im italienisch-amerikanischen Sprachgebrauch populär wurde. Doch Fugazzi-Parfums sind alles andere als fake. Sie sind mutig, authentisch und einzigartig – eine Hommage an die Individualität jedes Einzelnen. Bram hat es sich zur Aufgabe gemacht, alte Parfumtraditionen mit modernen Einflüssen zu verschmelzen und dabei die Essenz von Stil und Raffinesse einzufangen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Fugazzi_Fragrances_Brand.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#f3efe4",
+        "main_image": "shopify://shop_images/Fugazzi_Fragrances_Founder.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Hinter Fugazzi steht Bram Niessink, ein niederländischer Visionär, der die Parfumwelt mit seiner einzigartigen Philosophie bereichert. Bram ließ sich von alten Traditionen und der Macht des Duftes inspirieren. Besonders die Legende von Kleopatra, die Caesar mit einem einzigen Hauch ihres betörenden Duftes verzauberte, prägte seine Vorstellung von Parfum als unsichtbarem, aber kraftvollem Ausdruck von Persönlichkeit und Verführung.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Parfums mit hohem Parfumölanteil",
+            "content": "<p>Die beiden ikonischen Linien der Marke sind die „Extrait de Parfum“-Linie und die „Eau de Parfum“-Linie, die neue Maßstäbe in Bezug auf Intensität und Haltbarkeit setzen. Mit einem Parfümölanteil von bis zu 50 % sorgen die Extrait de Parfums für ein langanhaltendes und kraftvolles Dufterlebnis, das den ganzen Tag über anhält. Die Eau de Parfums mit 20 % Parfümöl bieten eine ausgewogene Balance zwischen Intensität und Leichtigkeit.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Fugazzi_Fragrances_Produket_6.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die Parfums – Ein Erlebnis für die Sinne",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die beiden ikonischen Linien der Marke sind die „Extract the Parfum“-Linie und die „Eau de Parfum“-Linie und setzen neue Maßstäbe in Sachen Intensität und Haltbarkeit. Mit einem Parfumölanteil von bis zu 50 % sorgen die Extrait de Parfums für ein langanhaltendes und kraftvolles Dufterlebnis, das Sie den ganzen Tag begleitet. Die Eau de Parfums mit 20 % Parfumöl bieten eine ausgewogene Balance aus Intensität und Leichtigkeit.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Das meistverkaufte Produkt dieser Marke: Parfüm 1",
+            "content": "<p><a href=\"/products/parfum-1-extrait-de-parfum\" title=\"Parfum 1 Extrait de Parfum\">Parfum 1</a> ist DER Unisex-Duft von Fugazz und besticht durch seine harmonische Komposition aus frischen und holzigen Noten. Die Kopfnote eröffnet mit dem belebenden Duft der Mandarine, die für eine erfrischende und lebhafte Präsenz sorgt. Im Herzen entfalten sich warme und würzige Akkorde der Orangenblüte, die dem Duft Tiefe und Komplexität verleihen. Die Basisnote rundet das olfaktorische Erlebnis mit erdigen und sinnlichen Tönen von Zedernholz ab, die für eine langanhaltende und verführerische Ausstrahlung sorgen. Das Parfum 1 wird als Extrait de Parfum mit einem hohen Anteil an Parfümöl angeboten, was für eine beeindruckende Haltbarkeit von bis zu 12 Stunden sorgt. Die luxuriöse und ausgewogene Duftkomposition von Parfum 1 macht es zu einem vielseitigen Begleiter für verschiedenste Anlässe und unterstreicht die individuelle Persönlichkeit seines Trägers oder seiner Trägerin.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Fugazzi-Fragrances-Parfum-1_Ingredients.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Fugazzi-Fragrances-Parfum-1.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Duftkompositionen mit Tiefgang",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Fugazzi ist bekannt für seine einzigartigen Duftkombinationen, die die Sinne auf eine Reise mitnehmen. Die Kreationen der Marke spielen mit Gegensätzen: Frische Zitrusnoten treffen auf warme, holzige Akkorde; süße Nuancen verschmelzen mit würzigen Akzenten; florale Elemente werden von tiefen, mystischen Basisnoten getragen. Jeder Duft ist so konzipiert, dass er sowohl vertraut als auch aufregend neu erscheint. Ein Beispiel dafür ist der Bestseller von Fugazzi „<a href=\"/products/parfum-1-extrait-de-parfum\" title=\"Parfum 1 Extrait de Parfum\">Parfum 1</a>“.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Fugazzi_Fragrances_Produket_7.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Handwerkskunst trifft Innovation",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Herstellung der Fugazzi-Düfte erfolgt in Europa und vereint traditionelle Parfumhandwerkskunst mit modernsten Techniken. Dabei wird ausschließlich auf die hochwertigsten Inhaltsstoffe zurückgegriffen, um Düfte zu kreieren, die lebendig, authentisch und langanhaltend sind. Jeder Flakon entsteht in kleinen Chargen, um die Exklusivität und die hohe Qualität sicherzustellen. Fugazzi legt zudem großen Wert auf Nachhaltigkeit. Alle Parfums der Marke sind vegan und umweltbewusst produziert. Die Philosophie der Marke lautet, dass Luxus und Verantwortung Hand in Hand gehen müssen, um Produkte zu schaffen, die nicht nur begeistern, sondern auch für kommende Generationen verantwortungsvoll sind.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_AgCCHM": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Fugazzi_Fragrances_Produket_13.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Eine Einladung zur olfaktorischen Reise",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Fugazzi ist eine Marke, eine Bewegung, eine Philosophie und eine Einladung. Eine Einladung, die Kraft der Düfte neu zu entdecken und die eigene Identität auf unverwechselbare Weise zu zelebrieren. Mit Fugazzi erleben Sie Luxus in seiner reinsten Form: persönlich, zeitlos und unvergesslich. Ob kraftvoll, subtil, provokant oder elegant – Fugazzi bietet für jede Facette Ihrer Persönlichkeit den perfekten Duft. Wir freuen uns, die faszinierende Welt von Fugazzi bei Das Parfum & Beauty zu präsentieren. Lassen Sie sich inspirieren und finden Sie Ihren persönlichen Signature-Duft, der Ihre Persönlichkeit unterstreicht und Sie aus der Masse hervorstechen lässt.</p><p><br/></p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_m3Lwyg",
+    "image_with_text_AgCCHM"
+  ]
+}

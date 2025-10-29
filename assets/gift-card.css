@@ -1,0 +1,179 @@
+.gift-card {
+  padding-block: 48px;
+  padding-inline: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+  max-width: 800px;
+}
+
+.gift-card__header {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+}
+
+.gift-card__logo {
+  height: 40px;
+}
+
+.gift-card__logo svg {
+  height: 40px;
+}
+
+.gift-card__signature {
+  color: var(--Neutrals-Black, #000);
+  text-align: center;
+  font-family: "Northwell";
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 50px; /* 156.25% */
+  letter-spacing: 1.6px;
+}
+
+.gift-card__values {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gift-card__value {
+  color: var(--Black, var(--Neutrals-Black, #000));
+  text-align: center;
+  font-family: "ClassicaPro";
+  font-size: 26px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 28px; /* 107.692% */
+  letter-spacing: 1.3px;
+}
+
+.gift-card__image {
+  aspect-ratio: 8/5;
+  width: 100%;
+}
+
+.gift-card__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+
+.gift-card__code-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+}
+
+.gift-card__code-display {
+  background: var(--Light-grey, #f7f7f7);
+  padding-block: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding-inline: 20px;
+  width: 100%;
+  position: relative;
+}
+
+.gift-card__copied-overlay {
+  background: var(--Dark-Grey, #878787);
+  position: absolute;
+  opacity: 0;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.8s;
+  pointer-events: none;
+}
+
+.gift-card__code-display.isActive {
+  pointer-events: none;
+}
+
+.gift-card__code-display.isActive .gift-card__copied-overlay {
+  opacity: 90%;
+  transition: opacity 0.2s;
+}
+
+.gift-card__code-display svg {
+  height: 24px;
+  width: 24px;
+}
+
+.gift-card__button-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-self: stretch;
+}
+
+@media screen and (min-width: 1024px) {
+  .gift-card {
+    padding-block: 48px;
+    padding-inline: 40px;
+  }
+
+  .gift-card__header {
+    gap: 40px;
+  }
+
+  .gift-card__logo {
+    height: 50px;
+  }
+
+  .gift-card__logo svg {
+    height: 50px;
+  }
+
+  .gift-card__image {
+    aspect-ratio: 9/5;
+  }
+
+  .gift-card__signature {
+    font-size: 40px;
+    line-height: 70px; /* 175% */
+    letter-spacing: 2px;
+  }
+
+  .gift-card__value {
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 35px; /* 87.5% */
+    letter-spacing: 2px;
+  }
+
+  .gift-card__code-container {
+    gap: 24px;
+  }
+
+  .gift-card__code-display svg {
+    height: 40px;
+    width: 40px;
+  }
+
+  .gift-card__code-display {
+    padding-inline: 40px;
+  }
+
+  .gift-card__button-wrapper {
+    flex-direction: row;
+    gap: 24px;
+  }
+
+  .gift-card__button-wrapper > * {
+    flex: 1;
+  }
+}

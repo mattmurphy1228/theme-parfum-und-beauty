@@ -1,0 +1,89 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "magazine_hero": {
+      "type": "magazine-hero",
+      "settings": {
+        "heading": "Das DPAB Magazin",
+        "tagline": "düfte. pflege. leben. luxus"
+      }
+    },
+    "blog_hero_HbzVX8": {
+      "type": "blog-hero",
+      "settings": {}
+    },
+    "questions_EyRXUb": {
+      "type": "questions",
+      "blocks": {
+        "paragraph_YAgeeN": {
+          "type": "paragraph",
+          "settings": {
+            "heading": "Was ist an diesem Hype wirklich dran?",
+            "small_heading": false,
+            "text": "<p>Das erste Mal aufmerksam wurde ich auf den TikTok-Hype mit dem Hashtag NoSunscreen (also: kein Sonnenschutz) gar nicht vom Algorithmus, der Videos in meinen TikTok-Feed gespielt hätte, sondern von meiner elfjährigen Tochter. Als vor wenigen Wochen an einem sonnigen Tag die Bundesjugendspiele anstanden, bat ich sie morgens, sich nicht nur mit Sonnenschutz einzucremen, sondern die Sonnencreme auch mitzunehmen, um untertags nachcremen zu können. Sie sah mich skeptisch an und meinte, dass es einige Klassenkamerad:innen gäbe, die behaupten, dass Sonnenlotion schlecht für die Haut sei und man deshalb die Finger davon lassen sollte.</p>",
+            "product": ""
+          }
+        },
+        "paragraph_LRQcTG": {
+          "type": "paragraph",
+          "settings": {
+            "heading": "Was ist an diesem Hype wirklich dran?",
+            "small_heading": false,
+            "text": "<p>Das erste Mal aufmerksam wurde ich auf den TikTok-Hype mit dem Hashtag NoSunscreen (also: kein Sonnenschutz) gar nicht vom Algorithmus, der Videos in meinen TikTok-Feed gespielt hätte, sondern von meiner elfjährigen Tochter. Als vor wenigen Wochen an einem sonnigen Tag die Bundesjugendspiele anstanden, bat ich sie morgens, sich nicht nur mit Sonnenschutz einzucremen, sondern die Sonnencreme auch mitzunehmen, um untertags nachcremen zu können. Sie sah mich skeptisch an und meinte, dass es einige Klassenkamerad:innen gäbe, die behaupten, dass Sonnenlotion schlecht für die Haut sei und man deshalb die Finger davon lassen sollte.</p>",
+            "product": ""
+          }
+        },
+        "paragraph_QhWgEF": {
+          "type": "paragraph",
+          "settings": {
+            "heading": "Was sagt der Experte zum Hype?",
+            "small_heading": false,
+            "text": "<p>Wir fragen deshalb beim Experten nach: Dermatologe und Ernährungsmediziner Dr. Christian Merkel vom Haut- und Laserzentrum an der Oper in München weiß genau, auf was man beim Sonnenschutz achten muss und welche Mythen wir getrost direkt wieder aus dem Gedächtnis löschen können.</p>",
+            "product": ""
+          }
+        },
+        "paragraph_4dhgqU": {
+          "type": "paragraph",
+          "settings": {
+            "heading": "Ebenfalls wird in vielen dieser Videos behauptet, dass Sonnenlotionen Krebs auslösen könnten. Ist das korrekt?",
+            "small_heading": true,
+            "text": "<p>“ Bisher gibt es keine Studien, die gezeigt haben, dass Sonnencreme krebserregend ist – für Menschen. Es gibt aber den Stoff Octocrylen der in einigen Sonnencremes vorhanden ist. Bei Studien an Tieren konnte nachgewiesen werden, dass dieser Stoff krebsauslösend sein kann. Auch wenn es keine Daten beim Menschen gibt, empfehle ich bei der Sonnencremeauswahl darauf zu achten, dass dieser Wirkstoff nicht enthalten ist. “</p>",
+            "product": "34-blvd-st-germain-eau-de-toilette"
+          }
+        }
+      },
+      "block_order": [
+        "paragraph_YAgeeN",
+        "paragraph_LRQcTG",
+        "paragraph_QhWgEF",
+        "paragraph_4dhgqU"
+      ],
+      "settings": {}
+    },
+    "product_slider_6kTxMc": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "luce-di-sorrento",
+        "take_collection_data": false,
+        "heading": "Die komplette Kollektion",
+        "upper_heading": "Entdecken Sie Ihren perfekte Sommerpflege-Routine",
+        "description": ""
+      }
+    }
+  },
+  "order": [
+    "magazine_hero",
+    "blog_hero_HbzVX8",
+    "questions_EyRXUb",
+    "product_slider_6kTxMc"
+  ]
+}

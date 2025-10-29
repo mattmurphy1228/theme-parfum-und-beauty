@@ -1,0 +1,30 @@
+<link
+  rel="stylesheet"
+  href="{{ 'socials.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<div class="socials">
+  {% if settings.social_facebook_link != blank %}
+    <a href="{{ settings.social_facebook_link }}">
+      <div class="socials__logo">
+        {% render 'icon-facebook' %}
+      </div>
+    </a>
+  {% endif %}
+  {% if settings.social_instagram_link != blank %}
+    <a href="{{ settings.social_instagram_link }}">
+      <div class="socials__logo">
+        {% render 'icon-instagram' %}
+      </div>
+    </a>
+  {% endif %}
+  {% if settings.social_pinterest_link != blank %}
+    <a href="{{ settings.social_pinterest_link }}">
+      <div class="socials__logo">
+        {% render 'icon-pinterest' %}
+      </div>
+    </a>
+  {% endif %}
+</div>

@@ -1,0 +1,5 @@
+.default-pagination {
+  display: inline-flex;
+  gap: 24px;
+  align-items: center;
+}

@@ -1,0 +1,39 @@
+<link
+  rel="stylesheet"
+  href="{{ 'collection-banner-ad.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% if settings.collection_banner_show_ad %}
+  <script defer src="{{ 'BannerAdModule.js' | asset_url }}"></script>
+
+  <article class="collection-banner-ad">
+    <h4 class="h4 text-white text--uppercase">{{ settings.collection_banner_ad_upper_heading }}</h4>
+    <div class="collection-banner-ad__super-heading richtext text-white">
+      {{ settings.collection_banner_ad_heading }}
+    </div>
+    <p class="body-light text-white">{{ settings.collection_banner_ad_subheading }}</p>
+    {% if settings.collection_banner_ad_code != blank %}
+      <button
+        data-discount-code="{{ settings.collection_banner_ad_code }}"
+        class="js-banner-code banner-code button button--outline-white button--small button--no-stretch"
+      >
+        <div class="banner-code__overlay">
+          <h3 class="h4 text-white">{{ 'gift_cards.issued.copy_short' | t }}</h3>
+        </div>
+        {{ settings.collection_banner_ad_code }}
+      </button>
+    {% elsif settings.collection_banner_ad_url != blank %}
+      <a
+        href="{{ settings.collection_banner_ad_url }}"
+        class="js-banner-code banner-code button button--outline-white button--small button--no-stretch"
+      >
+        {{ 'misc.anschauen' | t }}
+      </a>
+    {% endif %}
+    <picture class="collection-banner-ad__image">
+      {{ settings.collection_banner_ad_img | image_url: width: 1280 | image_tag: class: 'cover' }}
+    </picture>
+  </article>
+{% endif %}

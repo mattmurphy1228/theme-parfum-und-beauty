@@ -1,0 +1,30 @@
+{% comment %}
+  product
+{% endcomment %}
+
+<article class="cart-suggestion">
+  <a href="{{ product.url }}" class="cart-suggestion-image">
+    {{- product.featured_image | image_url: width: 200 | image_tag: class: 'contain' -}}
+  </a>
+  <div class="cart-suggestion-middle">
+    <div class="cart-suggestion-text">
+      <span class="body-black text-black text--uppercase">{{ product.vendor }}</span
+      ><span class="body-light text-black">{{ product.title }}</span
+      ><span class="body-black text-black">{{ product.price | money_without_trailing_zeros }}</span>
+    </div>
+    <div class="cart-suggestion--mobile">
+      <buy-button
+        data-variant-id="{{ product.selected_or_first_available_variant.id }}"
+      >
+        <button value="Add to cart" class="button button--outline-black button--small">{{ 'misc.add' | t }}</button>
+      </buy-button>
+    </div>
+  </div>
+  <div class="cart-suggestion--desktop">
+    <buy-button
+      data-variant-id="{{ product.selected_or_first_available_variant.id }}"
+    >
+      <button value="Add to cart" class="button button--outline-black button--small">{{ 'misc.add' | t }}</button>
+    </buy-button>
+  </div>
+</article>

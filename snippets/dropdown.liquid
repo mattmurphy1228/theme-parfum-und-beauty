@@ -1,0 +1,28 @@
+<link
+  rel="preload"
+  href="{{ 'simple-dropdown.css' | asset_url }}"
+  as="style"
+  onload="this.onload = null; this.rel = 'stylesheet' ; "
+>
+
+{% comment %}
+  dropdownHead,
+  dropdownItems,
+  dropdownLinks
+{% endcomment %}
+
+<div class="dropdown">
+  <div class="dropdown-head">
+    <span class="body-light text-black">{{ dropdownHead }}</span>
+    <picture
+      ><img src="{{ 'icon-arrowDown.svg' | asset_url}}" width="20" height="20" alt="arrow-for-dropdown" class="contain">
+    </picture>
+  </div>
+  <div class="dropdown-content">
+    {% for item in dropdownItems %}
+      <a href="{{ dropdownLinks[forloop.index0] }}" class="dropdown-item">
+        <span class="body-light text-black">{{ item }}</span>
+      </a>
+    {% endfor %}
+  </div>
+</div>

@@ -1,0 +1,83 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_kbfXYh": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": true,
+        "background_color": "#ffffff",
+        "video": "shopify://files/videos/Casa Far Niente.mp4",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Casa Far Niente",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Casa Far Niente ist eine exquisite Nischenparfümmarke, die die Essenz italienischer Eleganz, die Raffinesse französischer Parfümeriekunst und das Präzisionshandwerk Deutschlands auf einzigartige Weise vereint. Die Marke steht für exzellente Düfte, die mit Hingabe zum Detail und höchsten Qualitätsansprüchen kreiert werden. Jeder der einzigartigen Düfte erzählt eine faszinierende Geschichte und entführt Sie auf eine olfaktorische Reise zu ganz besonderen Orten und unvergesslichen Momenten. Entdecken Sie mit Casa Far Niente ein Lebensgefühl, das Luxus und Eleganz auf einzigartige Weise zelebriert.</p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "featured_collection_D6G3K3": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "is_vendor_collection": true,
+        "heading": "Trending now",
+        "sub_text": "",
+        "collection_list": [
+          "frauen",
+          "funkelnd",
+          "herren",
+          "frontpage",
+          "hubsch"
+        ]
+      }
+    },
+    "collection_display_Lk9HKw": {
+      "type": "collection-display",
+      "settings": {
+        "custom_collection": ""
+      }
+    },
+    "featured_collection_fbYEd4": {
+      "type": "featured-collection",
+      "settings": {
+        "is_vendor_collection": true,
+        "heading": "Ihr Parfum-Online-Shop für Damen und Herren – exklusive Nischendüfte trägt jeder gern",
+        "sub_text": "<p>Parfum und Beauty sind unsere Passion. Deshalb sind wir stets auf der Suche nach innovativen Parfümeuren:innen und ihren einzigartigen Kreationen, um sie Ihnen aus erster Hand zu präsentieren. Ob leichtes Eau de Toilette, ein langanhaltendes Eau de Parfum oder ein opulenter Oud-Duft, jeder Duft hat seine eigene Spezialität. Als kleine Inspiration stellen wir Ihnen im Folgenden ein paar unserer exklusivsten Marken an Nischendüften für Damen und Herren vor:</p>",
+        "collection_list": [
+          "damen-parfum",
+          "herren-parfum",
+          "unisexduefte"
+        ]
+      }
+    },
+    "text_collection_LApeX4": {
+      "type": "text-collection",
+      "settings": {
+        "heading": "Luxus- und Nischenparfums! Was macht sie so einzigartig?",
+        "main_text": "<p>Purer Luxus ist kein selbstverständliches Gut. Darauf basiert auch das Konzept von Nischendüften, die für gerade jenen Luxus bekannt sind. Die exklusiven Duftkompositionen bestehen jeweils aus handverlesenen Ingredienzen, wobei die Kreationen allein den Visionen des Parfümeurs entspringen. Die besonderen Zusammenstellungen sind quasi einzigartige Schöpfungswerke, die es nur in limitierten Stückzahlen gibt.</p>",
+        "youtube_video": ""
+      }
+    }
+  },
+  "order": [
+    "image_with_text_kbfXYh",
+    "featured_collection_D6G3K3",
+    "collection_display_Lk9HKw",
+    "featured_collection_fbYEd4",
+    "text_collection_LApeX4"
+  ]
+}

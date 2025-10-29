@@ -1,0 +1,29 @@
+/*
+* ------------------------------------------------------------
+* IMPORTANT: The contents of this file are auto-generated.
+*
+* This file may be updated by the Shopify admin theme editor
+* or related systems. Please exercise caution as any changes
+* made to this file may be overwritten.
+* ------------------------------------------------------------
+*/
+{
+  "sections": {
+    "search_display_Dnx8Dp": {
+      "type": "search-display",
+      "settings": {
+        "placeholder_collections": [
+          "augustinus-bader",
+          "body-oil",
+          "byredo",
+          "comfort-zone",
+          "frauen",
+          "gesichtspflege"
+        ]
+      }
+    }
+  },
+  "order": [
+    "search_display_Dnx8Dp"
+  ]
+}

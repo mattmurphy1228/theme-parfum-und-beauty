@@ -1,0 +1,36 @@
+<link
+  rel="stylesheet"
+  href="{{ 'cart-suggestion.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'cart-suggestions.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'PDPCollectionRecom.js' | asset_url }}"></script>
+
+{% comment %}
+  suggestions,
+  on_pdp
+{% endcomment %}
+
+<div class="cart-suggestions">
+  <h3 class="h3 text-black cart-suggestions__title">{{ 'misc.more_article_of_collection' | t }}</h3>
+  <div class="swiper js-pdp-collection-swiper">
+    <div class="swiper-wrapper">
+      {% for product in suggestions limit: 3 %}
+        <div class="swiper-slide">
+          {% render 'cart-suggestion', product: product %}
+        </div>
+      {% endfor %}
+    </div>
+    <div
+      class="swiper-scrollbar swiper-scrollbar--default--black cart-suggestions-scrollbar js-pdp-collection-scrollbar"
+    ></div>
+  </div>
+</div>

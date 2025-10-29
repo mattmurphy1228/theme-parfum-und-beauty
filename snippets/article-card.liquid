@@ -1,0 +1,47 @@
+{% comment %}
+  **Variables:**
+  - `image` (Image Object): The source of the image to be displayed.
+  - `date` (Date): The publication date of the article, displayed in `dd.mm.yyyy` format.
+  - `author` (String): The name of the article's author.
+  - `author_url` (String): The URL of the article's author.
+  - `title` (String): The title of the article.
+  - `reading_time` (String): The estimated reading time of the article (e.g., "4 min lesedauer").
+  - `category` (String): The category or tag of the article, displayed in a badge.
+  - `variant` (String): Defines the visual style of the card (default is `"white"`, but could be other options like `"black"`).
+  - `description` (String): A short description or summary of the article. Default is an empty string.
+  - `article_url` (String): The URL of the article. Default is an empty string.
+{% endcomment %}
+{%- assign article_content = article.content | split: ' ' %}
+{% comment %} <!-- Count words in the article --> {% endcomment %}
+{% assign word_count = article_content | size %}
+{% comment %} <!-- Calculate reading time by dividing word count by 200 (average words per minute) --> {% endcomment %}
+{% assign reading_time = word_count | divided_by: 200 | ceil %}
+{% if reading_time == 0 %}
+  {% assign reading_time = 3 %}
+{% endif %}
+{% comment %} <!-- Round the reading time up to the nearest minute --> {% endcomment %}
+{% assign lesedauer = 'misc.reading_time' | t %}
+{% assign reading_time = reading_time | ceil | append: ' min ' | append: lesedauer %}
+
+<div class="article-card article-card--{{ variant | default: 'white' }}">
+  <a href="{{ article_url | default: "#" }}">
+    {% if image != blank %}
+      <picture class="article-card__image">
+        {{ image | image_url: width: 1000 | image_tag: class: 'cover' }}
+      </picture>
+    {% else %}
+      {{ 'image' | placeholder_svg_tag }}
+    {% endif %}
+  </a>
+
+  {% render 'card-content',
+    date: date,
+    author: author,
+    title: title,
+    reading_time: reading_time,
+    category: category,
+    description: description,
+    author_url: author_url,
+    article_url: article_url
+  %}
+</div>

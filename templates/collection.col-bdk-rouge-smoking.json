@@ -1,0 +1,140 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_kbfXYh": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": true,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Kilian_Paris.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Kilian Paris",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>KILIAN HENNESSY is constantly creating surprising products that epitomise the highest level of sophistication and timeless luxury.<br/><br/>KILIAN PARIS began in 2007 with a body of ten vibrant fragrances that celebrated life's most amazing dualities. Today, KILIAN PARIS offers a menu of fragrances in five olfactory families - The Fresh, The Narcotics, The Cellars, The Smokes and The Liquors.</p>",
+        "verlinkung": "none",
+        "btn_text": "Jetzt entdecken",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "featured_collection_D6G3K3": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "is_vendor_collection": true,
+        "heading": "Trending now",
+        "sub_text": "",
+        "collection_list": [
+          "frauen",
+          "funkelnd",
+          "herren",
+          "frontpage",
+          "hubsch"
+        ]
+      }
+    },
+    "collection_display_Lk9HKw": {
+      "type": "collection-display",
+      "settings": {
+        "custom_collection": ""
+      }
+    },
+    "image_with_text_z6hjgF": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_fUQHD8": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Rouge Smoking: Der Duft von Eleganz und Verführung",
+            "content": "<p>Für diejenigen, die eine etwas leichtere, aber dennoch markante Version bevorzugen, gibt es das Rouge Smoking Eau de Parfum. Dieses Parfum verführt mit seiner aufregenden Komposition, die die gleiche verführerische Präsenz wie das Extrait de Parfum besitzt, jedoch in einer etwas subtileren Form. Es ist die ideale Wahl für den täglichen Luxus, der Ihre Persönlichkeit unterstreicht.</p><p>Abgerundet wird die Kollektion mit dem Rouge Smoking Hair Perfume, einem Duft, der speziell für Ihr Haar entwickelt wurde. Er verleiht Ihnen eine anhaltende, elegante Duftnote, ohne zu schwer zu wirken, und sorgt dafür, dass Ihr Haar stets frisch und verführerisch duftet. Jedes dieser Produkte aus der Rouge Smoking Kollektion vereint die perfekte Balance zwischen Eleganz, Raffinesse und Verführung – ideal für die Frau, die sich selbstbewusst in Szene setzen möchte und eine Duftkreation sucht, die sowohl geheimnisvoll als auch kraftvoll ist.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_fUQHD8"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/BDK-Parfums-Rouge-Smoking-Kollektion.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Eleganz und Verführung in Perfektion",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Rouge Smoking Kollektion von BDK Parfums umfasst drei luxuriöse Produkte, die Ihnen die Möglichkeit geben, den verführerischen und zugleich eleganten Charakter dieser außergewöhnlichen Duftreihe in verschiedenen Formen zu erleben. Jedes Produkt wurde mit viel Liebe zum Detail entwickelt, um den perfekten Duft für die moderne, selbstbewusste Frau zu kreieren. Die Kollektion beginnt mit dem <a href=\"/products/rouge-smoking-extrait-de-parfum\" title=\"Rouge Smoking Extrait de Parfum\"><strong>Rouge Smoking Extrait de Parfum</strong></a>, einer intensiven und langanhaltenden Duftkreation, die mit einer komplexen Mischung aus floralen, würzigen und rauchigen Noten die Sinnlichkeit und Stärke der Frau widerspiegelt. Es ist der perfekte Duft für besondere Momente, wenn Sie sich selbstbewusst und geheimnisvoll zugleich fühlen möchten.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_4Fzbbd": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/BDK-Parfums-Extrait.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Rouge Smoking Extrait de Parfum",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Das <a href=\"/products/rouge-smoking-extrait-de-parfum\" title=\"Rouge Smoking Extrait de Parfum\"><strong>Rouge Smoking Extrait de Parfum</strong></a> ist der intensivste Ausdruck der Kollektion – eine verführerische Duftkreation, die Ihre Haut mit einem umhüllenden, geheimen Zauber fesselt. Mit seiner opulenten Mischung aus floralen, würzigen und rauchigen Noten erschafft dieser Duft eine eindrucksvolle Präsenz, die sich wie ein verführerisches Geheimnis um Sie legt. Die Duftkomposition eröffnet mit einem aufregenden Mix aus Himbeere und Bergamot, während sich im Herzen sinnliche Akzente von Iris und Jasmin entfalten. Im Hintergrund kommen würzige Noten von Pfeffer und Zedernholz zur Geltung, die die Tiefe des Duftes noch verstärken. Das Rouge Smoking Extrait de Parfum ist für den selbstbewussten Auftritt. Mit einer hohen Konzentration an Duftölen entfaltet das Extrait de Parfum seine ganze Pracht in einer langanhaltenden Intensität.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt Shoppen",
+        "btn_link": "shopify://products/rouge-smoking-extrait-de-parfum",
+        "less_padding": "none"
+      }
+    },
+    "featured_collection_fbYEd4": {
+      "type": "featured-collection",
+      "settings": {
+        "is_vendor_collection": true,
+        "heading": "Ihr Parfum-Online-Shop für Damen und Herren – exklusive Nischendüfte trägt jeder gern",
+        "sub_text": "<p>Parfum und Beauty sind unsere Passion. Deshalb sind wir stets auf der Suche nach innovativen Parfümeuren:innen und ihren einzigartigen Kreationen, um sie Ihnen aus erster Hand zu präsentieren. Ob leichtes Eau de Toilette, ein langanhaltendes Eau de Parfum oder ein opulenter Oud-Duft, jeder Duft hat seine eigene Spezialität. Als kleine Inspiration stellen wir Ihnen im Folgenden ein paar unserer exklusivsten Marken an Nischendüften für Damen und Herren vor:</p>",
+        "collection_list": [
+          "damen-parfum",
+          "herren-parfum",
+          "unisexduefte"
+        ]
+      }
+    },
+    "text_collection_LApeX4": {
+      "type": "text-collection",
+      "settings": {
+        "heading": "Luxus- und Nischenparfums! Was macht sie so einzigartig?",
+        "main_text": "<p>Purer Luxus ist kein selbstverständliches Gut. Darauf basiert auch das Konzept von Nischendüften, die für gerade jenen Luxus bekannt sind. Die exklusiven Duftkompositionen bestehen jeweils aus handverlesenen Ingredienzen, wobei die Kreationen allein den Visionen des Parfümeurs entspringen. Die besonderen Zusammenstellungen sind quasi einzigartige Schöpfungswerke, die es nur in limitierten Stückzahlen gibt.</p>",
+        "youtube_video": ""
+      }
+    }
+  },
+  "order": [
+    "image_with_text_kbfXYh",
+    "featured_collection_D6G3K3",
+    "collection_display_Lk9HKw",
+    "image_with_text_z6hjgF",
+    "image_with_text_4Fzbbd",
+    "featured_collection_fbYEd4",
+    "text_collection_LApeX4"
+  ]
+}

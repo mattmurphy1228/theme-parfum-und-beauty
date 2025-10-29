@@ -1,0 +1,21 @@
+.blog-section {
+  padding-block: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media screen and (min-width: 768px) {
+  .blog-section {
+    padding-block: 48px;
+    padding-inline: 20px;
+    flex-direction: row;
+    gap: unset;
+    justify-content: space-between;
+    gap: 48px;
+  }
+
+  .blog-section > * {
+    flex: 1;
+  }
+}

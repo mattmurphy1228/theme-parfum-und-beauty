@@ -1,0 +1,59 @@
+<link
+  rel="stylesheet"
+  href="{{ 'cart-drawer.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<dialog class="js-cart-drawer base-dialog cart-dialog slide-in--right">
+  <cart-drawer class="cart-drawer">
+    {% render 'cart-header' %}
+    <div class="cart-drawer__body">
+      {% if cart.empty? %}
+      {% else %}
+        <div class="cart-drawer__list-items">
+          {% for line_item in cart.items %}
+            {% render 'cart-product', line_item: line_item %}
+          {% endfor %}
+        </div>
+      {% endif %}
+
+      {% if section.settings.suggestions != blank and section.settings.show_sugesstions %}
+        {% render 'cart-suggestions', suggestions: section.settings.suggestions %}
+      {% endif %}
+    </div>
+    {% render 'cart-footer' %}
+    <div class="cart-drawer__overlay hidden">
+      <div class="loading-spinner__center">
+        <div class="loading-spinner"></div>
+      </div>
+    </div>
+  </cart-drawer>
+</dialog>
+
+{% schema %}
+{
+  "name": "Cart Drawer",
+  "settings": [
+    {
+      "type": "product_list",
+      "id": "suggestions",
+      "label": "Das könnte dir gefallen...",
+      "limit": 3
+    },
+    {
+      "type": "checkbox",
+      "label": "Zeige Suggestions",
+      "id": "show_sugesstions"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Cart Drawer"
+    }
+  ],
+  "enabled_on": {
+    "groups": ["header"]
+  }
+}
+{% endschema %}

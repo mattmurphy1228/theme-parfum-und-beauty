@@ -1,0 +1,126 @@
+.media-collection {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-block: 24px;
+}
+
+.media-collection .swiper {
+  max-width: 100%;
+  min-height: 0;
+  min-width: 0;
+}
+
+.mc__headerSwiper .swiper-slide {
+  width: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.mc__header {
+  padding-inline: 48px;
+  position: relative;
+}
+
+.mc__headerSwiper {
+  width: fit-content;
+}
+
+.mc__progress {
+  height: 1px;
+  width: 98%;
+  border-radius: 10%;
+  background-color: black;
+  opacity: 0.3;
+  margin: 0 auto;
+  margin-top: 4px;
+}
+
+.mc--selected {
+  height: 2px;
+  width: 100%;
+  border-radius: 10%;
+  background-color: black;
+  position: absolute;
+  bottom: -6px;
+  opacity: 0;
+}
+
+.mc__headerSwiper .swiper-slide {
+  opacity: 0.4;
+}
+
+.mc__headerSwiper .swiper-slide-thumb-active {
+  opacity: 1;
+}
+
+.mc__headerSwiper .swiper-slide-thumb-active .mc--selected {
+  opacity: 1;
+}
+
+.media-collection__videos-slide {
+  display: flex;
+  flex-direction: column;
+  row-gap: 24px;
+  width: 100%;
+  height: 100%;
+  background-color: white;
+}
+
+.media-collection .swiper-button-next::after,
+.media-collection .swiper-button-prev::after {
+  content: "";
+}
+
+.media-collection .swiper-button-next {
+  right: 10px;
+}
+.media-collection .swiper-button-prev {
+  left: 10px;
+}
+
+.media-collection .swiper-button-next svg,
+.media-collection .swiper-button-prev svg {
+  -webkit-user-select: none; /* Safari */
+  -ms-user-select: none; /* IE 10 and IE 11 */
+  user-select: none; /* Standard syntax */
+  width: 20px;
+  height: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .media-collection .swiper-button-next {
+    display: none;
+  }
+  .media-collection .swiper-button-prev {
+    display: none;
+  }
+
+  .media-collection {
+    gap: 40px;
+    padding-block: 48px;
+    padding-inline: 20px;
+  }
+
+  .mc__header {
+    padding-inline: 0px;
+  }
+
+  .media-collection__videos-slide {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 64px;
+    row-gap: 40px;
+  }
+
+  .mc__progress {
+    margin-top: 8px;
+    width: 95%;
+  }
+
+  .mc--selected {
+    bottom: -10px;
+  }
+}

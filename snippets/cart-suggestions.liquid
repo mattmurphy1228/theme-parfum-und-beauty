@@ -1,0 +1,36 @@
+<link
+  rel="stylesheet"
+  href="{{ 'cart-suggestion.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'cart-suggestions.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'CartSuggestionsModule.js' | asset_url }}"></script>
+
+{% comment %}
+  suggestions,
+  on_pdp
+{% endcomment %}
+
+<div class="cart-suggestions">
+  <h4 class="h4 text-black text--uppercase cart-suggestions__title">{{ 'misc.you_might_also_like' | t }}</h4>
+  <div class="swiper js-cart-suggestions-swiper">
+    <div class="swiper-wrapper">
+      {% for product in suggestions limit: 3 %}
+        <div class="swiper-slide">
+          {% render 'cart-suggestion', product: product %}
+        </div>
+      {% endfor %}
+    </div>
+    <div
+      class="swiper-scrollbar swiper-scrollbar--default--black cart-suggestions-scrollbar js-cart-suggestions-scrollbar"
+    ></div>
+  </div>
+</div>

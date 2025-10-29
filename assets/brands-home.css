@@ -1,0 +1,53 @@
+.brands-home {
+  padding: 24px;
+  scroll-behavior: smooth;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.brands-home__selectors {
+  display: inline-flex;
+  border-bottom: 1px solid black;
+  border-top: 1px solid black;
+  width: 100%;
+  flex-wrap: wrap;
+  padding-block: 8px;
+}
+
+.brands-home__link {
+  padding-inline: 12px;
+  padding-block: 8px;
+}
+
+.brands-home__brands {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 18px;
+  row-gap: 22px;
+}
+
+.brands-home__collection {
+  scroll-margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-start;
+}
+
+@media screen and (min-width: 1024px) {
+  .brands-home__brands {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 32px;
+  }
+
+  .brands-home {
+    padding-inline: 20px;
+    padding-block: 48px;
+    scroll-behavior: smooth;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+}

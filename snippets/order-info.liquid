@@ -1,0 +1,309 @@
+<link
+  rel="stylesheet"
+  href="{{ 'order-info.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% comment %} order {% endcomment %}
+
+<order-info data-order-id="{{ order.id }}" class="order-info js-order-info">
+  <div class="order-info--mobile">
+    <button class="order-info__header js-return">
+      <div class="order-info__header-svg">
+        <svg xmlns="http://www.w3.org/2000/svg" width="8" height="16" viewBox="0 0 8 16" fill="none">
+          <path d="M7 14.9531L4 11.4532L1 7.95313L7 0.953126" stroke="black" stroke-width="1.5"></path>
+        </svg>
+      </div>
+      <h4 class="h4 text-black">
+        {{ 'customer.orders.order_number' | t }} #
+        {{- order.order_number }}
+      </h4>
+    </button>
+    <div class="order-info__order">
+      <div class="order-info__state">
+        <div class="order-info__state-item">
+          <span class="body-black text-black">{{ 'customer.order.date' | t }}:</span
+          ><span class="body-light text-black">{{ order.created_at | date: format: 'date' }}</span>
+        </div>
+        {% if order.cancelled %}
+          <div class="order-info__state-item">
+            <span class="body-black text-black">{{ 'customer.order.cancelled_at' | t }}:</span
+            ><span class="body-light text-black">{{ order.cancelled_at | date: format: 'date' }}</span>
+          </div>
+          <div class="order-info__state-item">
+            <span class="body-black text-black">{{ 'customer.order.reason' | t }}:</span
+            ><span class="body-light text-black">{{ order.cancel_reason_label }}</span>
+          </div>
+        {% endif %}
+        <div class="order-info__state-item">
+          <span class="body-black text-black">{{ 'customer.orders.fulfillment_status' | t }}:</span>
+          <span class="body-light text-black">{{ order.fulfillment_status_label }}</span>
+        </div>
+        <div class="order-info__state-item">
+          <span class="body-black text-black">{{ 'customer.orders.tracking_number' | t }}:</span>
+          <div class="order-info__state-tracking-list">
+            {% assign unique_tracking_numbers = '' %}
+            {% for line_item in order.line_items %}
+              {% if line_item.fulfillment.tracking_number != blank %}
+                {% assign tracking_number = line_item.fulfillment.tracking_number | append: '|' %}
+                {% unless unique_tracking_numbers contains tracking_number %}
+                  {% assign unique_tracking_numbers = unique_tracking_numbers | append: tracking_number %}
+                  {% if unique_tracking_numbers contains '|' and unique_tracking_numbers != tracking_number %}
+                    <span style="margin-right: 4px;">,</span>
+                  {% endif %}
+                  <a href="{{ line_item.fulfillment.tracking_url }}" class="body-light text-black" target="_blank">
+                    {{- line_item.fulfillment.tracking_number -}}
+                  </a>
+                {% endunless %}
+              {% endif %}
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+      <div class="order-info__products">
+        {% for line_item in order.line_items %}
+          <a href="{{ line_item.url }}" class="order-info__product">
+            {% if line_item.product %}
+              <picture class="order-info__product-image">
+                {{ line_item.image | image_url: width: 100 | image_tag: class: 'contain' }}
+              </picture>
+            {% else %}
+              <div class="order-info__product-image">
+                {{ 'product-1' | placeholder_svg_tag }}
+              </div>
+            {% endif %}
+
+            <div class="order-info__product-info">
+              <span class="body-black text-black text--uppercase">{{ line_item.vendor }}</span>
+              <span class="body-light text-black">{{ line_item.title }}</span>
+            </div>
+            <div class="order-info__product-info">
+              <span class="body-light text-black">{{ line_item.final_price | money_without_trailing_zeros }}</span
+              ><span class="body-light text-black">x{{ line_item.quantity }}</span>
+            </div>
+          </a>
+        {% endfor %}
+      </div>
+      <div class="order-info__price">
+        <div class="order-info__state-item">
+          <span class="body-light text-black">{{ 'customer.order.subtotal' | t }}:</span
+          ><span class="body-light text-black">{{ order.subtotal_price | money_without_trailing_zeros }}</span>
+        </div>
+        <div class="order-info__state-item">
+          <span class="body-light text-black">
+            {{- 'customer.order.shipping' | t }}:<br>
+            ({{ order.shipping_methods.first.title -}}
+            )</span
+          ><span class="body-light text-black">{{ order.shipping_price | money_without_trailing_zeros }}</span>
+        </div>
+        <div class="order-info__state-item">
+          <span class="body-light text-black"
+            >Steuern:<br>
+            {% for tax_line in order.tax_lines %}
+              (DE MwSt {{ tax_line.rate_percentage }}%)
+              {% if forloop.last %}
+              {% else %}
+                <br>
+              {% endif %}
+            {% endfor %}
+          </span>
+          <span class="body-light text-black">
+            <br>
+            {%- for tax_line in order.tax_lines %}
+              {{ tax_line.price | money_without_trailing_zeros }}
+              {% if forloop.last %}
+              {% else %}
+                <br>
+              {% endif %}
+            {% endfor -%}
+          </span>
+        </div>
+        {% if order.total_refunded_amount > 0 %}
+          <div class="order-info__state-item">
+            <span class="body-light text-black">{{ 'customer.order.discounts' | t }}:</span>
+            <span class="body-light text-black">-{{ order.total_refunded_amount | money_without_trailing_zeros }}</span>
+          </div>
+        {% endif %}
+      </div>
+      <div class="order-info__total">
+        <span class="body-black text-black">{{ 'customer.order.total' | t }}</span
+        ><span class="body-black text-black">{{ order.total_net_amount | money_without_trailing_zeros }}</span>
+      </div>
+    </div>
+    <button class="button button--black button--small js-buy-again">{{ 'customer.order.order_again' | t }}</button>
+    <div class="order-info__addresses">
+      <div class="order-info__address">
+        <h4 class="h4 text-black">{{ 'customer.order.billing_address' | t }}</h4>
+        <div class="order-info__state-item">
+          <span class="body-medium text-black">{{ 'customer.order.payment_status' | t }}:</span>
+          {% render 'order-state', order: order %}
+        </div>
+        {% render 'customer-address', address: order.billing_address %}
+      </div>
+      <div class="order-info__address">
+        <h4 class="h4 text-black">{{ 'customer.order.shipping_address' | t }}</h4>
+        <div class="order-info__state-item">
+          <span class="body-medium text-black">{{ 'customer.order.fulfillment_status' | t }}:</span
+          ><span class="body-light text-black">{{ order.fulfillment_status_label }}</span>
+        </div>
+        {% render 'customer-address', address: order.shipping_address %}
+      </div>
+    </div>
+  </div>
+  <div class="order-info--desktop">
+    <button class="order-info__header js-return">
+      <div class="order-info__header-svg">
+        <svg xmlns="http://www.w3.org/2000/svg" width="8" height="16" viewBox="0 0 8 16" fill="none">
+          <path d="M7 14.9531L4 11.4532L1 7.95313L7 0.953126" stroke="black" stroke-width="1.5"></path>
+        </svg>
+      </div>
+      <h4 class="h4 text-black">
+        {{ 'customer.orders.order_number' | t }} #
+        {{- order.order_number }}
+      </h4>
+    </button>
+    <div class="order-info__layout">
+      <div class="order-info__left-side">
+        <div class="order-info__left-side-header">
+          <div class="order-info__state">
+            <div class="order-info__state-item">
+              <span class="body-medium text-black">{{ 'customer.order.date' | t }}:</span
+              ><span class="body-light text-black">{{ order.created_at | date: format: 'date' }}</span>
+            </div>
+            {% if order.cancelled %}
+              <div class="order-info__state-item">
+                <span class="body-black text-black">{{ 'customer.order.cancelled_at' | t }}:</span
+                ><span class="body-light text-black">{{ order.cancelled_at | date: format: 'date' }}</span>
+              </div>
+              <div class="order-info__state-item">
+                <span class="body-black text-black">{{ 'customer.order.reason' | t }}:</span
+                ><span class="body-light text-black">{{ order.cancel_reason_label }}</span>
+              </div>
+            {% endif %}
+            <div class="order-info__state-item">
+              <span class="body-black text-black">{{ 'customer.order.fulfillment_status' | t }}:</span>
+              <span class="body-light text-black">{{ order.fulfillment_status_label }}</span>
+            </div>
+
+            <div class="order-info__state-item">
+              <span class="body-black text-black">{{ 'customer.orders.tracking_number' | t }}:</span>
+              <div class="order-info__state-tracking-list">
+                {% assign unique_tracking_numbers = '' %}
+                {% for line_item in order.line_items %}
+                  {% if line_item.fulfillment.tracking_number != blank %}
+                    {% assign tracking_number = line_item.fulfillment.tracking_number | append: '|' %}
+                    {% unless unique_tracking_numbers contains tracking_number %}
+                      {% assign unique_tracking_numbers = unique_tracking_numbers | append: tracking_number %}
+                      {% if unique_tracking_numbers contains '|' and unique_tracking_numbers != tracking_number %}
+                        <span style="margin-right: 4px;">,</span>
+                      {% endif %}
+                      <a href="{{ line_item.fulfillment.tracking_url }}" class="body-light text-black" target="_blank">
+                        {{- line_item.fulfillment.tracking_number -}}
+                      </a>
+                    {% endunless %}
+                  {% endif %}
+                {% endfor %}
+              </div>
+            </div>
+          </div>
+          <button class="button button--black button--small js-buy-again">
+            {{ 'customer.order.order_again' | t }}
+          </button>
+        </div>
+        <div class="order-info__desktop-products">
+          <span class="body-black text-black order-info__desktop-product-first">
+            {{- 'customer.order.product' | t -}}
+          </span>
+          <span class="body-black text-black">{{ 'customer.order.price' | t }}</span>
+          <span class="body-black text-black">{{ 'customer.order.quantity' | t }}</span>
+          <span class="body-black text-black order-info__desktop-product-last">{{ 'customer.order.total' | t }}</span>
+          {% for line_item in order.line_items %}
+            <a href="{{ line_item.url }}" class="order-info__desktop-product order-info__desktop-product-first">
+              {% if line_item.product %}
+                <picture class="order-info__product-image">
+                  {{- line_item.image | image_url: width: 100 | image_tag: class: 'contain' -}}
+                </picture>
+              {% else %}
+                <div class="order-info__product-image">
+                  {{ 'product-1' | placeholder_svg_tag }}
+                </div>
+              {% endif %}
+
+              <div class="order-info__product-info">
+                <span class="body-black text-black text--uppercase">{{ line_item.vendor }}</span>
+                <span class="body-light text-black">{{ line_item.title }}</span>
+              </div>
+            </a>
+            <span class="body-light text-black">{{ line_item.final_price | money_without_trailing_zeros }}</span>
+            <span class="body-light text-black text-center">{{ line_item.quantity }}</span>
+            <span class="body-light text-black order-info__desktop-product-last">
+              {{- line_item.final_line_price | money_without_trailing_zeros -}}
+            </span>
+          {% endfor %}
+        </div>
+        <div class="order-info__desktop-summe">
+          <div class="order-info__desktop-summe-item">
+            <span class="body-light text-black">{{ 'customer.order.subtotal' | t }}:</span>
+            <span class="body-light text-black text--right">
+              {{- order.subtotal_price | money_without_trailing_zeros -}}
+            </span>
+          </div>
+          <div class="order-info__desktop-summe-item">
+            <span class="body-light text-black">
+              {{- 'customer.order.shipping' | t }}
+              {{ order.shipping_methods.first.title -}}
+            </span>
+            <span class="body-light text-black text--right">
+              {{- order.shipping_price | money_without_trailing_zeros -}}
+            </span>
+          </div>
+          <div class="order-info__desktop-summe-item">
+            <span class="body-light text-black">
+              {{- 'customer.order.tax' | t }}
+              {% for tax_line in order.tax_lines %}
+                (DE MwSt. {{ tax_line.rate_percentage }}%)
+              {% endfor -%}
+            </span>
+            <span class="body-light text-black text--right">{{ order.tax_price | money_without_trailing_zeros }}</span>
+          </div>
+          {% if order.total_refunded_amount > 0 %}
+            <div class="order-info__desktop-summe-item">
+              <span class="body-light text-black">{{ 'customer.order.discounts' | t }}:</span>
+              <span class="body-light text-black text--right">
+                -{{ order.total_refunded_amount | money_without_trailing_zeros }}
+              </span>
+            </div>
+          {% endif %}
+        </div>
+        <div class="order-info__total">
+          <span class="body-black text-black">{{ 'customer.order.total' | t }}</span>
+          <span class="body-black text-black text--right">
+            {{- order.total_net_amount | money_without_trailing_zeros -}}
+          </span>
+        </div>
+      </div>
+      <div class="order-info__addresses">
+        <div class="order-info__address">
+          <h4 class="h4 text-black">{{ 'customer.order.billing_address' | t }}</h4>
+          <div class="order-info__state-item">
+            <span class="body-medium text-black">{{ 'customer.order.payment_status' | t }}:</span>
+            {% render 'order-state', order: order %}
+          </div>
+          {% render 'customer-address', address: order.billing_address %}
+        </div>
+        <div class="order-info__address">
+          <h4 class="h4 text-black">{{ 'customer.order.shipping_address' | t }}</h4>
+          <div class="order-info__state-item">
+            <span class="body-medium text-black">{{ 'customer.order.fulfillment_status' | t }}:</span
+            ><span class="body-light text-black">{{ order.fulfillment_status_label }}</span>
+          </div>
+          {% render 'customer-address', address: order.shipping_address %}
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="application/json" class="js-order-line-items">
+    {{ order.line_items | json }}
+  </script>
+</order-info>

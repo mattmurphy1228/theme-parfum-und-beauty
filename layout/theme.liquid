@@ -1,0 +1,454 @@
+<!doctype html>
+<html class="js" lang="{{ request.locale.iso_code }}">
+  <head>
+
+{% if template == 'product' %}
+  <script>
+    fbq('track', 'ViewContent', {
+      content_ids: ['{{ product.id }}', '{{ product.variants.first.id }}'],
+      content_type: 'product',
+      value: {{ product.price | money_without_currency }},
+      currency: '{{ shop.currency }}'
+    });
+  </script>
+{% endif %}
+        
+    <!-- Added by AVADA SEO Suite -->
+    {% include 'avada-seo' %}
+    <!-- /Added by AVADA SEO Suite -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="">
+    <link rel="canonical" href="{{ canonical_url }}">
+
+    {%- if settings.favicon != blank -%}
+      <link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">
+    {%- endif -%}
+
+    <title>
+      {{ page_title }}
+      {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
+      {%- if current_page != 1 %} &ndash; Page {{ current_page }}{% endif -%}
+      {%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
+    </title>
+
+    {% if page_description %}
+      <meta name="description" content="{{ page_description | escape }}">
+    {% endif %}
+
+    {% render 'meta-tags' %}
+
+    {{ content_for_header }}
+
+    {% render 'href-langs' %}
+
+    {% comment %}
+      {{ 'ClassicaPro-Light.woff2' | file_url | preload_tag: as: 'font' }}
+      {{ 'ClassicaPro-Demi.woff2' | file_url | preload_tag: as: 'font' }}
+      {{ 'Avenir-Black.woff2' | file_url | preload_tag: as: 'font' }}
+      {{ 'Avenir-Medium.woff2' | file_url | preload_tag: as: 'font' }}
+      {{ 'Avenir-Medium.woff2' | file_url | preload_tag: as: 'font' }}
+      {{ '"Northwell.ttf' | file_url | preload_tag: as: 'font' }}
+    {% endcomment %}
+
+    <style>
+      :root {
+        --button-hover-color: {{ settings.button_hover_color }};
+        --button-hover-text: {{ settings.button_hover_text }};
+      }
+
+      @font-face {
+        font-family: 'ClassicaPro';
+        src: url('{{ "ClassicaPro-Light.woff2" | file_url }}') format('woff2');
+        font-weight: 300;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: 'ClassicaPro';
+        src: url('{{ "ClassicaPro-Demi.woff2" | file_url }}') format('woff2');
+        font-weight: 500;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: 'Avenir';
+        src: url('{{ "Avenir-Black.woff2" | file_url }}') format('woff2');
+        font-weight: 900;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'Avenir';
+        src: url('{{ "Avenir-Medium.woff2" | file_url }}') format('woff2');
+        font-weight: 500;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: 'Avenir';
+        src: url('{{ "Avenir-Light.woff2" | file_url }}') format('woff2');
+        font-weight: 300;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: 'Northwell';
+        src: url('{{ "Northwell.ttf" | asset_url }}');
+        font-weight: 400;
+        font-display: swap;
+      }
+    </style>
+    {% comment %} {% render 'general-index-critical' %} {% endcomment %}
+    {% render 'reset-css' %}
+    {% render 'base-css' %}
+    {% render 'critical-css' %}
+    {% render 'swiper-bundle-critical' %}
+    <script defer src="{{ 'swiper-bundle.min.js' | asset_url }}"></script>
+    <script defer src="{{ 'country-localization.js' | asset_url }}"></script>
+    {% render 'critical-header-css' %}
+
+    {% if template contains 'index' %}
+      {% render 'index-critical' %}
+    {% elsif template contains 'product' %}
+      {% render 'pdp-critical-css' %}
+    {% elsif template contains 'collection' %}
+      {% render 'collection-critical-css' %}
+    {% elsif template contains 'search' %}
+      {% render 'collection-critical-css' %}
+    {% elsif template contains 'customers' %}
+      {% render 'customer-critical-css' %}
+    {% elsif template contains 'blog' or template contains 'article' %}
+      {% render 'blog-critical-css' %}
+    {% endif %}
+
+    {% comment %}
+        <link
+          rel="stylesheet"
+          href="{{ 'reset.css' | asset_url }}"
+          media="print"
+          onload="this.media='all'; this.onload=null;"
+        >
+
+
+      <script
+        id="Cookiebot"
+        src="https://consent.cookiebot.com/uc.js"
+        data-cbid="025c4b45-a3b7-44a7-ae26-66ff5e42b10a"
+        data-blockingmode="auto"
+        type="text/javascript"
+      ></script>
+    {% endcomment %}
+
+    <script src="https://apis.google.com/js/platform.js?onload=renderOptIn" async defer></script>
+
+    <script>
+      window.renderOptIn = function () {
+        window.gapi.load('surveyoptin', function () {
+          window.gapi.surveyoptin.render({
+            // REQUIRED FIELDS
+            merchant_id: 5316600573,
+            order_id: 'ORDER_ID',
+            email: 'CUSTOMER_EMAIL',
+            delivery_country: 'COUNTRY_CODE',
+            estimated_delivery_date: 'YYYY-MM-DD',
+
+            // OPTIONAL FIELDS
+            products: [{ gtin: 'GTIN1' }, { gtin: 'GTIN2' }],
+          });
+        });
+      };
+    </script>
+
+    <!-- Hotjar Tracking Code for https://www.dasparfum-beauty.de/ -->
+    <script>
+      (function (h, o, t, j, a, r) {
+        h.hj =
+          h.hj ||
+          function () {
+            (h.hj.q = h.hj.q || []).push(arguments);
+          };
+        h._hjSettings = { hjid: 1957806, hjsv: 6 };
+        a = o.getElementsByTagName('head')[0];
+        r = o.createElement('script');
+        r.async = 1;
+        r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;
+        a.appendChild(r);
+      })(window, document, 'https://static.hotjar.com/c/hotjar-', '.js?sv=');
+    </script>
+
+    <!-- Gorgias Chat Widget Start -->
+    <script
+      defer
+      id="gorgias-chat-widget-install-v3"
+      src="https://config.gorgias.chat/bundle-loader/01JEB1SN5AWZBN0QF87DD7P10H"
+      defer
+    ></script>
+    <!-- Gorgias Chat Widget End -->
+
+    <script>
+      window.shopUrl = '{{ request.origin }}';
+      window.routes = {
+        cart_add_url: '{{ routes.cart_add_url }}',
+        cart_change_url: '{{ routes.cart_change_url }}',
+        cart_update_url: '{{ routes.cart_update_url }}',
+        cart_url: '{{ routes.cart_url }}',
+        predictive_search_url: '{{ routes.predictive_search_url }}',
+      };
+    </script>
+
+    {% comment %}
+      <link
+        rel="stylesheet"
+        href="{{ 'swiper-bundle.min.css' | asset_url }}"
+        media="print"
+        onload="this.media='all'; this.onload=null;"
+      >
+    {% endcomment %}
+
+    {% comment %}
+      <link
+        rel="stylesheet"
+        href="{{ 'base.css' | asset_url }}"
+        media="print"
+        onload="this.media='all'; this.onload=null;"
+      >
+    {% endcomment %}
+
+    <link
+      rel="stylesheet"
+      href="{{ 'text.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'button.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'badge.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'socials.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'dialog.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'scrollbar.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'quantity.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'icon-with-text.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'loading-spinner.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'menu.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'wishlist.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'form.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'order-state.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'featured-heading.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'image-and-content.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'article-card.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'card-content.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'default-page.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'richtext.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'default-video.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'custom-wishlist.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <link
+      rel="stylesheet"
+      href="{{ 'product-card.css' | asset_url }}"
+      media="print"
+      onload="this.media='all'; this.onload=null;"
+    >
+
+    <script defer src="{{ 'QuantitySelectorModule.js' | asset_url }}"></script>
+    <script defer src="{{ 'Cart.js' | asset_url }}"></script>
+    <script defer src="{{ 'BuyButtonModule.js' | asset_url }}"></script>
+    <script src="{{ 'PredicitveSearch.js' | asset_url }}" defer="defer"></script>
+    <script defer src="{{ 'lazyload-fade-in.js' | asset_url }}"></script>
+    <script defer src="{{ 'wishlistObserver.js' | asset_url }}"></script>
+    {% if settings.use_sticky_header %}
+      <script defer src="{{ 'ScrollUpHeader.js' | asset_url }}"></script>
+    {% endif %}
+    <script defer src="{{ 'get-customer-location.js' | asset_url }}" type="module"></script>
+
+    <meta name="google-site-verification" content="23TEP8Mvp3ihjWq4b2KTYWcnwVKD9MbCAf64sYngTJ0" />
+  </head>
+
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <!-- <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-TS45VP3P"
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden"
+      ></iframe
+    ></noscript> -->
+    <!-- End Google Tag Manager (noscript) -->
+
+    {% sections 'header-group' %}
+
+    <main id="MainContent" role="main" tabindex="-1">
+      {{ content_for_layout }}
+    </main>
+
+    {% if template contains 'article' %}
+      {% sections 'blog-group' %}
+    {% endif %}
+
+    {% if template contains 'blog' %}
+      {% sections 'blogs-group' %}
+    {% endif %}
+
+    {% sections 'footer-group' %}
+
+    <script defer src="https://a.klaviyo.com/media/js/onsite/onsite.js"></script>
+    <script>
+      var klaviyo = klaviyo || [];
+      klaviyo.init({
+        account: 'QZiBQh',
+        platform: 'shopify',
+      });
+      klaviyo.enable('backinstock', {
+        trigger: {
+          product_page_text: 'Benachrichtige mich',
+          product_page_class: 'button button--black button--large',
+          product_page_text_align: 'center',
+          product_page_margin: '0px',
+          replace_anchor: false,
+          alternate_anchor: 'add-to-cart',
+        },
+        modal: {
+          headline: '{product_name}',
+          body_content:
+            'Melden Sie sich an, um eine Benachrichtigung zu erhalten, sobald dieser Artikel wieder auf Lager ist.',
+          email_field_label: 'E-Mail',
+          button_label: 'Benachrichtigen Sie mich, wenn verfügbar',
+          subscription_success_label: 'Super! Wir informieren Sie, sobald der Artikel wieder verfügbar ist.',
+          footer_content: '',
+          additional_styles: "@import url('https://fonts.googleapis.com/css?family=Helvetica+Neue');",
+          drop_background_color: '#000',
+          background_color: '#fff',
+          text_color: '#222',
+          button_text_color: '#fff',
+          button_background_color: '#000',
+          close_button_color: '#ccc',
+          error_background_color: '#fcd6d7',
+          error_text_color: '#C72E2F',
+          success_background_color: '#d3efcd',
+          success_text_color: '#1B9500',
+        },
+      });
+    </script>
+
+    {% render 'locale-dialog-content' %}
+  </body>
+</html>

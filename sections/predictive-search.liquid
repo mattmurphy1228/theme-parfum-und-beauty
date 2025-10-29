@@ -1,0 +1,48 @@
+{%- if predictive_search.performed -%}
+  {% assign found = false %}
+  {% if predictive_search.resources.collections.size > 0 or predictive_search.resources.articles.size > 0 %}
+    {% assign found = true %}
+    <div class="predictive-search__non-products">
+      {% if predictive_search.resources.collections.size > 0 %}
+        <div class="predictive-search__non-product">
+          <span class="body-black text-black">{{ 'templates.search.categories' | t }}</span>
+          <div class="predictive-search__non-product-recommendations">
+            {% for collection in predictive_search.resources.collections limit: 3 %}
+              <a href="{{ collection.url }}" class="body-light text-black default-link">{{ collection.title }}</a>
+            {% endfor %}
+          </div>
+        </div>
+      {% endif %}
+      {% if predictive_search.resources.articles.size > 0 %}
+        <div class="predictive-search__non-product">
+          <span class="body-black text-black">{{ 'templates.search.articles' | t }}</span>
+          <div class="predictive-search__non-product-recommendations">
+            {% for article in predictive_search.resources.articles limit: 3 %}
+              <a href="{{ article.url }}" class="body-light text-black default-link">{{ article.title }}</a>
+            {% endfor %}
+          </div>
+        </div>
+      {% endif %}
+    </div>
+    <div class="predictive-search__devider"></div>
+  {% endif %}
+  {%- if predictive_search.resources.products.size > 0 -%}
+    {% assign found = true %}
+    <div class="predictive-search__products">
+      <span class="body-black text-black">{{ 'templates.search.products' | t }}</span>
+      <div class="predictive-search__product-recommendations--mobile">
+        {% for product in predictive_search.resources.products limit: 4 %}
+          {% render 'product-card-search', product: product %}
+        {% endfor %}
+      </div>
+      <div class="predictive-search__product-recommendations--desktop">
+        {% for product in predictive_search.resources.products limit: 4 %}
+          {% render 'product-card', product: product %}
+        {% endfor %}
+      </div>
+    </div>
+  {%- endif -%}
+  {% if found == false %}
+    <span class="text-medium-gray body-medium">{{ 'templates.search.no_results_simple' | t }}</span>
+  {% endif %}
+{%- endif -%}

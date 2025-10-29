@@ -1,0 +1,37 @@
+.not-found {
+  padding-block: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.not-found__image {
+  aspect-ratio: 4/3;
+  max-width: 740px;
+  width: 100%;
+}
+
+.not-found__content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-inline: 24px;
+}
+
+@media screen and (min-width: 768px) {
+  .not-found__image {
+    aspect-ratio: 37/20;
+  }
+
+  .not-found__content {
+    padding-inline: 0;
+  }
+
+  .not-found {
+    flex-direction: row;
+    gap: 64px;
+    align-items: center;
+    padding-block: 48px;
+    padding-inline: 20px;
+  }
+}

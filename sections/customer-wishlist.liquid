@@ -1,0 +1,34 @@
+<customer-wishlist class="orders js-customer-account-content">
+  <button class="orders__header addresses__header--mobile js-wishlist-closer">
+    <div class="orders__header-svg">
+      <svg xmlns="http://www.w3.org/2000/svg" width="8" height="16" viewBox="0 0 8 16" fill="none">
+        <path d="M7 14.9531L4 11.4532L1 7.95313L7 0.953126" stroke="black" stroke-width="1.5"></path>
+      </svg>
+    </div>
+    <h2 class="h2 text-black">{{ 'customer.wishlist.wishlist' | t }}</h2>
+  </button>
+  <header class="addresses__header--desktop">
+    <h2 class="h2 text-black">{{ 'customer.wishlist.wishlist' | t }}</h2>
+    <wishlist-share
+      class="wishlist__desktop-share-button"
+      data-wishlist-id="${this.wishlist.id}"
+      .showIcon="${true}"
+    ></wishlist-share>
+  </header>
+  <wishlist-share
+    class="wishlist__mobile-share-button"
+    data-wishlist-id="${this.wishlist.id}"
+    .showIcon="${true}"
+  ></wishlist-share>
+  <wishlist-page
+    class="c-wishlist"
+    show-product-title
+    show-price
+    show-vendor
+    show-share-button
+    cta-button="add-to-cart"
+    product-options="dropdowns"
+    move-to-cart
+    wishlist-empty-link="/"
+  ></wishlist-page>
+</customer-wishlist>

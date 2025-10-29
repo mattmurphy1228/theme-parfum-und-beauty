@@ -1,0 +1,52 @@
+<link
+  rel="stylesheet"
+  href="{{ 'liljana.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="stwi page-width">
+  <picture class="stwi__image">
+    {{ section.settings.image | image_url: width: 1400 | image_tag: class: 'cover' }}
+  </picture>
+  <div class="stwi__content">
+    <span class="stwi__signature">{{ section.settings.signature }}</span>
+    <h4 class="h4 text-black">{{ section.settings.sup_heading }}</h4>
+    <div class="body-light text-black">
+      {{ section.settings.text }}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Special Text with Image",
+  "settings": [
+    {
+      "type": "text",
+      "label": "Unterschrift",
+      "id": "signature"
+    },
+    {
+      "type": "text",
+      "label": "Untertitel",
+      "id": "sup_heading"
+    },
+    {
+      "type": "richtext",
+      "label": "Text",
+      "id": "text"
+    },
+    {
+      "type": "image_picker",
+      "label": "Bild",
+      "id": "image"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Special Text with Image"
+    }
+  ]
+}
+{% endschema %}

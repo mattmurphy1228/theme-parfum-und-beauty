@@ -1,0 +1,106 @@
+<link
+  rel="stylesheet"
+  href="{{ 'product-slider.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ "ProductSliderModule.js" | asset_url }}"></script>
+
+<section class="product-slider page-width">
+  <header class="product-slider__header">
+    {% if section.settings.upper_heading %}
+      <span class="body-black text-black text--uppercase">{{ section.settings.upper_heading }}</span>
+    {% endif %}
+    {% if section.settings.heading or section.settings.collection and section.settings.take_collection_data %}
+      <h2 class="h2 text-black">
+        {% if section.settings.heading != blank %}
+          {{ section.settings.heading }}
+        {% elsif section.settings.collection and section.settings.take_collection_data %}
+          {{ section.settings.collection.title }}
+        {% endif %}
+      </h2>
+    {% endif %}
+    {% if section.settings.description
+      or section.settings.collection.description
+      and section.settings.take_collection_data
+    %}
+      {% if section.settings.description != blank %}
+        <div class="body-light text-black richtext">
+          {{ section.settings.description }}
+        </div>
+      {% elsif section.settings.collection and section.settings.take_collection_data %}
+        <div class="body-light text-black base-truncate-5 richtext">
+          {{ section.settings.collection.description }}
+        </div>
+      {% endif %}
+    {% endif %}
+  </header>
+  <div class="swiper product-slider-swiper js-product-slider-swiper">
+    <div class="swiper-wrapper">
+      {% if section.settings.featured_products != blank %}
+        {% for product in section.settings.featured_products %}
+          <div class="swiper-slide">
+            {% render 'product-card', product: product, mobileLarge: true %}
+          </div>
+        {% endfor %}
+      {% else %}
+        {% for product in section.settings.collection.products %}
+          <div class="swiper-slide">
+            {% render 'product-card', product: product, mobileLarge: true %}
+          </div>
+        {% endfor %}
+      {% endif %}
+    </div>
+  </div>
+  {% if section.settings.collection != blank %}
+    <a href="{{ section.settings.collection.url }}" class="button button--black button--small button--no-stretch">
+      {{- 'sections.featured_collection.view_all' | t -}}
+    </a>
+  {% endif %}
+</section>
+
+{% schema %}
+{
+  "name": "Product Slider",
+  "settings": [
+    {
+      "type": "product_list",
+      "label": "Featured Products",
+      "id": "featured_products",
+      "info": "Featured Products werden der Collection vorgezogen, und somit wenn sie gesetzt sind, wird die Collection ignoriert."
+    },
+    {
+      "type": "collection",
+      "label": "Collection",
+      "id": "collection"
+    },
+    {
+      "type": "checkbox",
+      "label": "Nim Daten aus der Collection",
+      "id": "take_collection_data",
+      "info": "Wenn gesetzt, befüllt Felder mit Collection Daten. Priorisiert immer noch gesetzte Felder aus den Settings."
+    },
+    {
+      "type": "text",
+      "label": "Heading",
+      "id": "heading"
+    },
+    {
+      "type": "text",
+      "label": "Upper Heading",
+      "id": "upper_heading"
+    },
+    {
+      "type": "richtext",
+      "label": "Description",
+      "id": "description"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Slider"
+    }
+  ]
+}
+{% endschema %}

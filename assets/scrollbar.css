@@ -1,0 +1,35 @@
+body .hero__scrollbar.swiper-scrollbar {
+  background-color: hsla(0, 0%, 100%, 0.3);
+  height: 3px;
+  border-radius: 0;
+}
+
+body .swiper-scrollbar.swiper-scrollbar--default {
+  background-color: hsla(0, 0%, 100%, 0.3);
+  height: 1px;
+  border-radius: 0;
+}
+
+body .swiper-scrollbar.swiper-scrollbar--default--black {
+  background-color: hsla(0, 0%, 53%, 0.3);
+  height: 1px;
+  border-radius: 0;
+}
+
+body .hero__scrollbar.swiper-scrollbar .swiper-scrollbar-drag {
+  background-color: white;
+  height: 3px;
+  border-radius: 0;
+}
+
+body .swiper-scrollbar.swiper-scrollbar--default--black .swiper-scrollbar-drag {
+  background-color: black;
+  height: 1px;
+  border-radius: 0;
+}
+
+body .swiper-scrollbar.swiper-scrollbar--default .swiper-scrollbar-drag {
+  background-color: white;
+  height: 1px;
+  border-radius: 0;
+}

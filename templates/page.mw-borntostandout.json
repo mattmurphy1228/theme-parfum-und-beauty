@@ -1,0 +1,159 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/BORNTOSTANDOUT-2.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "BORNTOSTANDOUT",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Warum sich anpassen, wenn man doch lieber herausstechen kann? Das ist die Philosophie von BORNTOSTANDOUT, einer koreanischen Nischenduft-Brand, welche ihre Düfte nicht als Parfums, sondern als ,,Juices’’ bezeichnet. Gegründet von Jun Lim, einem kreativem Freigeist, bringt die Marke frischen Wind in die Welt der Nischendüfte und fordert uns dazu auf, gegen den Standard zu rebellieren – mit Düften, die genauso mutig und unkonventionell sind wie ihre Namen. </p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/borntostandout",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "borntostandout",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten BORNTOSTANDOUT Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Alles, außer Mainstream. Entdecken Sie Duftkreationen, die jegliche Nischendüfte, die sie bisher kannten, übertreffen und neue Standards in der Parfumwelt setzen. </p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Während Korean Skincare bereits weltweit Anerkennung erfuhr, gab es kein vergleichbares Pendant dazu in der Duftbranche. Neben seiner Leidenschaft für Nischendüfte hegte der Gründer Jun Lim ein weiteres Hobby: Die Kunst. Um die Entstehung von BORNTOSTANDOUT zu finanzieren, verkaufte er nahezu jedes seiner Gemälde und begann, seine beiden Leidenschaften miteinander zu kombinieren, was sich im Zusammenspiel der zeitlosen Flakons und der außergewöhnlichen Duftkreationen widerspiegelt. Mit Ausnahme der technischen Umsetzung, ist Jun Lim bis heute an jedem einzelnen Entstehungs-Step seiner Parfums beteiligt. </p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/BORNTOSTANDOUT-6.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/BORNTOSTANDOUT-7.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>April 2022, Südkorea. Jun Lim, Investmentbanker mit Fokus auf den lokalen Kosmetiksektor, entdeckte eine Lücke auf dem internationalen Parfum-Markt: Eine Nischenduftmarke aus Südkorea. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Die Duftnoten sind häufig außergewöhnlich, aber immer auf unerwartete Art alltäglich tragbar. Mit unkonventionellen Akkorden von Nagellack, Basmati-Reis oder Bananenbrot schreibt er die Regeln der Parfumwelt neu und ruft dazu auf, zu rebellieren und herauszustechen, frei von Mainstream oder Vorurteilen, die häufig in der westlichen Welt zu finden sind. </p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/BORNTOSTANDOUT-5.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/BORNTOSTANDOUT-3.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "All About the Juices",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Jun Lim bezeichnet seine Kreationen selbst nicht als Düfte oder Parfums, sondern als Juices, die gleichermaßen anstößig, klebrig und dekadent sein sollen. Dies spiegelt sich vor allem in der Namensgebung seiner olfaktorischen Kunstwerke wider: Von ,,<a href=\"/products/dirty-rice\" title=\"Dirty Rice\">Dirty Rice</a>’’, über ,,<a href=\"/products/drunk-lovers\" title=\"Drunk Lovers\">Drunk Lovers</a>’’ bis hin zu ,,<a href=\"/products/angels-powder\" title=\"Angels' Powder\">Angels Powder</a>’’ - seine Düfte zaubern bildhafte Assoziationen in den Köpfen der Kunden, die erst mithilfe unserer eigenen Kreativität zu Leben erweckt werden.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Jede Duftkreation ist ein eigenes Kunstwerk, denn von jeglicher Form des Mainstreams möchte sich Jun Lim losreißen. Daher sind die Kreationen eine Einladung auf eine Reise in die eigene Individualität, mit dem Ziel, unsere ganz eigene Persönlichkeit mit ihnen zum Ausdruck zu bringen. Genau das, was einen außergewöhnlichen Nischenduft als Begleiter in unserem Alltag macht. </p><p></p><p>Die visuelle Markenkommunikation spiegelt dies ebenso wider: Sämtliche Produkt-Shots erzählen Geschichten und stechen aus der Masse des uns bekannten deutlich hervor. Auf Influencer Marketing oder ,,normale’’ Social Media Strategien legt Gründer Jun Lim keinen Wert - im Gegenteil: Er lehnt sie ab. </p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/BORNTOSTANDOUT-1.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/BORNTOSTANDOUT-4.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Tradition Meets Moderne",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Mit einer künstlerischen Handschrift und einer klaren Botschaft will BORNTOSTANDOUT nicht einfach nur gefallen – die Marke will provozieren, bewegen und inspirieren. Hierbei verknüpft der Gründer die Einflüsse der modernen Welt mit altbekannten, koreanischen Traditionen - sichtbar beispielsweise anhand der Flakons, die von weißem Porzellanaus Asien inspiriert sind. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL"
+  ]
+}

@@ -1,0 +1,25 @@
+.meta-twi {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--meta-iwt-background-color);
+}
+
+.meta-twi__container {
+  display: flex;
+  gap: 24px;
+  flex-direction: column;
+  padding-block: 24px;
+}
+
+.meta-twi__no-padding {
+  padding: 0;
+  padding-bottom: 24px;
+}
+
+@media screen and (min-width: 1024px) {
+  .meta-twi__container {
+    gap: 40px;
+    padding-block: 48px;
+    padding-inline: 20px;
+  }
+}

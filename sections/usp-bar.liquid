@@ -1,0 +1,49 @@
+<link
+  rel="stylesheet"
+  href="{{ 'usp-bar.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="usp-bar-wrapper">
+  <section class="usp-bar page-width">
+    {% for block in section.blocks %}
+      <div class="usp-bar__item">
+        <picture class="usp-bar__svg">
+          {{ block.settings.usp_svg | image_url: width: 100 | image_tag: class: 'contain' }}
+        </picture>
+        <p class="usp-bar-text text-white">{{ block.settings.usp_text }}</p>
+      </div>
+    {% endfor %}
+  </section>
+</section>
+
+{% schema %}
+{
+  "name": "USP Bar",
+  "blocks": [
+    {
+      "name": "usp",
+      "type": "usp",
+      "limit": 3,
+      "settings": [
+        {
+          "type": "image_picker",
+          "label": "SVG",
+          "id": "usp_svg"
+        },
+        {
+          "type": "text",
+          "id": "usp_text",
+          "label": "Text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "USP Bar"
+    }
+  ]
+}
+{% endschema %}

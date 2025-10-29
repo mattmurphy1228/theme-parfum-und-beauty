@@ -1,0 +1,49 @@
+<link
+  rel="stylesheet"
+  href="{{ 'mobile-menu-nav.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'MobileMenuDrawerAnimation.js' | asset_url }}"></script>
+
+{% comment %}
+  collection_list,
+  menu
+{% endcomment %}
+
+<div class="mobile-menu-main-navigation">
+  <nav class="mobile-menu-nav js-granddad-mobile-menu js-mobile-menu-parent mobile-menu-child--show js-mobile-menu-{{ menu.handle }}">
+    {% if collection_list %}
+      <div class="mobile-menu-nav__header-menus">
+        {% for collection in collection_list %}
+          <a href="{{ collection.url }}" class="mobile-menu-nav__header-menu">
+            <picture class="mobile-menu-nav__header-pic">
+              {{- collection.featured_image | image_url: width: 1028 | image_tag: class: 'cover' -}}
+            </picture>
+            <h4 class="h5 text-white mobile-menu-nav__header-menu-text">{{ collection.title }}</h4>
+          </a>
+        {% endfor %}
+      </div>
+    {% endif %}
+
+    <div class="mobile-menu-nav__menus">
+      {% for link in menu.links %}
+        {% render 'mobile-menu-item', link: link %}
+      {% endfor %}
+      {% if settings.show_brands %}
+        <a href="{{ settings.all_brands_homepage.url }}" class="mobile-menu-item">
+          <div class="mobile-menu-item__left">
+            <span class="body-light text-black">{{ 'misc.all_brands' | t }}</span>
+          </div>
+        </a>
+      {% endif %}
+    </div>
+    {% render 'mobile-menu-links' %}
+  </nav>
+  {% for link in menu.links %}
+    {% if link.levels != 0 %}
+      {% render 'mobile-menu-submenu', menu: link, parent: menu.handle %}
+    {% endif %}
+  {% endfor %}
+</div>

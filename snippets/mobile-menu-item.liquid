@@ -1,0 +1,42 @@
+<link
+  rel="stylesheet"
+  href="{{ 'mobile-menu-item.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% comment %}
+  link
+{% endcomment %}
+{% if link.title != 'Brands' %}
+  {% assign collection = collections[link.object.handle] %}
+  {% if link.levels == 0 %}
+    {% if collection != blank %}
+    {% endif %}
+    <a href="{{ link.url }}" class="mobile-menu-item">
+      <div class="mobile-menu-item__left">
+        {% if collection.featured_image != blank %}
+          <picture class="mobile-menu-item__image">
+            {{- collection.featured_image | image_url: width: 50 | image_tag: class: 'cover' -}}
+          </picture>
+        {% endif %}
+
+        <span class="body-light text-black">{{ link.title }}</span>
+      </div>
+    </a>
+  {% else %}
+    <button class="mobile-menu-item js-open-mobile-menu-item js-opener-of-{{ link.handle }}">
+      <div class="mobile-menu-item__left">
+        {% if collection.featured_image != blank %}
+          <picture class="mobile-menu-item__image">
+            {{- collection.featured_image | image_url: width: 50 | image_tag: class: 'cover' -}}
+          </picture>
+        {% endif %}
+        <span class="body-light text-black">{{ link.title }}</span>
+      </div>
+      <div class="mobile-menu-item__icon">
+        <picture>{% render 'icon-arrow-right' %}</picture>
+      </div>
+    </button>
+  {% endif %}
+{% endif %}

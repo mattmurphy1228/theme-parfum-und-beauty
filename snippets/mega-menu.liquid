@@ -1,0 +1,101 @@
+<link
+  rel="stylesheet"
+  href="{{ 'mega-menu.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+{% comment %}
+  menus,
+  collection_list
+  top_brands,
+  new_brands
+{% endcomment %}
+
+{% assign image_count = 0 %}
+{% if block.settings.image_1 %}
+  {% assign image_count = image_count | plus: 1 %}
+{% endif %}
+{% if block.settings.image_2 %}
+  {% assign image_count = image_count | plus: 1 %}
+{% endif %}
+
+{% if menus.title == 'Brands' %}
+  {% assign alphabet = '#,A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z' | split: ',' %}
+
+  <nav class="mega-menu">
+    <div class="mega-menu__columns">
+      <div class="mega-menu__column">
+        {% render 'menu', collection_list: top_brands, in_mega_menu: true, collection_list_title: 'Top Marken' %}
+      </div>
+      <div class="mega-menu__devider"></div>
+      <div class="mega-menu__column">
+        {% render 'menu', collection_list: new_brands, in_mega_menu: true, collection_list_title: 'Neue Marken' %}
+      </div>
+      <div class="mega-menu__devider"></div>
+      <div class="mega-menu__brands">
+        <div class="mega-menu__brands-sort">
+          {% for letter in alphabet %}
+            <button
+              class="mega-menu__sort-btn h4 text-black {% if forloop.first %} active {% endif %}"
+            >
+              {{ letter }}
+            </button>
+          {% endfor %}
+        </div>
+        <div class="mega-menu__brands-columns"></div>
+        <div class="mega-menu__all-brands-hidden">
+          {% for vendor in shop.vendors %}
+            {{ vendor | link_to_vendor }}
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </nav>
+{% else %}
+  {% assign columns = 4 %}
+
+  {% if image_count != 0 %}
+    {% assign columns = 3 %}
+  {% endif %}
+
+  {% assign range = columns | minus: 1 %}
+
+  <nav class="mega-menu page-width">
+    <div class="mega-menu__columns {% if image_count == 1 %} --min-height-1 {% endif %} {% if image_count == 2 %} --min-height-2 {% endif %}">
+      {% for column in (0..range) %}
+        <div class="mega-menu__column">
+          {% for menu in menus.links %}
+            {% assign index = forloop.index0 | modulo: columns %}
+            {% if index == column %}
+              {% render 'menu', menu: menu, in_mega_menu: true %}
+            {% endif %}
+          {% endfor %}
+        </div>
+        {% if forloop.last %}
+        {% else %}
+          <div class="mega-menu__devider"></div>
+        {% endif %}
+      {% endfor %}
+    </div>
+    {% if block.settings.image_1 or block.settings.image_2 %}
+      <div class="mega-menu__offer-holder">
+        {% if block.settings.image_1 %}
+          <a class="mega-menu__offer" href="{{ block.settings.link_1 | default: '#' }}">
+            <picture class="mega-menu__image">
+              {{ block.settings.image_1 | image_url: width: 420 | image_tag: class: 'cover' }}
+            </picture>
+            <span class="body-light text-black">{{ block.settings.link_text_1 }}</span>
+          </a>
+        {% endif %}
+        {% if block.settings.image_2 %}
+          <a class="mega-menu__offer" href="{{ block.settings.link_1 | default: '#' }}">
+            <picture class="mega-menu__image">
+              {{ block.settings.image_2 | image_url: width: 420 | image_tag: class: 'cover' }}
+            </picture>
+            <span class="body-light text-black">{{ block.settings.link_text_2 }}</span>
+          </a>
+        {% endif %}
+      </div>
+    {% endif %}
+  </nav>
+{% endif %}

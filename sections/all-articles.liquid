@@ -1,0 +1,57 @@
+<link
+  rel="stylesheet"
+  href="{{ 'article-list.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'all-articles.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="page-width all-articles" id="allArticles">
+  <h2 class="h2 text-black all-articles__heading">{{ section.settings.heading }}</h2>
+  <div class="all-articles__articles">
+    {% paginate blog.articles by 9 %}
+      {% for article in blog.articles %}
+        {% assign author_text = article.metafields.custom.author.value.text | default: article.author %}
+        {% assign author_url = article.metafields.custom.author.value.url %}
+        {% render 'article-card',
+          article: article,
+          image: article.image,
+          date: article.created_at,
+          author: author_text,
+          author_url: author_url,
+          title: article.title,
+          category: blog.title,
+          article_url: article.url
+        %}
+      {% endfor %}
+      <footer class="all-articles__footer">
+        {% render 'default-pagination', paginate: paginate, scroll_to_section: 'allArticles' %}
+      </footer>
+    {% endpaginate %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "All Articles",
+  "settings": [
+    {
+      "type": "text",
+      "label": "Heading",
+      "id": "heading",
+      "default": "Alle Artikel"
+    }
+  ],
+  "presets": [
+    {
+      "name": "All Articles"
+    }
+  ]
+}
+{% endschema %}

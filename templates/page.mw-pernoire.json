@@ -1,0 +1,273 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Pernoire-Lineup-Store.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "pernoire",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>„Unsere alchemistischen Elixiere helfen dir, durch emotional stärkende Essenzen dein bestes Selbst zu entfalten.“ <em>– Nico Mannino und Robin Dünner, Gründer von pernoire</em><br/></p><p>In einer Welt, in der Düfte oft nur als angenehme Begleiter wahrgenommen werden, hebt sich pernoire als ein Haus hervor, das Parfüm als transformative Kraft versteht. Gegründet von den Kindheitsfreunden Nico Mannino und Robin Dünner, verfolgt pernoire die Mission, olfaktorische Persönlichkeiten zu erschaffen – Düfte, die nicht nur riechen, sondern fühlen lassen. Jedes Elixier von pernoire ist das Ergebnis einer tiefen Auseinandersetzung mit der menschlichen Psyche und den Emotionen. Die Gründer glauben fest daran, dass ein Duft mehr ist als nur eine Mischung aus Noten; er ist ein Spiegelbild der Seele, ein Ausdruck des Selbst. Mit einer Ölkonzentration von 25–30 % und einer Haltbarkeit von über 12 Stunden bieten die Parfüms nicht nur Qualität, sondern auch Tiefe und Charakter.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/pernoire",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "pernoire",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten pernoire Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>pernoire bietet eine Vielzahl von Düften, die jeweils eine einzigartige Geschichte erzählen und unterschiedliche Facetten der Persönlichkeit betonen. Hier sind einige der beliebtesten:</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Nico Mannino ist der analytische Teil des Duos. ",
+            "content": "<p>Mit einem fundierten Hintergrund in Wirtschaftswissenschaften, langjähriger Erfahrung im Finanz- und Controllingbereich und einem messerscharfen Gedächtnis bringt er Präzision, Struktur und strategische Tiefe in das Unternehmen ein. Als begeisterter Schachspieler und Sprachliebhaber liebt er geistige Herausforderungen und setzt diese Denkweise auch in der Markenentwicklung ein. <a href=\"https://www.instagram.com/molecule.n/\" title=\"https://www.instagram.com/molecule.n/\"><strong>Nico</strong></a> ist das Rückgrat von pernoire – jemand, der nie den Überblick verliert, selbst wenn es turbulent wird.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Nico-Mannino.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_zFBD9K": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Robin Dünner hingegen verkörpert das kreative Herz von pernoire. ",
+            "content": "<p>Seine Leidenschaft für Bewegung – sei es im Boxen, Joggen oder Bodyweight-Training – spiegelt sich auch in seiner Energie und Ideenvielfalt wider. Als gelernter Fotograf und Videograf weiß er, wie man Emotionen einfängt und sichtbar macht. Mit einem Studium im Marketing und tiefem Verständnis für soziale Medien spielt er eine zentrale Rolle beim Aufbau der pernoire-Community. <a href=\"https://www.instagram.com/robinpixel/\" title=\"https://www.instagram.com/robinpixel/\"><strong>Robin</strong></a> glaubt fest daran, dass Teamwork den Traum zum Leben erweckt. Seine stoische Gelassenheit hilft ihm dabei, auch in schwierigen Zeiten kreative Lösungen zu finden.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Robin-Duenner.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_TNdC3T": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Gemeinsam ergänzen sich Nico und Robin wie Yin und Yang.",
+            "content": "<p>Ihre Unterschiede sind ihre größte Stärke – der eine denkt analytisch, der andere fühlt intuitiv. Genau aus dieser spannungsvollen Symbiose entstehen die komplexen, vielschichtigen Duftkompositionen von pernoire. Unterstützt wurden sie dabei von Andreas Wilhelm, einem renommierten Parfümeur mit über zwei Jahrzehnten Erfahrung, der ihre Vision in greifbare Duftkunst übersetzt hat.</p><p>Jedes Parfum von pernoire ist das Ergebnis dieser außergewöhnlichen Freundschaft, die nicht nur im Business, sondern auch im Leben tief verwurzelt ist. Tagsüber Geschäftspartner, nachts beste Freunde – so fließen Herz, Verstand und Seele in jedes Elixier ein. Das Ziel ist dabei stets dasselbe: olfaktorische Persönlichkeiten zu kreieren, die den Träger in die beste Version seiner selbst verwandeln.</p><p>Was als Traum begann, hat sich zu einer duftenden Realität entwickelt. Heute ist pernoire weit mehr als eine Marke. Es ist ein Symbol für Selbstverwirklichung, für den Mut zur Veränderung und für das Vertrauen, dass in jedem Menschen eine einzigartige Duftidentität schlummert. Die Reise hat gerade erst begonnen – doch ihr Duft bleibt.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_zFBD9K",
+        "content_TNdC3T"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Gruender-Nico-and-Robin-Walking.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Geschichte von pernoire beginnt nicht in einem Labor, sondern in einer Nachbarschaft, in der zwei Jungen aufwuchsen, deren Wege von Anfang an miteinander verwoben waren: Nico Mannino und Robin Dünner. Schon früh verband sie die Faszination für Gerüche, Persönlichkeiten und Identität. Diese Themen wurden später zum Fundament ihrer gemeinsamen Marke. Im Jahr 2020, mitten in der globalen Pandemie, entschieden sie sich, ihre Vision zu verwirklichen: ein Parfümhaus zu gründen, das mehr ist als nur Duft. Mit der Gründung von pernoire wollten sie eine neue Ära einleiten – eine Ära, in der Parfüm nicht nur gut riecht, sondern einen Menschen transformieren kann.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/pernoire-amoral.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Parfum als Spiegel inneren Stärke",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>pernoire-Parfüms zeichnen sich durch ihre hohe Qualität und Langlebigkeit aus. Mit einer Ölkonzentration von 25–30 % gehören sie zur Kategorie \"Extrait de Parfum\", was eine besonders intensive und langanhaltende Duftwirkung garantiert. Die Düfte sind unisex und werden unter Beteiligung beider Geschlechter entwickelt, um ein echtes Gleichgewicht zu gewährleisten. Jede Kreation basiert auf natürlichen und seltenen Essenzen, die sorgfältig ausgewählt und in Zürich von Hand verarbeitet werden. Ein besonderes Merkmal von pernoire ist das multisensorische Erlebnis. In Zusammenarbeit mit der Gourmet-Schokoladen-Manufaktur Nobile wurden Schokoladen kreiert, die von den Düften inspiriert sind und ein einzigartiges Geschmackserlebnis bieten.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Ein Echo der Persönlichkeit in feinster Form",
+            "content": "<p>Jeder Duft in dieser Kollektion wurde mit einer Auswahl seltener und wertvoller Essenzen komponiert, die nicht nur fein duften, sondern gezielt emotionale Resonanz erzeugen. Die Kuratierung dieser Rohstoffe folgt dabei einer Philosophie der Tiefe: Ein Anima-Duft ist niemals oberflächlich, sondern führt in die innere Welt des Trägers. Die Kollektion besitzt eine Ölkonzentration von 25 Prozent, was nicht nur für eine bemerkenswerte Haltbarkeit sorgt, sondern auch eine elegante, sich langsam entfaltende Sillage schafft – ein olfaktorisches Echo der Persönlichkeit.</p><p>Die Duftkreationen innerhalb dieser Linie reichen von lichtdurchfluteten Kompositionen wie <a href=\"/products/pernoire-vitias\" title=\"Pernoire - Vitias\"><strong>Vitias</strong></a>, <a href=\"/products/pernoire-naki-extrait-de-parfum\" title=\"Pernoire - Naki\"><strong>Naki</strong></a> oder <a href=\"/products/pernoire-kama\" title=\"Pernoire - Kama\"><strong>Kama</strong></a>, die sich besonders für Frühling und Sommer eignen, bis hin zu schwereren, komplexeren Kreationen wie <a href=\"/products/pernoire-amoral\" title=\"Pernoire - Amoral\"><strong>Amoral</strong></a>, <a href=\"/products/pernoire-otimo\" title=\"Pernoire - Otimo\"><strong>Otimo</strong></a> oder <a href=\"/products/pernoire-mansa\" title=\"Pernoire - Mansa\"><strong>Mansa</strong></a>, die die kühleren Monate perfekt begleiten. </p><p>Wer nach opulenten Signaturen sucht, findet in <a href=\"/products/pernoire-tierra\" title=\"Pernoire - Tierra\"><strong>Tierra</strong></a> oder <a href=\"/products/pernoire-masar-extrait-de-parfum\" title=\"Pernoire - Masar\"><strong>Masar</strong></a> zwei besonders tiefgründige Parfümerlebnisse, die sich bewusst jeder Kategorisierung entziehen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/pernoire-otimo.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/pernoire-tierra.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Anima-Kollektion: Die Seele in Duft gegossen",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Anima Kollektion von pernoire ist eine Hommage an das, was tief in uns verborgen liegt: unsere inneren Stärken, unsere emotionale Intelligenz, unser ureigenes Potenzial. Inspiriert vom lateinischen Begriff „Anima“, der für die Seele steht, zielt diese Duftreihe darauf ab, genau diesen inneren Kern zu aktivieren. Sie wurde erschaffen, um Menschen zu begleiten, die auf dem Weg zu ihrem idealen Selbst sind – zu einer Version von sich, die sowohl authentisch als auch kraftvoll ist.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_M8z6Hh": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Kunst der Intensität.",
+            "content": "<p>Jedes Parfum der Odus Kollektion wurde nach dem Prinzip der Überdosierung kreiert. Dabei werden bestimmte Schlüsselessenzen bewusst in ungewöhnlich hoher Konzentration verwendet, um die gewünschte emotionale und charakterliche Wirkung zu verstärken. Diese kreative Entscheidung verleiht jedem Duft eine bemerkenswerte Tiefe und Ausdruckskraft. Mit einer Ölkonzentration von 30 Prozent erreichen die Kompositionen eine neue Dimension der Intensität, die sowohl auf der Haut als auch in der Erinnerung ihrer Träger und ihres Umfelds lange nachhallt.</p><p>Das Besondere an Odus ist nicht nur ihre Stärke, sondern auch ihre Exklusivität. Jede Kreation wird in streng limitierter Menge produziert – nur einmal im Jahr – was ihren Seltenheitswert zusätzlich unterstreicht. Diese Verknappung ist kein Marketingtrick, sondern Teil der Philosophie: Nur wer bewusst wählt, soll Teil dieses außergewöhnlichen Dufterlebnisses werden.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/pernoire-Poka.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_4UmfUb": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Elegante Intensität für jede Jahreszeit",
+            "content": "<p>Die Kollektion umfasst Duftwerke wie <a href=\"/products/pernoire-anelo\" title=\"Pernoire - Anelo\"><strong>Anelo</strong></a>, das sich mit seiner Zugänglichkeit besonders für wärmere Tage eignet, und <a href=\"/products/pernoire-poka\" title=\"Pernoire - Poka\"><strong>Poka</strong></a>, das mit seiner Schwere und Komplexität einen idealen Begleiter für Herbst und Winter darstellt. Trotz ihrer intensiven Wirkung behalten die Düfte eine ausgewogene Eleganz und bleiben stets tragbar – sie sind Ausdruckskraft ohne Überwältigung.</p><p>Odus ist eine Kollektion für Menschen, die ihre Präsenz nicht erklären müssen – sie betreten einen Raum und hinterlassen Eindruck. Sie richtet sich an jene, die mit jedem Atemzug die intensivste Version ihrer selbst leben wollen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_M8z6Hh",
+        "content_4UmfUb"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/pernoire-Anelo.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Odus-Kollektion: Intensität als Ausdruck",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Odus Kollektion von pernoire steht für olfaktorische Kraft in ihrer reinsten Form. Inspiriert von den lateinischen Begriffen „odor“ für Duft und „intensus“ für intensiv, bringt sie eine Parfümerie hervor, die weit über das Gewohnte hinausgeht. Diese Linie richtet sich an Menschen, die keine Kompromisse eingehen möchten – weder in ihrer Wirkung noch in ihrer persönlichen Entwicklung.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_AgCCHM": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_k8wWfm": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "pernoire x Nobile: Die Essenz von Innovation",
+            "content": "<p>Doch pernoire steht nicht nur für handwerkliche Exzellenz, sondern auch für Mut zur Innovation. In einem einzigartigen kreativen Schritt hat die Marke in Zusammenarbeit mit der renommierten Schweizer Schokoladenmanufaktur Nobile eine exklusive Gourmet-Schokoladenkollektion entwickelt. Diese wurde von den Düften von pernoire inspiriert und verbindet olfaktorische mit gustatorischer Kunst. Das Ergebnis ist ein multisensorisches Erlebnis, bei dem die Aromen der Schokolade mit den Noten der Parfums in einen faszinierenden Dialog treten. Diese Partnerschaft beweist: pernoire denkt Duft neu – als Erlebnis, das alle Sinne berührt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/pernoire-x-Nobile.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_k8wWfm"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Schweiz.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "100 % Swiss Made: Qualität aus Zürich",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Herstellung der pernoire-Düfte folgt einem kompromisslosen Qualitätsanspruch, der tief in der Schweizer DNA der Marke verwurzelt ist. Jedes Parfum entsteht vollständig in der Schweiz und vereint höchste Handwerkskunst mit moderner Dufttechnologie. Dieser Ursprung ist kein reines Labeling – es ist ein Versprechen. Denn Swiss Made bedeutet bei pernoire: absolute Präzision, sorgfältig kuratierte Rohstoffe und ein durchdachter Herstellungsprozess, der keine Schwächen duldet.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_UVCdCt": {
+      "type": "image-with-text",
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#FFFFFF",
+        "main_image": "shopify://shop_images/pernoire-Mansa.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die alchemistische Kraft von pernoire",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>„Sei die beste Version deiner selbst mit pernoire!“<br/><br/>pernoire betrachtet Parfüm als alchemistisches Meisterwerk – eine Essenz, die das volle Potenzial der Persönlichkeit entfaltet. Jedes Elixier ist darauf ausgelegt, die innere Stärke zu aktivieren und das Selbstbewusstsein zu stärken. Die Marke produziert keine angenehmen Düfte, sondern erschafft olfaktorische Persönlichkeiten. Mit pernoire wird der Träger zur besten Version seiner selbst.</p>",
+        "verlinkung": "button",
+        "btn_text": "JETZT SHOPPEN",
+        "btn_link": "shopify://collections/pernoire",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_m3Lwyg",
+    "image_with_text_AgCCHM",
+    "image_with_text_UVCdCt"
+  ]
+}

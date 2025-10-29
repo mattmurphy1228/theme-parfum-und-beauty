@@ -1,0 +1,102 @@
+/*
+* Prefixed by:
+* PostCSS: v7.0.29,
+* Autoprefixer: v9.7.6
+* Browsers: last 4 version
+*/
+
+.base-dialog {
+  max-width: unset;
+  max-height: unset;
+  height: 100%;
+  width: 100vw;
+  background-color: transparent;
+  z-index: 10000;
+  position: fixed;
+}
+
+.menu-drawer-dialog {
+  width: 264px;
+}
+
+.cart-dialog {
+  max-width: 520px;
+  right: 0;
+  left: unset;
+}
+
+.base-dialog[open]::-webkit-backdrop {
+  opacity: 40%;
+
+  @starting-style {
+    opacity: 0;
+  }
+}
+
+.base-dialog[open]::backdrop {
+  opacity: 40%;
+
+  @starting-style {
+    opacity: 0;
+  }
+}
+
+.base-dialog::-webkit-backdrop {
+  background: rgba(0, 0, 0);
+  height: 100%;
+  overflow: hidden;
+  opacity: 0;
+  -webkit-transition: all 0.8s allow-discrete;
+  transition: all 0.8s allow-discrete;
+}
+
+.base-dialog::backdrop {
+  background: rgba(0, 0, 0);
+  height: 100%;
+  overflow: hidden;
+  opacity: 0;
+  -webkit-transition: all 0.8s allow-discrete;
+  -o-transition: all 0.8s allow-discrete;
+  transition: all 0.8s allow-discrete;
+}
+
+.base-dialog.slide-in[open] {
+  -webkit-transform: translateX(0);
+  -ms-transform: translateX(0);
+  transform: translateX(0);
+  @starting-style {
+    -webkit-transform: translateX(-100%);
+    -ms-transform: translateX(-100%);
+    transform: translateX(-100%);
+  }
+}
+
+.base-dialog.slide-in {
+  -webkit-transform: translateX(-100%);
+  -ms-transform: translateX(-100%);
+  transform: translateX(-100%);
+  -webkit-transition: all 0.5s allow-discrete;
+  -o-transition: all 0.5s allow-discrete;
+  transition: all 0.5s allow-discrete;
+}
+
+.base-dialog.slide-in--right[open] {
+  -webkit-transform: translateX(0);
+  -ms-transform: translateX(0);
+  transform: translateX(0);
+
+  @starting-style {
+    -webkit-transform: translateX(100%);
+    -ms-transform: translateX(100%);
+    transform: translateX(100%);
+  }
+}
+
+.base-dialog.slide-in--right {
+  -webkit-transform: translateX(100%);
+  -ms-transform: translateX(100%);
+  transform: translateX(100%);
+  -webkit-transition: all 0.5s allow-discrete;
+  -o-transition: all 0.5s allow-discrete;
+  transition: all 0.5s allow-discrete;
+}

@@ -1,0 +1,37 @@
+{% comment %}
+  on_pdp,
+  product
+{% endcomment %}
+
+{% if on_pdp %}
+  <quantity-selector
+    data-variant-id="{{ product.selected_or_first_available_variant.id }}"
+    class="quantity-selector quantity-selector--pdp"
+  >
+    <button class="quantity-selector__square js-minus-qty-selector" disabled="">
+      {% render 'icon-minus' %}
+    </button>
+    <div class="quantity-selector__square">
+      <input class="js-qty-input" type="number" min="1" step="1" value="1">
+    </div>
+    <button class="quantity-selector__square js-plus-qty-selector">
+      {% render 'icon-plus' %}
+    </button>
+  </quantity-selector>
+{% else %}
+  <quantity-selector
+    data-variant-id="{{ line_item.variant.id }}"
+    data-variant-key="{{ line_item.key }}"
+    class="quantity-selector"
+  >
+    <button class="quantity-selector__square js-minus-qty-selector" disabled="">
+      {% render 'icon-minus' %}
+    </button>
+    <div class="quantity-selector__square">
+      <input class="js-qty-input" type="number" min="1" step="1" value="{{ line_item.quantity }}">
+    </div>
+    <button class="quantity-selector__square js-plus-qty-selector">
+      {% render 'icon-plus' %}
+    </button>
+  </quantity-selector>
+{% endif %}

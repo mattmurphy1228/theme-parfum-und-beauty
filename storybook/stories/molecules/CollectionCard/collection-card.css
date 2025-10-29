@@ -1,0 +1,29 @@
+.collection-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 155px;
+}
+
+.collection-card--vendor {
+  align-items: flex-start;
+}
+
+.collection-card__image {
+  aspect-ratio: 1/1;
+}
+
+@media screen and (min-width: 1024px) {
+  .collection-card {
+    width: 240px;
+  }
+
+  .collection-card--vendor {
+    width: 300px;
+  }
+
+  .collection-card__image--vendor {
+    height: 300px;
+  }
+}

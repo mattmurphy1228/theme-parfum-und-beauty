@@ -1,0 +1,48 @@
+<link
+  rel="stylesheet"
+  href="{{ 'approved-by-us.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="page-width approved-by-us">
+  <h4 class="h4 text-black text--center">{{ section.settings.upper_heading }}</h4>
+  <h1 class="h1 text-black text--center">{{ section.settings.heading }}</h1>
+  <div class="approved-by-us__svg">
+    {% render 'icon-approved-by' %}
+  </div>
+  <div class="body-light text-black text--center">
+    {{ section.settings.text }}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Approved by us",
+  "settings": [
+    {
+      "type": "text",
+      "label": "Upper heading",
+      "id": "upper_heading",
+      "default": "JAHRELANGE ERFAHRUNG UND LEIDENSCHAFT – FÜR IHR VERTRAUEN."
+    },
+    {
+      "type": "text",
+      "label": "Heading",
+      "id": "heading",
+      "default": "Approved by us"
+    },
+    {
+      "type": "richtext",
+      "label": "Text",
+      "id": "text",
+      "default": "<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est.</p>"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Approved by us"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,164 @@
+[
+  {
+    "name": "Logo",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "logo",
+        "label": "Logo",
+      },
+      {
+        "type": "image_picker",
+        "id": "favicon",
+        "label": "Logo im Tab",
+      }
+    ]
+  },
+  {
+
+    "name": "Sticky Header",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "use_sticky_header",
+        "label": "Benutze Sticky header",
+        "default": false
+      }
+    ]
+  },
+  {
+    "name": "Customer Login",
+    "settings": [
+      {
+        "type": "richtext",
+        "id": "customer_login_message",
+        "label": "Customer Login Message",
+      }
+    ]
+  },
+  {
+    "name": "Brands Reiter",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "show_brands",
+        "label": "Zeige Brands Reiter in den Navigationen",
+        "default": true
+      },
+      {
+        "type": "page",
+        "id": "all_brands_homepage",
+        "label": "Page zur Brands Homepage"
+      }
+    ]
+  },
+  {
+    "name": "Gift Card",
+    "settings": [
+      {
+        "type": "text",
+        "id": "gift_card_signature",
+        "label": "Gift Card Überschrift",
+        "default": "The Perfect Gift, Right Here!"
+      },
+      {
+        "type": "image_picker",
+        "id": "gift_card_image",
+        "label": "Gift Card Bild",
+      }
+    ]
+  },
+  {
+    "name": "Social Media",
+    "settings": [
+      {
+        "type": "text",
+        "id": "social_facebook_link",
+        "label": "Facebook Link",
+      },
+      {
+        "type": "text",
+        "id": "social_instagram_link",
+        "label": "Instagram Link",
+      },
+      {
+        "type": "text",
+        "id": "social_pinterest_link",
+        "label": "Pinterest Link",
+      },
+    ]
+  },
+  {
+    "name": "Buttons",
+    "settings": [
+      {
+        "type": "color",
+        "id": "button_hover_color",
+        "label": "Hover Background Color",
+        "default": "#A12224"
+      },
+      {
+        "type": "select",
+        "id": "button_hover_text",
+        "label": "Hover Background Color",
+        "options": [
+          {
+            "value": "#ffffff",
+            "label": "White"
+          },
+          {
+            "value": "#000000",
+            "label": "Black"
+          }
+        ],
+        "default": "#ffffff"
+      }
+    ]
+  },
+  {
+    "name": "Collection Grid Banner Werbung",
+    "settings": [
+      {
+        "type": "checkbox",
+        "label": "Collection Ad zeigen",
+        "id": "collection_banner_show_ad",
+        "default": true
+      },
+      {
+        "type": "image_picker",
+        "id": "collection_banner_ad_img",
+        "label": "Collection Grid Banner Bild",
+      },
+      {
+        "type": "text",
+        "id": "collection_banner_ad_upper_heading",
+        "label": "Upper Heading"
+      },
+      {
+        "type": "richtext",
+        "id": "collection_banner_ad_heading",
+        "label": "Heading"
+      },
+      {
+        "type": "text",
+        "id": "collection_banner_ad_subheading",
+        "label": "Subheading"
+      },
+      {
+        "type": "paragraph",
+        "content": "Bevorzugt den Banner Code. Wenn banner code gesetzt wird on click der code in das clipboard kopiert. Wenn banner code nicht gesetzt ist aber der Link, wird der User onClick auf den Link geleitet."
+      },
+      {
+        "type": "text",
+        "id": "collection_banner_ad_code",
+        "label": "Collection Grid Banner Code",
+        "default" : "12345",
+      },
+      {
+        "type": "url",
+        "id": "collection_banner_ad_url",
+        "label": "Collection Grid Banner Url",
+      },
+    ]
+  },
+]

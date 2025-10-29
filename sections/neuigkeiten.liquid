@@ -1,0 +1,124 @@
+<link
+  rel="stylesheet"
+  href="{{ 'neuigkeiten.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="neuigkeiten-parent">
+  <div class="neuigkeiten page-width">
+    <div class="neuigkeiten__blogs">
+      {% for block in section.blocks %}
+        {% if block.type == 'collection' %}
+        {% assign collection = block.settings.collection %}
+        <article class="neuigkeiten__blog">
+          <a href="{{ collection.url }}">
+          <picture class="neuigkeiten__image">
+            {{ collection.featured_image | image_url: width: 1200 | image_tag: class: 'cover' }}
+          </picture>
+          </a>
+          <div class="neuigkeiten__content">
+            <h4 class="h4 text-white">{{ block.settings.tagline }}</h4>
+            <h2 class="h2 text-white">{{ collection.title }}</h2>
+            <div class="body-light text-white base-truncate-5">
+              {{ collection.description }}
+            </div>
+            <a class="button button--underline-link-white button--small" href="{{ collection.url }}">{{ 'misc.shoppen' | t }}</a>
+          </div>
+        </article>
+        {% elsif block.type == 'blog_article' %}
+        {% assign blog = block.settings.blog_entry %}
+        <article class="neuigkeiten__blog">
+          <a href="{{ blog.url }}">
+          <picture class="neuigkeiten__image">
+            {{ blog.image | image_url: width: 1200 | image_tag: class: 'cover' }}
+          </picture>
+          </a>
+          <div class="neuigkeiten__content">
+            <h4 class="h4 text-white">{{ block.settings.tagline }}</h4>
+            <h2 class="h2 text-white">{{ blog.title }}</h2>
+            <div class="body-light text-white base-truncate-5">
+              {{ blog.content }}
+            </div>
+            <a class="button button--underline-link-white button--small" href="{{ blog.url }}">{{ 'misc.shoppen' | t }}</a>
+          </div>
+        </article>
+        {% endif %}
+      {% endfor %}
+    </div>
+    <div class="neuigkeiten__button">
+      <a href="{{ section.settings.btn_link }}" class="button button--white button--small">
+        {{- section.settings.btn_text -}}
+      </a>
+    </div>
+    <h1 class="h1 text-white text--uppercase neuigkeiten__floating-heading">{{ section.settings.heading }}</h1>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Neuigkeiten",
+  "max_blocks": 3,
+  "settings": [
+    {
+      "type": "text",
+      "label": "Heading",
+      "id": "heading",
+      "default": "Neuigkeiten"
+    },
+    {
+      "type": "text",
+      "label": "Button Text",
+      "id": "btn_text",
+      "default": "mehr news"
+    },
+    {
+      "type": "url",
+      "id": "btn_link",
+      "label": "Button Link"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "collection",
+      "name": "Collection",
+      "limit": 2,
+      "settings": [
+        {
+          "type": "collection",
+          "label": "Collection",
+          "id": "collection"
+        },
+        {
+          "type": "text",
+          "label": "TagLine",
+          "id": "tagline",
+          "default": "Neuigkeiten im shop"
+        }
+      ]
+    },
+    {
+      "type": "blog_article",
+      "name": " Blog Artikel",
+      "settings": [
+        {
+          "type": "article",
+          "id": "blog_entry",
+          "label": "Blog"
+        },
+        {
+          "type": "text",
+          "label": "TagLine",
+          "id": "tagline",
+          "default": "Neuigkeiten im shop"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Neuigkeiten"
+    }
+  ]
+}
+{% endschema %}

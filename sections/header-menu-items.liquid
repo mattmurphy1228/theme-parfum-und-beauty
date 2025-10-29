@@ -1,0 +1,191 @@
+<link
+  rel="stylesheet"
+  href="{{ 'menu-items.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+<link
+  rel="stylesheet"
+  href="{{ 'mega-menu.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'BrandsSortModule.js' | asset_url }}"></script>
+
+<div class="menu-items page-width">
+  {% for link in section.settings.menu.links %}
+    <div class="menu-items__item">
+      <a href="{{ link.url }}" class="parent-link">
+        <span class="body-light text-black">{{ link.title }}</span>
+      </a>
+      {% if link.levels != 0 or link.title == 'Brands' %}
+        <div class="menu-items__dropdown page-width">
+          {% if section.blocks != empty %}
+            {%- for block in section.blocks -%}
+              {% comment %} Render block content {% endcomment %}
+              {% if block.settings.title == link.title %}
+                {% render 'mega-menu', block: block, menus: link %}
+              {% else %}
+                {% render 'mega-menu',
+                  menus: link,
+                  top_brands: section.settings.top_brands_list,
+                  new_brands: section.settings.new_brands_list
+                %}
+              {% endif %}
+            {%- endfor -%}
+          {% else %}
+            {% render 'mega-menu',
+              menus: link,
+              top_brands: section.settings.top_brands_list,
+              new_brands: section.settings.new_brands_list
+            %}
+          {% endif %}
+        </div>
+      {% endif %}
+    </div>
+  {% endfor %}
+  {% if settings.show_brands %}
+    <div class="menu-items__item">
+      <a href="{{ settings.all_brands_homepage.url }}" class="parent-link">
+        <span class="body-light text-black">{{ 'misc.brands' | t }}</span>
+      </a>
+      <div class="menu-items__dropdown page-width">
+        {% assign alphabet = '#,A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z' | split: ',' %}
+
+        <nav class="mega-menu">
+          <div class="mega-menu__columns">
+            <div class="mega-menu__column">
+              {% assign top_brands = 'misc.top_brands' | t %}
+              {% render 'menu',
+                collection_list: section.settings.top_brands_list,
+                in_mega_menu: true,
+                collection_list_title: top_brands
+              %}
+            </div>
+            <div class="mega-menu__devider"></div>
+            <div class="mega-menu__column">
+              {% assign new_brands = 'misc.new_brands' | t %}
+              {% render 'menu',
+                collection_list: section.settings.new_brands_list,
+                in_mega_menu: true,
+                collection_list_title: new_brands
+              %}
+            </div>
+            <div class="mega-menu__devider"></div>
+            <div class="mega-menu__brands">
+              <div class="mega-menu__brands-sort">
+                {% for letter in alphabet %}
+                  <button
+                    class="mega-menu__sort-btn h4 text-black {% if forloop.first %} active {% endif %}"
+                  >
+                    {{ letter }}
+                  </button>
+                {% endfor %}
+              </div>
+              <div class="mega-menu__brands-columns"></div>
+              <div class="mega-menu__all-brands-hidden">
+                {% for vendor in shop.vendors %}
+                  {% assign vendor_handle = vendor
+                    | replace: 'ä', 'ae'
+                    | replace: 'ö', 'oe'
+                    | replace: 'ü', 'ue'
+                    | replace: 'Ä', 'Ae'
+                    | replace: 'Ö', 'Oe'
+                    | replace: 'Ü', 'Ue'
+                    | replace: 'ß', 'ss'
+                    | handleize
+                  %}
+                  {% assign collection = collections[vendor_handle] %}
+                  {% if collection != blank %}
+                    <a href="{{ collection.url }}">{{ vendor }}</a>
+                  {% endif %}
+                {% endfor %}
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+  {% endif %}
+</div>
+
+{% schema %}
+{
+  "name": "Header Menu",
+  "limit": 1,
+  "settings": [
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Menu"
+    },
+    {
+      "type": "header",
+      "content": "Einstellungen für den Brands Reiter",
+      "info": "Brands reiter wird in den allgemeinenen editor einstellungen eingestellt"
+    },
+    {
+      "type": "collection_list",
+      "label": "Top Marken",
+      "id": "top_brands_list"
+    },
+    {
+      "type": "collection_list",
+      "label": "Neue Marken Liste",
+      "id": "new_brands_list"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Mega Menu Content",
+      "type": "menu_content",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_1",
+          "label": "Image 1"
+        },
+        {
+          "type": "text",
+          "id": "link_text_1",
+          "label": "Text 1"
+        },
+        {
+          "type": "url",
+          "id": "link_1",
+          "label": "Link 1"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_2",
+          "label": "Image 2"
+        },
+        {
+          "type": "text",
+          "id": "link_text_2",
+          "label": "Text 2"
+        },
+        {
+          "type": "url",
+          "id": "link_2",
+          "label": "Link 2"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Header Menu"
+    }
+  ],
+  "enabled_on": {
+    "groups": ["header"]
+  }
+}
+{% endschema %}

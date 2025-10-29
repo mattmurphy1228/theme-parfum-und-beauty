@@ -1,0 +1,31 @@
+.article-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 390px;
+}
+
+.article-card__image {
+  width: 100%;
+  aspect-ratio: 320 / 220;
+}
+
+.article-card--black {
+  background: var(--Neutrals-Black, #000);
+  color: var(--White, #fff);
+}
+
+.article-card--black .text {
+  color: var(--White, #fff);
+}
+
+.article-card--black .badge {
+  background-color: var(--White, #fff);
+  color: var(--Neutrals-Black, #000);
+}
+
+@media screen and (min-width: 1024px) {
+  .article-card__image {
+    aspect-ratio: 6 / 7;
+  }
+}

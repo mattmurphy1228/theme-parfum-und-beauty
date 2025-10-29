@@ -1,0 +1,68 @@
+input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.filter-search {
+  position: relative;
+  background-color: white;
+  width: 100%;
+}
+
+.filter-search__field {
+  position: relative;
+  background: var(--Light-Grey, #f7f7f7);
+  padding: 12px 24px;
+  width: 100%;
+  color: black;
+  font-family: "Classica Pro";
+  font-size: 14px;
+  font-style: italic;
+  font-weight: 300;
+  line-height: 26px; /* 185.714% */
+}
+
+.filter-search__field::placeholder {
+  color: var(--Dark-grey, #878787);
+  font-family: "Classica Pro";
+  font-size: 14px;
+  font-style: italic;
+  font-weight: 300;
+  line-height: 26px;
+}
+
+.filter-search__lupe {
+  position: absolute;
+  top: 16px;
+  right: 24px;
+  height: 15px;
+  vertical-align: middle;
+  pointer-events: none;
+}
+
+.isSearching ~ .filter-search__lupe g path {
+  fill: black;
+  transition: fill 0.2s;
+}
+
+.filter-search__delete {
+  position: absolute;
+  right: 52px;
+  top: 15px;
+  height: 12px;
+  aspect-ratio: 1;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+
+.isSearching ~ .filter-search__delete {
+  pointer-events: unset;
+  opacity: 100%;
+  transition: opacity 0.2s;
+}
+
+.filter--hide {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.1s;
+}

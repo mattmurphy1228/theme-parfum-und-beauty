@@ -1,0 +1,42 @@
+{
+  "name": "theme-perfum-und-beauty",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "storybook": "storybook dev -p 6006 -c ./storybook/.storybook",
+    "build-storybook": "storybook build -c ./storybook/.storybook",
+    "theme": "shopify theme dev --path ./theme",
+    "chromatic": "npx chromatic --project-token=chpt_8f9cb56ff1e4560 --exit-zero-on-changes",
+    "shopify": "shopify theme dev -s das-parfum-and-beauty.myshopify.com"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@chromatic-com/storybook": "^1.9.0",
+    "@storybook/addon-essentials": "^8.3.0-beta.3",
+    "@storybook/addon-interactions": "^8.3.0-beta.3",
+    "@storybook/addon-links": "^8.3.0-beta.3",
+    "@storybook/blocks": "^8.3.0-beta.3",
+    "@storybook/html": "^8.3.0-beta.3",
+    "@storybook/html-vite": "^8.3.0-beta.3",
+    "@whitespace/storybook-addon-html": "^6.1.1",
+    "chromatic": "^11.7.1",
+    "eslint": "^8.57.0",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-import": "^2.30.0",
+    "prettier": "^3.3.3",
+    "react-syntax-highlighter": "^15.5.0",
+    "storybook": "^8.3.6"
+  },
+  "dependencies": {
+    "@shopify/admin-api-client": "^1.0.4",
+    "@shopify/cli": "^3.69.4",
+    "@storybook/test": "^8.3.0-beta.3",
+    "dotenv": "^16.4.7",
+    "graphql-request": "^7.1.2"
+  },
+  "description": ""
+}

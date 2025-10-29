@@ -1,0 +1,323 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/BDK-Parfums-Kollektion.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "BDK Parfums",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>BDK Parfums ist ein unabhängiges Dufthaus, das in unmittelbarer Nähe des prächtigen Palais Royal in Paris ansässig ist – einem Ort, der ebenso von Geschichte und Eleganz geprägt ist wie die einzigartigen Parfums der Marke selbst. </p><p>Inspirationen, die hinter jedem Duft stehen. Jedes Parfum ist ein wahres Meisterwerk, das mit hochwertigen, seltenen Rohstoffen komponiert wurde. Diese sorgfältige Auswahl und die Leidenschaft für Duftkunst machen BDK Parfums zu echten Unikaten. Ob für Damen oder Herren – die Nischendüfte von BDK Parfums bieten eine einzigartige olfaktorische Reise, die Ihre Persönlichkeit unterstreicht und unvergessliche Eindrücke hinterlässt.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/bdk",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+          "tubereuse-imperiale",
+          "oud-abramad",
+          "gris-charnel",
+          "rouge-smoking",
+          "tabac-rose",
+          "citrus-riviera"
+        ],
+        "collection": "bdk",
+        "take_collection_data": false,
+        "heading": "Die beliebtesten BDK Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Mit exquisiten, unverwechselbaren Duftkreationen, die Ihre Persönlichkeit perfekt widerspiegeln, lädt BDK Parfums zu einer olfaktorischen Entdeckungsreise ein. Von zarten floralen Noten bis hin zu intensiven, rauchigen Akzenten</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Vom Wirtschaftsstudium zur Parfümkunst und der Gründung von BDK Parfums",
+            "content": "<p>David Benedek stürzte sich erst in ein Studium der Wirtschaft und Management. Er studierte in New York und Peking, bevor er wieder nach Frankreich zurückkehrte und sich 2012 dem Institut Français de la Mode anschloss. Das war der Startpunkt seiner Karriere in der Parfumwelt, doch sein Interesse für Parfum reicht weit in seine Kindheit zurück. Der Gründer von BDK Parfums erzählt, dass seine Großmutter ihn von der Welt des Parfums begeisterte. Sie erzählte ihm zu jedem ihrer Parfums eine Geschichte und das setzte er als Ziel seiner Berufung.<br/><br/>Sein Studium der Rohstoffe, der verschiedenen Duftfamilien und die Dosierung der Konzentration für gewisse Parfummischungen erstreckte sich über ein Jahr. Seite an Seite mit einem der <strong>weltgrößten Parfümeure Givaudan </strong>und dem<strong>Parfuminstitut Cinquième Sens </strong>lernte er die Kunst der Parfümerie auswendig und in ihm regte sich der unstillbare Wunsch, seine eigenen Luxus-Parfums zu kreieren.<br/>So war im Jahr 2016 das <strong>Maison de Parfums BDK Parfums </strong>geboren und eine Familientradition wurde fortgeführt.<br/>Die außergewöhnlichen Premium-Parfums entstehen fortan im ersten Bezirk von Paris. In nächster Nähe befindet sich der prunkvolle Palais Royal und die malerisch-schöne Gartenlandschaft – die perfekte Idylle und Inspiration für die einzigartigen Düfte von BDK Parfums. Für die Kreation seiner besonderen Nischendüfte aus Paris arbeitet er mit weltweit bekannten Nischen-Parfümeur:innen zusammen, darunter Mathilde Bijaoui, Amélie Bourgeois, Camille Leguay, Cécile Matton, Serge Majouillier und Violaine Collas.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/BDK_Parfums_Bouquet_de_Hongrie_Spring.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/BDK-Parfums-Founder.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Das Gesicht hinter der Marke BDK Parfums<span style=\"text-decoration:underline\"> </span>ist <strong>David Benedek</strong>. 1989 wurde er in Paris geboren und lebte seitdem im Universum des Parfums. Heute ist er einer der <strong>jüngsten Parfumdesigner in der Branche der Luxusparfums</strong>. Seine Großeltern gaben ihre Leidenschaft an ihn weiter. Sie waren Exilanten aus Transsilvanien und bauten sich in Paris ein neues Leben auf. In den 1950er-Jahren waren sie eine der <strong>ersten Parfum-Distributoren</strong>, die in Paris Parfum vertreiben durften, darunter auch große Marken wie Worth und Christian Dior. Später jedoch legten sie den Fokus auf den Verkauf an Reisende. Edle Luxusparfums und Nischenprodukte, die Paris zu bieten hatte, bildeten ihr Sortiment und machten sie bekannt. In den 1960er-Jahren eröffneten sie dann an der Ecke Rue Royal und Rue Saint Honoré ihre erste Boutique. Ihre Leidenschaft, Expertise und Verkaufskunst verfeinerten sie stets und gaben es an ihren Enkel David weiter.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_qJa67w": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_PbHwkj": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "BDK Parfums: Zeitlose Eleganz für Ihre Einzigartige Persönlichkeit",
+            "content": "<p>Die Düfte von BDK Parfums sind eine Hommage an <strong>zeitlose Eleganz</strong> – sowohl in der Komposition als auch im Design. Sie heben die einzigartige Persönlichkeit ihrer Trägerin und ihres Trägers hervor und verleihen jeder Erscheinung eine besondere Aura.</p><p>Bei <strong>Das Parfum & Beauty</strong> teilen wir diese Leidenschaft für außergewöhnliche Düfte und laden Sie ein, die Welt von BDK Parfums zu entdecken. Wenn Sie auf der Suche nach einem Duft sind, der Ihre individuelle Geschichte erzählt, sind Sie bei uns genau richtig. Entdecken Sie jetzt die <strong>Luxus-Parfums von BDK Parfums</strong> in unserem exklusiven Online-Shop!</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_PbHwkj"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/BDK-Parfums-Imperiale.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die außergewöhnlichen Düfte von BDK Parfums",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die exklusiven Nischendüfte von <strong>BDK Parfums</strong> sind wahre Meisterwerke der Parfumkunst – jede Kreation ein einzigartiges Unikat, das mit hochwertigen Rohstoffen und außergewöhnlichen Entstehungsgeschichten glänzt. Diese Düfte besitzen eine Seele, die durch ausdrucksstarke Charaktere, flüchtige Momente oder prägende Begegnungen inspiriert wurde.</p><p>Jeder Duft aus der BDK Kollektion erzählt seine eigene Geschichte, eingebettet in ein Universum aus Fantasie und Realität. Sie bilden eine raffinierte Sammlung, in der kein Duft dem anderen gleicht. Dabei folgt BDK Parfums keiner vorgefertigten Formel, was in der Welt der Luxusparfums einen hohen Stellenwert einnimmt. Es wäre ein Fauxpas, diese Düfte in Standardformen zu pressen – ihre Exklusivität wird vielmehr durch sorgfältige Handwerkskunst bewahrt und betont.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_pntdbf": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_aBFfqE": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Handwerkskunst und Design: Der Flakon als wahres Meisterwerk",
+            "content": "<p>Die Etiketten der Flakons werden von Hand in einer Druckerei im Marais aufgebracht, und der goldene Verschluss wurde von einem Goldschmiedemeister in Paris inspiriert – angelehnt an die Kuppel des Grand Palais, die als Aufbewahrungsort für französische Schätze gilt. So wie die Kuppel des Grand Palais wertvolle Schätze schützt, bewahrt der goldene Flakon-Verschluss die luxuriösen Düfte von BDK Parfums.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_aBFfqE"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/BDK-Parfums-Collektion.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Made in France: Exklusive Parfumkunst in jedem Detail",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Jeder Flakon von BDK Parfums ist ein Meisterwerk für sich. Die Parfumflakons, mit ihrem goldenen oder schwarzen Verschluss, repräsentieren das französische Savoir-faire und die Handwerkskunst, die in die Produktion einfließen. Die abgeschrägten Kanten des Flakons, die von einem Glasbläsermeister gefertigt werden, unterstreichen den minimalistischen und eleganten Stil. Der Flakon wird durch einen Brennprozess veredelt, wodurch eine seltene Transparenz entsteht, die den Duft auf besonders kunstvolle Weise zur Geltung bringt.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Der Schöpfungsprozess: Luxus-Düfte, die ihre eigene Geschichte erzählen.",
+            "content": "<p>Die Philosophie von BDK Parfums beginnt mit einem Rohstoff, der als Herzstück des Parfums fungiert. Dieser zentrale Bestandteil wird mit anderen edlen Ingredienzen kombiniert, wodurch sich unverwechselbare Duftstempel entwickeln, die das perfekte Gleichgewicht zwischen den verschiedenen Komponenten halten. So entstehen Düfte, die in ihrer Komplexität eine außergewöhnliche Sillage verbreiten, die nicht in eine gewöhnliche Form gepresst werden kann – jeder Duft ist ein olfaktorisches Kunstwerk, das seinen eigenen Charakter besitzt.</p><p>Die Parfums von BDK Parfums tragen die Inspiration ihrer Schöpfer, die ihre Düfte als Persönlichkeiten verstehen. Jeder Duft gibt der Trägerin oder dem Träger die Möglichkeit, den eigenen Geist zu entfalten und eine individuelle Geschichte zu erzählen, die mit der Wahl des Duftes zu einer besonderen Reise wird.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_a33C8J": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Handwerkliche Exzellenz in Grasse",
+            "content": "<p>Die Qualität der Rohstoffe und der Herstellungsprozess sind von höchster Bedeutung für BDK Parfums. Die luxuriösen Parfums werden im französischen Grasse, der Welthauptstadt der Parfümkunst, mit feinsten Zutaten und unter höchsten Standards gefertigt. Alle Rohstoffe werden zu Konzentraten verarbeitet, die dann in die exklusiven Düfte eingehen. Der kreative Schöpfungsprozess wird nie überstürzt; die Arbeit endet erst, wenn sich alle Elemente zu einem harmonischen Duft vereinen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_JzD4kV": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Der bevorzugte Rohstoff: Moschus",
+            "content": "<p>David Benedek, der Gründer von BDK Parfums, hat einen besonderen Favoriten unter den Rohstoffen: Moschus. Dieser durchdringende, aber gleichzeitig sinnliche Inhaltsstoff ist für Benedek das Herzstück vieler seiner Düfte. Die verschiedenen Facetten des Moschus – von rein und sauber bis hin zu animalisch und wild – machen ihn zu einem unverzichtbaren Bestandteil der Parfums von BDK. Besonders in der Collection Matières wird jeder Duft einem einzigartigen Rohstoff gewidmet, der in seiner Essenz hervorgehoben wird.</p><p>BDK Parfums kombiniert meisterhaft Luxus, Kunstfertigkeit und außergewöhnliche Rohstoffe, um Düfte zu schaffen, die nicht nur die Sinne verzaubern, sondern auch Geschichten erzählen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_a33C8J",
+        "content_JzD4kV"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/BDK-Parfums-Ambre.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Wie BDK Parfums seinen Luxus-Düften eine Seele verleiht",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>BDK Parfums verfolgt bei der Kreation seiner exklusiven Luxus-Düfte einen einzigartigen Ansatz, der den Parfümeur in der Apotheke als Bild für den Schöpfungsprozess verwendet. Mit einer präzisen Auswahl an Rohstoffen und einer liebevollen, fast handwerklichen Technik entstehen Düfte, die nicht nur olfaktorische Erlebnisse bieten, sondern eine wahre Seele in sich tragen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Unverwechselbare Düfte aus hochwertigen Rohstoffen",
+            "content": "<p>Ein hochwertiges Parfum erkennt man an den erlesenen Rohstoffen, die in seiner Komposition verwendet werden. David Benedek ist bekannt für seine Liebe zum Detail und seinen hohen Anspruch an die Qualität der Zutaten, weshalb jedes Parfum aus fein ausgewählten, natürlichen Materialien besteht. Diese Rohstoffe bilden die Basis für Düfte, die sich nicht nur angenehm tragen, sondern auch eine tiefere, persönliche Verbindung mit dem Träger herstellen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_xtg87c": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Collection Matières: Einzigartige Düfte aus der Natur",
+            "content": "<p>Die <strong>Collection Matières</strong> von BDK Parfums ist eine Hommage an die einzigartigen Rohstoffe der Natur. In dieser Linie steht jeweils ein außergewöhnlicher Inhaltsstoff im Mittelpunkt, der in jedem Duft hervorgehoben wird. Die Collection Matières bietet Ihnen die Möglichkeit, verschiedene facettenreiche und luxuriöse Düfte zu entdecken, die Sie sowohl im Alltag als auch zu besonderen Anlässen begleiten können:</p><p><br/><strong>BDK Parfums Tubéreuse Imperiale:</strong> Ein blumig-orientalischer Duft, der die sinnliche Tuberose mit der Würze von pinken Pfefferkörnern und fruchtigem Pfirsich vereint. Ein Bouquet aus weißen Blüten wie Ylang Ylang und Jasmin gibt diesem Duft eine elegante und zarte Sinnlichkeit.<br/></p><p><br/><strong>BDK Parfums Wood Jasmin: </strong>Ein orientalisch-blumiger Duft, der mit Pflaume und Birne beginnt und dann in eine warme Komposition aus Jasmin, Myrrhe und Weihrauch übergeht. Dieser Duft besticht durch seine würzige Tiefe und intensiven Aromen.<br/></p><p><br/><strong>BDK Parfums Oud Abramad: </strong>Ein kraftvoller, holziger Duft, der sich mit edlem Oudholz und feinen Gewürzen wie Safran und Ingwer verbindet. Die tiefen Holznoten und der würzige Charakter machen diesen Duft zu einem luxuriösen Erlebnis.<br/></p><p><br/><strong>BDK Parfums Crème de Cuir</strong>: Ein Duft, der sich mit reinem weißen Wildleder und fruchtigen Noten wie Mandarine und Ananas vereint. Die Kombination aus Lederakkorden und sanfter Vanille schafft einen harmonischen, luxuriösen Duft.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/BDK-Parfums-2025.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_yc6fFF": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Weitere Parfumlinien von BDK Parfums",
+            "content": "<p>Neben der <strong>Collection Matières</strong> bietet BDK Parfums auch drei weitere exklusive Linien, die jeweils eine besondere Duftwelt widerspiegeln:</p><p><br/><strong>Collection Azur</strong>: Eine Hommage an das Mittelmeer mit blauen Luxus-Düften, die mit Frische und Leichtigkeit verführen – ideal für das Urlaubsfeeling.<br/></p><p><br/><strong>Collection Parisienne</strong>: Zarte, sinnliche Düfte, die von den Begegnungen des Gründers in Paris inspiriert sind. Diese Parfums heben die natürlichen Attribute der einzelnen Zutaten hervor und verleihen eine moderne Eleganz.<br/></p><p><br/><strong>Collection Exclusive</strong>: Eine exklusive Linie, die speziell für Harrods in London kreiert wurde. Diese edlen Düfte bieten einen besonders eleganten und luxuriösen Charakter.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_xtg87c",
+        "content_yc6fFF"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/BDK-Parfums-Paris.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Unverwechselbare Luxus-Düfte für Damen und Herren",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>BDK Parfums hat sich einen einzigartigen Platz in der Welt der Premium-Nischendüfte erarbeitet, und das verdankt die Marke vor allem dem visionären Verständnis des Gründers, David Benedek, über den Tragekomfort und die Bedeutung von Parfum. Für Benedek ist ein Parfum mehr als nur ein Duft – es ist ein Erlebnis, das für jeden Menschen individuell und einzigartig ist. Die Düfte von BDK Parfums sind Ausdruck dieser Philosophie und sollen sich wie eine „zweite Haut“ anfühlen, die den Träger oder die Trägerin umhüllt und dabei eine persönliche Geschichte erzählt.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_jM999U": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/bdk-pressestimmen-1097px.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Pressestimmen",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Vogue</strong><em><br/>„Some gifts you have to give yourself, and BDK Parfums’s addictive scent, Gris Charnel, is the ultimate personal indulgence. Its notes of fig, black tea, and Bourbon vetiver are as decadent as a bonbon, but there’s plenty of iris and sandalwood to enjoy too. It’s a grown-up fragrance that sparkles with its fruit touches which add the right mix of sophistication and whimsy. Inspired by the history and vibrancy found in Paris’s arrondissements, Gris Charnel will make you feel like you’re stepping intoBelle du Jouras opposed toEmily in Paris.“</em></p>",
+        "verlinkung": "none",
+        "btn_text": "Rezension ansehen",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_PfP8Ca": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/BDK-Parfums-Honore.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Anthopom</strong><br/><em>„J'ai eu l'opportunité de découvrir l'un des deux nouvelles fragrances de la maison en Septembre dernier. Rouge Smoking et Crème de Cuir intègrent la famille Bdk Parfums Paris. Au premier spary et diffusion sur ma peau, Rouge Smoking me conquiert. Au delà de sa couleur rouge vibrant m'évoquant un rouge à lèvre intense ou encore une pièce du dressing intemporelle. Ce parfum couture me comble avec son accord sucré/musqué.“</em></p><p><em>„Ich hatte im vergangenen September die Gelegenheit, einen der beiden neuen Düfte des Hauses zu entdecken. Rouge Smoking und Crème de Cuir ergänzen die BDK Parfums Paris Familie.<br/>Beim ersten Sprühen und Verteilen auf meiner Haut hat mich Rouge Smoking erobert. Abgesehen von seiner leuchtend roten Farbe, die mich an einen intensiven Lippenstift oder ein zeitloses Garderobenstück erinnert, erfüllt mich dieser Couture-Duft mit seinem süßlich-moschusartigen Akkord.“</em></p>",
+        "verlinkung": "none",
+        "btn_text": "Rezension ansehen",
+        "btn_link": "https://www.anthopom.com/2018/11/bdk-parfums-paris.html",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_qJa67w",
+    "image_with_text_pntdbf",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_jM999U",
+    "image_with_text_PfP8Ca"
+  ]
+}

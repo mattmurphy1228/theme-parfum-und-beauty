@@ -1,0 +1,38 @@
+.accordion-item {
+}
+
+.accordion__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  text-align: left;
+  scroll-margin-top: 120px;
+}
+
+.accordion__head:active {
+  transform: scale(1);
+}
+
+.accordion__arrow {
+  display: flex;
+  width: 50px;
+  height: 50px;
+  transition: transform 0.2s;
+  flex-shrink: 0;
+}
+
+.isOpen .accordion__arrow {
+  transform: rotate(180deg);
+  transition: transform 0.2s;
+}
+
+.accordion__content {
+  max-height: 0px;
+  overflow: hidden;
+  transition: max-height 0.3s;
+}
+
+p-d-p .accordion__content {
+  margin-bottom: 12px;
+}

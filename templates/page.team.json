@@ -1,0 +1,108 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_XQNc9p": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_4grNNc": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Unsere Expertinnen im Bereich Parfum, Beauty und Skincare begleiten Sie mit Hingabe und Expertise. Jede Beratung wird zu einer individuellen Entdeckungsreise, bei der wir uns dem Ziel widmen, genau das Produkt zu finden, das Ihren Bedürfnissen und Wünschen entspricht. Dabei sind wir nicht nur ein Anbieter – wir sind Ihr verlässlicher Begleiter auf dem Weg zu Ihren neuen Lieblingsprodukten. Unser Engagement und unser Anspruch an höchste Kundenzufriedenheit machen jeden Besuch bei uns zu einem Erlebnis, das weit über den Kauf hinausgeht.<br/><br/>Erleben Sie die Kunst der Beratung und lassen Sie sich von unserer exklusiven Auswahl verzaubern – bei uns, wo Qualität, Authentizität und außergewöhnlicher Service stets im Vordergrund stehen.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_4grNNc"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Das_Parfum_und_Beauty_Shop.jpg",
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "DAS PARFUM & BEAUTY",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p><strong>Gegründet aus Leidenschaft</strong> – aus dieser Überzeugung entstand Das Parfum & Beauty, ein einzigartiger Store für exklusive Düfte, edle Skincare- und Beauty-Produkte sowie luxuriöse Raumdüfte und Design-Accessoires. Unsere Auswahl basiert auf fundiertem Wissen und langjähriger Erfahrung, sorgfältig zusammengestellt, um Ihnen seltene Nischenmarken und ausgesuchte Kollektionen anzubieten, die weltweit begehrt und dennoch nur in wenigen, handverlesenen Geschäften erhältlich sind.</p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_A8zib8": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "",
+        "verlinkung": "button",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "text_collection_DPn39B": {
+      "type": "text-collection",
+      "settings": {
+        "heading": "",
+        "main_text": "<p>Unsere Expertinnen im Bereich Parfum, Beauty und Skincare begleiten Sie mit Hingabe und Expertise. Jede Beratung wird zu einer individuellen Entdeckungsreise, bei der wir uns dem Ziel widmen, genau das Produkt zu finden, das Ihren Bedürfnissen und Wünschen entspricht. Dabei sind wir nicht nur ein Anbieter – wir sind Ihr verlässlicher Begleiter auf dem Weg zu Ihren neuen Lieblingsprodukten. Unser Engagement und unser Anspruch an höchste Kundenzufriedenheit machen jeden Besuch bei uns zu einem Erlebnis, das weit über den Kauf hinausgeht.</p><p>Erleben Sie die Kunst der Beratung und lassen Sie sich von unserer exklusiven Auswahl verzaubern – bei uns, wo Qualität, Authentizität und außergewöhnlicher Service stets im Vordergrund stehen.</p>",
+        "youtube_video": ""
+      }
+    },
+    "text_collection_a4BJQJ": {
+      "type": "text-collection",
+      "settings": {
+        "heading": "Liljana - Gründerin & Top Produkte",
+        "main_text": "<p>Liljana Turbic-Jasarovska, Gründerin von <em>Das Parfum & Beauty</em>, bringt fast zwei Jahrzehnte Erfahrung in der Beauty-Branche mit. Vor sechs Jahren verwirklichte sie ihre Vision, ein Refugium für exklusive Nischenmarken zu schaffen, das sich auf die persönliche Beratung und die individuellen Bedürfnisse jedes Kunden konzentriert. Ihre Leidenschaft für herausragende Produkte und maßgeschneiderte Empfehlungen ist das Herzstück des Unternehmens.</p><p><br/><br/></p><h3>Favorite Five</h3><p><br/><br/><a href=\"/products/gold-lust-repair-restore-shampoo\" title=\"Gold Lust Repair & Restore Shampoo\">Gold Lust Repair & Restore Shampoo</a><br/><br/>,,Purer Luxus in der Haarpflege: Ich liebe die Gold Lust Repair Serie von Oribe. Das Shampoo reinigt meine Haare sanft und spendet die nötige Feuchtigkeit und Pflege, während es jede Strähne von innen stärkt.’’<br/><br/><br/><a href=\"/products/the-light-cream\" title=\"The Light Cream\">The Light Cream</a><br/><br/>,,Das absolute Essential in meiner Skincare Routine ist die ,,The Light Cream’’ von Augustinus Bader. Sie ist die perfekte Basis, bevor ich mit meinem Make-up starte, spendet tiefenwirksam Feuchtigkeit und schützt meine Haut vor Umwelteinflüssen.’’<br/><br/><br/><a href=\"/products/ilio-eau-de-toilette\" title=\"Ilio -  Eau de Toilette\">Ilio - Eau de Toilette</a><br/><br/>,,Vacation in a bottle: Den Nischenduft Ilio von Diptyque verbinde ich mit den schönsten Erinnerungen an meinen Sommerurlaub. Die hochwertigen Duftnoten fangen die idyllischen Sommerabende und das Meeresrauschen olfaktorisch ein und wecken in mir mit jedem Aufsprühen die schönsten Momente meines Sommers.’’</p><p><br/><a href=\"/products/cire-trudon-ernesto\" title=\"Ernesto\">Ernesto</a><br/><br/>,,Mein Holy-Grail für den Herbst. Diese luxuriöse Duftkerze transportiert das Feeling eines 5* Spa Hotels in meine privaten 4-Wände. Ich liebe dieses Gefühl der Wärme und Gemütlichkeit in Kombination mit exklusiven und hochwertigen Duftnoten der Kerze.’’<br/><br/><br/><a href=\"/products/protective-mist-spf50\" title=\"Protective Mist SPF50+\"><span style=\"text-decoration:underline\">Protective Mist SPF50+</span></a><br/><br/>,,SPF ist ein absoluter Muss - egal zu welcher Jahreszeit. Er schützt vor der Sonne und somit vor frühzeitiger Faltenbildung der Haut. Mein Nummer 1 Tipp, wenn es um Anti-Aging geht. Als Sprüh-Mist super praktisch auch für unterwegs.’’</p>",
+        "main_image": "shopify://shop_images/Das_Parfum_und_Beauty_About_Us.jpg",
+        "youtube_video": ""
+      }
+    },
+    "image_with_text_Tn7Jx8": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#FFFFFF",
+        "main_image": "shopify://shop_images/Das_Parfum_und_Beauty_Store_5f385a71-7c67-4a76-ab57-00d8c3e15541.jpg",
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Parfum & Beauty Store",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Neben unserem Onlineshop laden wir Sie herzlich ein, uns auch persönlich in unserem Store zu besuchen: <strong>Zum Quellenpark 21, 65812 in Bad Soden am Taunus</strong>. </p><p>Hier erwartet Sie ein einzigartiges Einkaufserlebnis, bei dem Sie unsere Produkte hautnah erleben und sich von unserem erfahrenen Team beraten lassen können. Ob exklusive Nischendüfte, hochwertige Hautpflege oder elegante Raumdüfte – wir helfen Ihnen gerne, das passende Produkt für sich selbst oder als besonderes Geschenk zu finden.</p>",
+        "verlinkung": "button",
+        "btn_text": "Zum Store",
+        "btn_link": "https://dasparfum-store.de",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_XQNc9p",
+    "image_with_text_A8zib8",
+    "text_collection_DPn39B",
+    "text_collection_a4BJQJ",
+    "image_with_text_Tn7Jx8"
+  ]
+}

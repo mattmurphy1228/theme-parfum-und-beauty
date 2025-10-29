@@ -1,0 +1,215 @@
+# Cursor Rules for theme-parfum-und-beauty
+
+## 🏗️ Project Overview
+This is a **Shopify theme** with **Storybook component development** setup for "Parfum & Beauty". The project follows modern web development practices with a focus on performance, maintainability, and component-driven development.
+
+## 🎯 Tech Stack & Architecture
+- **Platform**: Shopify Liquid templating engine
+- **Frontend**: Vanilla JavaScript (ES6+), CSS3 with custom properties
+- **Components**: Storybook for isolated component development
+- **Build Tools**: NPM scripts, ESLint (Airbnb base), Prettier
+- **Languages**: German primary, multilingual support via Shopify locales
+
+## 📁 Project Structure
+```
+├── assets/           # CSS, JS, and static files
+├── sections/         # Shopify section templates
+├── snippets/         # Reusable Liquid components  
+├── templates/        # Page templates
+├── layout/           # Theme layout files
+├── locales/          # Translation files
+├── config/           # Theme settings and configuration
+├── storybook/        # Component library and stories
+└── customScripts/    # Utility scripts
+```
+
+## 🧩 Coding Standards & Patterns
+
+### JavaScript Guidelines
+- **Always use ES6+ syntax**: `const`/`let`, arrow functions, template literals
+- **Module Pattern**: Wrap code in IIFE `(() => { ... })()`
+- **Event-Driven**: Use custom events for component communication
+- **Vanilla JS**: No frameworks - pure JavaScript only
+- **Performance**: Use event delegation and avoid memory leaks
+- **Error Handling**: Always wrap async operations in try/catch
+
+```javascript
+// ✅ Preferred Pattern
+(() => {
+  const elements = document.querySelectorAll('.component');
+  
+  elements.forEach((element) => {
+    element.addEventListener('click', (event) => {
+      const customEvent = new CustomEvent('componentAction', {
+        bubbles: true,
+        detail: { element, data: event.target.dataset }
+      });
+      element.dispatchEvent(customEvent);
+    });
+  });
+})();
+```
+
+### Liquid Template Guidelines
+- **Semantic HTML**: Use proper HTML5 semantic elements
+- **Accessibility**: Include ARIA attributes and screen reader support
+- **Performance**: Load CSS non-blocking with media="print" onload trick
+- **Modularity**: Break complex templates into snippets
+- **Schema**: Always include comprehensive section schemas
+
+```liquid
+{%- comment -%}
+  Snippet parameters:
+  - heading: string
+  - content: richtext
+  - variant: string (optional)
+{%- endcomment -%}
+
+<div class="component component--{{ variant | default: 'default' }}">
+  <h2 class="component__heading h3 text-black">{{ heading }}</h2>
+  <div class="component__content body-light">{{ content }}</div>
+</div>
+```
+
+### CSS Guidelines
+- **Custom Properties**: Use CSS variables for theming
+- **BEM-like Naming**: Block__element--modifier pattern
+- **Mobile-First**: Write responsive CSS mobile-first
+- **Performance**: Critical CSS inlined, non-critical loaded async
+- **Typography**: Use theme's font families (ClassicaPro, Avenir, Northwell)
+
+```css
+.component {
+  --component-bg: var(--color-background);
+  --component-text: var(--color-text);
+  
+  background-color: var(--component-bg);
+  color: var(--component-text);
+}
+
+.component__element {
+  /* Mobile styles first */
+  font-size: 14px;
+  padding: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .component__element {
+    font-size: 16px;
+    padding: 24px;
+  }
+}
+```
+
+## 🎨 Component Development
+
+### Storybook Components
+- **Location**: `storybook/stories/` organized by atomic design
+- **Structure**: Atoms → Molecules → Organisms
+- **Files**: `.js` (component), `.css` (styles), `.stories.js` (stories)
+- **Props**: Use object destructuring with defaults
+
+```javascript
+// Component Factory Pattern
+export const createComponent = ({
+  label = '',
+  variant = 'default',
+  size = 'medium',
+  isDisabled = false,
+  ...props
+}) => {
+  const element = document.createElement('div');
+  element.classList.add('component', `component--${variant}`, `component--${size}`);
+  
+  if (isDisabled) element.setAttribute('disabled', '');
+  
+  return element;
+};
+```
+
+### Shopify Sections
+- **Schema**: Comprehensive settings and block definitions
+- **Presets**: Provide default configurations
+- **Performance**: Lazy load CSS and defer JS when possible
+- **Accessibility**: Include proper ARIA labels and screen reader text
+
+## 🌍 Internationalization
+- **Primary**: German (de)
+- **Secondary**: English (en), Spanish (es)
+- **Implementation**: Use Shopify's translation filters
+- **Keys**: Descriptive, hierarchical translation keys
+
+```liquid
+{{ 'products.product.add_to_cart' | t }}
+{{ 'cart.general.total' | t: price: cart.total_price | money }}
+```
+
+## 🎯 Performance Guidelines
+- **Critical CSS**: Inline critical styles, async load others
+- **JavaScript**: Defer non-critical scripts
+- **Images**: Use Shopify's responsive image system
+- **Fonts**: Use font-display: swap for custom fonts
+- **Lazy Loading**: Implement for below-fold content
+
+```liquid
+{%- # Critical CSS inline -%}
+<style>{{ 'critical.css' | asset_url | stylesheet_tag: preload: true }}</style>
+
+{%- # Non-critical CSS async -%}
+<link rel="stylesheet" href="{{ 'component.css' | asset_url }}" media="print" onload="this.media='all'">
+
+{%- # Defer JavaScript -%}
+<script defer src="{{ 'ComponentModule.js' | asset_url }}"></script>
+```
+
+## 🧪 Testing & Quality
+- **Linting**: ESLint with Airbnb base configuration
+- **Formatting**: Prettier for consistent code style
+- **Browser Testing**: Test in major browsers and mobile devices
+- **Storybook**: Use for component testing and documentation
+
+## 📱 Responsive Design
+- **Breakpoints**: Mobile-first approach
+- **Touch Targets**: Minimum 44px for interactive elements
+- **Navigation**: Collapsible mobile menu patterns
+- **Performance**: Optimize for mobile networks
+
+## 🔒 Security & Best Practices
+- **XSS Prevention**: Escape user input with Liquid filters
+- **CSRF Protection**: Use Shopify's built-in protections
+- **Content Security**: Avoid inline JavaScript where possible
+- **Privacy**: Comply with GDPR for European customers
+
+## 🚫 What NOT to Do
+- **Never** use `var` - always `const` or `let`
+- **Never** write inline JavaScript in templates
+- **Never** use `!important` in CSS unless absolutely necessary
+- **Never** hardcode strings - use translation files
+- **Never** ignore browser console errors or warnings
+- **Never** commit unminified or development files to production
+
+## 🔧 Development Workflow
+1. **Component First**: Develop in Storybook before integrating
+2. **Mobile First**: Design and code for mobile, enhance for desktop
+3. **Test Locally**: Use `shopify theme dev` for local development
+4. **Performance Check**: Monitor bundle sizes and loading times
+5. **Accessibility Audit**: Test with screen readers and keyboard navigation
+
+## 💡 Helpful Commands
+```bash
+# Start Storybook development
+npm run storybook
+
+# Build Storybook for production
+npm run build-storybook
+
+# Start Shopify theme development
+npm run shopify
+
+# Lint JavaScript files
+npx eslint assets/*.js storybook/**/*.js
+```
+
+---
+
+Remember: This theme serves a German-speaking audience in the beauty/perfume industry. Prioritize elegant, accessible design that works across all devices and follows e-commerce best practices. 

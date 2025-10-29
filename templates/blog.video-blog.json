@@ -1,0 +1,54 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "magazine_hero": {
+      "type": "magazine-hero",
+      "settings": {
+        "heading": "Mediathek",
+        "tagline": "entdecken sie tipps, anleitungen und exklusive videos."
+      }
+    },
+    "media_banner_dEdJbj": {
+      "type": "media-banner",
+      "settings": {
+        "article": "dpb-podcast/olivia-attwood-tells-all-vintage-shopping-tips-second-hand-septembers"
+      }
+    },
+    "media_collection_ccrXVx": {
+      "type": "media-collection",
+      "blocks": {
+        "blog_p6irmy": {
+          "type": "blog",
+          "settings": {
+            "blog": "dpb-podcast"
+          }
+        },
+        "blog_hEV3AY": {
+          "type": "blog",
+          "settings": {
+            "blog": "dpb-show"
+          }
+        }
+      },
+      "block_order": [
+        "blog_p6irmy",
+        "blog_hEV3AY"
+      ],
+      "settings": {
+      }
+    }
+  },
+  "order": [
+    "magazine_hero",
+    "media_banner_dEdJbj",
+    "media_collection_ccrXVx"
+  ]
+}

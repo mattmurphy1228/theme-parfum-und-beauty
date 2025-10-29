@@ -1,0 +1,31 @@
+.usp-bar-wrapper {
+  background-color: var(--Neutrals-Black);
+  width: 100%;
+}
+
+.usp-bar {
+  display: flex;
+  flex-direction: row;
+  padding: 24px 16px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.usp-bar__item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+}
+
+@media screen and (min-width: 1024px) {
+  .usp-bar {
+    padding-inline: 20px;
+  }
+  .usp-bar__item {
+    flex-direction: row;
+    flex: unset;
+  }
+}

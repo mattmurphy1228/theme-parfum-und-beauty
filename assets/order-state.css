@@ -1,0 +1,36 @@
+.order-state {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.order-state--storniert {
+  color: var(--Medium-grey, #ccc);
+}
+
+.order-state--storniert svg circle {
+  fill: var(--Medium-grey, #ccc);
+}
+
+.order-state--verschickt {
+  color: green;
+}
+
+.order-state--verschickt svg circle {
+  fill: green;
+}
+
+.order-state--unpaid {
+  color: orange;
+}
+
+.order-state--unpaid svg circle {
+  fill: orange;
+}
+
+@media screen and (min-width: 768px) {
+  .order-state {
+    gap: 10px;
+  }
+}

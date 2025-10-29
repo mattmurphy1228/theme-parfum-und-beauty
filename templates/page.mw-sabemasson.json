@@ -1,0 +1,142 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Sabe-Masson-Parfum.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Sabé Masson",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Sabé Masson interpretiert die Welt der Parfümerie auf eine neue, innovative Weise. Gegründet mit der Vision, Duft und Hautpflege in einer einzigartigen Form zu vereinen, steht Sabé Masson für moderne, sanfte und luxuriöse Parfumkreationen. Die Pariser Maison revolutioniert die Art, wie wir Düfte erleben und verbindet sinnliche Kompositionen mit wohltuenden Pflegeeigenschaften. Im Mittelpunkt steht dabei immer eine Hommage an die Schönheit der subtilen Duftkunst. </p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/sabe-masson",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "sabe-masson",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten Sabé Masson Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Sabé Masson lädt mit alkoholfreien Soft Perfumes zu einer sinnlichen Duftreise ein. Pflegende Öle und edle Essenzen, von frischen Noten bis zu warmen Akzenten, verwöhnen Haut und Sinne.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Sanfte Eleganz: Die Kunst der hautfreundlichen Duftkomposition.",
+            "content": "<p>Jeder Duft von Sabé Masson erzählt eine eigene Geschichte – inspiriert von fernöstlichen Ritualen, mediterraner Leichtigkeit oder französischer Raffinesse. Ob blumig, holzig, frisch oder orientalisch – die Duftpalette bietet für jede Persönlichkeit die passende Komposition. Dabei werden hochwertige, sorgfältig ausgewählte Inhaltsstoffe verwendet, die eine harmonische Verbindung zwischen Duft und Haut schaffen. </p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Sabe-Masson-Eau-de-Parfum.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#f9f5eb",
+        "main_image": "shopify://shop_images/Sabe-Masson-Story.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Eine Philosophie voller Leichtigkeit und Eleganz: Sabé Masson wurde 2014 von Isabelle Masson-Mandonnaud, Mitbegründerin von Sephora, ins Leben gerufen. Nach ihrem großen Erfolg in der Beauty-Branche wollte die Französin eine neue Vision von Parfümerie schaffen – eine, die sanfter zur Haut ist, nachhaltiger produziert wird und gleichzeitig künstlerische Duftkompositionen bietet. Mit Sabé Masson verwirklichte sie die Idee von \"Soft Perfumes\", klassischen und cremigen Düften, die ohne Alkohol auskommen und besonders hautfreundlich sind. Inspiriert von jahrhundertealten Parfum-Traditionen gepaart mit modernen Innovationen, steht die Marke seit jeher als Synonym für anspruchsvolle Duftkunst. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Französische Parfümtradition in höchster Form",
+            "content": "<p>In unserem Shop finden Sie neben den klassischen Eau de Parfums - unter anderem Et revenir à soi und Eu Vent de Vous - auch die jeweils passenden Parfum-Solids dazu. Diese Sticks sind ein auf einer Wasserbasis beruhendes Parfum, in einer extra-feinen Micro-Emulsion in einem zweiphasigen Wasser/Öl Ilieu. Wie auch bei den flüssigen Düften, wurde hier weder Wasser noch Lösungsmittel verwendet, sondern auf rein natürliche Inhaltsstoffe gesetzt. Sabé Masson verbindet traditionelles französisches Parfum-Handwerk mit innovativen Formulierungen. Diese Kombination aus Handlichkeit, Eleganz und Sinnlichkeit macht die Parfums zu einem unverzichtbaren Begleiter im Alltag. </p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Sabe-Masson-Sticks.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Düfte mit Verantwortung: Sabé Masson setzt auf Nachhaltigkeit",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Isabelle Masson-Mandonnaud liegt vor allem eine verantwortungsbewusste Herangehensweise am Herzen. Natürliche Inhaltsstoffe, tierversuchsfreie Formulierungen und umweltfreundliche Flakons machen die Pariser Marke zu einer bewussten Wahl für alle, die Wert auf Nachhaltigkeit legen. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Sabe-Masson-Product.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Ein neues Dufterlebnis für moderne Duftliebhaber ",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Tauchen Sie mit Sabé Masson in eine Welt der feinen Nuancen und zarten Duftgesten ein. Die Soft Perfumes sind mehr als nur Parfum – sie sind ein sinnliches Ritual, das den Alltag mit Eleganz und Leichtigkeit bereichert. Ob für unterwegs, als besondere Geschenkidee oder als persönliche Duft-Signatur – Sabé Masson lädt dazu ein, Parfum auf eine völlig neue Weise zu erleben. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL"
+  ]
+}

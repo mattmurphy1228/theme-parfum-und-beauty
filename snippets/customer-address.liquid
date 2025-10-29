@@ -1,0 +1,21 @@
+<link
+  rel="stylesheet"
+  href="{{ 'address.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% comment %}
+  address
+{% endcomment %}
+
+<address class="address">
+  <span class="body-black text-black">
+    {{- address.first_name }}
+    {{ address.last_name -}}</span
+  ><span class="body-light text-black">{{ address.street }}</span
+  ><span class="body-light text-black">
+    {{- address.zip }}
+    {{ address.city -}}</span
+  ><span class="body-light text-black">{{ address.country }}</span>
+</address>

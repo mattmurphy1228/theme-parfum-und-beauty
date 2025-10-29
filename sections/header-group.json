@@ -1,0 +1,136 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "Header",
+  "type": "header",
+  "sections": {
+    "announcement_bar_zMmGWJ": {
+      "type": "announcement-bar",
+      "blocks": {
+        "slide_UYQy8a": {
+          "type": "slide",
+          "settings": {
+            "mobile_slide": "Kostenfreier Versand ab 48€"
+          }
+        },
+        "slide_944Lxa": {
+          "type": "slide",
+          "settings": {
+            "mobile_slide": "3 Gratisproben"
+          }
+        },
+        "slide_gEPxKw": {
+          "type": "slide",
+          "settings": {
+            "mobile_slide": "<a target=\"_blank\" href=\"https://www.google.com/search?q=Das+Parfum+%26+Beauty+GmbH+Rezensionen&tbm=lcl&rldimm=826072781918164670#lkt=LocalPoiReviews\">Mit 5 von 5 Sternen bewerteter Service</a>."
+          }
+        }
+      },
+      "block_order": [
+        "slide_UYQy8a",
+        "slide_944Lxa",
+        "slide_gEPxKw"
+      ],
+      "custom_css": [
+        "a,a.hover {color: #fff; text-decoration: underline;}"
+      ],
+      "settings": {
+        "desktop_text": "Parfum & Beauty Deals: Versandkostenfrei in Deutschland ab 48€ inkl. 3 Gratisproben. Mit 5 von 5 Sternen bewerteter Service."
+      }
+    },
+    "second_navigation_KeqYfp": {
+      "type": "second-navigation",
+      "settings": {
+        "header_text": "DHL Express: Lieferung in nur einem Werktag"
+      }
+    },
+    "header_bar_AEGpTP": {
+      "type": "header-bar",
+      "settings": {}
+    },
+    "header_menu_items_hLfAct": {
+      "type": "header-menu-items",
+      "blocks": {
+        "menu_content_rMVHwd": {
+          "type": "menu_content",
+          "settings": {
+            "title": "Parfums",
+            "image_1": "shopify://shop_images/Das-Parfum-and-Beauty-Newsletter.jpg",
+            "link_text_1": "NEWSLETTER ABONNIEREN UND<br>15 %RABATT ERHALTEN",
+            "link_1": "shopify://pages/newsletteranmeldung",
+            "link_text_2": "",
+            "link_2": ""
+          }
+        }
+      },
+      "block_order": [
+        "menu_content_rMVHwd"
+      ],
+      "settings": {
+        "menu": "main-menu",
+        "top_brands_list": [
+          "augustinus-bader",
+          "byredo",
+          "diptyque",
+          "kilian-paris",
+          "ligne-st-barth",
+          "memo-paris",
+          "xerjoff"
+        ],
+        "new_brands_list": [
+          "argentum",
+          "borntostandout",
+          "essential-parfums",
+          "fugazzi",
+          "kerzon",
+          "nishane",
+          "team-dr-joseph"
+        ]
+      }
+    },
+    "offer_bar_dgfTVm": {
+      "type": "offer-bar",
+      "settings": {
+        "background_color": "#faf9f7",
+        "text": "<p>Jetzt unseren Newsletter abonnieren und einmalig 15 % auf Ihre Bestellung sichern. <a href=\"https://www.dasparfum-beauty.de/pages/newsletteranmeldung\" title=\"Für den Newsletter anmelden\"><strong>Jetzt anmelden</strong></a>!</p>"
+      }
+    },
+    "mobile_menu_drawer_6qKQUq": {
+      "type": "mobile-menu-drawer",
+      "settings": {
+        "menu": "main-menu",
+        "collection_list": [
+          "damen-parfum",
+          "herren-parfum"
+        ]
+      }
+    },
+    "cart_drawer_wEpEUQ": {
+      "type": "cart-drawer",
+      "settings": {
+        "suggestions": [
+          "bangle-bracelet",
+          "bangle-bracelet-with-feathers",
+          "boho-earrings"
+        ],
+        "show_sugesstions": false
+      }
+    }
+  },
+  "order": [
+    "announcement_bar_zMmGWJ",
+    "second_navigation_KeqYfp",
+    "header_bar_AEGpTP",
+    "header_menu_items_hLfAct",
+    "offer_bar_dgfTVm",
+    "mobile_menu_drawer_6qKQUq",
+    "cart_drawer_wEpEUQ"
+  ]
+}

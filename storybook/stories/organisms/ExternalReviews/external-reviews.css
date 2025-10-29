@@ -1,0 +1,29 @@
+.external-reviews {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  padding: 24px;
+}
+
+.external-reviews__reviews {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+}
+
+@media screen and (min-width: 1024px) {
+  .external-reviews {
+    padding-inline: 20px;
+    padding-block: 48px;
+    gap: 40px;
+  }
+
+  .external-reviews__reviews {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 24px;
+  }
+}

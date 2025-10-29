@@ -1,0 +1,32 @@
+.cart-drawer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.cart-drawer__body {
+  padding-bottom: 32px;
+  padding-inline: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex-grow: 1;
+  background-color: white;
+}
+
+.cart-drawer__body > * {
+  border-bottom: 1px solid var(--Medium-grey, #ccc);
+}
+
+.cart-drawer__body > *:last-child {
+  border: none;
+}
+
+@media screen and (min-width: 1024px) {
+  .cart-drawer__body {
+    gap: 24px;
+  }
+}

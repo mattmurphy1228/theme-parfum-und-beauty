@@ -1,0 +1,149 @@
+<dialog class="js-locale-modal base-dialog locale-dialog ">
+  <div class="locale-modal">
+    <div class="locale-modal__header">
+      <button class="locale-modal__close" aria-label="{{ 'accessibility.close' | t }}">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M19 6.41L17.59 5L12 10.59L6.41 5L5 6.41L10.59 12L5 17.59L6.41 19L12 13.41L17.59 19L19 17.59L13.41 12L19 6.41Z" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="locale-modal__body">
+      <img
+        src="https://flagcdn.com/w40/{{ localization.country.iso_code | downcase }}.png"
+        width="40"
+        height="30"
+        alt="{{ localization.country.name }}"
+        class="locale-modal__flag"
+      >
+      <h2 class="locale-modal__title">{{ 'locale_selector.your_location' | t }}</h2>
+      <h3 class="locale-modal__country">{{ localization.country.name }}</h3>
+      <p class="locale-modal__info">
+        {{
+          'locale_selector.shopping_in'
+          | t:
+            currency_symbol: localization.country.currency.symbol,
+            currency_code: localization.country.currency.iso_code
+        -}}
+        <br>
+        {{ 'locale_selector.shipping_options' | t: country: localization.country.name }}
+      </p>
+
+      {% form 'localization', class: 'locale-modal__form' %}
+        <div class="locale-modal__section">
+          <label class="locale-modal__label">{{ 'locale_selector.change_location' | t }}</label>
+          <div class="disclosure" data-disclosure-group>
+            <button type="button" class="disclosure__button" aria-expanded="false" aria-controls="CountryList">
+              {{ localization.country.name }}, {{ localization.country.currency.symbol }}
+              {{ localization.country.currency.iso_code }}
+            </button>
+
+            <div class="disclosure__list-wrapper" hidden>
+              <div class="disclosure__search">
+                <input
+                  type="search"
+                  class="disclosure__search-input"
+                  placeholder="{{ 'localization.search_country' | t }}"
+                  aria-label="{{ 'localization.search_country' | t }}"
+                  autocomplete="off"
+                  autocorrect="off"
+                  autocapitalize="off"
+                  spellcheck="false"
+                >
+              </div>
+
+              <ul id="CountryList" role="list" class="disclosure__list">
+                {% for country in localization.available_countries %}
+                  <li class="disclosure__item" tabindex="-1" data-search-term="{{ country.name | downcase }}">
+                    <button
+                      type="button"
+                      class="disclosure__link"
+                      {% if country.iso_code == localization.country.iso_code %}
+                        aria-current="true"
+                      {% endif %}
+                      data-value="{{ country.iso_code }}"
+                    >
+                      {{ country.name }}, {{ country.currency.symbol }}
+                      {{ country.currency.iso_code }}
+                    </button>
+                  </li>
+                {% endfor %}
+              </ul>
+            </div>
+
+            <input type="hidden" name="country_code" value="{{ localization.country.iso_code }}">
+          </div>
+        </div>
+
+        {% if localization.available_languages.size > 1 %}
+          <div class="locale-modal__section">
+            <label class="locale-modal__label">{{ 'locale_selector.language' | t }}</label>
+            <div class="disclosure" data-disclosure-group>
+              <button
+                type="button"
+                class="disclosure__button"
+                aria-expanded="false"
+                aria-controls="LanguageList"
+                data-current-language="{{ localization.language.iso_code }}"
+              >
+                {{ localization.language.endonym_name }}
+              </button>
+
+              <div class="disclosure__list-wrapper" hidden>
+                <div class="disclosure__search">
+                  <input
+                    type="search"
+                    class="disclosure__search-input"
+                    placeholder="{{ 'localization.search_language' | t }}"
+                    aria-label="{{ 'localization.search_language' | t }}"
+                    autocomplete="off"
+                    autocorrect="off"
+                    autocapitalize="off"
+                    spellcheck="false"
+                  >
+                </div>
+
+                <ul id="LanguageList" role="list" class="disclosure__list">
+                  {% assign sorted_languages = localization.available_languages | sort_natural: 'endonym_name' %}
+                  {% for language in sorted_languages %}
+                    <li
+                      class="disclosure__item"
+                      tabindex="-1"
+                      data-search-term="{{ language.endonym_name | downcase }}"
+                    >
+                      <button
+                        type="button"
+                        class="disclosure__link"
+                        {% if language.iso_code == localization.language.iso_code %}
+                          aria-current="true"
+                        {% endif %}
+                        data-value="{{ language.iso_code }}"
+                      >
+                        {{ language.endonym_name }}
+                      </button>
+                    </li>
+                  {% endfor %}
+                </ul>
+              </div>
+
+              <input type="hidden" name="language_code" value="{{ localization.language.iso_code }}">
+            </div>
+          </div>
+        {% endif %}
+
+        <div class="locale-modal__footer">
+          <button type="submit" class="locale-modal__submit">
+            {{ 'locale_selector.update_settings' | t }}
+          </button>
+          <img
+            src="{{ 'logo.svg' | asset_url }}"
+            alt="{{ shop.name }}"
+            class="locale-modal__logo"
+            width="120"
+            height="40"
+          >
+        </div>
+      {% endform %}
+    </div>
+  </div>
+</dialog>

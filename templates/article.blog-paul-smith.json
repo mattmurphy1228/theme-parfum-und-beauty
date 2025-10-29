@@ -1,0 +1,49 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "magazine_hero": {
+      "type": "magazine-hero",
+      "settings": {
+        "heading": "Das DPAB Magazin",
+        "tagline": "düfte. pflege. leben. luxus"
+      }
+    },
+    "blog_hero_HbzVX8": {
+      "type": "blog-hero",
+      "settings": {
+      }
+    },
+    "default_article_display_YhDf3M": {
+      "type": "default-article-display",
+      "settings": {
+      }
+    },
+    "product_slider_DQMeR8": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+
+        ],
+        "collection": "paul-smith",
+        "take_collection_data": false,
+        "heading": "Zeitlos und futuristisch",
+        "upper_heading": "Die neue Kollektion von Paul Smith",
+        "description": "<p>Für Männer, die Wert auf geradliniges, zeitloses Design legen, bietet Paul Smith mit seiner Kollektion von Raumdüften und Diffusern ein Erlebnis der besonderen Art. Die Kollektion beeindruckt durch tiefe Farben und eine futuristische Ästhetik, die sich nahtlos in moderne Interieurs einfügt. Mit Paul Smith holen Sie sich einen Hauch maskuliner Eleganz und stilvoller Duftkunst ins Haus – für Räume, die nicht nur gut aussehen, sondern auch individuell und stilvoll duften.</p>"
+      }
+    }
+  },
+  "order": [
+    "magazine_hero",
+    "blog_hero_HbzVX8",
+    "default_article_display_YhDf3M",
+    "product_slider_DQMeR8"
+  ]
+}

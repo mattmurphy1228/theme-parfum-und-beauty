@@ -1,0 +1,79 @@
+<link
+  rel="stylesheet"
+  href="{{ 'announcement-bar.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'AnnouncementBarModule.js' | asset_url}}"></script>
+
+<section class="announcement-bar">
+  <div class="swiper mobile-announcement-bar js-announcement-bar">
+    <div
+      class="swiper-wrapper"
+    >
+      {% for block in section.blocks %}
+        <div class="swiper-slide">
+          <span class="body-light text-white">{{ block.settings.mobile_slide }}</span>
+        </div>
+      {% endfor %}
+    </div>
+    <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span>
+  </div>
+  <div class="desktop-announcement-bar page-width">
+    <span class="body-light text-white">{{ section.settings.desktop_text }}</span>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Announcement Bar",
+  "limit": 1,
+  "settings": [
+    {
+      "type": "text",
+      "id": "desktop_text",
+      "label": "Desktop Text"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Mobile Slide",
+      "type": "slide",
+      "settings": [
+        {
+          "type": "text",
+          "id": "mobile_slide",
+          "label": "Text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Announcement Bar",
+
+      "settings": {
+        "desktop_text": "Parfum & Beauty Deals: Versandkostenfrei in Deutschland ab 28€ inkl. 3 Gratisproben."
+      },
+      "blocks": [
+        {
+          "type": "slide",
+          "settings": {
+            "mobile_slide": "Kostenfreier Versand ab 28€"
+          }
+        },
+        {
+          "type": "slide",
+          "settings": {
+            "mobile_slide": "3 Gratisproben"
+          }
+        }
+      ]
+    }
+  ],
+  "enabled_on": {
+    "groups": ["header"]
+  }
+}
+{% endschema %}

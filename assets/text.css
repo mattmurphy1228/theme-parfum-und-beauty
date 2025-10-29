@@ -1,0 +1,349 @@
+.h1 {
+  font-family: "ClassicaPro", sans-serif;
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 50px; /* 125% */
+  letter-spacing: 2px;
+}
+
+.richtext h1 {
+  font-family: "ClassicaPro", sans-serif;
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 50px; /* 125% */
+  letter-spacing: 2px;
+}
+
+.h2 {
+  font-family: "ClassicaPro", sans-serif;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 40px; /* 133.333% */
+  letter-spacing: 1.5px;
+}
+
+.richtext h2 {
+  font-family: "ClassicaPro", sans-serif;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 40px; /* 133.333% */
+  letter-spacing: 1.5px;
+}
+
+.h3 {
+  /* Mobile H3 */
+  font-family: "ClassicaPro", sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 26px; /* 130% */
+  letter-spacing: 1px;
+}
+
+.richtext h3 {
+  font-family: "ClassicaPro", sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 26px; /* 130% */
+  letter-spacing: 1px;
+}
+
+.h4 {
+  /* Mobile H4 */
+  font-family: "Avenir", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 25px; /* 156.25% */
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.richtext h4 {
+  font-family: "Avenir", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 25px; /* 156.25% */
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.body-light {
+  /* Mobile Body Light */
+  font-family: "Avenir", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 26px; /* 185.714% */
+}
+
+input {
+  /* Mobile Body Light */
+  font-family: "Avenir", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 26px; /* 185.714% */
+}
+
+input::placeholder {
+  /* Mobile Body Light */
+  font-family: "Avenir", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 26px; /* 185.714% */
+}
+
+.search input {
+  /* Mobile Body Light */
+  font-size: 14px;
+  font-family: "ClassicaPro";
+  font-style: italic;
+  font-weight: 300;
+  line-height: 26px;
+  color: black;
+}
+
+.search input::placeholder {
+  color: var(--Dark-grey, #878787);
+  font-family: "ClassicaPro";
+  font-style: italic;
+  font-weight: 300;
+  line-height: 26px;
+}
+
+.body-medium {
+  /* Mobile Body Medium */
+  font-family: "Avenir", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 26px; /* 185.714% */
+}
+
+.body-black {
+  /* Mobile Body Black */
+  font-family: "Avenir", sans-serif;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 26px; /* 185.714% */
+}
+
+.text-black {
+  color: var(--Neutrals-Black, #000);
+}
+
+.text-white {
+  color: var(--White, #fff);
+}
+
+.text-dark-gray {
+  color: var(--Dark-Grey, #878787);
+}
+
+.text-medium-gray {
+  color: var(--Medium-Grey, #ccc);
+}
+
+.text-light-gray {
+  color: var(--Light-Grey, #f7f7f7);
+}
+
+.text-maroon {
+  color: #a12224;
+}
+
+.text--uppercase {
+  text-transform: uppercase;
+}
+
+.text--underline {
+  text-decoration: underline;
+}
+
+.text--center {
+  text-align: center;
+}
+
+.text--right {
+  text-align: right;
+}
+
+.usp-bar-text {
+  text-align: center;
+  font-family: "Avenir", sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 26px; /* 216.667% */
+  text-transform: uppercase;
+}
+
+.telefon-text {
+  /* text-align: center; */
+  font-family: "Avenir";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 26px; /* 185.714% */
+  text-decoration-line: underline;
+}
+
+.hero-text {
+  color: white;
+  text-align: center;
+  font-family: "Northwell";
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 45px; /* 112.5% */
+}
+
+@media screen and (min-width: 1024px) {
+  .h1 {
+    /* H1 */
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 70px; /* 116.667% */
+    letter-spacing: 3px;
+  }
+
+  .richtext h1 {
+    /* H1 */
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 70px; /* 116.667% */
+    letter-spacing: 3px;
+  }
+
+  .h2 {
+    /* H2 */
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 50px; /* 125% */
+    letter-spacing: 2px;
+  }
+
+  .richtext h2 {
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 50px; /* 125% */
+    letter-spacing: 2px;
+  }
+
+  .h3 {
+    /* H3 */
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 35px; /* 134.615% */
+    letter-spacing: 1.3px;
+  }
+
+  .richtext h3 {
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 35px; /* 134.615% */
+    letter-spacing: 1.3px;
+  }
+
+  .h4 {
+    /* H4 */
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 26px; /* 162.5% */
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+  }
+
+  .richtext h4 {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 26px; /* 162.5% */
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+  }
+
+  .body-light {
+    /* Body Light */
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 26px; /* 162.5% */
+  }
+
+  input {
+    /* Body Light */
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 26px; /* 162.5% */
+  }
+
+  input::placeholder {
+    /* Body Light */
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 26px; /* 162.5% */
+  }
+
+  .search input {
+    /* Body Light */
+    font-family: "Avenir";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 26px; /* 162.5% */
+    font-style: normal;
+  }
+
+  .search input::placeholder {
+    color: black;
+    font-family: "Avenir";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 26px;
+  }
+
+  .body-medium {
+    /* Body Medium */
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 26px; /* 162.5% */
+  }
+
+  .body-black {
+    /* Body Black */
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 26px; /* 162.5% */
+  }
+
+  .usp-bar-text {
+    /* Body Light */
+    font-size: 16px;
+  }
+
+  .telefon-text {
+    font-size: 16px;
+  }
+}

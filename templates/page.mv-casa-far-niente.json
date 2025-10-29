@@ -1,0 +1,261 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Fugazzi_Fragrances_Produket_5.jpg",
+        "video": "shopify://files/videos/Casa Far Niente.mp4",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Casa Far Niente",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Tauchen Sie ein in die Welt von Casa Far Niente – einer Marke, die für das Beste aus drei europäischen Kulturen steht: italienische Eleganz, Pariser Parfümkunst und deutsche Präzision. Die Düfte von Casa Far Niente sind Ausdruck eines Lebensstils, der Stil, Selbstbewusstsein und Eleganz vereint. Eine Hommage an das Lebensgefühl Europas. Mit einer klaren Vision für Luxus und Perfektion setzen die Marke auf eine Synthese von Tradition und Innovation. Diese Düfte sind für all jene gemacht, die das Besondere suchen und das Leben in seiner vollen Intensität genießen möchten.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/casa-far-niente",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "casa-far-niente",
+        "take_collection_data": true,
+        "heading": "Das Casa Far Niente Signature Trio",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Das CFN Trio vereint drei exklusiven Düfte - Tuscan Tea, Crema di Capri und Negroni Nights.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "„I believe in the smart, the elegant and the effortless.“ ",
+            "content": "<p>So lautet das Motto von Casa Far Niente und ein Zitat von Frank Sinatra, das die Philosophie der Marke perfekt widerspiegelt. So wie Sinatra das Leben mit einer unnachahmlichen Mischung aus Charme, Eleganz und Stil lebte, so strebt Casa Far Niente danach, Düfte zu kreieren, die genau diese Werte verkörpern. Ihre Düfte sind für all jene gemacht, die sich selbst treu bleiben, die das Leben in vollen Zügen genießen und jeden Moment mit Stil zelebrieren.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Casa-Far-Niente-Founder-2.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_mYXc6g": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Vision: Sprezzatura",
+            "content": "<p>Casa Far Niente möchten ein Lebensgefühl kreieren, das Charisma, Stil und Gelassenheit ausstrahlt. Die Düfte sind eine Einladung, das Leben in vollen Zügen zu genießen und dabei eine Haltung der „Sprezzatura“ zu bewahren – der italienischen Kunst der mühelosen Eleganz. Die drei Gründer glauben, dass wahre Eleganz nicht durch Anstrengung, sondern durch eine natürliche und selbstbewusste Haltung entsteht. Die Düfte der Marke sollen Sie auf Ihrer Reise begleiten, stets an Ihrer Seite sein und Sie in jedem Moment unterstützen. Casa Far Niente versteht Luxus nicht als etwas Unerreichbares, sondern als etwas, das für jedermann zugänglich ist, der sich den besonderen Momenten des Lebens widmet.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Casa-Far-Niente-Mood.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_mYXc6g"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#f0e5e5",
+        "main_image": "shopify://shop_images/Casa-Far-Niente-Founder-3.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Casa Far Niente ist das Ergebnis einer engen Freundschaft, einer geteilten Leidenschaft für exquisite Düfte und dem Streben nach Perfektion. Die Gründer, Philipp Hehmann, Philip Kraft und Philip Deml, verbindet die gemeinsame Vision, die Kunst der Parfümherstellung auf eine neue Ebene zu heben. Ihre Mission: Luxusparfums zu schaffen, die nicht nur durch Qualität überzeugen, sondern auch durch die Geschichte und die Emotionen, die sie transportieren.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Handwerkskunst für Ihr Dufterlebnis",
+            "content": "<p>Casa Far Niente verwenden ausschließlich natürliche, hochwertige Inhaltsstoffe, die sorgfältig ausgewählt werden, um Ihnen ein unvergessliches Dufterlebnis zu bieten. Die Zusammenarbeit mit dem renommierten Parfümhaus IFF aus Paris und der talentierten Parfümeurin Céline Barel stellt sicher, dass jedes Parfum mit höchster Präzision und Liebe zum Detail entwickelt wird. Ihre Expertise in der Parfümkunst und die Leidenschaft der drei Gründer für außergewöhnliche Düfte garantieren, dass jedes unserer Parfums die perfekte Balance aus Eleganz, Raffinesse und Individualität widerspiegelt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Casa-Far-Niente-Tuscan.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Casa-Far-Niente-Perfumes.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Luxury Fragrances: Die Kunst der Parfümherstellung",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Luxusdüfte von Casa Far Niente zeichnen sich durch höchste Qualität und außergewöhnliche Handwerkskunst aus. Jedes Parfum ist ein Extrait de Parfum – die reinste und langlebigste Form eines Parfums. Dieser hohe Anteil an edlem Duftöl garantiert eine intensive und langanhaltende Dufterfahrung.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_3y4je6": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Tuscan Tea",
+            "content": "<p><a href=\"/products/tuscan-tea-extrait-de-parfum\" title=\"Tuscan Tea Extrait de Parfum\">Tuscan Tea</a> ist ein Duft, der Freiheit, Abenteuer und die frische Luft der italienischen Landschaft verkörpert. Inspiriert von den malerischen Hügeln der Toskana, überrascht dieser Duft mit einer kraftvollen Schwarztee-Note, die die Sinne belebend und zugleich beruhigend umhüllt. Ergänzt durch zarte, florale Akzente und ein Hauch von Zitrusfrüchten, ruft Tuscan Tea die Freiheit des Reisens, das Entdecken und die Leichtigkeit eines italienischen Sommertages hervor.</p><p><strong>Dieser Duft ist perfekt für diejenigen, </strong>die das Leben in all seinen Facetten erleben möchten. Er ist die ideale Wahl für den Tag, für Momente der Reflexion oder für ein Abenteuer in einer fremden Stadt.</p><p><strong>Duftnoten: </strong>Bergamot, Cardamom, Black Pepper, Black Tea, Patchouli, Ambertonic</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Casa-Far-Niente--Tuscan-Tea.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_Vm4dJU": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Crema di Capri",
+            "content": "<p><a href=\"/products/crema-di-capri-extrait-de-parfum\" title=\"Crema di Capri Extrait de Parfum\">Crema di Capri</a> ist der Inbegriff von Sommer, Luxus und mediterranem Flair. Dieser Duft fängt die Essenz eines sonnigen Tages auf der Insel Capri ein – die warmen, salzigen Brisen des Meeres, das Glitzern der Sonne auf dem Wasser und die entspannte, luxuriöse Atmosphäre der italienischen Küste. Mit einer Mischung aus frischen Zitrusnoten, cremigen Vanilleakzenten und einem Hauch von exotischen Blumen wird Crema di Capri zu einem Erlebnis, das Sie direkt an den berühmten Strand von Capri versetzt.</p><p><strong>Dieser Duft ist ideal für diejenigen, </strong>die den Sommer in vollen Zügen genießen und sich nach einer flirrenden Brise und dem Gefühl von Sonne auf der Haut sehnen. </p><p><strong>Duftnoten: </strong>Coconut, Lime Heart, Ylang-Ylang, Jasmine, Vanilla Bean, Cashmeran</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Casa-Far-Niente-Parfum-Crema-Di-Capri.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_Lr8gjQ": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Negroni Nights",
+            "content": "<p>Für unvergessliche Abende und erlesene Momente ist <a href=\"/products/negroni-nights-extrait-de-parfum\" title=\"Negroni Nights Extrait de Parfum\">Negroni Nights</a> die perfekte Wahl. Dieser Duft begeistert mit raffinierter Intensität und einer verführerischen Mischung aus herben Zitrusnoten, warmen Gewürzen und einem Hauch von bitterer Süße, die den klassischen Charme eines Negroni-Cocktails widerspiegeln. Negroni Nights ist wie ein eleganter Abend in einer stilvollen Bar, wo jede Begegnung zu einem besonderen Moment wird und die Luft voller Spannung und Geheimnisse ist.</p><p>Die intensive und doch ausgewogene Komposition dieses Parfums <strong>eignet sich für den Abend</strong> – ein Duft, der Sie zu unvergesslichen Nächten begleitet. Ob bei einem romantischen Dinner oder einem festlichen Event.</p><p><strong>Duftnoten:</strong> Bergamot, Tobacco Leaf, Rum Absolute, Cinnamon, Sandalwood, Leather</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Casa-Far-Niente-Negroni.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_3y4je6",
+        "content_Vm4dJU",
+        "content_Lr8gjQ"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Casa-Far-Niente-Trio.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Das Duft-Trio für jeden Anlass",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Das <strong>Casa Far Niente Signature Trio</strong> vereint drei einzigartige Düfte, die jede Facette des Lebens feiern. Jedes dieser exklusiven Parfum ist mehr als nur ein Duft. Vom aufregenden Abenteuer eines frischen Morgens bis hin zu unvergesslichen Nächten voller Eleganz und Sinnlichkeit – Die drei Düfte fangen die Essenz des Lebens in seiner ganzen Schönheit ein. <a href=\"/products/tuscan-tea-extrait-de-parfum\" title=\"Tuscan Tea Extrait de Parfum\"><strong>Tuscan Tea</strong></a> verkörpert Freiheit und Abenteuer. <a href=\"/products/negroni-nights-extrait-de-parfum\" title=\"Negroni Nights Extrait de Parfum\"><strong>Negroni Nights</strong></a> begeistert mit raffinierter Intensität und ist der perfekte Begleiter für unvergessliche Abende. <a href=\"/products/crema-di-capri-extrait-de-parfum\" title=\"Crema di Capri Extrait de Parfum\"><strong>Crema di Capri</strong></a> fängt die Essenz von Sommer und Luxus ein.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "default_video_Y6pffw": {
+      "type": "default-video",
+      "settings": {
+        "color_picked": "#501d1c",
+        "youtube_video": "https://www.youtube.com/watch?v=6YfkvugfF7A&list=TLGGJs72IZAjF14wNDAyMjAyNQ&t=37s"
+      }
+    },
+    "image_with_text_AgCCHM": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Casa-Far-Niente-Access.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "CFN World – Mehr als nur Duft",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Casa Far Niente ist mehr als nur eine Parfümmarke. Die Marke möchte eine Welt schaffen, in der Luxus, Eleganz und die Liebe zum Detail im Mittelpunkt stehen. Das Sortiment geht dabei über Düfte hinaus und umfasst sorgfältig ausgewählte Lifestyle-Produkte, die das Gesamterlebnis der Parfümwelt perfekt ergänzen. Mit exklusiven Caps, edlen Einstecktüchern und weiteren stilvollen Accessoires bringen wir das Thema „Sprezzatura“ in den Alltag der Kunden. </p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Meisterhafte Duftkompositionen",
+            "content": "<p>In enger Zusammenarbeit mit den talentiertesten Meister-Parfümeuren von IFF haben hat die Marke einzigartige Duftkompositionen erschaffen, die die höchsten Qualitätsansprüche erfüllen und gleichzeitig die Vision von Casa Far Niente widerspiegeln. Diese Kompositionen sind das Resultat einer harmonischen Fusion aus edelsten, natürlichen Inhaltsstoffen und modernster Technologie, die gemeinsam außergewöhnliche Düfte erschaffen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Casa-Far-Niente-Herstellung.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Partnerschaft mit IFF Paris",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Für die Entwicklung der exklusiven Düfte arbeitet Casa Far Niente eng mit IFF Paris zusammen – dem weltweit führenden Parfümhaus, das über eine jahrzehntelange Tradition in der Kunst der Parfümherstellung verfügt. IFF Paris ist bekannt für seine unübertroffene Expertise und Innovation im Bereich der Duftkomposition und steht für die perfekte Balance zwischen traditionellem Handwerk und moderner Parfümkunst.</p><p></p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_m3Lwyg",
+    "default_video_Y6pffw",
+    "image_with_text_AgCCHM",
+    "image_with_text_TX3XeL"
+  ]
+}

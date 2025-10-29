@@ -1,0 +1,883 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Oribe-Hair-Care-1.jpg",
+        "video": "shopify://files/videos/Oribe Hair Care.mp4",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "ORIBE",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>ORIBE steht für luxuriöse Haarpflege auf höchstem Niveau. Die Marke vereint das Erbe eines legendären Hairstylists mit modernster Technologie. Gegründet von Oribe Canales, entsteht hier mehr als Pflege. Es ist eine Leidenschaft für gesundes, prachtvolles Haar, inspiriert von Runway-Looks, Filmikonen und zeitlosem Glamour. Die Formulierungen basieren auf außergewöhnlichen botanischen Extrakten wie Edelweiß, Wassermelone und Litschi und werden mit innovativen Pflegekomplexen ergänzt. Das Ergebnis sind Produkte, die wirken und begeistern. ORIBE ist eine multisensorische Erfahrung. Warme, elegante Duftwelten, seidige Texturen und edle Verpackungen treffen auf höchste Performance. Die Marke spricht alle an, die in Haarpflege nicht nur Funktion, sondern auch Emotion suchen. ORIBE verspricht kraftvolles, glänzendes und gesundes Haar mit Stil und Seele.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/oribe",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "oribe",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten ORIBE Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Die Bestseller von ORIBE sind wahre Ikonen der Haarpflege, die weltweit für ihre Wirksamkeit und ihren luxuriösen Charakter geschätzt werden. Jedes dieser Produkte verkörpert die Philosophie der Marke: höchste Qualität, sinnliche Erlebnisse und sofort sichtbare Ergebnisse. Besonders beliebt ist das <a href=\"/products/gold-lust-repair-restore-shampoo\" title=\"Gold Lust Repair & Restore Shampoo\"><strong>Gold Lust Repair & Restore Shampoo</strong></a>, das geschädigtes Haar regeneriert und ihm neue Vitalität schenkt. Alle Bestseller vereint eine besondere Kombination aus High-End-Pflege, Design und dem unverkennbaren ORIBE-Duft, der zu einem Markenzeichen geworden ist.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Oribe und die 90er-Revolution in der Mode- und Fashionbranche.",
+            "content": "<p>Schon in den frühen 1980er-Jahren begann Oribe seine Karriere in der Welt der Modefotografie. Seine Looks prägten die Covers internationaler Hochglanzmagazine, sein Name wurde zur festen Größe im Studioalltag von Fotografen wie Steven Meisel. Gemeinsam mit Make-up-Koryphäe François Nars etablierte er einen Look, der die 90er-Jahre entscheidend mitdefinieren sollte: sexy, voluminös, glanzvoll. Oribe arbeitete in dieser Zeit mit legendären Modemagazinen und internationalen Marken zusammen und gründete eine eigene Agentur, die Talente wie Bobbi Brown, Laura Mercier, Serge Normant und viele andere vertrat.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Oribe-History-Foudner-1977.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_JmTVXf": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Oribe und Versace: eine kreative Allianz",
+            "content": "<p>Ein besonderer Meilenstein war die enge Zusammenarbeit mit Gianni Versace. Die beiden Künstler verband eine tiefe kreative Verbindung, die sich in revolutionären Printkampagnen, Runway-Shows und ikonischen Bildwelten manifestierte. Oribe wurde zu einem der ersten amerikanischen Hairstylisten, der auch in Europa großen Einfluss ausübte. Diese Zeit markierte auch den Aufstieg von Oribes Palastsalon in der New Yorker Fifth Avenue, der zu einer Art Tempel für Mode und Haar wurde.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Oribe-History-Foudner-1981.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_jNyTzA": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "J.Lo, Lagerfeld und der Stil der Stars.",
+            "content": "<p>In den späten 1990er-Jahren trat Jennifer Lopez in Oribes Leben. Sie hatte seine Arbeiten bereits als Teenager in der Vogue bewundert. Nach dem Cover ihres ersten Albums \"On the 6\" begann eine jahrzehntelange Zusammenarbeit, die ihren Stil mitprägte. Auch für Marc Jacobs, Karl Lagerfeld und viele weitere prägte Oribe ikonische Looks. Seine Fähigkeiten verbanden Glamour mit Handwerkskunst und einem tiefen Gespür für Inszenierung. Seine erste eigene Produktlinie erschien 1995. Es war eine Pomade in Retro-Verpackung mit einem humorvollen Selbstporträt im Stil eines Bodybuilders der 50er. Später eröffnete er einen Salon in Miami Beach, auf der Euclid Road, der seine persönliche Handschrift weitertrug.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Oribe-History-Foudner-1992.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_7kVctt": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Geburt von ORIBE Hair Care.",
+            "content": "<p>2008 verwirklichte er seinen größten Traum. Gemeinsam mit Daniel Kaner, einem Experten für Produktentwicklung und Markenaufbau, entstand ORIBE Hair Care. Ziel war es, eine Kollektion zu schaffen, die professionelles Friseurhandwerk mit luxuriöser Pflege vereint. Alles sollte neu gedacht werden: Die Formulierungen, inspiriert von den besten Wirkstoffen der Natur. Die Texturen, sinnlich und leistungsstark. Die Verpackungen, edel und stilvoll. Und nicht zuletzt der Duft, der wie ein Parfum wirken sollte. 2011 erhält er von Sarah Jessica Parker, eine seiner treuesten Kundinnen, den Visionnaire-Preis von Intercoiffure.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Oribe-History-Foudner-2011.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_RQxPax": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Ein kreatives Leben voller Bühnenlichter.",
+            "content": "<p>Oribe Canales war bis zu seinem Tod im Jahr 2018 eine treibende kreative Kraft. Bei seiner letzten Show für Jeremy Scotts Resort-Kollektion für Moschino zeigte er mit Zirkus-inspirierten Looks nochmals seine volle Ausdrucksstärke. </p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_JmTVXf",
+        "content_jNyTzA",
+        "content_7kVctt",
+        "content_RQxPax"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Oribe-History-Foudner-1990s.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründerin und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Geschichte von ORIBE ist untrennbar mit einer der schillerndsten Persönlichkeiten der Beauty- und Modewelt verbunden: Oribe Canales. Geboren 1956 auf Kuba und als Kind mit seiner Familie in die USA ausgewandert, entwickelte er schon früh eine Leidenschaft für Haare, für Stil und für Ausdruckskraft. Mit 18 Jahren begann er eine Ausbildung an der Kosmetikschule in Buffalo, New York. Dort traf er auf Garren, einen der einflussreichsten Stylisten der damaligen Zeit, der sein Talent erkannte und ihn förderte. Kurz darauf wurde Oribe in Garrens renommierten Promi-Salon im Plaza Hotel aufgenommen, wo er erste Kontakte zu namhaften Persönlichkeiten der Branche knüpfte.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Natürliche Essenzen für starkes, schönes Haar.",
+            "content": "<p>Extrakte aus Wassermelone, Litschi und Edelweiß wirken antioxidativ und helfen, Haar und Kopfhaut vor Umweltschäden zu bewahren. Aloe Vera, grüner Tee und natürliche Feuchtigkeitsspender sorgen für eine ausgeglichene Kopfhaut und langanhaltenden Glanz. ORIBE bietet maßgeschneiderte Reinigung und Pflege für jeden Haartyp. Das kultige <a href=\"/products/gold-lust-repair-restore-shampoo\" title=\"Gold Lust Repair & Restore Shampoo\"><strong>Gold Lust Repair & Restore Shampoo</strong></a> kombiniert jahrhundertealte Heilpflanzen mit modernster Technologie und regeneriert selbst stark beanspruchtes Haar. In Kombination mit dem <a href=\"/products/gold-lust-repair-restore-conditioner\" title=\"Gold Lust Repair & Restore Conditioner\"><strong>Gold Lust Conditioner</strong></a> wird das Haar nicht nur entwirrt und geglättet, sondern von innen heraus gestärkt und mit Feuchtigkeit versorgt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Gold-Lust-Repair-_-Restore-Shampoo-2-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_GBDJM9": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Pflegevielfalt für feines, lockiges oder sensibles Haar.",
+            "content": "<p>Für feines Haar gibt es das <a href=\"/products/magnificent-volume-shampoo\" title=\"Magnificent Volume Shampoo\"><strong>Magnificent Volume Shampoo</strong></a>, das Fülle und Schwung verleiht, ohne zu beschweren. Lockiges und strukturreiches Haar profitiert vom <a href=\"/products/moisture-control-shampoo\" title=\"Moisture & Control Shampoo\"><strong>Moisture & Control Shampoo</strong></a>, das intensive Feuchtigkeit spendet und dabei hilft, Locken zu definieren und Frizz zu bändigen. Wer empfindliche Kopfhaut hat, findet im <a href=\"/products/serene-scalp-balancing-shampoo\" title=\"Serene Scalp Balancing Shampoo\"><strong>Serene Scalp Balancing Shampoo</strong></a> eine beruhigende Reinigung, die Irritationen mildert und das natürliche Gleichgewicht der Kopfhaut unterstützt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Serene-Scalp-Balancing-Shampoo-1-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_hR44mA": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Seidigkeit, Duft und Glanz bei jeder Anwendung.",
+            "content": "<p>Auch die Conditioner sind viel mehr als ein ergänzender Pflegeschritt. Sie versiegeln das Haar, verbessern die Kämmbarkeit und schenken eine seidige Oberfläche. Besonders beliebt ist der <a href=\"/products/signature-conditioner\" title=\"Signature Conditioner\"><strong>Signature Conditioner</strong></a>, der für alle Haartypen geeignet ist und durch seine cremige Textur und seinen ikonischen Duft überzeugt. Die Shampoos und Conditioner von ORIBE bieten nicht nur sichtbare Ergebnisse, sondern auch ein luxuriöses Pflegeerlebnis. Die samtige Haptik, die außergewöhnlich eleganten Flakons verwandeln jede Haarwäsche in ein tägliches Schönheitsritual.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Signature-Conditioner-Oribe.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_GBDJM9",
+        "content_hR44mA"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Gold-Lust-Repair-_-Restore-Shampoo-1-Oribe.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Pflege beginnt beim Waschen: Shampoos und Conditioner",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Der Grundstein für schönes, gesundes Haar wird bei der Reinigung gelegt. ORIBE hebt dieses tägliche Ritual mit luxuriösen Shampoos und Conditionern auf ein neues Niveau. Jedes einzelne Produkt ist das Ergebnis jahrelanger Forschung, kompromissloser Qualität und einer tiefen Wertschätzung für das Handwerk des Haarstylings. Die Formulierungen sind reich an pflegenden Wirkstoffen und frei von schädlichen Sulfaten, Parabenen oder Natriumchlorid. Stattdessen setzt ORIBE auf exklusive Pflegekomplexe wie den Bio-Restorative Complex, der das Haar vom Ansatz bis in die Spitzen stärkt, repariert und schützt. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Intensivpflege mit Seideneffekt.",
+            "content": "<p>Im Zentrum vieler Treatment-Formeln steht der Bio-Restorative Complex. Diese Formel ist eine hochwirksame Verbindung aus Koffein, Biotin und Niacinamid, die die Haarfollikel stimuliert, das Haarwachstum unterstützt und die Kopfhaut revitalisiert. Diese Kombination wird ergänzt durch antioxidative Pflanzenextrakte, die Haar und Kopfhaut vor freien Radikalen und äußeren Umwelteinflüssen schützen. Zu den herausragenden Pflegeprodukten gehört die <a href=\"/products/gold-lust-transformative-masque\" title=\"Gold Lust Transformative Masque\"><strong>Gold Lust Transformative Masque</strong></a>. Sie gilt als intensives Treatment für geschädigtes Haar und regeneriert es von innen heraus. Die cremige Textur versorgt jede Strähne mit tiefenwirksamer Feuchtigkeit, kräftigt die Haarstruktur und schenkt unvergleichliche Geschmeidigkeit. Für coloriertes Haar bietet ORIBE die Masque for Beautiful Color. Diese Maske schützt Farbpigmente, verhindert ein Ausbleichen und bewahrt die Leuchtkraft über Wochen hinweg.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Gold-Lust-Transformative-Masque-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_VmHeT8": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Kopfhautpflege als Basis gesunden Haars.",
+            "content": "<p>Besondere Aufmerksamkeit schenkt ORIBE auch der Kopfhaut. Denn nur eine gesunde Kopfhaut kann gesundes Haar hervorbringen. Die Serene Scalp-Linie b<strong>ie</strong>tet gezielte Lösungen bei Trockenheit, Irritationen oder Schuppenbildung. Das Serene Scalp Soothing Leave-On Treatment beruhigt mit einem kühlenden Effekt, mindert Rötungen und stärkt die natürliche Hautbarriere. Die <a href=\"/products/serene-scalp-thickening-treatment-spray\" title=\"Serene Scalp Thickening Treatment Spray\"><strong>Serene Scalp Thickening Treatment Spray</strong></a> wiederum wurde speziell für dünner werdendes Haar entwickelt und fördert durch verdichtende Polymere und stärkende Pflanzenstoffe eine vollere Haaroptik.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Serene-Scalp-Thickening-Treatment-Spray-1-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_6XQV7g": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Langzeitschutz gegen Haarbruch.",
+            "content": "<p>Ein weiteres Highlight ist das <a href=\"/products/hair-alchemy-fortifying-treatment-serum\" title=\"Hair Alchemy Fortifying Treatment Serum\"><strong>Hair Alchemy Fortifying Treatment Serum</strong></a>, das gezielt brüchigem Haar vorbeugt und selbst feinste Strähnen von innen heraus kräftigt. Es wird wie ein Serum in die Längen und Spitzen gegeben und bietet langanhaltenden Schutz gegen Haarbruch, ohne zu beschweren. Alle Pflegeprodukte von ORIBE vereinen höchste Wirksamkeit mit einem luxuriösen Anwendungserlebnis. Die cremigen, samtigen Texturen verschmelzen mit dem Haar, während der unverkennbare Signature-Duft die Sinne umspielt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Hair-Alchemy-Fortifying-Treatment-Serum-1-Oribe.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_VmHeT8",
+        "content_6XQV7g"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Haar--und-Kopfhautpflege-Oribe.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Tiefenpflege mit System: Haar- und Kopfhautpflege",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Haarpflege endet nicht bei der Reinigung. Gerade beanspruchtes, gefärbtes oder strukturgeschädigtes Haar benötigt gezielte Aufmerksamkeit, um langfristig gesund und kräftig zu bleiben. ORIBE bietet dafür eine spezialisierte Auswahl an intensiv pflegenden Behandlungen, die weit über klassische Pflege hinausgehen. Sie sind das Ergebnis jahrzehntelanger Expertise im Friseurhandwerk und setzen auf modernste Technologien in Kombination mit pflanzlichen Wirkstoffen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_NDCejL": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Tägliche Vorbereitung für gesundes Styling.",
+            "content": "<p>Im Mittelpunkt dieser Linie stehen Hitzeschutz, Feuchtigkeitsbalance, Entwirrung und Strukturaufbau. Die Produkte eignen sich sowohl als tägliche Basispflege nach dem Waschen als auch als gezielte Schutzschicht vor dem Föhnen, Glätten oder Stylen mit Hitze-Tools. Besonders hervorzuheben ist das Invisible Defense Universal Protection Spray. Es schützt vor Hitze bis zu 230 °C und vor Umwelteinflüssen wie UV-Strahlen, Feinstaub oder Luftverschmutzung. Gleichzeitig versorgt es das Haar mit Antioxidantien und hinterlässt ein schwereloses Finish.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Invisible-Defense-Universal-Protection-Spray-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_zDVRbn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Pflege-Boost für empfindliche Haarstrukturen.",
+            "content": "<p>Ein weiteres Highlight ist der <a href=\"/products/signature-foundation-mist\" title=\"Foundation Mist\"><strong>Foundation Mist</strong></a>, der wie ein Primer für das Haar wirkt. Er gleicht den Feuchtigkeitshaushalt aus, glättet die Schuppenschicht und verbessert die Kämmbarkeit sofort. Ideal für alle Haartypen, insbesondere für feines oder strukturgeschädigtes Haar, das eine sanfte Grundlage für weiteres Styling benötigt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Foundation-Mist-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_mywnVQ": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Leave-in Pflege für Glanz, Kontrolle und Farbtreue.",
+            "content": "<p>Für lockiges oder widerspenstiges Haar ist die <a href=\"/products/brilliance-shine-run-through-detangling-primer\" title=\"Run-through detangling primer\"><strong>Run-Through Detangling Primer</strong></a> ein beliebter Helfer. Diese leave-in Pflege entwirrt mühelos, beugt Haarbruch beim Bürsten vor und verleiht ein gepflegtes, seidiges Gefühl – ohne Rückstände oder Beschwerung. Ihre Formel enthält nährende Öle, Pflanzenextrakte und Feuchtigkeitsspender, die das Haar von innen stärken und außen glätten. Auch farbbehandeltes Haar profitiert von den Schutzprodukten von ORIBE. Die Antioxidantien in den Formeln bewahren die Farbintensität, während pflanzliche Pflegestoffe verhindern, dass Haar durch thermische Einwirkung austrocknet oder spröde wird. Die Produkte arbeiten wie ein unsichtbarer Schild, der sich sanft über jede einzelne Strähne legt und sie umhüllt, ohne das Haar zu belasten. Besonders bemerkenswert ist die sensorische Qualität der Prep-Produkte. Die leichten, fast schwerelosen Texturen ziehen sofort ein und hinterlassen ein Gefühl von Frische, Reinheit und gepflegtem Luxus.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Run-Through-Detangling-Primer-1-Oribe.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_NDCejL",
+        "content_zDVRbn",
+        "content_mywnVQ"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Schutzprodukte-Oribe.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Unsichtbarer Schutz mit sichtbarer Wirkung: die Schutzprodukte von ORIBE",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Jedes Styling beginnt mit der richtigen Vorbereitung. ORIBE versteht, dass das Fundament für gesunden Glanz, Geschmeidigkeit und Halt in der Schutzpflege liegt. Die sogenannten „Prep“-Produkte wurden entwickelt, um das Haar auf die Herausforderungen des Alltags wie Hitze, Umwelteinflüsse oder mechanische Belastung vorzubereiten und dabei gleichzeitig das Styling zu erleichtern. Sie vereinen Pflege und Schutz in eleganter Perfektion.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_K4a3Aa": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_tfkqUp": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Vom Alltag bis zum Red Carpet. Styling auf Oribe-Niveau.",
+            "content": "<p>Das Sortiment reicht von Volumenschaum über Glanzspray bis hin zu Wachstexturen, die kreative Looks möglich machen, ohne das Haar zu beschweren. Jedes Produkt wurde so konzipiert, dass es sowohl für den Alltag als auch für aufwendige Stylings vor der Kamera, auf dem Laufsteg oder für den roten Teppich geeignet ist. Ein echtes Kultprodukt ist das <a href=\"/products/dry-texturizing-spray\" title=\"Dry Texturizing Spray\"><strong>Dry Texturizing Spray</strong></a>. Es verleiht sofortiges Volumen, griffige Struktur und ein luftiges Finish. Es verleiht eine „wie frisch gestylt aus dem Salon“-Gefühl. Im Gegensatz zu klassischem Haarspray hinterlässt es keine Rückstände und kann auch als Trockenshampoo-Ersatz verwendet werden. Für mehr Kontrolle sorgt der <a href=\"/products/superfine-hair-spray\" title=\"Superfine Hair Spray\"><strong>Superfine Hair Spray</strong></a>, der flexiblen Halt schenkt, ohne zu verkleben.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Dry-Texturizing-Spray-1-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_8emx6P": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Ansatzvolumen und Glanz in Profi-Qualität.",
+            "content": "<p>Volumenliebhaber greifen gern zum <a href=\"/products/magnificent-volume-maximista-thickening-spray\" title=\"Maximista Thickening Spray\"><strong>Maximista Thickening Spray</strong></a>. Es hebt das Haar direkt am Ansatz an, schützt vor Hitzeeinwirkung und verleiht dauerhaft Fülle. Für ein seidiges Finish und Frizz-Kontrolle sorgt das <a href=\"/products/signature-royal-blowout-heat-styling-spray\" title=\"Royal Blowout Heat Styling Spray\"><strong>Royal Blowout Heat Styling Spray</strong></a>. Diese luxuriöse Pflege erleichtert das Föhnen, glättet die Haarstruktur und reduziert die Trocknungszeit spürbar.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Maximista-Thickening-Spray-1-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_EVmAWR": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Featherbalm, Matte Waves und Curl Gloss: für bewegtes Haar",
+            "content": "<p>Wer einen natürlichen Look bevorzugt, wird die Featherbalm Weightless Styler oder die Matte Waves Texture Lotion lieben. Beide Produkte strukturieren das Haar auf sanfte Weise und bewahren dennoch seine Beweglichkeit. Für definierte Locken und wellige Texturen eignen sich die <a href=\"/products/curl-gloss-hydration-hold\" title=\"Curl Gloss Hydration & Hold\"><strong>Curl Gloss Hydration & Hold</strong></a> oder das Apres Beach Wave and Shine Spray. Ideal für einen sommerlichen Undone-Look mit Glanz und Flexibilität.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Curl-Gloss-Hydration-_-Hold-2-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_ctEkrb": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Luxuriöse Finish-Produkte mit Wirkung.",
+            "content": "<p>Auch glänzende Akzente kommen bei ORIBE nicht zu kurz. Das Shine Light Reflecting Spray verleiht spiegelnden Glanz ohne fettiges Finish. Und wer mehr Kontrolle braucht, setzt auf das Star Glow Styling Wax oder das Rough Luxury Molding Wax, das Halt, Struktur und Formbarkeit auf höchstem Niveau liefert. Alle Stylingprodukte überzeugen durch sensorische Raffinesse, lassen sich mühelos anwenden und bringen sofort sichtbare Ergebnisse. Die luxuriösen Verpackungen runden das Erlebnis ab und machen jedes Produkt zu einem Statement auf dem Frisiertisch.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_tfkqUp",
+        "content_8emx6P",
+        "content_EVmAWR",
+        "content_ctEkrb"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Dry-Texturizing-Spray-2-Oribe.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Ausdruck und Eleganz: die Stylingprodukte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Styling ist Kunst, Technik und Ausdruck zugleich. ORIBE verleiht dieser Kunst eine luxuriöse Dimension. Die Stylingprodukte der Marke bieten weit mehr als nur Halt oder Textur. Die Produkte sind multifunktionale Schönheitshelfer, die das Haar formen, schützen, strukturieren und gleichzeitig pflegen. Entwickelt für höchste Ansprüche, erfüllen sie die Erwartungen von Top-Stylisten ebenso wie die Wünsche anspruchsvoller Beauty-Liebhaberinnen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_WPrXwG": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_4Ygdm7": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Wie frisch vom Friseur: zu jeder Zeit, an jedem Ort",
+            "content": "<p>Im Zentrum steht das preisgekrönte <a href=\"/products/dry-texturizing-spray\" title=\"Dry Texturizing Spray\"><strong>Dry Texturizing Spray</strong></a>. Dieses ikonische Produkt ist kein klassisches Trockenshampoo, sondern ein innovatives Hybrid, das das Haar nicht nur auffrischt, sondern ihm Volumen, Griff und Struktur schenkt. Es absorbiert überschüssiges Öl an der Kopfhaut und sorgt gleichzeitig für Fülle und Bewegung. Das Ergebnis: Ein Look wie frisch vom Friseur, ganz ohne Wasser. Für die Reinigung ohne Ausspülen bietet ORIBE das <a href=\"/products/serene-scalp-oil-control-powder-dry-shampoo\" title=\"Serene Scalp Oil Control Powder Dry Shampoo\"><strong>Serene Scalp Oil Control Dry Shampoo Powder</strong></a>. Diese ultrafeine Puderformel mit Kaolin-Tonerde und Reispuder absorbiert überschüssiges Sebum und mattiert die Kopfhaut sanft, ohne Rückstände zu hinterlassen. Die Kopfhaut bleibt dabei im Gleichgewicht, das Haar erhält Leichtigkeit und Frische.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Serene-Scalp-Oil-Control-Dry-Shampoo-Powder-1-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_ngeKF7": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Pflege, Schutz und Auffrischung in einem Spray.",
+            "content": "<p>Wer sein Styling am zweiten oder dritten Tag auffrischen möchte, greift zum <a href=\"/products/mystify-restyling-spray\" title=\"Mystify Restling Spray\"><strong>Mystify Restyling Spray</strong></a>. Dieses feuchtigkeitsspendende Spray reaktiviert Stylingprodukte im Haar und glättet Frizz. Angereichert mit hitzeaktivierten Inhaltsstoffen eignet es sich hervorragend zur Vorbereitung für erneutes Föhnen oder Glätten. Gleichzeitig schützt es das Haar vor Hitzeeinwirkung und vor äußeren Stressfaktoren.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Mystify-Restyling-Spray-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_YgNcdN": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Leichte Texturen für definierte Wellen und frischen Ansatz.",
+            "content": "<p>Für lockiges oder welliges Haar eignet sich besonders das <a href=\"/products/curl-control-silkening-creme\" title=\"Curl control silkening cream\"><strong>Curl Control Silkening Crème</strong></a> oder <a href=\"/products/curl-gloss-hydration-hold\" title=\"Curl Gloss Hydration & Hold\"><strong>Curl Gloss Hydration & Hold</strong></a>, um dem Haar auch zwischen den Wäschen neue Definition und Elastizität zu schenken. Das Haar bleibt geschmeidig, formbar und lebendig, ganz ohne zu verkleben. Auch das Volumista Mist for Volume und das <a href=\"/products/signature-swept-up-volume-powder-spray\" title=\"Swept Up Volume Powder Spray\"><strong>Swept Up Volume Powder Spray</strong></a> bieten smarte Lösungen, wenn das Haar einen kleinen Boost benötigt. Sie geben neue Struktur am Ansatz und sorgen für langanhaltendes Volumen, das sich leicht restylen lässt. Besonders praktisch: Viele der Between-Wash-Produkte passen perfekt in die Handtasche oder ins Reisegepäck.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Swept-Up-Volume-Powder-Spray-Oribe.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_4Ygdm7",
+        "content_ngeKF7",
+        "content_YgNcdN"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Curl-Control-Silkening-Creme-Oribe.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "ORIBE-Produkte für die Zeit zwischen den Haarwäschen",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Es gibt Tage, an denen das Haar keine vollständige Wäsche benötigt, sondern einfach neue Lebendigkeit, Frische und Struktur. Genau für diese Momente hat ORIBE eine eigene Linie entwickelt. Diese enthält Produkten, die das Haar auffrischen, pflegen und ihm sofort neue Ausdruckskraft verleihen. Diese „Between Washes“-Kollektion verbindet Funktionalität mit Eleganz und verwandelt das Haarstyling in eine tägliche Kunstform.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_ejXTwh": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_BCkg6c": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Mediterraner Luxus in Duftform.",
+            "content": "<p><a href=\"/products/cote-d-azur-eau-de-parfum\" title=\"Côte d'Azur Eau de Parfum\"><strong>Côte d’Azur</strong></a> ist ein Lebensgefühl. Die elegante Komposition aus italienischer Bergamotte, weißem Jasmin und Sandelholz erinnert an mediterrane Sommer, goldene Haut in der Sonne und das sanfte Rauschen des Meeres. Ein Hauch französischer Riviera, eingefangen in einem Parfum, das gleichzeitig opulent und mühelos wirkt. ORIBE erkannte schnell, wie sehr dieser Duft mit dem Erlebnis der Marke verbunden ist. Aus dieser Erkenntnis entstand eine eigene Duftlinie, die „Côte d’Azur Eau de Parfum“ in den Mittelpunkt stellt. Es ist ein Unisex-Duft, der auf der Haut genauso faszinierend wirkt wie im Haar. Er entfaltet sich subtil, weich und anziehend. Das Parfum ist nie aufdringlich, aber immer stilvoll.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Cote-d_Azur-1-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_yhUQNF": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Desertland: die aromatische Stärke der Natur",
+            "content": "<p>Neben dem Signature-Duft umfasst die ORIBE-Parfumwelt zwei weitere olfaktorische Kreationen: Desertland und Valley of Flowers. Diese Parfums erzählen ganz eigene Geschichten, inspiriert von Landschaften, Erinnerungen und Emotionen. <a href=\"/products/desertland-eau-de-parfum\" title=\"Desertland Eau de Parfum\"><strong>Desertland</strong></a> ist eine Hommage an die Weite und Ruhe der Wüste. Mit Noten von Wacholder, Lavendel und grünem Pfeffer eröffnet er frisch und aromatisch, bevor warme Hölzer und Vetiver ihn erden. Ein Duft voller Stärke und ideal für alle, die das Natürliche und Erdige lieben.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Desertland-1-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_N7gJFR": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Valley of Flowers: ein Tal aus Licht und Blüten",
+            "content": "<p><a href=\"/products/valley-of-flowers-eau-de-parfum\" title=\"Valley of Flowers Eau de Parfum\"><strong>Valley of Flowers</strong></a> hingegen ist weich, blumig und leuchtend. Ein Duft wie ein Spaziergang durch ein sonnendurchflutetes Blütental. Bulgarische Rose, Pfingstrose und Amber schaffen eine Komposition voller Leichtigkeit, Licht und Zärtlichkeit. Er ist feminin, aber nicht verspielt. Alle ORIBE-Parfums werden in kunstvoll gestalteten Glasflakons präsentiert, deren Design an moderne Architektur und klassische Parfumkunst erinnert. Die schweren Kappen, klaren Linien und dunklen Farbverläufe machen sie zu stilvollen Objekten auf jedem Schminktisch. Was ORIBE von anderen Duftmarken unterscheidet, ist der ganzheitliche Ansatz: Die Parfums können solo getragen oder mit den Haar- und Körperpflegeprodukten kombiniert werden. Dadurch entsteht ein mehrdimensionales Dufterlebnis, das den ganzen Tag über subtil präsent bleibt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Valley-of-Flowers-1-Oribe.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_BCkg6c",
+        "content_yhUQNF",
+        "content_N7gJFR"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Parfum-3-Oribe.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Duft gewordener Stil: die Parfums von ORIBE",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>ORIBE ist nicht nur eine Haarpflegemarke, sondern auch ein Duftuniversum. Von Anfang an war klar: Pflege soll nicht nur wirken, sondern auch berühren. Deshalb wurde der Duft <a href=\"/products/cote-d-azur-eau-de-parfum\" title=\"Côte d'Azur Eau de Parfum\"><strong>Côte d’Azur</strong></a> nicht als Beiwerk entwickelt, sondern als essenzieller Bestandteil der Markenidentität. Er zieht sich wie ein feiner roter Faden durch viele Produkte und verleiht jedem Moment mit ORIBE eine sinnliche Tiefe.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_pjrhgK": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_h6Mbhh": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Nährendes Duschvergnügen mit floraler Note.",
+            "content": "<p>Das Valley of Flowers Replenishing Body Wash reinigt sanft mit pflanzlichen Tensiden, die die Haut nicht austrocknen. Es schäumt cremig, lässt sich leicht abspülen und hinterlässt nichts als Frische, Weichheit und einen Hauch floraler Eleganz. Gleichzeitig enthält es pflegende Inhaltsstoffe wie Reiskleieöl, Süßmandelprotein und Provitamin B5, die die Haut bereits beim Duschen nähren.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Valley-of-Flowers-Restorative-Body-Creme-1-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_H78bXN": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Feuchtigkeit, Elastizität und Eleganz in einer Creme.",
+            "content": "<p>Für die anschließende Pflege sorgt die <a href=\"/products/valley-of-flowers-restorative-body-creme\" title=\"Valley of Flowers Restorative Body Créme\"><strong>Valley of Flowers Restorative Body Crème</strong></a><strong>. </strong>Die Bodylotion ist eine reichhaltige, aber schnell einziehende Körpercreme mit Sheabutter, Jojobaöl und Kakaosamenextrakt. Sie spendet tiefenwirksame Feuchtigkeit, verbessert die Elastizität der Haut und schenkt ihr einen subtilen Glow. Die Haut wird geschmeidig, geglättet und erhält eine seidige Oberfläche, die stundenlang gepflegt aussieht und sich ebenso anfühlt. Neben dieser klassischen Pflegelinie bietet ORIBE mit Produkten wie der Desertland Replenishing Linie weitere Duftwelten, die Körperpflege in ein emotionales Erlebnis verwandeln. Je nach Stimmung oder Jahreszeit können die Produkte miteinander kombiniert oder als olfaktorischer Begleiter zum gleichnamigen Eau de Parfum verwendet werden. Was die Körperpflege von ORIBE besonders macht, ist die Verbindung von Genuss und sichtbarem Ergebnis. Die Haut fühlt sich nicht nur gepflegt an, sie sieht auch danach aus. Gleichzeitig schenkt der feine Duft den ganzen Tag über ein Gefühl von Frische, Stil und Wohlbefinden.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_h6Mbhh",
+        "content_H78bXN"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Valley-of-Flowers-Restorative-Body-Creme-2-Oribe.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Luxus für die Haut: die Körperpflegeprodukte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Was mit ikonischer Haarpflege begann, hat sich bei ORIBE zu einem ganzheitlichen Verwöhnritual weiterentwickelt. Die Körperpflegekollektion bringt denselben Anspruch an Qualität, sensorische Raffinesse und Ästhetik in den Bereich der Hautpflege. Jeder Tropfen, jede Textur, jeder Duft wurde mit derselben Leidenschaft entwickelt, die ORIBE zu einer der exklusivsten Beauty-Marken weltweit gemacht hat. Im Mittelpunkt steht das Ziel, alltägliche Pflegeroutinen in ein luxuriöses Spa-Erlebnis zu verwandeln. Dabei geht es nie nur um Duft oder Wirkung allein, sondern immer um das Zusammenspiel von beidem.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_q4zYxd": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_P87aYa": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Duftende Pflege für schöne Hände.",
+            "content": "<p>Im Zentrum stehen zwei Formate: die \"Hand Wash\" und die „Hand Crème“. Beide Produkte erhältlich in den charakteristischen Duftkompositionen Côte d’Azur, Valley of Flowers oder Desertland. Jedes dieser Dufterlebnisse verleiht der Pflege eine eigene Identität und kann nach Vorliebe oder Stimmung gewählt werden.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Handpflegeprodukte-2-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_wrzqBk": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Sanfte Reinigung und intensive Feuchtigkeitspflege.",
+            "content": "<p>Die Handseife „Hand Wash“ reinigt gründlich, ohne die Haut auszutrocknen. Pflanzliche Tenside entfernen Unreinheiten, während ein nährender Komplex aus Süßmandelöl, Glycerin und Reiskleieextrakt die Hautbarriere unterstützt. Der cremige Schaum lässt sich leicht abspülen und hinterlässt ein Gefühl von Frische, Weichheit und dezentem Duft. Ergänzt wird das Ritual durch die <a href=\"/products/cote-dazur-nourishing-hand-creme\" title=\"Côte d'Azur Nourishing Hand Crème\">„<strong>Hand Crème“</strong></a>. Sie ist eine feuchtigkeitsspendende Pflege, die tief in die Haut einzieht, ohne einen Film zu hinterlassen. Die reichhaltige, aber luftige Textur enthält Shea-Butter, Jojobaöl, Vitamin E und Panthenol. Sie beruhigt selbst strapazierte Haut, stärkt die natürliche Schutzschicht und hinterlässt gepflegte, geschmeidige Hände, die sich samtig anfühlen. Alle Produkte sind dermatologisch getestet, frei von Parabenen, Sulfaten und Mineralölen. Die sanften Formulierungen sind auch für empfindliche Hauttypen geeignet. Gleichzeitig überzeugen sie durch ihr ikonisches Packaging – mit schlanken Tuben und schwer wirkenden Pumpspendern, die modernes Design und klassische Eleganz vereinen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_P87aYa",
+        "content_wrzqBk"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Handpflegeprodukte-1-Oribe.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Pflege bis in die Fingerspitzen: Handpflegeprodukte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Hände sind unser ständiger Begleiter im Alltag. Sie verdienen Pflege, die sowohl schützt als auch verwöhnt. ORIBE hat mit seiner Handpflegekollektion eine Linie geschaffen, die den gleichen Luxusanspruch erfüllt wie die ikonische Haar- und Körperpflege. Hochwirksame Inhaltsstoffe, sinnliche Texturen und elegante Duftwelten machen jedes Produkt zu einem Schönheitsmoment im Kleinen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TzCgpp": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_FH9abK": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "ORIBEs Kultkollektion für gesundes, glänzendes Haar.",
+            "content": "<p>Das <a href=\"/products/gold-lust-repair-restore-shampoo\" title=\"Gold Lust Repair & Restore Shampoo\"><strong>Gold Lust Repair & Restore Shampoo</strong></a> reinigt besonders sanft und nährend. Es entfernt Ablagerungen, ohne die Haarfaser zu strapazieren, und versorgt gleichzeitig mit wichtigen Nährstoffen. Das Haar wird weich, glatt und gestärkt. Der passende <a href=\"/products/gold-lust-repair-restore-conditioner\" title=\"Gold Lust Repair & Restore Conditioner\"><strong>Gold Lust Conditioner</strong></a> entwirrt, glättet und verleiht dem Haar sofortige Geschmeidigkeit. Die nährende Formel hilft, Haarbruch zu reduzieren und schützt vor zukünftigen Schäden. Das Haar erhält neue Elastizität und Spannkraft, während es gleichzeitig leicht und gepflegt fällt. Besonders intensiv wirkt die <a href=\"/products/gold-lust-transformative-masque\" title=\"Gold Lust Transformative Masque\"><strong>Gold Lust Transformative Masque</strong></a>. Sie ist eine tiefenwirksame Haarkur, die die Faserschicht des Haares regeneriert und neue Struktur verleiht. Nach nur wenigen Anwendungen wirkt das Haar kräftiger, widerstandsfähiger und sichtbar gesünder. Sie ist ideal für wöchentliche Aufbaupflege oder nach chemischen Behandlungen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Gold-Lust-Nourishing-Hair-Oil-2-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_QraqzT": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Schutz, Glanz und Frische: die Komplettlösung",
+            "content": "<p>Als Styling- und Schutzpflege rundet das <a href=\"/products/gold-lust-nourishing-hair-oil\" title=\"Gold Lust Nourishing Hair Oil\"><strong>Gold Lust Nourishing Hair Oil</strong></a> das Pflegeritual ab. Dieses vielseitige Öl versorgt das Haar mit Feuchtigkeit, bändigt Frizz und verleiht seidigen Glanz. Es eignet sich sowohl als Finish-Produkt als auch als Leave-in-Pflege über Nacht. Auch die Kopfhaut wird in dieser Kollektion nicht vernachlässigt: Das <a href=\"/products/gold-lust-dry-shampoo\" title=\"Gold Lust Dry Shampoo\"><strong>Gold Lust Dry Shampoo</strong></a> frischt das Haar zwischen den Wäschen auf, ohne Rückstände zu hinterlassen. Gleichzeitig beruhigt es die Kopfhaut und bewahrt den natürlichen Glanz. Optisch unterstreicht die Kollektion ihre Hochwertigkeit durch ihre elegante Verpackung. Ein tiefes Schwarz trifft auf metallisch schimmerndes Gold und schafft ein visuelles Statement für Qualität und Kraft.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Gold-Lust-Nourishing-Hair-Oil-1-Oribe.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_FH9abK",
+        "content_QraqzT"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Gold-Lust-2-Oribe.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Regeneration als Luxus: die Gold Lust Kollektion",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Gold Lust Kollektion ist das Herzstück von ORIBE Hair Care. Sie vereint die jahrzehntelange Erfahrung von Friseurlegenden, das Beste aus traditioneller Pflanzenheilkunde und modernste Pflegetechnologie. Entwickelt für stark strapaziertes, geschädigtes und reifes Haar, bietet sie eine luxuriöse Pflegelinie, die gezielt revitalisiert, schützt und sichtbar verjüngt. Im Zentrum der Kollektion steht der Bio-Restorative Complex, eine exklusive Wirkstoffkombination aus Koffein, Biotin und Niacinamid. Dieser Komplex fördert die Durchblutung der Kopfhaut, stärkt die Haarstruktur und hilft dabei, die natürliche Widerstandskraft des Haares zu verbessern. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_dkmXxk": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_Hm4WDL": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Der Aufbaukomplex für bruchanfälliges Haar.",
+            "content": "<p>Im Zentrum steht der speziell entwickelte Hair Alchemy Resilience Complex. Dies ist eine hochwirksame Verbindung aus pflanzlichem Chiasamen-Protein, bio-fermentierten Bambusblättern und pflanzlichem Hyaluron. Diese Inhaltsstoffe wirken tief im Haarinneren und stärken die Haarstruktur dort, wo sie am anfälligsten ist. Gleichzeitig wird die natürliche Elastizität gefördert, wodurch Haarbruch deutlich reduziert werden kann. Das Ergebnis: sichtbar kräftigeres, widerstandsfähigeres Haar mit jeder Anwendung. Das <a href=\"/products/hair-alchemy-resilience-shampoo\" title=\"Hair Alchemy Resilience Shampoo\"><strong>Hair Alchemy Resilience Shampoo</strong></a> reinigt das Haar sanft, bewahrt die Feuchtigkeitsbalance der Kopfhaut und beginnt bereits bei der Wäsche mit dem Kraftaufbau. Es hat eine leichte, cremige Textur, die dem Haar Volumen und Struktur verleiht, ohne es zu belasten. Die Kopfhaut wird beruhigt, gestärkt und auf die nachfolgende Pflege vorbereitet.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Hair-Alchemy-Resilience-Shampoo-3-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_hGfjrn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Versiegelte Stärke mit seidigem Finish.",
+            "content": "<p>Der passende <a href=\"/products/hair-alchemy-resilience-conditioner\" title=\"Hair Alchemy Resilience Conditioner\"><strong>Hair Alchemy Resilience Conditioner</strong></a> ergänzt die Wirkung ideal. Er versiegelt die Haarfaser, glättet die Oberfläche und verbessert die Kämmbarkeit. Die pflegende Formel hinterlässt ein geschmeidiges, glänzendes Finish. Der Conditioner ist perfekt für feines Haar, das zu Knoten und Haarbruch neigt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Hair-Alchemy-Resilience-Conditioner-2-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_8J9zmC": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Tiefenwirksames Leave-in für spürbare Widerstandskraft.",
+            "content": "<p>Ein besonderes Highlight ist das <a href=\"/products/hair-alchemy-fortifying-treatment-serum\" title=\"Hair Alchemy Fortifying Treatment Serum\"><strong>Hair Alchemy Fortifying Treatment Serum</strong></a>. Dieses Pflegeprodukt ist ein Leave-in-Serum, das das Haar dauerhaft stärkt und gleichzeitig wie ein unsichtbarer Schutzschild wirkt. Die Formel schützt vor thermischem Stress, Umweltbelastungen und täglicher Reibung, wie sie beim Kämmen oder Stylen entsteht. Das Serum kann in feuchtes oder trockenes Haar eingearbeitet werden und entfaltet seine Wirkung über Stunden hinweg. Die Hair Alchemy Linie richtet sich besonders an Menschen mit feinem, schwachem oder chemisch behandeltem Haar. Sie ist die Antwort auf häufige Styling-Belastung, Hitzeeinwirkung und brüchige Spitzen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Hair-Alchemy-Fortifying-Treatment-Serum-Oribe.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_Hm4WDL",
+        "content_hGfjrn",
+        "content_8J9zmC"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Hair-Alchemy-Resilience-Shampoo-1-Oribe.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Echte Haar-Magie: die Hair Alchemy Kollektion",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Feines, brüchiges und kraftloses Haar braucht mehr als klassische Pflege. Es braucht Schutz, Stärkung und Resilienz von innen heraus. Die Hair Alchemy Kollektion von ORIBE wurde genau für diesen Anspruch entwickelt. Sie ist eine luxuriöse Pflegelinie, die fragiles Haar transformiert, ohne es zu beschweren. Die Pflegelinie basiert auf der Idee, dass wahre Haarstärke nicht auf äußeren Effekten beruht. Sie entsteht durch gezielte Pflege, intelligente Wirkstoffkombinationen und tägliche Rituale.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_abd4me": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_NcE3f4": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Schönheit beginnt mit dem richtigen Werkzeug.",
+            "content": "<p>Im Mittelpunkt stehen die ikonischen Haarbürsten und Kämme. Diese sind nicht nur wunderschön gestaltet, sondern auch hochfunktional. Die Flat Brush aus europäischen Buchenholz und mit Mischborsten aus Wildschwein- und Nylonfasern ist ideal zum Glätten und Entwirren. Sie verteilt natürliche Öle sanft über das Haar, reduziert Frizz und verleiht seidigen Glanz. Die ergonomische Form sorgt für angenehme Handhabung.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Tools-5-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_DKwzAj": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Professionelle Ergebnisse mit durchdachten Tools.",
+            "content": "<p>Die Round Brushes von ORIBE sind perfekt für das Föhnen mit Volumen. Sie bestehen ebenfalls aus Buchenholz und besitzen hitzebeständige Borsten, die für gleichmäßige Spannkraft sorgen. Das Ergebnis sind formvollendete Blow-outs, wie man sie sonst nur aus dem Salon kennt. Die verschiedenen Durchmesser der Rundbürsten ermöglichen dabei flexible Stylings. Für präzises Styling und sauberes Abteilen bietet ORIBE elegante Styling-Kämme, die aus einem speziellen, bruchfesten Kunststoff gefertigt sind. Sie gleiten mühelos durch das Haar und sind sowohl für glattes als auch lockiges Haar geeignet. Besonders bei sensibler Kopfhaut oder feinem Haar zeigen diese Tools ihre Stärke.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Tools-3-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_dBEDf6": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Eleganz für die Handtasche.",
+            "content": "<p>Auch auf Reisen oder im Alltag sind die Tools von ORIBE praktische Begleiter. Die Reisegrößen der Bürsten passen in jede Tasche und ermöglichen auch unterwegs ein stilvolles Finish. Ergänzt wird das Sortiment durch hochwertige Accessoires wie stilvolle Tücher, Etuis und Beauty-Taschen im ORIBE-Design. Alle Tools überzeugen durch die markentypische Eleganz: goldene Akzente, klare Linien und hochwertige Materialien machen sie zu Statement-Pieces, die ebenso schön anzusehen wie anzuwenden sind. Wer ein ORIBE-Tool in der Hand hält, spürt sofort die Qualität und Sorgfalt, die in jedes Detail geflossen ist.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_NcE3f4",
+        "content_DKwzAj",
+        "content_dBEDf6"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Tools-4-Oribe.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Perfektion im Detail: Tools & Accessoires",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>ORIBE steht für ganzheitliche Schönheitspflege. Die Marke weiß, dass wahre Perfektion nicht nur von der Qualität der Produkte abhängt, sondern auch vom Werkzeug, das sie zur Anwendung bringt. Deshalb bietet ORIBE eine durchdachte Auswahl an Tools und Accessoires, die Funktionalität, Eleganz und professionelle Ansprüche vereinen. Jedes dieser Hilfsmittel wurde mit derselben Liebe zum Detail entwickelt wie die Pflege- und Stylingprodukte. Sie sind perfekt für ein rundum luxuriöses Erlebnis von der Vorbereitung bis zum Finish.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_66BCNA": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_zFGmRH": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Mehr Inhalt, gleiche Qualität!",
+            "content": "<p>Die Literformate der beliebtesten Produkte bieten dieselbe herausragende Qualität wie die regulären Größen, jedoch in einem deutlich großzügigeren Format. Ideal für Vielnutzer, Spas, Familien oder einfach alle, die ihre Lieblingspflege immer auf Vorrat im Haus haben möchten. Das größere Format spart nicht nur Geld auf lange Sicht, sondern auch Ressourcen. Die Flaschen bestehen aus recycelbarem Material und wurden bewusst so gestaltet, dass sie trotz ihrer Größe stilvoll und elegant im Bad wirken. Sie lassen sich hervorragend mit den passenden ORIBE-Pumpspendern kombinieren, die separat erhältlich sind und das Dosieren erleichtern.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Refills-2-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_9c9eaK": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Refill. Reuse. Rejoice.",
+            "content": "<p>Besonders zukunftsweisend ist die Einführung von Refill-Formaten. Diese sind nicht nur ökologisch sinnvoll, sondern auch stilistisch konsequent. Anstelle einer vollständig neuen Flasche wird nur der Produktbeutel oder die Innenkartusche ausgetauscht. Das reduziert Plastikverbrauch und CO₂-Emissionen erheblich – ohne Abstriche beim luxuriösen Erlebnis. Refilllösungen sind aktuell zum Beispiel für ausgewählte Handpflegeprodukte und Flüssigseifen verfügbar, und die ORIBE-Kollektion wird laufend erweitert. So können Kundinnen und Kunden auch in Zukunft ihre bevorzugten Rituale beibehalten und gleichzeitig zu mehr Nachhaltigkeit beitragen. Doch auch jenseits der praktischen und ökologischen Argumente überzeugen die Litergrößen durch das besondere Gefühl von Fülle und Großzügigkeit. Die edel gestalteten Flaschen fügen sich harmonisch in jedes Badezimmer ein und vermitteln einen Hauch professioneller Salon-Atmosphäre.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_zFGmRH",
+        "content_9c9eaK"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Refills-4-Oribe.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Litergrößen und Refills",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>ORIBE steht nicht nur für exklusive Pflege und ästhetisches Design, sondern auch für Weitsicht, Nachhaltigkeit und verantwortungsbewussten Luxus. Mit den Litergrößen und Refill-Optionen reagiert die Marke auf das Bedürfnis vieler Kundinnen und Kunden, hochwertige Pflege langfristig zu genießen. So profitieren sie von weniger Verpackungsmüll, besserer Ergiebigkeit und einem klaren Statement für bewussten Konsum.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_EDaUVV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_fDGz7w": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Signature-Pflege im Reiseformat.",
+            "content": "<p>Besonders gefragt sind das Gold Lust Repair & Restore Shampoo, das Signature Conditioner, das ikonische Dry Texturizing Spray oder das praktische Supershine Moisturizing Cream. Alle diese Produkte gibt es auch in Größen von 50 bis 75 ml. Die Produkte sind dabei nicht nur ideal für das Handgepäck, sondern auch für das Nachfüllen unterwegs oder das diskrete Auffrischen im Alltag. Die Reisegrößen folgen denselben anspruchsvollen Rezepturen wie ihre Full-Size-Pendants. Auch hier kommen pflanzliche Wirkstoffe, innovative Pflegekomplexe und der charakteristische ORIBE-Duft voll zur Geltung. Die Formulierungen sind konzentriert, ergiebig und für alle Haartypen geeignet.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Reisegroessen-2-Oribe.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_fqpAH6": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Travel Essentials: gepflegt auf jeder Reise",
+            "content": "<p>Für die Pflege nach dem Flug oder vor dem Abendessen empfiehlt sich das handliche Hair Alchemy Fortifying Treatment Serum oder das Royal Blowout Heat Styling Spray, das das Haar im Handumdrehen revitalisiert und glättet. Auch die Body Washes und Hand Crèmes sind in kompakten Varianten erhältlich und bieten verwöhnende Pflege für Haut und Sinne. Das edle Verpackungsdesign der Reisegrößen bleibt dem Markenbild treu. Schlanke Tuben, reduzierte Etiketten und hochwertige Materialien sorgen dafür, dass auch im kleinsten Format kein Kompromiss entsteht. Die Produkte passen mühelos in jedes Reise- oder Kulturbeutel und lassen sich durch ihr geringes Gewicht besonders bequem transportieren. Besonders praktisch: Viele Sets von ORIBE beinhalten bereits kuratierte Reisegrößen. So beginnt und endet jeder Reisetag mit einem Hauch von Luxus und dem vertrauten Gefühl gepflegter Eleganz.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Reisegroessen-1-Oribe.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_fDGz7w",
+        "content_fqpAH6"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Reisegroessen-3-Oribe.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Pflege zum Mitnehmen: die Reisegrößen",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Luxus kennt keine Grenzen und das gilt auch für unterwegs. Die Reisegrößen von ORIBE wurden entwickelt, um kompromisslose Haar- und Körperpflege auch auf Reisen, im Alltag oder zwischendurch möglich zu machen. Sie verbinden kompaktes Design mit maximaler Wirkung und machen es leicht, seine Lieblingsprodukte überallhin mitzunehmen. Ob Wochenendtrip, Fernreise oder Gym-Bag, ORIBE bietet eine große Auswahl seiner beliebtesten Produkte im handlichen Format. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_m3Lwyg",
+    "image_with_text_K4a3Aa",
+    "image_with_text_WPrXwG",
+    "image_with_text_ejXTwh",
+    "image_with_text_pjrhgK",
+    "image_with_text_q4zYxd",
+    "image_with_text_TzCgpp",
+    "image_with_text_dkmXxk",
+    "image_with_text_abd4me",
+    "image_with_text_66BCNA",
+    "image_with_text_EDaUVV"
+  ]
+}

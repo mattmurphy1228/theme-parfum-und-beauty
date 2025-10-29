@@ -1,0 +1,56 @@
+.product-info__price {
+  color: black;
+  font-family: "ClassicaPro";
+  font-size: 26px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 35px; /* 134.615% */
+  text-transform: uppercase;
+}
+
+.product-info__price-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.product-info__price-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.product-info__compare-at-price {
+  color: var(--Dark-grey, #878787);
+  font-family: "ClassicaPro";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px; /* 111.111% */
+  text-decoration: line-through;
+}
+
+.product-price__percentage-banner {
+  background-color: #a12224;
+  display: flex;
+  padding: 4px 8px;
+  justify-content: center;
+  align-items: center;
+  color: var(--White, #fff);
+  font-family: "Avenir";
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+@media screen and (min-width: 1024px) {
+  .product-price__percentage-banner {
+    font-size: 10px;
+  }
+
+  .product-info__compare-at-price {
+    font-size: 20px;
+  }
+}

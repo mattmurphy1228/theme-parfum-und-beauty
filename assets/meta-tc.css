@@ -1,0 +1,18 @@
+.meta-tc {
+  padding-block: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.meta-tc__no-block-padding {
+  padding-block: 0;
+}
+
+@media screen and (min-width: 1024px) {
+  .meta-tc {
+    padding-block: 48px;
+    padding-inline: 24px;
+    gap: 40px;
+  }
+}

@@ -1,0 +1,153 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Bellekin-Parfums.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Bellekin",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Willkommen in der Welt von Bellekin – einer Marke, die Düfte erschafft, die mehr sind als nur Parfums. Bellekin vereint Leidenschaft für die Kunst des Parfümierens mit einer tiefen Verbundenheit zur Herkunft und persönlichen Geschichte der Gründerin. Jeder Duft erzählt eine einzigartige Geschichte und lädt dazu ein, individuelle Erinnerungen und Emotionen zu erleben. Mit einem klaren Fokus auf Inklusivität, Nachhaltigkeit und Luxus kreiert Bellekin zeitlose, genderneutrale Duftkompositionen, die für jeden zugänglich sind.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/bellekin",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "bellekin",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten Bellekin Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Handgefertigtes Nischenparfüm aus Europa für diejenigen, die gerne aus der Masse herausstechen möchten.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#fcfaf6",
+        "main_image": "shopify://shop_images/Bellekin-Nika-Avetisyan.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Bellekin</strong> wurde 2022 in Rotterdam von <strong>Nika Avetisyan</strong> gegründet, einer niederländischen Unternehmerin mit armenischen Wurzeln. Ihre Leidenschaft für Düfte entfachte in den Gärten ihres Großvaters in Armenien, wo sie von der Vielfalt der Blumen und deren betörenden Düften inspiriert wurde. Diese frühen Erfahrungen prägten ihre Vision, Düfte zu kreieren, die Liebe, Verbindung und Nostalgie verkörpern. Mit Bellekin verfolgt Nika die Mission, inklusive und luxuriöse Düfte zu schaffen, die sowohl langanhaltend als auch ethisch produziert sind. Jeder Duft erzählt eine persönliche Geschichte und lädt dazu ein, eigene Emotionen durch die Kunst des Duftes zu erkunden.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#fcfaf6",
+        "main_image": "shopify://shop_images/Bellekin-Bali-18.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Düfte, die Erinnerungen und Individualität feiern",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Jeder Bellekin-Duft ist eine Hommage an besondere Momente und geliebte Menschen im Leben von Nika. Die genderneutralen und minimalistischen Kompositionen überschreiten bewusst die traditionellen Grenzen von Maskulinität und Femininität, wodurch sie für jeden zugänglich und tragbar sind. Diese Düfte ermutigen dazu, die eigene Individualität zu zelebrieren und persönliche Erinnerungen olfaktorisch festzuhalten. Die klare und elegante Präsentation der Parfums spiegelt die Philosophie von Bellekin wider: Luxus, der für alle da ist.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#fcfaf6",
+        "main_image": "shopify://shop_images/Bellekin-Anni.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Duftkompositionen und Inhaltsstoffe",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Bellekin legt großen Wert auf Qualität, Nachhaltigkeit und Ethik. Die veganen Düfte enthalten einen hohen Parfümkonzentratanteil von 20-25%, was für eine beeindruckende Langlebigkeit auf der Haut sorgt. Bei der Herstellung werden sowohl die besten natürlichen als auch synthetischen Inhaltsstoffe verwendet, um komplexe und ausgewogene Duftprofile zu erzielen. Jede Kreation wird in kleinen Chargen in Rotterdam von Hand abgefüllt und verpackt, um Überproduktion zu vermeiden und höchste Frische sowie Qualität zu garantieren. Dieses Engagement für Handwerkskunst und Nachhaltigkeit stellt sicher, dass jeder Flakon ein authentisches und luxuriöses Erlebnis bietet.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_CjfpVf": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#fcfaf6",
+        "main_image": "shopify://shop_images/Bellekin-Inna.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Parfumhandwerk und Stil von Belleki",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Kunstfertigkeit von Bellekin zeigt sich in jedem Detail, von der sorgfältigen Auswahl der Rohstoffe bis hin zum minimalistischen und dennoch eleganten Design der Flakons. Die Düfte sind so konzipiert, dass sie Erinnerungen wecken und tiefe Emotionen hervorrufen, während sie gleichzeitig eine zeitlose Ästhetik verkörpern. Bellekin fordert konventionelle Normen heraus, indem es luxuriöse Düfte anbietet, die für jeden zugänglich sind, unabhängig von Geschlecht oder Hintergrund. Diese Philosophie der Inklusivität und Authentizität spiegelt sich in jeder Facette der Marke wider und lädt dazu ein, die eigene Einzigartigkeit durch Duft auszudrücken.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_zGpgBC": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#fcfaf6",
+        "main_image": "shopify://shop_images/Bellekin-Nika.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Das beliebteste Parfum: NIKA",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Unter den herausragenden Kreationen von Bellekin sticht <a href=\"/products/nika\" title=\"NIKA\"><strong>NIKA</strong></a> besonders hervor. Dieser Duft symbolisiert die persönliche Reise der Selbstentdeckung und Reife der Gründerin Nika. Mit rauchigen Tabaknoten, verfeinert durch sinnliches Patchouli, entsteht ein komplexes und zugleich harmonisches Dufterlebnis. Basisnoten von Tonkabohne und Sandelholz verleihen dem Parfum Tiefe und eine warme, einladende Aura. NIKA ist mehr als ein Parfum; es ist eine Einladung, die eigene Stärke, Kreativität und Individualität zu feiern.</p>",
+        "verlinkung": "button",
+        "btn_text": "JETZT SHOPPEN",
+        "btn_link": "shopify://products/nika",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_CjfpVf",
+    "image_with_text_zGpgBC"
+  ]
+}

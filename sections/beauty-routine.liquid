@@ -1,0 +1,73 @@
+<link
+  rel="stylesheet"
+  href="{{ 'beauty-routine.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="beauty-routine page-width">
+  <h1 class="h1 text-black beauty-routine__heading">{{ section.settings.heading }}</h1>
+  <div class="beauty-routine__layout">
+    {% if section.settings.main_image != blank %}
+      <div class="beauty-routine__image-container">
+        <picture class="beauty-routine__image">
+          {{ section.settings.main_image | image_url: width: 900 | image_tag: class: 'cover' }}
+        </picture>
+      </div>
+    {% endif %}
+    <div class="beauty-routine__steps">
+      {% for block in section.blocks %}
+        {% assign step = block.settings %}
+        {% render 'step-or-paragraph', heading: step.heading, text: step.text, product_given: step.product %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Beauty Routine",
+  "settings": [
+    {
+      "type": "text",
+      "label": "Überschrift",
+      "id": "heading",
+      "default": "Meine Beauty Routine"
+    },
+    {
+      "type": "image_picker",
+      "label": "Hauptbild",
+      "id": "main_image",
+      "info": "Optional"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Step",
+      "type": "step",
+      "settings": [
+        {
+          "type": "text",
+          "label": "Heading",
+          "id": "heading"
+        },
+        {
+          "type": "richtext",
+          "label": "Text",
+          "id": "text"
+        },
+        {
+          "type": "product",
+          "label": "Produkt",
+          "id": "product"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Beauty Routine"
+    }
+  ]
+}
+{% endschema %}

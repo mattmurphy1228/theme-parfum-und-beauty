@@ -1,0 +1,57 @@
+<link
+  rel="stylesheet"
+  href="{{ 'default-video.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section
+  class="default-video-parent"
+  style="background-color: rgba({{ section.settings.color_picked.rgba }});"
+>
+  <div class="page-width default-video">
+    {% if section.settings.video %}
+      {{ section.settings.video | video_tag: controls: true, image_size: '1200x' }}
+    {% else %}
+      <iframe
+        class="default-video__holder"
+        src="https://www.youtube.com/embed/{{- section.settings.youtube_video.id }}"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Default Video",
+  "settings": [
+    {
+      "type": "color",
+      "id": "color_picked",
+      "label": "Hintergrundfarbe"
+    },
+    {
+      "type": "video",
+      "id": "video",
+      "label": "Shopify hosted Video",
+      "info": "Bevorzugt dieses Video dem eingebetteten wenn gesetzt"
+    },
+    {
+      "type": "video_url",
+      "id": "youtube_video",
+      "label": "Video von Youtube",
+      "accept": ["youtube"]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Default Video"
+    }
+  ]
+}
+{% endschema %}

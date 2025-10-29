@@ -1,0 +1,37 @@
+.card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  padding-inline: 24px;
+  max-width: 1000px;
+}
+
+.card-content__date-author-badge-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.card-content__badge-tagline-wrapper {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+@media screen and (min-width: 1024px) {
+  .card-content__date-author-badge-wrapper {
+    flex-direction: row;
+    justify-content: space-between;
+    align-self: stretch;
+  }
+
+  .card-content {
+    padding-inline: 0;
+  }
+
+  .card-content--blog-hero .card-content__date-author-badge-wrapper {
+    flex-direction: column;
+  }
+}

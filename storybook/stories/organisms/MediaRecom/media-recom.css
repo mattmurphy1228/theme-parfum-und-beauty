@@ -1,0 +1,33 @@
+.media-recom {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-block: 24px;
+}
+
+.media-recom > *:first-child {
+  padding-inline: 24px;
+}
+
+.media-recom__layout {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media screen and (min-width: 768px) {
+  .media-recom {
+    gap: 40px;
+    padding-block: 48px;
+    padding-inline: 20px;
+  }
+
+  .media-recom > *:first-child {
+    padding-inline: 0;
+  }
+
+  .media-recom__layout {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}

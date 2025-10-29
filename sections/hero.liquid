@@ -1,0 +1,118 @@
+<link
+  rel="stylesheet"
+  href="{{ 'storefront-banner.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'HeroModule.js' | asset_url }}"></script>
+
+<section class="hero swiper js-hero-swiper" data-swiper-speed="{{ section.settings.slider_speed }}">
+  <div
+    class="swiper-wrapper"
+  >
+    {% for block in section.blocks %}
+      {% assign slide = block.settings %}
+      <div class="swiper-slide">
+        {% render 'hero-content',
+          upperheading: slide.upper_title,
+          heading: slide.heading,
+          description: slide.text,
+          buttontitle: slide.button_text,
+          buttonlink: slide.button_link,
+          imageMobile: slide.mobile_image,
+          imageDesktop1: slide.desktop_image_left,
+          imageDesktop2: slide.desktop_image_right,
+          video_yt: slide.featured_video,
+          video_hosted: slide.video_hosted
+        %}
+      </div>
+    {% endfor %}
+  </div>
+  <div class="hero__scrollbar swiper-scrollbar js-hero-scrollbar"></div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero",
+  "limit": 1,
+  "settings": [
+    {
+      "type": "range",
+      "id": "slider_speed",
+      "min": 2,
+      "max": 12,
+      "step": 1,
+      "unit": "s",
+      "label": "Slider Speed",
+      "default": 5
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Slide",
+      "type": "slide",
+      "settings": [
+        {
+          "type": "text",
+          "label": "Upper Title",
+          "id": "upper_title"
+        },
+        {
+          "type": "text",
+          "label": "Heading",
+          "id": "heading"
+        },
+        {
+          "type": "text",
+          "label": "Beschreibung",
+          "id": "text"
+        },
+        {
+          "type": "text",
+          "label": "Button Text",
+          "id": "button_text"
+        },
+        {
+          "type": "text",
+          "label": "Button Link",
+          "id": "button_link"
+        },
+        {
+          "type": "image_picker",
+          "label": "Mobile Image",
+          "id": "mobile_image"
+        },
+        {
+          "type": "image_picker",
+          "label": "Desktop Image Left",
+          "id": "desktop_image_left"
+        },
+        {
+          "type": "image_picker",
+          "label": "Desktop Image Right",
+          "id": "desktop_image_right"
+        },
+        {
+          "type": "video_url",
+          "label": "Video",
+          "id": "featured_video",
+          "info": "Wenn gesetzt, überschreibt es mobile und desktop image",
+          "accept": ["youtube"]
+        },
+        {
+          "type": "video",
+          "id": "video_hosted",
+          "label": "Shopify hosted Video",
+          "info": "Bevorzugt dieses Video dem eingebetteten wenn gesetzt. (scaled auch schöner als yt videos, weil die schwarzen balken an den Seiten auftauchen)"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero"
+    }
+  ]
+}
+{% endschema %}

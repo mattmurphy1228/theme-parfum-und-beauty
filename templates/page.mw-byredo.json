@@ -1,0 +1,408 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Byredo-Parfum.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Byredo",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Byredo verkörpert die perfekte Verbindung von Luxus, Innovation und Handwerkskunst. Gegründet von Ben Gorham in 2006, hat sich die Marke schnell einen Platz in der Welt der Nischenparfums erobert. Mit einem klaren Fokus auf Kunst und Individualität hat Byredo Parfums, Körperpflegeprodukte und Raumdüfte entwickelt, die in der Welt des Dufts eine neue Dimension eröffnen. Die Kollektionen sind geprägt von purer Ästhetik und einzigartigen Kompositionen, die jeden Moment zu etwas Besonderem machen.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/byredo",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "byredo",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten Byredo Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Mit seinen einzigartigen und kunstvoll komponierten Duftkreationen lädt Byredo zu einer unverwechselbaren Reise ein. Zu den beliebtesten Produkten gehören das <a href=\"/products/blanche-eau-de-parfum\" title=\"Blanche Eau de Parfum\"><strong>Blanche Eau de Parfum</strong></a>, das <a href=\"/products/mojave-ghost-eau-de-parfum\" title=\"Mojave Ghost Eau de Parfum\"><strong>Mojave Ghost Eau de Parfum</strong></a> und die Gypsy Water Reihe.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Die Entstehung von Byredo – Eine Fusion aus Kunst, Design und Kultur",
+            "content": "<p>Nach seinem Abschluss an der Stockholmer Kunsthochschule begegnete er eher zufällig dem Parfumeur Pierre Wulff und entschied sich, lieber Parfums als Bilder zu schaffen. Ohne jegliche Vorkenntnisse in der Welt der Düfte, wandte er sich an die renommierten Parfumeure Olivia Giacobetti und Jerome Epinette und ließ sie Düfte nach seinen olfaktorischen Vorstellungen komponieren. Ben Gorham ist ein Quereinsteiger in der Beautybranche. Sein individueller Stil und sein ganz eigenes Verständnis der Mode und Kunst wurden bereits in internationalen Magazinen gewürdigt, wie der französischen Vogue, Vanity Fair, Elle, V Magazine und Fantastic Man, um nur einige zu nennen.</p><p>Der Name „Byredo“ setzt sich aus den Wörtern „by“ (von) und „redo“ (die Vergangenheit) zusammen, was die Philosophie der Marke widerspiegelt: eine moderne Neuinterpretation klassischer Konzepte, die Traditionen respektiert und gleichzeitig innovativ voranschreitet.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Byredo-Blanche-Absolu.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_iXJGHm": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Byredo: Vom ersten Duft zu einer globalen Luxusmarke",
+            "content": "<p>Byredo begann mit einer einzigen Duftkreation, dem <a href=\"/products/gypsy-water-eau-de-parfum\" title=\"Gypsy Water Eau de Parfum\"><strong>Byredo Parfum \"Gypsy Water\"</strong></a>, das schnell zu einem der bekanntesten und beliebtesten Düfte der Marke wurde. Seitdem hat sich die Marke weiterentwickelt und ihre Kollektionen auf Parfums, Körperpflegeprodukte und Raumdüfte ausgeweitet. Byredo ist heute eine der führenden Nischenmarken weltweit und steht für luxuriöse, künstlerische Düfte, die einzigartige Geschichten erzählen und die Sinne auf eine unvergleichliche Weise ansprechen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_iXJGHm"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Byredo-Founder.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Byredo wurde 2006 von <a href=\"https://www.instagram.com/bengorham\" title=\"https://www.instagram.com/bengorham\"><strong>Ben Gorham</strong></a> in Stockholm gegründet, einem kreativen Visionär, der eine Leidenschaft für Kunst und Design mit einer tiefen Verbindung zu verschiedenen Kulturen vereinte. Ben Gorham, Sohn eines indischen Vaters und einer schwedischen Mutter, wuchs mit einer einzigartigen Perspektive auf und hatte schon früh ein starkes Interesse an der Verschmelzung von westlichen und östlichen Einflüssen. Dieser interkulturelle Hintergrund spiegelt sich in den Duftkreationen von Byredo wider, die stets eine Mischung aus Innovation und Tradition verkörpern.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Duftkunst, die Emotionen und Geschichten erzählt",
+            "content": "<p>Ben Gorham, der Gründer von Byredo, ist besonders bekannt für seine Fähigkeit, ungewöhnliche Ingredienzen auf eine harmonische Weise zu kombinieren, was jedes Parfum zu einem Kunstwerk für sich macht. Die Düfte sind nicht nur einfach „gut riechend“, sondern entfalten eine Tiefe und Komplexität, die den Träger in eine ganz eigene Welt entführt. Dabei bleibt Byredo immer seiner Philosophie treu, „ein Gefühl zu wecken und nicht einfach nur zu parfümieren“.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Byredo-Gypsy-Water.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_HhkUWP": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Byredo: Parfums für jede Stimmung und Persönlichkeit",
+            "content": "<p>Die Kollektionen von Byredo bieten eine Vielzahl an Parfums, die für unterschiedliche Stimmungen und Persönlichkeiten stehen. Vom <a href=\"/products/mojave-ghost-eau-de-parfum\" title=\"Mojave Ghost Eau de Parfum\"><strong>Mojave Ghost</strong></a> – einem sanften und eleganten Duft, der an die Weite der Wüste erinnert – bis hin zu <a href=\"/products/gypsy-water-eau-de-parfum\" title=\"Gypsy Water Eau de Parfum\"><strong>Gypsy Water</strong></a>, einem erfrischend natürlichen und gleichzeitig geheimnisvollen Duft, der das Gefühl von Freiheit und Abenteuer vermittelt. Zu den bekanntesten Düften gehört auch Black Saffron, das eine orientalische, würzige und doch zarte Note verströmt, und Blanche, das den Duft von frischer Haut und klassischer Schönheit einfängt.</p><p>Die Flakons selbst spiegeln das minimalistisches und doch elegante Design von Byredo wider. Schlichte, klare Linien und die Verwendung von hochwertigem Glas und minimalistischen Etiketten unterstreichen den Luxus der Marke. Der ikonische Verschluss ist oft mit einer haptischen Komponente versehen, die dem Flakon zusätzlich eine taktile Dimension verleiht.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_HhkUWP"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Byredo-Parfum-Blanche.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Meisterwerke der Parfümkunst",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Byredo-Parfums zeichnen sich durch ihre meisterhafte Komposition aus. Jedes Parfum wird mit einem klaren Konzept und einer tiefen Emotion entwickelt, die den Träger in eine neue Welt entführen. Dabei werden nicht nur traditionelle Duftnoten verwendet, sondern auch ungewöhnliche Akkorde, die durch eine moderne und künstlerische Perspektive die Sinne stimulieren. Die Parfums von Byredo sind dabei stets einzigartig und doch universell in ihrer Wirkung.</p><p>Jedes Parfum ist das Ergebnis einer kreativen Vision und einer tiefen Leidenschaft für Kunst, Kultur und Emotionen. Byredo-Parfums zeichnen sich durch ihre einzigartige Mischung aus modernen, unkonventionellen Noten und klassischen Duftkomponenten aus, die zusammen eine unverwechselbare olfaktorische Erfahrung bieten.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Byredo Handcremes – Luxuriöse Pflege mit einem Hauch von Duft",
+            "content": "<p>Die Handcremes von Byredo sind ein besonders herausragendes Beispiel. Mit einer samtig weichen Textur ziehen sie schnell in die Haut ein, ohne fettige Rückstände zu hinterlassen. Gleichzeitig sorgen sie für langanhaltende Feuchtigkeit und verleihen den Händen den subtilen, langanhaltenden Duft von Byredo. Besonders beliebt sind die Handbalms aus den Düften <a href=\"/products/hand-cream-mojave-ghost\" title=\"Handcreme Mojave Ghost\"><strong>Mojave Ghost</strong></a>, <a href=\"/products/black-saffron\" title=\"Black Saffron Eau de Parfum\"><strong>Black Saffron</strong></a> und <a href=\"/products/blanche-handcream\" title=\"Handcreme Blanche\"><strong>Blanche</strong></a>, die die Haut reparieren, beruhigen und mit einem zarten Duft umhüllen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Byredo-Blanche-Handpflege.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_KiB3hN": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Byredo Körperlotionen – Intensive Pflege mit einem Hauch von Luxus",
+            "content": "<p>Die Körperlotionen und Body Creams von Byredo bieten eine reichhaltigere Pflege für den gesamten Körper. Mit ihrer leichten, schnell einziehenden Textur versorgen sie die Haut intensiv mit Feuchtigkeit und machen sie weich und geschmeidig. Produkte wie die <a href=\"/products/blanche-bodylotion\" title=\"Körperlotion Blanche\"><strong>Blanche Body Lotion</strong></a> und Mojave Ghost Body Cream bieten nicht nur Pflege, sondern auch einen Hauch des jeweiligen Duftes, sodass das Hautgefühl mit dem luxuriösen Parfum harmoniert. Diese Lotionen sind ideal für eine tägliche Pflegeroutine, da sie gleichzeitig die Haut pflegen und einen langanhaltenden Duft hinterlassen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_g9CKDL": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Byredo Duschgels – Sanfte Reinigung mit luxuriösem Duft",
+            "content": "<p>Ein weiteres Highlight im Bereich der Körperpflege sind die Duschgels von Byredo. Diese reinigende Pflegeformel hat nicht nur eine sanfte, hautschonende Wirkung, sondern ist auch mit den markentypischen Düften versehen, die das Duschen zu einem luxuriösen Erlebnis machen. Das Blanche Duschgel, zum Beispiel, reinigt die Haut gründlich und hinterlässt eine zarte Duftnote, die den ganzen Tag anhält. Durch die Kombination aus sanften Reinigungsbestandteilen und der feuchtigkeitsspendenden Wirkung wird die Haut optimal gepflegt, ohne dass sie austrocknet.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Byredo-Gel-Douche.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_Xdj9Q6": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Byredo Haar Mist – Duft und Pflege für Ihr Haar",
+            "content": "<p>Byredos Haar Mist ist ein weiteres exklusives Produkt, das Pflege mit Duft vereint. Mit einer nicht austrocknenden Formel pflegt und schützt der Haar Mist das Haar, während er gleichzeitig einen dezenten, aber langanhaltenden Duft hinterlässt. Es ist die perfekte Ergänzung für eine komplette Duft-Routine, die das Haar umhüllt und verleiht ihm einen natürlichen Glanz. Besonders beliebt ist der Blanche Hair Mist, der das Haar mit der Frische von Blanche umhüllt und ihm gleichzeitig eine leichte, nicht beschwerende Pflege verleiht.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_KiB3hN",
+        "content_g9CKDL",
+        "content_Xdj9Q6"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Byredo-Duschgel.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Luxus für Haut und Haar – Hand- und Körperpflege auf höchstem Niveau",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Byredo ist nicht nur für seine außergewöhnlichen Parfums bekannt, sondern auch für seine hochwertigen Produkte im Bereich Hand- und Körperpflege. Diese erweitern die Philosophie der Marke und bieten eine sinnliche Pflegeerfahrung, die die Haut verwöhnt und gleichzeitig den unverwechselbaren Duft von Byredo verbreitet. Die Produkte für Hand- und Körperpflege sind sorgfältig formuliert, um sowohl ästhetische als auch funktionale Bedürfnisse zu erfüllen – sie kombinieren luxuriöse Texturen mit feuchtigkeitsspendenden und pflegenden Eigenschaften.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_8VVBqT": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Luxuriöse Akzente für Ihr Zuhause",
+            "content": "<p>Die Byredo Kerzen sind ein besonders populäres Produkt und kommen in einer Vielzahl von einzigartigen Duftkompositionen. Jede Kerze hat ihren eigenen Charakter und ist so konzipiert, dass sie den Raum mit einem luxuriösen, langanhaltenden Duft erfüllt. Besonders bekannt ist die Bibliothèque Kerze, die den Duft von Leder, Pflaume und Vanille vereint und eine warme, einladende Atmosphäre schafft. Andere beliebte Kerzen sind Mojave Ghost, das die Weite der Wüste mit holzigen und floralen Noten heraufbeschwört, und Fresia, das einen erfrischend blumigen Duft verströmt.</p><p>Die Raumsprays von Byredo sind ideal, um schnelle und gezielte Duftakzente zu setzen. Sie können jederzeit verwendet werden, um den Raum aufzufrischen oder eine neue Duftnote zu kreieren. Wie bei den Kerzen verwendet Byredo auch hier komplexe Duftkompositionen, die den Raum mit einer tiefgründigen und zugleich eleganten Atmosphäre erfüllen. Das Blanche Raumspray zum Beispiel bringt die Frische von Wäsche und sauberer Haut in Ihr Zuhause und sorgt für eine angenehme, klare Duftnote.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Byredo-Candle.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_H8ALmU": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Byredo Textilparfums – Dezenter Duft für Ihre Stoffe",
+            "content": "<p>Ein weiteres bemerkenswertes Produkt aus dem Bereich der Raumdüfte sind die Textilparfums. Diese wurden entwickelt, um Stoffe wie Vorhänge, Kissen oder Bettwäsche mit einem zarten Hauch von Duft zu umhüllen. Der Mojave Ghost Textilduft etwa verleiht den Textilien die warme, erdige Frische des Mojave-Wüstenwinds, während Gypsy Water für eine klare, waldige Frische sorgt. Textilparfums von Byredo sind die perfekte Möglichkeit, Duft in Ihr Zuhause zu bringen, ohne dabei aufdringlich zu wirken.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_8VVBqT",
+        "content_H8ALmU"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Byredo-Kerze_8c920180-f513-4c8b-98ef-1536c122fd17.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Byredo Raumdüfte – Luxus für Ihr Zuhause",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Raumdüfte von Byredo bieten eine raffinierte Möglichkeit, Atmosphäre zu schaffen, die sowohl beruhigend als auch anregend wirkt. Sie sind die perfekte Erweiterung des Parfumerlebnisses und bieten eine olfaktorische Dimension, die das Zuhause in eine persönliche Wohlfühloase verwandelt. Byredos Raumdüfte umfassen Kerzen, Raumsprays und Textilparfums, die alle mit der gleichen Kunstfertigkeit und Liebe zum Detail entwickelt wurden, die auch die Parfums der Marke auszeichnen. Jede Duftkomposition ist so formuliert, dass sie den Raum auf eine subtile, aber tiefgehende Weise erfüllt. Dabei werden klassische Duftnoten mit modernen, unkonventionellen Akzenten kombiniert, um eine unverwechselbare und vielschichtige Atmosphäre zu schaffen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_FYfpM7": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_py6YzD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Blanche Kollektion – Elegante Frische für Haut und Sinne",
+            "content": "<p>Die Kollektion umfasst nicht nur das ursprüngliche Blanche Eau de Parfum, sondern auch eine Reihe von Körperpflegeprodukten, die das Erlebnis des Dufts auf die Haut und in den Raum erweitern. Zu den beliebtesten Produkten gehören die <a href=\"/products/blanche-bodylotion\" title=\"Körperlotion Blanche\"><strong>Blanche Körperlotion</strong></a>, das Blanche Duschgel, die Handcreme und der Blanche Hair Mist. Diese Produkte sind so formuliert, dass sie die Haut pflegen und gleichzeitig den charakteristischen, klaren Duft von Blanche auf der Haut hinterlassen.</p><p>Der Duft von <a href=\"/products/blanche-eau-de-parfum\" title=\"Blanche Eau de Parfum\"><strong>Blanche Eau de Parfum</strong></a> ist eine perfekte Balance aus minimalistischen und doch komplexen Noten. Es beginnt mit einer spritzigen, fast schäumenden Frische, die von Aldehyden getragen wird, und weicht dann einer weichen, blumigen Herznote aus Rose. Die Basisnoten aus Sandelholz, Moschus und Amber verleihen dem Duft Tiefe und Intimität und sorgen dafür, dass er gleichzeitig frisch und verführerisch bleibt. Blanche ist ein Duft, der sowohl in seiner Präsenz als auch in seiner Intimität überzeugt – ein Parfum, das sich sanft auf der Haut niederlässt und den ganzen Tag über anhält, ohne je aufdringlich zu wirken.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Byredo-Blanche-Absolu-Parfum.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_H9kxrj": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Pflegeroutine mit Eleganz und Duft",
+            "content": "<p>Neben dem Eau de Parfum zeichnet sich die Kollektion durch Produkte aus, die die gleiche Reinheit und Frische widerspiegeln. Die <a href=\"/products/blanche-bodylotion\" title=\"Körperlotion Blanche\"><strong>Blanche Körperlotion</strong></a> pflegt die Haut intensiv und verleiht ihr gleichzeitig eine seidig-weiche Textur, die mit dem zarten Duft von Blanche umhüllt wird. Sie zieht schnell ein und spendet langanhaltende Feuchtigkeit, ohne die Haut fettig oder klebrig zu hinterlassen. Das Blanche Duschgel sorgt für eine sanfte, aber gründliche Reinigung der Haut, während es den Duft des Parfums auf der Haut hinterlässt. Diese Produkte bilden zusammen eine perfekte Pflege-Routine, die den Duft von Blanche immer wieder auf der Haut zum Leben erweckt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Byredo-Blanche-Series.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_py6YzD",
+        "content_H9kxrj"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Byredo-Blanche-Collection.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Byredo Blanche Kollektion",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die <a href=\"/collections/byredo-blanche\" title=\"BYREDO Blanche\"><strong>Blanche Kollektion von Byredo</strong></a> ist eine der ikonischsten Linien der Marke und verkörpert eine Idee von Reinheit, Frische und eleganter Schlichtheit. Inspiriert von der Vorstellung von sauberer, frischer Haut und dem subtilen Duft von frisch gewaschener Wäsche, fängt Blanche die Essenz von unberührter Schönheit und klassischer Eleganz ein. Der Name „Blanche“ selbst, der vom französischen Wort für „weiß“ abgeleitet ist, unterstreicht die klare, minimalistische Ästhetik der Kollektion und verbindet sie mit der Symbolik von Reinheit und Frische.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_DE9bDq": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_m8QQLk": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Ein Duft voller Kontraste und Eleganz",
+            "content": "<p>Der Duft beginnt mit einer berauschenden Kopfnote aus rosa Pfeffer, die dem Parfum eine scharfe, spritzige Frische verleiht. Diese lebendige Eröffnung wird durch die süßen, fruchtigen Noten von Bergamot und Neroli ergänzt, die dem Duft eine gewisse Leichtigkeit und Frische verleihen. Doch schnell tritt die Wärme der blumigen Herznote hervor, die mit Orangenblüte und Tuberose ein intensives, fast exotisches Aroma entfaltet, das gleichzeitig anziehend und geheimnisvoll wirkt.</p><p>In der Basis zeigt sich die wahre Tiefe von <a href=\"/products/rouge-chaotique\" title=\"Rouge Chaotique\"><strong>Rouge Chaotique</strong></a>. Hier kommen Vanille und Patschuli zum Tragen, die den Duft mit einer warmen, süßen und erdigen Note abrunden. Der Safran verleiht dem Parfum eine würzige Dimension, während Zedernholz und Moschus ihm Struktur und Komplexität verleihen. Diese Basisnoten schaffen eine perfekte Balance zwischen der Süße der floralen und fruchtigen Noten und der erdigen, holzigen Tiefe, die Rouge Chaotique zu einem kraftvollen und dennoch eleganten Duft macht.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Byredo-Rouge.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_eTBT7i": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Rouge Chaotique – Leidenschaft in perfekter Balance",
+            "content": "<p>Was <a href=\"/products/rouge-chaotique\" title=\"Rouge Chaotique\"><strong>Rouge Chaotique</strong></a> besonders auszeichnet, ist seine Fähigkeit, Leidenschaft und Chaos in einer ausgewogenen Komposition zu vereinen. Der Duft besitzt eine gewisse Unberechenbarkeit, die zu seinem „chaotischen“ Charakter beiträgt, aber diese scheinbare Unordnung wird durch die sorgfältige Balance der verwendeten Ingredienzien gezähmt. Der Duft entfaltet sich im Laufe des Tages und wird intensiver und komplexer, ohne jedoch an Eleganz zu verlieren.</p><p>Das Rouge Chaotique Parfum ist für all diejenigen, die eine tiefere emotionale Verbindung zu ihren Düften suchen und sich von der Masse abheben wollen. Es ist ein Duft, der Selbstbewusstsein, Kraft und Freiheit ausstrahlt, ohne dabei an Raffinesse zu verlieren. Die Kombination aus gewagten und eleganten Noten macht ihn zu einer perfekten Wahl für besondere Anlässe oder für diejenigen, die sich täglich von einem intensiven, faszinierenden Duft umhüllen möchten.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Byredo-Rouge-Chaotique-Pafum.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_m8QQLk",
+        "content_eTBT7i"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Byredo-Rouge-Chaotique.jpg",
+        "preload_image": true,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Rouge Chaotique von Byredo – Leidenschaft und Eleganz in einem Duft",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Das <a href=\"/products/rouge-chaotique\" title=\"Rouge Chaotique\"><strong>Rouge Chaotique Parfum</strong></a> von Byredo ist ein aufregender, leidenschaftlicher Duft, der eine gewagte und zugleich elegante Duftreise bietet. Es ist der Inbegriff eines modernen, sinnlichen Parfums, das sowohl Wildheit als auch Raffinesse ausstrahlt. Mit seiner intensiven, komplexen Komposition spricht Rouge Chaotique die tiefen, leidenschaftlichen Seiten der Persönlichkeit an und ist ein Duft für Menschen, die nicht davor zurückschrecken, sich auszudrücken und eine kraftvolle Präsenz zu hinterlassen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_AgCCHM": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_nnxMT8": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Meisterhafte Duftakkorde – Von Sandelholz bis Safran",
+            "content": "<p>Zu den häufig verwendeten Inhaltsstoffen gehören Sandelholz, Moschus, Ambra und Rosen, aber auch Osmanthus, Szechuanpfeffer und Safran. Diese Ingredienzen verbinden sich zu unverwechselbaren Akkorden, die den Duft sowohl sinnlich als auch komplex machen. In vielen Parfums von Byredo kommen auch Aldehyde zum Einsatz, die eine frische, fast sprudelnde Wirkung erzeugen, während tiefere, erdige Noten wie Leder, Zedernholz oder Patchouli dem Duft eine reiche, beruhigende Basis verleihen.</p><p>Ein weiteres Merkmal der Byredo-Düfte ist die Minimalität. Oftmals reduziert die Marke ihre Parfums auf wenige, aber äußerst wirkungsvolle Duftnoten, die in einer klaren und präzisen Struktur miteinander harmonieren. Diese minimalistische Herangehensweise sorgt dafür, dass Byredos Parfums eine raffinierte Eleganz ausstrahlen, die niemals überladen oder zu süß wirkt. Ein hervorragendes Beispiel für diese Philosophie ist das <a href=\"/products/gypsy-water-eau-de-parfum\" title=\"Gypsy Water Eau de Parfum\"><strong>Gypsy Water Eau de Parfum</strong></a>, das mit einer frischen, klaren Mischung aus Bergamot, Zitrone, Pfeffer, Wacholderbeeren und Sandelholz spielt und dabei eine kühle, leicht erdige Atmosphäre erzeugt.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_VL8qEm": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Düfte, die visuelle Erinnerungen wecken",
+            "content": "<p>Darüber hinaus lässt sich in vielen der Parfums von Byredo eine starke visuelle Komponente erkennen. Ben Gorham selbst ist ein Künstler, und seine Düfte spiegeln oft visuelle Eindrücke oder Erinnerungen wider. Zum Beispiel basiert der Duft Mojave Ghost auf den Erinnerungen an die Mojave-Wüste, und sein Duft vermittelt die Weite und den Frieden dieses Landschaftsbildes mit floralen und holzigen Noten. Ebenso hat das Parfum Blanche die klare, frische Atmosphäre von sauberer Haut und weißer Wäsche als Konzept, was sich in der Kombination aus Aldehyden und Rose widerspiegelt.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_nnxMT8",
+        "content_VL8qEm"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Byredo-Mojave-Ghost.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Ungewöhnliche Inhaltsstoffe und ihre Geschichten",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Ben Gorham, der Gründer der Marke, betont stets, dass die Parfums eine „Geschichte“ erzählen sollen – sie sind also nicht nur ein Duft, sondern ein Mittel zur Vermittlung von Eindrücken, Erinnerungen und Gefühlen. Die Marke verwendet für ihre Düfte eine Mischung aus klassischen Parfümerie-Inhaltsstoffen sowie ungewöhnlichen, oftmals seltenen Zutaten, die die Kompositionen mit Tiefe und Originalität bereichern. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_m3Lwyg",
+    "image_with_text_FYfpM7",
+    "image_with_text_DE9bDq",
+    "image_with_text_AgCCHM"
+  ]
+}

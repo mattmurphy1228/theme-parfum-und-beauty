@@ -1,0 +1,48 @@
+<link
+  rel="stylesheet"
+  href="{{ 'price.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% assign compare_at_price = product.selected_or_first_available_variant.compare_at_price %}
+{% assign price = product.selected_or_first_available_variant.price %}
+
+<div class="product-info__price-info">
+  {% if compare_at_price > price %}
+    {% assign percentage = price | times: 1.0 | divided_by: compare_at_price | times: 100 | floor %}
+    <div class="product-info__price-wrapper">
+      <h3 class="product-info__price text-maroon">
+        {{ price | money_without_trailing_zeros }}
+      </h3>
+      <span class="product-info__compare-at-price">
+        {{- compare_at_price | money_without_trailing_zeros -}}
+      </span>
+      <span class="product-price__percentage-banner"> -{{ 100 | minus: percentage }}% </span>
+    </div>
+  {% else %}
+    <h3 class="product-info__price">{{ price | money_without_trailing_zeros }} *</h3>
+  {% endif %}
+
+  {% assign country_code = localization.country.iso_code %}
+  {% assign eu_countries = "AT,BE,BG,HR,CY,CZ,DK,EE,FI,FR,DE,GR,HU,IE,IT,LV,LT,LU,MT,NL,PL,PT,RO,SK,SI,ES,SE" | split: "," %}
+  {% assign is_eu = false %}
+  {% for eu_country in eu_countries %}
+    {% if eu_country == country_code %}
+      {% assign is_eu = true %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+
+  {% if product.tags contains '0% Steuern' %}
+    <span class="body-light text-black">{{ 'products.product.taxes_0' | t }}</span>
+  {% elsif product.tags contains '7% Steuern' %}
+    <span class="body-light text-black">{{ 'products.product.taxes_7' | t }}</span>
+  {% elsif country_code == 'DE' %}
+    <span class="body-light text-black">{{ 'products.product.taxes_19' | t }}</span>
+  {% elsif is_eu %}
+    <span class="body-light text-black">{{ 'products.product.taxes_eu' | t }}</span>
+  {% else %}
+    <span class="body-light text-black">{{ 'products.product.taxes_non_eu' | t }}</span>
+  {% endif %}
+</div>

@@ -1,0 +1,33 @@
+.badge {
+  padding: 4px 8px;
+  justify-content: center;
+  align-items: center;
+  display: inline-flex;
+  font-family: "Avenir";
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+.badge--white {
+  background-color: white;
+  color: black;
+}
+
+.badge--grey {
+  background-color: var(--Light-grey, #f7f7f7);
+  color: black;
+}
+
+.badge--black {
+  background-color: black;
+  color: white;
+}
+
+@media screen and (min-width: 1024px) {
+  .badge {
+    font-size: 10px;
+  }
+}

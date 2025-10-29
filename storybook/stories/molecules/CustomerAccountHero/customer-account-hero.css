@@ -1,0 +1,40 @@
+.customer-account-hero {
+  width: 100%;
+  position: relative;
+}
+
+.customer-account-hero__image {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: -2;
+}
+
+.customer-account-hero::after {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: -1;
+}
+
+.customer-account-hero__content {
+  padding-block: 12px;
+  padding-inline: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .customer-account-hero__content {
+    padding-block: 48px;
+    padding-inline: 20px;
+  }
+}

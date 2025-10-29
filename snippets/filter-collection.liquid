@@ -1,0 +1,59 @@
+<link
+  rel="stylesheet"
+  href="{{ 'filter-collection.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'accordion-item.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'filter-item.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'filter-search.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% comment %}
+  filters
+{% endcomment %}
+
+<filter-collection class="filter-collection">
+  <button class="button button--outline-black button--small filter-collection__clear-desktop js-filter-delete-desktop js-filter-collection__delete hidden">
+    {{ 'products.facets.clear' | t }}
+  </button>
+  <header class="filter-collection__header">
+    <h2 class="h1 text-black">{{ 'products.facets.filter_button' | t }}</h2>
+    <button class="filter-collection__back js-filter-collection__close">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+        <path d="M18.8388 18.8388L1.16113 1.16113" stroke="black" stroke-width="2" stroke-linecap="round"></path>
+        <path d="M1.1612 18.8388L18.8389 1.16113" stroke="black" stroke-width="2" stroke-linecap="round"></path>
+      </svg>
+    </button>
+  </header>
+
+  {% for filter in filters %}
+    {% render 'filter-item', filter: filter, radio: radio %}
+  {% endfor %}
+
+  <div class="filter-collection__button-group">
+    <button class="button button--outline-black button--small js-filter-collection__delete">
+      {{ 'products.facets.clear' | t }}
+    </button>
+    <button class="button button--black button--small js-filter-collection__close">
+      {{ 'products.facets.apply' | t }}
+    </button>
+  </div>
+</filter-collection>

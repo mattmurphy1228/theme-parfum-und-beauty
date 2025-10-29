@@ -1,0 +1,15 @@
+<link
+  rel="stylesheet"
+  href="{{ 'opening-times.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<div class="opening-times-layout">
+  <span class="body-medium">{{ 'sections.store-info.opening_times' | t }}</span>
+  {% for opening in shop.metaobjects.offnungszeiten.offnungszeiten.offnungszeiten.value %}
+    <span class="body-light"
+      ><span class="body-medium opening-times-layout--span-margin">{{ opening.tag }}</span>{{ opening.uhrzeit -}}
+    </span>
+  {% endfor %}
+</div>

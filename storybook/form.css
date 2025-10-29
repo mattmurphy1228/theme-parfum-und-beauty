@@ -1,0 +1,22 @@
+.default-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.default-text-input {
+  padding: 16px;
+  outline: 1px solid var(--Dark-grey, #878787);
+}
+
+.default-text-input:focus-visible {
+  outline: 1px solid black;
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.form__password-holder {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

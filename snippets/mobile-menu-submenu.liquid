@@ -1,0 +1,43 @@
+<link
+  rel="stylesheet"
+  href="{{ 'mobile-menu-child.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% comment %}
+  parent
+   menu (link)
+{% endcomment %}
+{% assign collection = collections[menu.object.handle] %}
+<nav>
+  <div class="mobile-menu-nav mobile-menu-submenu mobile-menu-child--hide js-mobile-menu-parent js-mobile-menu-{{ menu.handle }}">
+    <button class="mobile-menu-child-top js-close-mobile-submenu js-closer-to-{{ parent }}">
+      <div class="mobile-menu-child-back">
+        <picture>{% render 'icon-arrow-back' %}</picture>
+      </div>
+      {%- if collection.featured_image != blank %}
+        <picture class="mobile-menu-child-image">
+          {{- collection.featured_image | image_url: width: 50 | image_tag: class: 'cover' -}}
+        </picture>
+      {% endif -%}
+      <span class="body-black text-black">{{ menu.title }}</span>
+    </button>
+    <div class="mobile-menu-nav__menus">
+      <a href="{{ menu.url }}" class="mobile-menu-child-parent-link">
+        <span class="body-medium text-black text--uppercase text--underline">
+          {{- 'misc.alle' | t }}
+          {{ menu.title -}}
+        </span>
+      </a>
+      {% for link in menu.links %}
+        {% render 'mobile-menu-item', link: link %}
+      {% endfor %}
+    </div>
+  </div>
+  {% for link in menu.links %}
+    {% if link.levels != 0 %}
+      {% render 'mobile-menu-submenu', menu: link, parent: menu.handle %}
+    {% endif %}
+  {% endfor %}
+</nav>

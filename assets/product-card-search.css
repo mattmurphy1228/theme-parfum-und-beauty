@@ -1,0 +1,15 @@
+.product-card-search {
+  display: flex;
+  gap: 16px;
+}
+
+.product-card-search__image {
+  height: 48px;
+  width: 48px;
+  flex-shrink: 0;
+}
+
+.product-card-search__info {
+  display: flex;
+  flex-direction: column;
+}

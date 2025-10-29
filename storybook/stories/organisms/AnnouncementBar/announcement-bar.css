@@ -1,0 +1,30 @@
+.announcement-bar {
+  background: var(--Neutrals-Black, #000);
+  text-align: center;
+  width: 100%;
+}
+
+.mobile-announcement-bar {
+  padding: 8px 24px;
+}
+
+.desktop-announcement-bar {
+  display: none;
+}
+
+@media screen and (min-width: 1024px) {
+  .mobile-announcement-bar {
+    display: none;
+  }
+
+  .announcement-bar {
+    display: inline-flex;
+    padding: 8px 20px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .desktop-announcement-bar {
+    display: block;
+  }
+}

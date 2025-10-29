@@ -1,0 +1,51 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "magazine_hero": {
+      "type": "magazine-hero",
+      "settings": {
+        "heading": "Das DPAB Magazin",
+        "tagline": "düfte. pflege. leben. luxus"
+      }
+    },
+    "blog_hero_HbzVX8": {
+      "type": "blog-hero",
+      "settings": {}
+    },
+    "default_article_display_YhDf3M": {
+      "type": "default-article-display",
+      "disabled": true,
+      "settings": {}
+    },
+    "questions_TYKqM8": {
+      "type": "questions",
+      "settings": {}
+    },
+    "product_slider_GXWxAx": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "selfcare-winter-retreat",
+        "take_collection_data": false,
+        "heading": "Starten Sie voller Energie ins neue Jahr",
+        "upper_heading": "Unsere Auswahl",
+        "description": "<p>Mit unserer <strong>Selfcare Winter-Retreat Kollektion</strong> unterstützen Sie Körper und Geist auf ideale Weise. Gönnen Sie sich das Gefühl von Wärme, Pflege und Ruhe – für einen gesunden, kraftvollen Start ins Jahr 2025.</p>"
+      }
+    }
+  },
+  "order": [
+    "magazine_hero",
+    "blog_hero_HbzVX8",
+    "default_article_display_YhDf3M",
+    "questions_TYKqM8",
+    "product_slider_GXWxAx"
+  ]
+}

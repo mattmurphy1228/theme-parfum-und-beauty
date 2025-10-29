@@ -1,0 +1,184 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Juliette_has_a_gun_Markenportrait.jpg",
+        "preload_image": true,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Juliette has a gun",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<h4>Shakespeares Klassiker neu interpretiert: Luxusparfums von Juliette has a gun</h4><h4><strong><br/></strong></h4><p><em><strong>„Perfection is boring“ </strong></em>lautet das Motto der Nischenmarke für freche und elegante Luxusparfums von Juliette has a gun.<br/>Und um dem alle Ehre zu machen, erstrahlen Sie in allen Facetten:<br/><strong>Weiblich, sinnlich, elegant, kraftvoll, unabhängig, provokativ, verrucht, anschmiegsam und doch so flüchtig fließend wie ein seidenes Abendkleid</strong>… Das ist die olfaktorische Neuinterpretation von Shakespeares Juliette des 21. Jahrhunderts. Aber Obacht, sie trägt eine Waffe!<br/></p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/juliette-has-a-gun",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+          "juliette-has-a-gun-not-a-perfume",
+          "juliette-has-a-gun-liquid-illusion",
+          "juliette-has-a-gun-mmm",
+          "juliette-has-a-gun-sunny-side-up",
+          "juliette-has-a-gun-into-the-void",
+          "pear-inc"
+        ],
+        "collection": "juliette-has-a-gun",
+        "take_collection_data": false,
+        "heading": "Juliette has a gun",
+        "upper_heading": "Wir verraten Ihnen gerne, welche Geheimwaffe Juliette zu dieser umwerfenden Frau macht:",
+        "description": "<p>Es ist der Duft der Verführung – oder auch: die einzigartigen Nischendüfte von Juliette has a gun.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Und genauso grenzenlos in ihren Entfaltungsmöglichkeiten sollen sich alle Frauen fühlen. <strong>Die Intention der Marke ist es, mit ihren Parfums allen Frauen eine olfaktorische Geheimwaffe in die Hand zu geben, die ihnen den Mut zur Unabhängigkeit und Freiheit verleiht</strong>. Sie steht aber auch für eine romantische Komponente: den Mut und das Vertrauen aufzubringen, eine neue Liebe zuzulassen, die eigene Weiblichkeit zu entfalten, ohne sie als Schwäche eingestehen zu müssen.</p><p>Romano Ricci, der Mitbegründer von Nose Paris und Gründer von Juliette has a gun läutet 2006 vor diesem Hintergrund eine neue Duft-Ära für Frauen ein. Seine Liebe zu Parfum hat er von seinem Großvater Robert Ricci, der das Unternehmen seiner berühmten Mutter Nina Ricci, einer erfolgreichen Modedesignerin, weiterführte und die Düfte für die Marke kreierte. Einer seiner bekanntesten Düfte ist „L’air du temps“. Seit seiner Kindheit von Kreativität und Schönheit umgeben, lernte und arbeitete Romano Ricci mit den größten Parfümeuren, darunter Francis Kurkdjian, und verarbeitet nun seine Leidenschaft im kreativen Schaffen und dem Entwickeln immer wieder neuer Damenparfums für unabhängige Frauen.</p><p>Er ist nicht nur das Gesicht der Marke, sondern <strong>kreiert die Düfte und die Designs seiner Parfums persönlich und das mit viel Leidenschaft</strong>. 2011 wurde er bei den ‚Les Parfums 2011‘ (FiFi Awards) aufgrund seiner großartigen Parfumkunstwerke von der French Fragrance Foundation mit dem „Special Prize of the Board“ ausgezeichnet. Er hat seine eindrucksvollen Nischenparfums für Damen zu dem gemacht, was sie heute sind: <strong>Sinnbilder für Stil und Originalität mit einem Hauch Provokation</strong>. Mit seiner Marke zelebriert er die Vielfalt der Frauen und appelliert an jede Einzelne, stolz auf ihr einzigartiges Wesen zu sein.</p><p>Inzwischen umfasst seine klassische Kollektion <strong>18 kultige Damendüfte</strong>, die jeweils ein olfaktorisches Porträt darstellen. An ihrer Seite stehen <strong>7 weitere Düfte der Luxury Collection</strong>, die jeweils eine der vielen Facetten von Juliettes Persönlichkeit wiedergeben: feurig, rachsüchtig, rebellisch, immateriell, androgyn und kavalierhaft.</p><p>Die Lust an der Kreation von schönen Düften ist für Romano Ricci der wesentliche Fokus, der all seine Parfums prägt. Ein <strong>hoher Parfumölgehalt</strong> und nur die <strong>erlesensten Inhaltsstoffe von höchster Qualität</strong> werden zu den edlen Eau de Parfums von Juliette has a gun mit dem gewissen Extra an Spritzigkeit verarbeitet.</p><p>Der außergewöhnliche <strong>Facettenreichtum</strong> der Damendüfte spornt Frauen an, das Maximum aus sich und ihrem Leben herauszuholen. Mit Juliette has a gun tragen Sie jederzeit Ihre Geheimwaffe und können die starke und selbstbestimmte Frau sein, von der uns schon Shakespeare erzählte. <strong>Inspiriert von den Facetten außergewöhnlicher Frauen, geschaffen für einzigartige Frauen wie Sie. Entdecken Sie jetzt Ihren Nischenduft von Juliette has a gun bei DASPARFUM & Beauty und kaufen Sie ihn ganz einfach online.</strong></p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Juliette_has_a_gun_Inhaltsstoffe.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "MARKENPORTRAIT",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>Von der klassischen zur Luxury Collection: Romano Ricci kreiert Parfums mit Power<br/><br/></h4><p>Eine Neuerfindung von Shakespeares Julia ist die Hauptfigur von Juliette has a gun – der Parfummarke für echte Powerfrauen. <strong>Die metaphorische Waffe steht hier als Sinnbild für den Duft als „Waffe der Verführung“</strong>. Die Marke setzt ihrer Protagonistin dabei keine Grenzen: von New York City nach Paris, Moskau und sogar Sidney … Die exklusiven Parfums von Juliette has a gun erobern die Welt.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "CETALOX",
+            "content": "<p><em>„Lerne die Regeln wie ein Profi, damit du sie wie ein Künstler brechen kannst“</em>, zitiert Romano Ricci einen Unbekannten. Dieses eindrucksvolle Zitat nimmt er sich als Vorbild für seine Parfumkreationen und bricht mit seiner „Not a Collection“ die Regeln der Parfumkunst. <strong>Statt einem vielschichtigen Aufbau in Kopf-, Herz – und Basisnote setzt er allein einen Inhaltsstoff an alle Positionen</strong>. Doch mehr zu dieser Geheimzutat:</p><p>Cetalox ist auch unter seinem geläufigeren Namen Ambrox oder <strong>Ambroxan</strong> bekannt, einem synthetischen Ersatzstoff für Ambra. Mit dem natürlich holzigen, luftigen und etwas nach Moschus und Amber geprägten Duft wird Ambroxan gerne als Basisnote in Parfums verwendet, da der Duft <strong>besonders langanhaltend, sanft und unaufdringlich</strong> ist. Meistens dient er als chemisches Stimulanzmittel, das die anderen Inhaltsstoffe betont, hervorhebt und sich entwickeln lässt. <strong>Doch was soll Cetalox betonen, wenn es keinen weiteren Inhaltsstoff gibt?</strong></p><p>„Not a Perfume“ sowie die intensivere Variante „Not a perfume Superdose“, die „Not a hand cream“ oder das „Not a hair and body mist“ sind <strong>höchst intime und persönliche Produkte für Jeden</strong>, der sie benutzt. Die Hauptnote wird nämlich aus dem <strong>Körpergeruch</strong> der Person gebildet, die das Parfum trägt. Romanco Ricci macht mit seinem Molekülduft uns zur Hauptfigur des Parfums, das unseren ganz persönlichen Duft hinaus in die Welt trägt.</p><p>Cetalox ist in seiner Reinform kristallisiert und bedarf eines Lösungsmittels, um flüssig zu werden. Ethanol ist die Lösung. Diese Kombination lässt sich oft in Waschmitteln antreffen, aufgrund des sauberen und reinen Geruchs. Absolut sauber ist nicht nur der Duft von „Not a perfume“. Die Zusammensetzung aus nur einem Inhaltsstoff macht die Formulierung <strong>hypoallergen</strong> und selbst für Menschen, die sonst Probleme mit Parfums haben, verträglich. Die Einfachheit des Duftes ist das, was ihn so besonders und komplex macht.</p><p>Romano Ricci kam 2010 auf die Idee „Not a perfume“ zu kreieren und mischte dafür alle seine Lieblingsbasen zusammen, um ihnen Kopf-, Herz- und Basisnote zu überlassen. Der Duft sollte <strong>minimalistisch, elegant und rein</strong> sein. Aufgrund der synthetischen Beschaffenheit hält Cetalox viel länger als das natürliche Ambra und das Wechselseitige eines vielschichtigen Parfums geht mit den verschiedenen Facetten des Wirkstoffes auch nicht verloren.</p><p>Genießen Sie den Duft <strong>Not a perfume von Juliette has a gun</strong> auch als leichtes <strong>Hair and Body Mist</strong> (Not a hair and body mist<span style=\"text-decoration:underline\">)</span> oder als pflegende <strong>Hand Cream</strong> (Not a hand cream). <strong>Kaufen Sie Not a perfume in allen Formen online bei DASPARFUM & Beauty</strong>.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Juliette_has_a_gun_Ersatz_Inhaltsstoffe_Not_a_perfume.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "INHALTSSTOFFE & VERARBEITUNG",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>Juliette has a gun’s „Not a perfume“ – das Parfum mit nur EINEM Inhaltsstoff<br/></h4><p><br/>Die ikonische Kollektion von Juliette has a gun <strong>„Not a Collection“ </strong>ist etwas ganz Besonderes: vollkommener Verzicht auf Sulfate, Parabene, künstliche Farbstoffe, Phthalate und eigentlich auch alles andere … Dafür aber eine Komponente X – wofür diese steht?</p><p></p><p>Wir sagen es Ihnen:</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<ul><li><a href=\"https://www.dasparfum-beauty.de/juliette-has-a-gun-another-oud_183_1157\" title=\"Another Oud von Juliette has a gun\"><span style=\"text-decoration:underline\"><strong>Another Oud</strong></span></a>: Betörend, geheimnisvoll, unwiderstehlich. Anouther Oud eignet sich mit seinen intensiven Noten ideal für den umwerfenden Auftritt am Abend.</li><li><a href=\"https://www.dasparfum-beauty.de/juliette-has-a-gun-anyway_169_1121\" title=\"Anyway von Juliette has a gun\"><span style=\"text-decoration:underline\"><strong>Anyway</strong></span></a>: Weniger ist mehr zeigt Anyway und ist dank seiner Leichtigkeit perfekt für den Alltag oder auch einen sonnigen Tag am Strand.</li><li><a href=\"https://www.dasparfum-beauty.de/juliette-has-a-gun-citizen-queen_176_1140\" title=\"Citizen Queen von Juliette has a gun\"><span style=\"text-decoration:underline\"><strong>Citizen Queen</strong></span></a>: Glamourös, elegant, mutig & bestimmt – das ist die Citizen Queen mit dem Selbstbewusstsein zum Köpfeverdrehen.</li><li><a href=\"https://www.dasparfum-beauty.de/juliette-has-a-gun-lady-vengeance_181_1155\" title=\"Lady Vengeance von Juliette has a gun\"><span style=\"text-decoration:underline\"><strong>Lady Vengeance</strong></span></a>: Verführung pur! Leidenschaftlich, fatal, sinnlich und absolut weiblich ist das der Duft für einen romantischen Abend mit Ihrem Liebsten.</li><li><a href=\"https://www.dasparfum-beauty.de/parfums/juliette-has-a-gun-musc-invisible_1722_3575\" title=\"Musc Invisible von Juliette has a gun\"><span style=\"text-decoration:underline\"><strong>Musc Invisible</strong></span></a>: Weich wie Watte, umhüllend, bequem und unkompliziert. Der Duft von Musc Invisible passt zur Leichtigkeit des Lebens: hier ein verträumter Spaziergang in der Sonne, dort ein leckerer Eisbecher im Café.</li><li><a href=\"https://www.dasparfum-beauty.de/parfums/juliette-has-a-gun-vanilla-vibes_1475_3256\" title=\"Vanilla Vibes von Juliette has a gun\"><span style=\"text-decoration:underline\"><strong>Vanilla Vibes</strong></span></a>: Frisch und warm spricht dieser Duft alle Freigeister und Abenteurer an. Lebensfreude und Ungezwungenheit machen diesen Duft zum idealen Begleiter für aufregende Urlaube, Festivals und neue Begegnungen.</li><li><strong>Romantina</strong>: Leicht, romantisch, blumig. Die gewisse Unbekümmertheit für das erste Date, die Vorfreude weckt und romantische Fantasien entspringen lässt.</li></ul><p>Viele weitere atemberaubende Eau de Parfums finden Sie auf der Markenseite von <a href=\"https://www.dasparfum-beauty.de/marken/juliette-has-a-gun\" title=\"Juliette has a gun\"><span style=\"text-decoration:underline\">Juliette has a gun</span></a> …</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Juliette_has_a_gun_Anwendung.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "ANWENDUNG",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>Verführung, Empowerment, Romantik: die vielen Anwendungsmöglichkeiten von Juliette has a gun</h4><h4><br/></h4><p>Parfum ist in den Augen Romano Riccis eine Art und Weise, sich äußerlich zu definieren. Und das vermitteln seine Parfums. Jeder einzelne Duft steht für eine Facette der Persönlichkeit Juliettes. Wie er an die Kreation seiner Parfums herangeht? Um eine bestimmte Persönlichkeit in einem Duft einzufangen, stellt sich der Parfümeur die gesamte Person vor. Angefangen von ihrem Stil, den Farben, die sie trägt, ihrem Make-up und ihrer Frisur, ihrem Lächeln und ihrem Charakter. All diese Komponenten lässt Romani Ricci in seine Parfums miteinfließen.</p><p></p><p>Also tragen Sie, was gerade zu Ihrer Lebenssituation passt:</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_jM999U": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Juliette_has_a_gun_Pressestimmen.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "PRESSESTIMMEN",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>THE PERFUME SOCIETY</strong><em><br/>\"Romano Ricci has perfume in his DNA. His great-grandmother was the legendary couturier Nina Ricci and his grandfather Robert was creator of the equally iconic L’Air du Temps.“</em><br/><a href=\"https://perfumesociety.org/perfume-house/juliette-has-a-gun/\" title=\"https://perfumesociety.org/perfume-house/juliette-has-a-gun/\">Zur Rezension</a><br/><strong><br/>YBPN</strong><br/><em>„Juliette has a gun ist ein modernes Parfumlabel, das es in sich hat. Selbstbewusst und extravagant, explosiv und sinnlich – Firmengründer Romano Ricci kreiert einzigartige Parfums für eine neue Frauengeneration, die Eleganz mit einer modernen Selbstverständlichkeit nach außen tragen. Unverwechselbare Düfte, die im Gedächtnis bleiben und mit Leichtigkeit betören. Frauenpower à la Juliette has a gun.“</em><br/><a href=\"https://www.ybpn.de/parfum/lippenbekenntnis-lipstick-fever-juliette-has-a-gun/\" title=\"https://www.ybpn.de/parfum/lippenbekenntnis-lipstick-fever-juliette-has-a-gun/\">Zur Rezension</a><br/><br/><strong>YBPN</strong><br/><em>„Juliette has a gun „Not a Perfume“ zählt seit der Lancierung in 2010 zu den Bestsellern der französischen Nischenmarke. Dabei besteht das Eau de Parfum nur aus einem einzigen Inhaltsstoff: Cetalox.“</em><br/><a href=\"https://www.ybpn.de/parfum/juliette-has-a-gun-not-a-perfume-superdose/\" title=\"https://www.ybpn.de/parfum/juliette-has-a-gun-not-a-perfume-superdose/\">Zur Rezension</a></p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_jM999U"
+  ]
+}

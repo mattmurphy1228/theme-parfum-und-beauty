@@ -1,0 +1,44 @@
+<link
+  rel="preload"
+  href="{{ 'cart-product.css' | asset_url }}"
+  as="style"
+  onload="this.onload = null; this.rel = 'stylesheet' ; "
+>
+
+{% comment %}
+  line_item
+{% endcomment %}
+
+<article class="cart-product" data-product-id="{{ line_item.product.id }}">
+  <a href="{{ line_item.product.url }}" class="cart-product__image">
+    {{- line_item.image | image_url: width: 400 | image_tag: class: 'contain' -}}
+  </a>
+  <div class="cart-product__content">
+    <span class="body-black text-black text--uppercase">{{ line_item.vendor }}</span
+    ><span class="body-light text-black">{{ line_item.product.title }}</span>
+    {% if line_item.product.has_only_default_variant %}
+    {% else %}
+      <span class="body-light text-black">{{ line_item.variant.title }}</span>
+    {% endif %}
+    <div class="cart-product__quantityWdelete">
+      {% render 'quantity-selector', line_item: line_item %}
+      <remove-line-item class="cart-product__delete--mobile">
+        <button data-line-item="{{ line_item.key }}">
+          {% render 'icon-delete' %}
+        </button>
+      </remove-line-item>
+    </div>
+    <span class="body-black text-black cart-product--mobile">
+      {{- line_item.final_line_price | money_without_trailing_zeros -}}
+    </span>
+  </div>
+  <div class="cart-product__right">
+    <remove-line-item class="cart-product__delete--desktop">
+      <button data-line-item="{{ line_item.key }}">
+        {% render 'icon-delete' %}
+      </button>
+    </remove-line-item>
+
+    <span class="body-black text-black">{{- line_item.final_line_price | money_without_trailing_zeros -}}</span>
+  </div>
+</article>

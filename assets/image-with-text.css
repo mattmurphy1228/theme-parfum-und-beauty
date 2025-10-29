@@ -1,0 +1,135 @@
+.image-with-text-parent {
+  background-color: var(--iwt-background-color);
+  display: flex;
+  flex-direction: column;
+}
+
+.image-with-text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-block: 24px;
+  width: 100%;
+}
+
+.image-with-text__image {
+  width: 100%;
+  aspect-ratio: 3/2;
+}
+
+.image-with-text__text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-inline: 24px;
+}
+
+.image-with-text__text--align-start {
+  align-self: flex-start;
+}
+
+.image-with-text__hidden-content {
+  max-width: 1040px;
+  padding-inline: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: relative;
+  max-height: 0;
+  overflow: hidden;
+  transition: 1s ease-in-out max-height;
+  margin: 0 auto;
+  margin-bottom: 24px;
+  align-items: flex-start;
+}
+
+.image-with-text__text--center {
+  text-align: center;
+  align-items: center;
+}
+
+.image-with-text__no-padding-top {
+  padding-top: 0;
+}
+
+.image-with-text__no-padding-bottom {
+  padding-bottom: 0;
+}
+
+@media screen and (min-width: 1024px) {
+  .image-with-text > * {
+    flex: 1;
+  }
+  .image-with-text-parent {
+    gap: 32px;
+  }
+
+  .image-with-text__text--align-start {
+    align-self: unset;
+  }
+
+  .image-with-text {
+    flex-direction: row;
+    gap: 64px;
+    padding-block: 48px;
+    align-items: center;
+    padding-inline: 20px;
+  }
+
+  .image-with-text__image {
+    height: 400px;
+    flex-basis: 0;
+    flex-grow: 1;
+  }
+
+  .image-with-text__image--right {
+    order: 1;
+  }
+
+  .image-with-text__text {
+    flex-basis: 0;
+    flex-grow: 1;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0;
+  }
+
+  .image-with-text__text--right {
+    text-align: right;
+    align-items: flex-end;
+  }
+
+  .image-with-text__text--center {
+    text-align: center;
+    align-items: center;
+  }
+
+  .image-with-text--remove_padding--desktop {
+    padding-block: 0;
+  }
+
+  .image-with-text__image--portrait {
+    height: 500px;
+    width: 33%;
+    flex-basis: unset;
+    flex-grow: unset;
+  }
+
+  .image-with-text__text--wider {
+    flex-basis: 0;
+    flex-grow: 1;
+  }
+
+  .image-with-text__hidden-content {
+    padding-inline: 20px;
+    margin-bottom: 48px;
+  }
+
+  .image-with-text__no-padding-top {
+    padding-top: 0;
+  }
+
+  .image-with-text__no-padding-bottom {
+    padding-bottom: 0;
+  }
+}

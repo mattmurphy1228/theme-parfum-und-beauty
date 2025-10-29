@@ -1,0 +1,172 @@
+{% assign set_desktop = false %}
+{% assign set_mobile = false %}
+{% if search.performed %}
+  <div class="collection-display__header">
+    <span class="body-light text-black collection-display__amount">{{ search.results_count }} Produkte</span>
+  </div>
+  <dropdown-click class="dropdown--click js-sorting-dropdown">
+    {%- assign sort_by = search.sort_by -%}
+    <div class="dropdown-head--click js-collection-grid-sort" data-sort-option="{{ sort_by }}">
+      {% for option in search.sort_options %}
+        {% if option.value == sort_by %}
+          {% assign sort_by = option.name %}
+        {% endif %}
+      {% endfor %}
+      <span class="body-light text-black">{{ sort_by }}</span>
+      <picture>
+        <img
+          src="{{ 'icon-arrowDown.svg' | asset_url}}"
+          width="20"
+          height="20"
+          alt="arrow-for-dropdown"
+          class="contain"
+        >
+      </picture>
+    </div>
+    <div class="dropdown-content--click">
+      {% for sorting in search.sort_options %}
+        {% if sorting.name != sort_by %}
+          <button class="dropdown-item" data-sort-option="{{ sorting.value }}">
+            <span class="body-light text-black">{{ sorting.name }}</span>
+          </button>
+        {% endif %}
+      {% endfor %}
+    </div>
+    <div class="dropdown-overlay hidden"></div>
+  </dropdown-click>
+  <product-grid class="collection-grid">
+    {% if search.results_count == 0 %}
+      <div class="collection-display__filter-no-results-container">
+        <div>
+          <p class="body-black text-black text--center">{{ 'products.facets.filter_no_result' | t }}</p>
+          <p class="body-light text-black text--center">{{ 'products.facets.filter_use_less' | t }}</p>
+        </div>
+        <button class="js-filter-delete-grid button button--black button--small">
+          {{ 'products.facets.clear' | t }}
+        </button>
+      </div>
+    {% else %}
+      {% paginate search.results by 12 %}
+        {% for product in search.results %}
+          {% render 'product-card', mobileLarge: false, product: product %}
+          {% if forloop.index == 6 %}
+            <div class="collection-grid--mobile-ad">
+              {% render 'collection-banner-ad' %}
+              {% assign set_mobile = true %}
+            </div>
+          {% endif %}
+          {% if forloop.index == 12 %}
+            <div class="collection-grid--desktop-ad">
+              {% render 'collection-banner-ad' %}
+              {% assign set_desktop = true %}
+            </div>
+          {% endif %}
+        {% endfor %}
+        {% if set_mobile == false %}
+          <div class="collection-grid--mobile-ad">
+            {% render 'collection-banner-ad' %}
+          </div>
+        {% endif %}
+        {% if set_desktop == false %}
+          <div class="collection-grid--desktop-ad">
+            {% render 'collection-banner-ad' %}
+          </div>
+        {% endif %}
+        <footer class="collection-grid__footer">
+          {% render 'default-pagination', paginate: paginate %}
+          <span class="body-light text-dark-gray">{{ 'products.product.taxes_general' | t }}</span>
+        </footer>
+      {% endpaginate %}
+    {% endif %}
+    <div class="collection-grid__overlay hidden">
+      <div class="loading-spinner__center">
+        <div class="loading-spinner"></div>
+      </div>
+    </div>
+  </product-grid>
+{% else %}
+  <div class="collection-display__header">
+    <span class="body-light text-black collection-display__amount">{{ collection.products_count }} Produkte</span>
+  </div>
+  <dropdown-click class="dropdown--click js-sorting-dropdown">
+    {%- assign sort_by = collection.sort_by | default: collection.default_sort_by -%}
+    <div class="dropdown-head--click js-collection-grid-sort" data-sort-option="{{ sort_by }}">
+      {% for option in collection.sort_options %}
+        {% if option.value == sort_by %}
+          {% assign sort_by = option.name %}
+        {% endif %}
+      {% endfor %}
+      <span class="body-light text-black">{{ sort_by }}</span>
+      <picture>
+        <img
+          src="{{ 'icon-arrowDown.svg' | asset_url}}"
+          width="20"
+          height="20"
+          alt="arrow-for-dropdown"
+          class="contain"
+        >
+      </picture>
+    </div>
+    <div class="dropdown-content--click">
+      {% for sorting in collection.sort_options %}
+        {% if sorting.name != sort_by %}
+          <button class="dropdown-item" data-sort-option="{{ sorting.value }}">
+            <span class="body-light text-black">{{ sorting.name }}</span>
+          </button>
+        {% endif %}
+      {% endfor %}
+    </div>
+    <div class="dropdown-overlay hidden"></div>
+  </dropdown-click>
+
+  <product-grid class="collection-grid">
+    {% if collection.products_count == 0 %}
+      <div class="collection-display__filter-no-results-container">
+        <div>
+          <p class="body-black text-black text--center">{{ 'products.facets.filter_no_result' | t }}</p>
+          <p class="body-light text-black text--center">{{ 'products.facets.filter_use_less' | t }}</p>
+        </div>
+        <button class="js-filter-delete-grid button button--black button--small">
+          {{ 'products.facets.clear' | t }}
+        </button>
+      </div>
+    {% else %}
+      {% paginate collection.products by 12 %}
+        {% for product in collection.products %}
+          {% render 'product-card', mobileLarge: false, product: product %}
+          {% if forloop.index == 6 %}
+            <div class="collection-grid--mobile-ad">
+              {% render 'collection-banner-ad' %}
+              {% assign set_mobile = true %}
+            </div>
+          {% endif %}
+          {% if forloop.index == 12 %}
+            <div class="collection-grid--desktop-ad">
+              {% render 'collection-banner-ad' %}
+              {% assign set_desktop = true %}
+            </div>
+          {% endif %}
+        {% endfor %}
+        {% if set_mobile == false %}
+          <div class="collection-grid--mobile-ad">
+            {% render 'collection-banner-ad' %}
+          </div>
+        {% endif %}
+        {% if set_desktop == false %}
+          <div class="collection-grid--desktop-ad">
+            {% render 'collection-banner-ad' %}
+          </div>
+        {% endif %}
+        <footer class="collection-grid__footer">
+          {% render 'default-pagination', paginate: paginate %}
+          <span class="body-light text-dark-gray">{{ 'products.product.taxes_general' | t }}</span>
+        </footer>
+      {% endpaginate %}
+    {% endif %}
+    <div class="collection-grid__overlay hidden">
+      <div class="loading-spinner__center">
+        <div class="loading-spinner"></div>
+      </div>
+    </div>
+  </product-grid>
+{% endif %}

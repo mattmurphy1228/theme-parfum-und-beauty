@@ -1,0 +1,70 @@
+<link
+  rel="stylesheet"
+  href="{{ 'gift-card.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'GiftCardModule.js' | asset_url }}"></script>
+
+<section class="page-width gift-card">
+  <header class="gift-card__header">
+    {% if settings.logo != blank %}
+      <picture class="gift-card__logo">
+        {{ settings.logo | image_url: width: 500 | image_tag: class: 'contain' }}
+      </picture>
+    {% else %}
+      <picture class="gift-card__logo">
+        {% render 'icon-logo' %}
+      </picture>
+    {% endif %}
+
+    <span class="gift-card__signature">
+      {{ settings.gift_card_signature }}
+    </span>
+  </header>
+  <div class="gift-card__values">
+    <h2 class="gift-card__value">{{ gift_card.initial_value | money_without_trailing_zeros }}</h2>
+    {% if gift_card.expires_on != null %}
+      <span class="body-light text-dark-gray">
+        {{- 'gift_cards.issued.valid_until' | t }}: {{ gift_card.expires_on | date: format: 'date' -}}
+      </span>
+    {% endif %}
+  </div>
+  <picture class="gift-card__image">
+    {{ settings.gift_card_image | image_url: width: 1400 | image_tag: class: 'cover' }}
+  </picture>
+  {% if gift_card.pass_url %}
+    <a href="{{ gift_card.pass_url }}">
+      <img
+        src="{{ 'AppleWallet.png' | asset_img_url }}"
+        width="120"
+        height="40"
+        alt="appleWallet"
+      >
+    </a>
+  {% endif %}
+  <div class="gift-card__footer">
+    <div class="gift-card__code-container">
+      <span class="body-light text-black">{{ 'gift_cards.issued.usage' | t }}</span>
+      <div class="gift-card__code-display js-gift-card__clipboard">
+        <h3 data-code="{{ gift_card.code }}" class="h3 text-black js-gift-card-code">{{ gift_card.code }}</h3>
+        <button class="js-gift-copy">
+          <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+            <path d="M16.5 3.86328H4.5V16.8633" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8.5 7.86328H20.5V19.8633C20.5 20.3937 20.2893 20.9024 19.9142 21.2775C19.5391 21.6526 19.0304 21.8633 18.5 21.8633H10.5C9.96957 21.8633 9.46086 21.6526 9.08579 21.2775C8.71071 20.9024 8.5 20.3937 8.5 19.8633V7.86328Z" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div class="gift-card__copied-overlay js-gift-card__overlay">
+          <h3 class="h4 text-white">{{ 'gift_cards.issued.copy_short' | t }}</h3>
+        </div>
+      </div>
+    </div>
+    <div class="gift-card__button-wrapper">
+      <a href="{{ routes.root_url }}" class="button button--black button--small">
+        {{- 'general.continue_shopping' | t -}}
+      </a>
+      <button class="button button--outline-black button--small hidden">{{ 'gift_cards.issued.print' | t }}</button>
+    </div>
+  </div>
+</section>

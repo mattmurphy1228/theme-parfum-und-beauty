@@ -1,0 +1,31 @@
+.team-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 375px;
+}
+
+.team-card__image {
+  aspect-ratio: 16/15;
+  width: 100%;
+}
+
+.team-card__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding-inline: 24px;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .team-card__image {
+    aspect-ratio: 3/4;
+    width: 100%;
+  }
+
+  .team-card__content {
+    padding-inline: 0px;
+  }
+}

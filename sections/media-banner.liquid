@@ -1,0 +1,61 @@
+<link
+  rel="stylesheet"
+  href="{{ 'media-banner.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+{% assign article = section.settings.article %}
+
+<section class="media-banner">
+  <picture class="media-banner__background">
+    {{ article.image | image_url: width: 4000 | image_tag: class: 'cover' }}
+  </picture>
+  <div class="media-banner__content--mobile">
+    <a href="{{ article.url }}">
+      <h1 class="h1 text-white">{{ blog.title }}</h1>
+      <div class="media-banner__content-heading--mobile">
+        <div class="media-banner__play-button">
+          {% render 'icon-play-btn' %}
+        </div>
+        <h3 class="h3 text-white">{{ article.title }}</h3>
+      </div>
+      <div class="body-light text-white">
+        {{ article.excerpt }}
+      </div>
+    </a>
+  </div>
+  <div class="media-banner__desktop-parent">
+    <a href="{{ article.url }}" class="media-banner__content--desktop">
+      <h1 class="h1 text-white">{{ blog.title }}</h1>
+      <div class="media-banner__content-layout">
+        <div class="media-banner__play-button">
+          {% render 'icon-play-btn' %}
+        </div>
+        <div class="media-banner__content-text">
+          <h3 class="h3 text-white">{{ article.title }}</h3>
+          <div class="body-light text-white">
+            {{ article.excerpt }}
+          </div>
+        </div>
+      </div>
+    </a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Media Banner",
+  "settings": [
+    {
+      "type": "article",
+      "id": "article",
+      "label": "Featured Post"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Media Banner"
+    }
+  ]
+}
+{% endschema %}

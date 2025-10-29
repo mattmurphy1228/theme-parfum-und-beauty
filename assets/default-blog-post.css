@@ -1,0 +1,18 @@
+.default-blog-post {
+  padding-inline: 24px;
+}
+
+.default-blog-post iframe {
+  aspect-ratio: 16/9;
+  width: 100%;
+}
+
+@media screen and (min-width: 1024px) {
+  .default-blog-post {
+    padding-inline: 0;
+  }
+
+  .default-blog-post iframe {
+    width: 75%;
+  }
+}

@@ -1,0 +1,38 @@
+.customer-account-page {
+  position: relative;
+  overflow: hidden;
+  max-height: unset;
+  height: 100%;
+  transition: max-height 0.2s;
+}
+
+.customer-account-content {
+  position: relative;
+}
+
+.account-load-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  background-color: white;
+  z-index: 50;
+  transition: opacity 0.1s;
+  pointer-events: none;
+}
+
+@media screen and (min-width: 768px) {
+  .customer-account-page {
+    padding-inline: 20px;
+    padding-block: 48px;
+    display: flex;
+    justify-content: space-between;
+    gap: 120px;
+  }
+
+  .customer-account-content {
+    flex-grow: 2;
+  }
+}

@@ -1,0 +1,28 @@
+.approved-by-us {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  max-width: 1040px;
+}
+
+.approved-by-us__svg {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+  .approved-by-us {
+    padding-block: 48px;
+    padding-inline: 20px;
+  }
+
+  .approved-by-us__svg {
+    width: 135px;
+    height: 135px;
+  }
+}

@@ -1,0 +1,108 @@
+{% assign current_language = 'Deutsch' %}
+
+{% assign de_path = 'https://www.dasparfum-beauty.de' %}
+{% assign en_path = 'https://www.dasparfum-beauty.de/en' %}
+{% assign fr_path = 'https://www.dasparfum-beauty.de/fr' %}
+{% assign pl_path = 'https://www.dasparfum-beauty.de/pl' %}
+{% assign es_path = 'https://www.dasparfum-beauty.de/es' %}
+{% assign it_path = 'https://www.dasparfum-beauty.de/it' %}
+
+{% if template contains 'product'
+  or template contains 'article'
+  or template contains 'page'
+  or template contains 'collection'
+%}
+  {% assign translations = null %}
+  {% if template contains 'product' %}
+    {% assign translations = product.metafields.custom.locale_handle_list.value %}
+    {% assign path_prefix = '/products/' %}
+  {% elsif template contains 'page' %}
+    {% assign translations = page.metafields.custom.locale_handle_list.value %}
+    {% assign path_prefix = '/pages/' %}
+  {% elsif template contains 'collection' %}
+    {% assign translations = collection.metafields.custom.locale_handle_list.value %}
+    {% assign path_prefix = '/collections/' %}
+  {% elsif template contains 'article' %}
+    {% assign translations = article.metafields.custom.locale_handle_list.value %}
+    {% assign path_prefix = '/blogs/' | append: blog.handle | append: '/' %}
+  {% endif %}
+
+  {% if translations != blank %}
+    {% assign de_url = de_path | append: path_prefix | append: translations.de %}
+    {% assign en_url = en_path | append: path_prefix | append: translations.en %}
+    {% assign fr_url = fr_path | append: path_prefix | append: translations.fr %}
+    {% assign pl_url = pl_path | append: path_prefix | append: translations.pl %}
+    {% assign es_url = es_path | append: path_prefix | append: translations.es %}
+    {% assign it_url = it_path | append: path_prefix | append: translations.it %}
+  {% endif %}
+{% elsif template contains 'index' %}
+  {% assign de_url = de_path %}
+  {% assign en_url = en_path %}
+  {% assign fr_url = fr_path %}
+  {% assign pl_url = pl_path %}
+  {% assign es_url = es_path %}
+  {% assign it_url = it_path %}
+{% else %}
+  {% assign path_parts = request.path | split: '/' %}
+  {% assign clean_path = '' %}
+  {% for part in path_parts %}
+    {% unless part == 'fr' or part == 'pl' or part == 'es' or part == 'it' %}
+      {% if clean_path == blank and part != blank %}
+        {% assign clean_path = part %}
+      {% elsif part != blank %}
+        {% assign clean_path = clean_path | append: '/' | append: part %}
+      {% endif %}
+    {% endunless %}
+  {% endfor %}
+  {% assign de_url = de_path | append: '/' | append: clean_path %}
+  {% assign en_url = en_path | append: '/' | append: clean_path %}
+  {% assign fr_url = fr_path | append: '/' | append: clean_path %}
+  {% assign pl_url = pl_path | append: '/' | append: clean_path %}
+  {% assign es_url = es_path | append: '/' | append: clean_path %}
+  {% assign it_url = it_path | append: '/' | append: clean_path %}
+{% endif %}
+
+{% for sprache in shop.metaobjects.store_sprachen['store-sprachen-base'].sprachen.value %}
+  {% if localization.language.iso_code == sprache.iso_code %}
+    {% assign current_language = sprache.sprache %}
+  {% endif %}
+{% endfor %}
+
+<div class="dropdown">
+  <div class="dropdown-head">
+    <span class="body-light text-black dropdown-language-item">{{ current_language }}</span>
+    <picture
+      ><img
+        src="{{ 'icon-arrowDown.svg' | asset_url}}"
+        width="20"
+        height="20"
+        alt="arrow-for-dropdown"
+        class="contain"
+    ></picture>
+  </div>
+  <div class="dropdown-content">
+    {% for sprache in shop.metaobjects.store_sprachen['store-sprachen-base'].sprachen.value %}
+      {% if localization.language.iso_code != sprache.iso_code %}
+        {% assign target_url = de_url %}
+        {% case sprache.iso_code %}
+          {% when 'en' %}
+            {% assign target_url = en_url %}
+          {% when 'fr' %}
+            {% assign target_url = fr_url %}
+          {% when 'pl' %}
+            {% assign target_url = pl_url %}
+          {% when 'es' %}
+            {% assign target_url = es_url %}
+          {% when 'it' %}
+            {% assign target_url = it_url %}
+        {% endcase %}
+        <a
+          href="{{ target_url }}"
+          class="dropdown-item js-dropdown-item"
+        >
+          <span class="body-light text-black dropdown-language-item">{{ sprache.sprache }}</span>
+        </a>
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>

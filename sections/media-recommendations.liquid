@@ -1,0 +1,39 @@
+<link
+  rel="stylesheet"
+  href="{{ 'media-recom.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="media-recom page-width">
+  <h2 class="h2 text-black text--center">Ähnliche Videos</h2>
+  <div class="media-recom__layout">
+    {% for block in section.blocks %}
+      {% render 'media-card', video: block.video %}
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Media recommendations",
+  "blocks": [
+    {
+      "name": "Recom",
+      "type": "recom",
+      "settings": [
+        {
+          "type": "url",
+          "label": "Video",
+          "id": "video"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Media Recommendations"
+    }
+  ]
+}
+{% endschema %}

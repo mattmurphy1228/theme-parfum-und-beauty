@@ -1,0 +1,276 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/augustinus-bader-zusammenfassung.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Augustinus Bader",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p><strong>Luxuspflege von Dr. Augustinus Bader – innovative Produkte beruhend auf der „Weisheit des Körpers“</strong><br/><br/>Strahlend schöne Haut, einen makellosen Teint, eine jugendlich frische Erscheinung oder auch tadellose Körper à la Victoria Beckham, Hailey Bieber oder Alexa Chung hätte doch jeder gerne … Wir kennen das Pflegegeheimnis der schönen Berühmtheiten, die der <strong>neuesten Technologie im Bereich der luxuriösen Hautpflege, der am öftesten gegoogelten Skincare-Marke aka Dr. Augustinus Bader</strong> nicht widerstehen können.<br/><br/>DASPARFUM & Beauty möchte Ihnen die neue Wunderwaffe auf dem Feld der Premium-Gesichts- und Körperpflege vorstellen. Dank Biotechnologie verwandelt sich Ihr Körper in eine <strong>selbstheilende Schönheitsmaschinerie</strong>. Denn die zellerneuernden Luxus-Pflegeprodukte von Dr. Augustinus Bader lassen Alter nur noch zu einer Zahl verblassen.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/augustinus-bader",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+
+        ],
+        "collection": "augustinus-bader",
+        "take_collection_data": false,
+        "heading": "Besonderen Pflegeprodukte von Augustinus Bader",
+        "upper_heading": "ENTDECKEN SIE JETZT DIE",
+        "description": "<p>Luxuspflege von Dr. Augustinus Bader – Innovative Produkte beruhend auf der „Weisheit des Körpers“</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Seine bahnbrechende Entdeckung im Bereich der Gesichtspflege: <strong>Eine Behandlungsmethode, mit der die körpereigenen Regenerationsprozesse der Haut aktiviert werden und aufeinander aufbauend arbeiten</strong>. Eine Innovation, die es bisher nicht gab und sogar die Promis fasziniert und zu Kooperationen bewegt. Zusammen mit <strong>Victoria Beckham</strong> hat Dr. Augustinus Bader Anfang 2020 zwei Luxus-Pflegeprodukte herausgebracht – einen feuchtigkeitsspendenden Primer, der mit illuminierenden Partikeln schönen Glow verleiht und ein zellverjüngendes Power-Serum.<br/><br/>Wie er auf seine bedeutsame Idee gekommen ist? Die Frage, warum manche Wunden besser als andere heilen, hat ihn nicht mehr losgelassen. <strong>Die Regenerationsfähigkeiten von Stammzellen lieferten ihm schlussendlich Aufschluss. Seine Erkenntnis: Unser Körper verfügt bereits über alles, was er braucht, um sich selbst zu heilen – er muss nur dazu animiert werden</strong>. Und diese Funktion erfüllen ganz bestimmte Wirkstoffe in den Pflegeprodukten von Dr. Augustinus Bader.<br/>Bisher war die Verwendung von Stammzellen nur außerhalb des Körpers bekannt. Um mit ihnen zu arbeiten, wurden sie entnommen oder es wurden Menschen fremde Stammzellen wie die von Pflanzen und Tieren eingesetzt. Dr. Augustinus Bader, der Experte auf dem Feld der Stammzellenforschung ist, revolutionierte die Vorgehensweise und arbeitete für seine innovativen Pflegeprodukten mit körpereigenen Stammzellen.<br/><br/>Um sie für seine Zwecke nutzbar zu machen, entwickelte er eine Technik, die eine problemlose Aktivierung dieser Zellen ermöglichte: <strong>Die ABC-Methode</strong>:</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_kxCLDy": {
+          "type": "content",
+          "settings": {
+            "count": "1.",
+            "heading": "Aktivierung",
+            "content": "<p>Die körpereigenen Signalstrukturen der Zellen werden kopiert und wieder in den Körper zurückgeführt.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_6qqcMk": {
+          "type": "content",
+          "settings": {
+            "count": "2.",
+            "heading": "Boosting (Verstärkung)",
+            "content": "<p>Durch diese Rückführung der Signalstrukturen werden die Zellen bei der Selbstheilung unterstützt und die Haut kann sich kontrolliert und sicher regenerieren.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_Pa6F6g": {
+          "type": "content",
+          "settings": {
+            "count": "3.",
+            "heading": "Commitment (Bindungssignale)",
+            "content": "<p>Die Signale der Haut weisen den Zellen Stellen zu, an denen eine Reparatur bzw. Regeneration benötigt wird.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_RHXFmy": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Diese <strong>Nachahmung eines körpereigenen Prozesses</strong> fundiert auf langjähriger Forschung an Stammzellen und einer steten Optimierung bis zum fertigen Produkt der renommierten Pflegereihe von Dr. Augustinus Bader. Diese Methode dient nicht zur Bekämpfung von Symptomen, <strong>sondern ergreift das Problem dort, wo es entsteht</strong>. Das Ziel ist ein tatsächlicher Heilungsprozess.<br/><br/>Die <strong>regenerativen Therapieansätze</strong> von Dr. Augustinus Bader bilden das Zentrum seines medizinischen Vorgehens. Zusammen mit ausgewählten Ärzten und Experten auf diesem Gebiet hat Dr. Augustinus Bader seine Methode getestet und immer weiter verfeinert, sodass seine <strong>High-End-Pflegeprodukte</strong> mittlerweile eine große Zahl an Krankheitsbildern bekämpfen.<br/><br/>Bereits in den ersten Jahren seines Studiums begeisterte sich Dr. Augustinus Bader sehr für die regenerative Medizin und angewandte Stammzellenforschung. 2018 launchte er seine zwei berühmten Gesichtspflegecremes „The Cream“ und „The Rich Cream“, die zwei ersten Produkte seiner besonderen Skincare Linie, da er an Einfachheit und eine nachhaltige Produktion mit nachweisbaren Ergebnissen glaubt. Der große Anklang seiner Pflegeprodukte ließ weitere Produkte folgen.<br/>Seine Leidenschaft war die Entwicklung eigener <strong>Behandlungsmethoden, die langfristig Auswirkungen zeigen – bestenfalls lebenslang</strong>. Seine bisher 30-jährige Berufslaufbahn blickt auf über 200 patentierte Schlüsseltechnologien zurück, um seine Heilmethoden so vielen Menschen wie möglich zukommen zu lassen.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_kxCLDy",
+        "content_6qqcMk",
+        "content_Pa6F6g",
+        "content_RHXFmy"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/augustinus-bader-markenportrait-1097px.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "GRÜNDER UND GESCHICHTE",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Dr. Augustinus Bader – von der Stammzellenforschung zu preisgekrönter Hautpflege</strong><br/><br/>Dr. Augustinus Bader war beheimatet in der Biomedizin. Mit seiner innovativen Stammzellenforschung eroberte er die Beauty-Welt und erschuf eine der größten Doktor-Brands aus Deutschland. Lesen Sie hier die Entstehungsgeschichte der Marke.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "text_collection_KyxVTx": {
+      "type": "text-collection",
+      "settings": {
+        "heading": "Erfahrungen aus erster Hand:The Cream von Dr. Augustinus Bader",
+        "main_text": "<p>Schauen Sie sich die <strong>überzeugenden Ergebnisse</strong> in dieser Testreihe an, in der drei Personen über einen Zeitraum von 27 Tagen <strong>The Cream von Dr. Augustinus Bader</strong> getestet haben und über ihre Erfahrungen berichten:</p>",
+        "youtube_video": "https://www.youtube.com/watch?v=AUKIUsmZONA"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p><em>„Ob Hautpflege, klinische Praxis oder Biotech-Forschung: All unsere Innovationen fußen auf der Überzeugung, dass der Körper sich selbst am besten therapieren kann“</em>, besagt die Philosophie hinter der Luxus-Gesichtspflege von Dr. Augustinus Bader.<br/><br/>Somit macht er mit seinen <strong>„intelligenten Hautpflegeprodukten“</strong> ein ganz neues Feld im Bereich der Luxuspflege auf: <strong>personalisierte Pflege</strong>.<br/>Hautpflege, die sich für alle Hauttypen, Altersgruppen, Ethnien und Hautbedürfnisse eignen. Obwohl der Mediziner der Meinung ist, dass <strong>jeder Mensch individuell</strong> sei und einer individuellen Heilmethode bedürfe, hat er es geschafft, <strong>einen Wirkkomplex</strong> zu erschaffen, der für alle <strong>universell anwendbar</strong> ist.<br/><br/>Mit Fokus auf die <strong>Hautgesundheit </strong>und die <strong>personalisierte Heilung</strong> hat Dr. Augustinus Bader für seine exklusiven Pflegeprodukte einen auf seiner Stammzellenforschung beruhenden Wirkkomplex entwickelt, der wahre Wunder vollführt: <strong>TFC8</strong>.<br/><em>„Alle unsere Produkte enthalten TFC8 – eine Formel, die jene Transportmechanismen anregt, welche für die Regeneration und den Wiederaufbau der Haut zuständig sind. Wer ein Produkt mit TFC8® besitzt, der wird Ergebnisse sehen.“</em> - Dr. Augustinus Bader<br/><br/>Der spezielle Wirkkomplex findet sich in allen Cremes, Öls und Seren von Dr. Augustinus Bader wieder.<br/>TFC8 steht für <strong>Trigger Factor Complex 8</strong>.<br/>Seine innovative Funktion: die Haut zum <strong>eigenständigen Regenerationsprozess</strong> anregen und vorzeitige Anzeichen der Hautalterung, Rötungen, Unreinheiten und Unebenheiten, Hyperpigmentierung sowie Linien und Fältchen langfristig beseitigen – und das bereits <strong>nach vier Wochen</strong>.<br/><br/>Den eigens patentierten Wirkstoff entwickelte Dr. Augustinus Bader mit seinen fachlichen Kenntnissen des <strong>Tissue Engineerings</strong>, also der Gewebezüchtung im Zellverband. Seine Wirkung basiert mit über <strong>40 unterschiedlichen Inhaltsstoffen</strong> auf natürlichen Aminosäuren, Lipiden und Peptiden, wesentlichen Vitaminen sowie Molekülen, die in ihrer Struktur den hauteigenen stark ähneln. <strong>Klinisch erforscht und getestet</strong>, aktiviert der hochwirksame <strong>Repair-Wirkstoff</strong> jegliche Aufbauprozesse innerhalb der Zelle, die zu gesunder, einheitlicher und weicher Haut führen.<br/><br/>Der Trigger Factor Complex 8 nimmt gezielt Einfluss auf die Hautzellen, die zur natürlichen Heilung aktiviert werden. Dabei ist die ausübende Kraft der Reparaturmechanismen so enorm, dass seine Regenerationsmöglichkeiten über Hautunreinheiten oder Alterserscheinungen hinaus gehen. TFC8 heilt ebenso <strong>schwere Narbenbildungen und Wunden</strong> und das ganz ohne Eingriffe wie Hauttransplantationen.<br/><br/>Der eigens von Dr. Augustinus Bader entdeckte Wirkkomplex wird von ausschließlich <strong>hochwirksamen Pflanzen-und natürlichen Inhaltsstoffen</strong> begleitet, die sich durch <strong>hohe Potenz und absolute Reinheit </strong>auszeichnen. Sie <strong>ergänzen </strong>den TFC8-Wirkkomplex durch synergetische Zusammenarbeit und verstärken seine Wirkung. Dazu zählen zahlreiche Vitamine wie die <strong>Vitamine A, C, B5, und E</strong> (Schutz der natürlichen Hautbarriere, anti-oxidative Wirkung, Stimulierung der Kollagenbildung, Glow), hydrolisierte Reisproteine (Durchfeuchtung der Haut, beruhigende Wirkung auf Irritationen) und <strong>reichhaltige Öle wie Argan-, Avocado- sowie Nachtkerzenöl</strong> und verwöhnende Sheabutter (feuchtigkeitsspendend, schützend, hautverfeinernd).<br/>Das Selbstverständnis als <strong>Vertreter von Clean Beauty </strong>schließt die Nutzung von jeglichen Parabenen, Silikonen, synthetischen Duft- und Konservierungsstoffen und chemischen Inhaltsstoffen aus. Bei der Produktion wird außerdem auf jegliche Tierversuche verzichtet.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/augustinus-bader-wirkstoffe-1097px.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Wirkstoffe & Verarbeitung",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Das Wunderheilmittel der exklusiven Luxus-Pflegemarke Dr. Augustinus Bader: TFC8</strong><br/><br/>Für seine Pflegeprodukte entwickelte er einen Schlüsselwirkstoff – TFC8. Beruhend auf innovativer Stammzellenforschung revolutionierte er die Beauty-Branche mithilfe des Wissens aus der Biomedizin neu. Hier erfahren Sie mehr.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Die Luxus-Hautpflege von Dr. Augustinus Bader mit dem <strong>einzigartigen Wirkkomplex TFC8</strong> scheint unheimlich komplex in seiner Wirkung und den Ergebnissen zu sein. Wie sieht es jedoch mit der <strong>Anwendung </strong>aus?<br/><br/>Die exklusive Gesichtspflege von Dr. Augustinus Bader sind in ihrer Anwendung grundsätzlich <strong>sehr simpel</strong>. Der Wissenschaftler und Mediziner hat dennoch ein paar <strong>Insider Tipps & Tricks</strong> parat, <strong>wie sich der innovative Wirkkomplex TFC8 ideal entfaltet</strong>:<br/><br/>Die <strong>Anwendung von The Cream oder The Rich Cream </strong>empfiehlt Dr. Augustinus Bader so zu gestalten: Nach der Reinigung die gewünschte Menge des Produkts morgens und abends auf das Gesicht, den Hals und das Dekolleté auftragen und folgendermaßen einarbeiten:</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_xtg87c": {
+          "type": "content",
+          "settings": {
+            "count": "1.",
+            "heading": "",
+            "content": "<p>Eine Massage aus <strong>kreisenden Bewegungen</strong> entlang der Kieferpartie.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_cin7LF": {
+          "type": "content",
+          "settings": {
+            "count": "2.",
+            "heading": "",
+            "content": "<p>Arbeiten Sie sich <strong>von der Gesichtsmitte nach außen</strong>: von der Nase zu den Ohren und die Stirn, von den Wangen bis hinauf zu den Schläfen.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_miydq8": {
+          "type": "content",
+          "settings": {
+            "count": "3.",
+            "heading": "",
+            "content": "<p>Setzen sie am <strong>Halsansatz an und arbeiten sich nach oben</strong>: Streichen Sie die Creme mit sanften Bewegungen aufwärts bis hin zur Kinnspitze. Überschüssige Creme können Sie mit kreisenden Bewegungen ins Dekolleté massieren.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_hkGDnK": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Um die Wirkung des einzigartigen TFC8-Wirkkomplexes kennenzulernen, rät der Mediziner außerdem dazu, alle anderen Pflegeprodukte wegzulassen und allein mit den Produkten versehen mit TFC8, zu arbeiten. <strong>Die einzelnen Produkte der Skincare Linie arbeiten synergetisch und potenzieren sich dadurch in ihrer Wirkung.</strong><br/><br/>Sollten Sie neben den <strong>Premium-Pflegeprodukten von Dr. Augustinus Bader</strong> auch noch weitere Produkte anderer Marken verwenden, empfiehlt der Wissenschaftler, die Produkte mit dem TFC8-Wirkkomplex als erstes zu benutzen und <strong>vollständig einziehen zu lassen</strong>, bevor mit den weiteren Produkten fortgefahren wird.<br/><br/><strong>Ansonsten können Sie den Wunder-Wirkstoff TFC8 für sich wirken lassen und sich an der innovativen Wirkkraft erfreuen</strong>.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_xtg87c",
+        "content_cin7LF",
+        "content_miydq8",
+        "content_hkGDnK"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/augustinus-bader-anwendung-1097px.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "ANWENDUNG",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Mit diesen Tipps zur Anwendung von Dr. Augustinus Bader entfaltet TFC8 seine gesamte Wirkpower</strong><br/><br/>Wie Sie das Beste aus Ihren Pflegeprodukten von Dr. Augustinus Bader mit TFC8-Wirkkomplex herausholen? Mit diesen Tipps vom Entwickler persönlich erzielen Sie die optimale Wirkpower und erneuern Ihr Hautbild.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_jM999U": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/augustinus-bader-pressestimmen-1097px.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Pressestimmen",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Myself</strong><em><br/>„Zwei Jahre hat der Mann an dieser Mixtur getüftelt. Er ist viel unterwegs, reist durch die ganze Welt, um seine Forschungen voranzutreiben. Zehn Prozent des Gewinns fließen in neue medizinische Forschungsprojekte. Mein privates Forschungsprojekt läuft nun seit drei Wochen. Das erste Ergebnis ist vielversprechend: Die roten Äderchen in der Nasenfalte sind blasser, und auch die kleine rote Vertiefung auf der Wange (ein Überbleibsel einer etwas ruppig ausgeführten Pickelentsorgung) ist verschwunden.“</em><br/><a href=\"https://www.myself.de/beauty/haut/anti-aging/anti-aging-selbstversuch/\" title=\"https://www.myself.de/beauty/haut/anti-aging/anti-aging-selbstversuch/\">Zur Rezension</a><br/><br/><strong>ELLE</strong><br/><em>„‘The Creme‘, oder die etwas reichhaltigere Variante für trockene Haut ‚The Rich Creme‘, ist ein All-in-One Produkt. Seren, Augencreme, Nachtcreme – alles überflüssig! Schon nach kurzer Zeit bekommt die Haut einen natürlichen Glow. Nach vierwöchiger Anwendung verzichten viele sogar auf ihre Foundation. So schön wird die Haut.“</em><br/><a href=\"https://www.elle.de/victoria-beckham-augustinus-bader-creme\" title=\"https://www.elle.de/victoria-beckham-augustinus-bader-creme\">Zur Rezension</a><br/><br/><strong>Erfahrungen von Prominenten zu Augustinus Bader</strong><br/><em>„Schauspielerin Melanie Griffith hat „The Cream“ so sehr überzeugt, dass sie direkt als Investorin eingestiegen ist. Hailey Bieber zeigt die Creme (unbeauftragt) in Instagram-Stories und Alexa Chung nennt sie in Interviews als festen Bestandteil ihrer Beauty-Routine.“</em></p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "text_collection_KyxVTx",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_jM999U"
+  ]
+}

@@ -1,0 +1,133 @@
+<link
+  rel="stylesheet"
+  href="{{ 'text-collection.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'TextCollectionModule.js' | asset_url }}"></script>
+
+<text-collection class="page-width text-collection">
+  {% if section.settings.main_image != blank %}
+    <picture class="text-collection__image">
+      {{ section.settings.main_image | image_url: width: 1500 | image_tag: class: 'cover' }}
+    </picture>
+  {% endif %}
+  <header class="text-collection__header">
+    <h2 class="h2 text-black">
+      {{ section.settings.heading }}
+    </h2>
+    <div class="body-light text-black richtext">
+      {{ section.settings.main_text }}
+    </div>
+    {% if section.settings.youtube_video != blank %}
+      <iframe
+        class="default-video__holder"
+        src="https://www.youtube.com/embed/{{- section.settings.youtube_video.id }}"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+    {% endif %}
+    {% if section.blocks.size != 0 %}
+      <button class="button button--underline button--small opacity-100 js-text-collection-weiterlesen">
+        {{ 'misc.read_more' | t }}
+      </button>
+    {% endif %}
+  </header>
+  <ul class="text-collection__ordered-list js-hidden-content-tc">
+    {% for block in section.blocks %}
+      {% assign item = block.settings %}
+      {% render 'list-item',
+        heading: item.heading,
+        contentText: item.content,
+        counter: item.count,
+        image: item.list_image,
+        textCenter: item.text_center,
+        yt_video: item.youtube_video,
+        eb_video: item.video
+      %}
+    {% endfor %}
+  </ul>
+</text-collection>
+{% schema %}
+{
+  "name": "Text Collection",
+  "settings": [
+    {
+      "type": "text",
+      "label": "Heading",
+      "id": "heading"
+    },
+    {
+      "type": "richtext",
+      "label": "Main Text",
+      "id": "main_text"
+    },
+    {
+      "type": "image_picker",
+      "label": "Optional Image",
+      "id": "main_image"
+    },
+    {
+      "type": "video_url",
+      "label": "Optional Video",
+      "id": "youtube_video",
+      "accept": ["youtube"]
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Weiter lesen Content",
+      "type": "content",
+      "settings": [
+        {
+          "type": "text",
+          "id": "count",
+          "label": "Counter",
+          "info": "Bei gesetzem counter verändert sich die Überschrift"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "Text"
+        },
+        {
+          "type": "checkbox",
+          "id": "text_center",
+          "default": false,
+          "label": "Text Center"
+        },
+        {
+          "type": "image_picker",
+          "id": "list_image",
+          "label": "Bild"
+        },
+        {
+          "type": "video_url",
+          "label": "Optional Video",
+          "id": "youtube_video",
+          "accept": ["youtube"]
+        },
+        {
+          "type": "video",
+          "label": "Optional Embedded Video",
+          "id": "video"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Text Collection"
+    }
+  ]
+}
+{% endschema %}

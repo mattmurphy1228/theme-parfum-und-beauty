@@ -1,0 +1,89 @@
+.search {
+  position: relative;
+  padding: 16px 24px;
+  background-color: white;
+  width: 100%;
+}
+
+.search__field {
+  position: relative;
+  background: var(--Light-Grey, #f7f7f7);
+  padding: 12px 24px;
+  width: 100%;
+}
+
+.search__lupe {
+  position: absolute;
+  pointer-events: none;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  top: 23px;
+  right: 30px;
+  align-items: center;
+  transition: background-color 0.2s;
+}
+
+.searching .search__lupe {
+  background-color: black;
+  pointer-events: unset;
+  transition: background-color 0.2s;
+}
+
+.searching .search__lupe path {
+  fill: white;
+  transition: all 0.2s;
+}
+
+.search__delete {
+  position: absolute;
+  top: 32px;
+  right: 86px;
+  height: 15px;
+  aspect-ratio: 1;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+
+.searching .search__delete {
+  pointer-events: unset;
+  opacity: 100%;
+  transition: opacity 0.2s;
+}
+
+@media screen and (min-width: 1024px) {
+  .search {
+    padding: 0;
+    width: unset;
+  }
+
+  .search__field {
+    background: transparent;
+    padding: 16px 8px;
+    border: none;
+    border-bottom: 1px solid black;
+  }
+
+  .search__lupe {
+    position: absolute;
+    top: 20px;
+    right: 8px;
+    vertical-align: middle;
+    pointer-events: none;
+  }
+
+  .search__delete {
+    top: 25px;
+    right: 60px;
+    height: 14px;
+  }
+
+  .search__lupe {
+    width: 48px;
+    height: 48px;
+    top: 12px;
+    right: 0;
+  }
+}

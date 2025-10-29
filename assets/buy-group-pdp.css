@@ -1,0 +1,80 @@
+.buy-group-pdp {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.buy-group-pdp__interaction {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 16px;
+  column-gap: 16px;
+}
+
+.buy-group-pdp__qty {
+  order: 1;
+  flex-shrink: 0;
+}
+
+.buy-group-pdp__wishlist {
+  order: 3;
+  flex-shrink: 0;
+}
+
+.buy-group-pdp__buy-btn {
+  display: flex;
+  order: 4;
+  flex-shrink: 0;
+  width: 100%;
+}
+
+.buy-group-pdp__not-available-container {
+  display: flex;
+  gap: 16px;
+  justify-content: flex-start;
+  order: 6;
+}
+
+.buy-group-pdp__not-available-container svg {
+  height: 35px;
+  width: 75px;
+}
+
+.buy-group-pdp__only-store-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  order: 6;
+}
+
+.buy-group-pdp__only-store-container svg {
+  margin-block: 8px;
+}
+.buy-group-pdp__buy-btn > * {
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .buy-group-pdp__buy-btn {
+    order: 2;
+    width: unset;
+    flex-grow: 2;
+  }
+
+  .buy-group-pdp__interaction {
+    gap: 24px;
+  }
+
+  .buy-group-pdp__only-store-container {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+  }
+  .buy-group-pdp__only-store-container svg {
+    margin-block: 0;
+  }
+
+  .buy-group-pdp__not-available-container {
+    gap: 24px;
+  }
+}

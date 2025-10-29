@@ -1,0 +1,103 @@
+<link
+  rel="stylesheet"
+  href="{{ 'login.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'RegisterModule.js' | asset_url }}"></script>
+
+<section class="login page-width">
+  <h2 class="h2 text-black text--center">{{ 'customer.register.title' | t }}</h2>
+  {% form 'create_customer', return_to: routes.account_url, class: 'default-form' %}
+    {% if form.posted_successfully? %}
+      <span class="body-medium default-form__success"
+        >Wir haben dir eine Email zur Bestätigung deines Accounts geschickt!</span
+      >
+    {% endif %}
+    {% if form.errors %}
+      <div class="body-medium default-form__error">
+        {{ form.errors | default_errors }}
+      </div>
+    {% endif %}
+    <div class="default-form__two-in-line">
+      <label class="default-input-group">
+        <span class="body-medium text-black">{{ 'customer.register.anrede' | t }}</span>
+        <select class="default-text-input" name="customer[note][Anrede]" required>
+          <option value="Frau" selected="selected">{{ 'customer.register.woman' | t }}</option>
+          <option value="Herr" selected="selected">{{ 'customer.register.man' | t }}</option>
+          <option value="Divers" selected="selected">{{ 'customer.register.diverse' | t }}</option>
+          <option value="KeineAngabe" selected="selected">{{ 'customer.register.dont_provide' | t }}</option>
+        </select>
+      </label>
+      <label class="default-input-group">
+        <span class="body-medium text-black">{{ 'customer.register.first_name' | t }}</span>
+        <input
+          class="default-text-input"
+          type="text"
+          placeholder="{{ "customer.register.first_name" | t }}"
+          name="customer[first_name]"
+          required
+        >
+      </label>
+    </div>
+
+    <label class="default-input-group">
+      <span class="body-medium text-black">{{ 'customer.register.last_name' | t }}</span>
+      <input
+        class="default-text-input"
+        type="text"
+        placeholder="{{ "customer.register.last_name" | t }}"
+        name="customer[last_name]"
+        required
+      >
+    </label>
+    <label class="default-input-group">
+      <span class="body-medium text-black">{{ 'customer.register.email' | t }}</span>
+      <input
+        class="default-text-input"
+        type="email"
+        placeholder="{{ "customer.register.email" | t }}"
+        name="customer[email]"
+        required
+      >
+    </label>
+    <label class="default-input-group">
+      <span class="body-medium text-black">{{ 'customer.register.password' | t }}</span>
+      <input
+        class="default-text-input js-password-one"
+        type="password"
+        placeholder="{{ "customer.register.password" | t }}"
+        name="customer[password]"
+        required
+      >
+      <span class="body-medium default-form__error js-password-not-same hidden">
+        {{- 'customer.register.passwords_no_match' | t -}}
+      </span>
+    </label>
+    <label class="default-input-group">
+      <span class="body-medium text-black">{{ 'customer.register.confirm_password' | t }}</span>
+      <input
+        class="js-password-two default-text-input"
+        type="password"
+        placeholder="{{ "customer.register.confirm_password" | t }}"
+        required
+      >
+    </label>
+    <button type="submit" class="js-submit-reg button button--black button--small">
+      {{ 'customer.register.register' | t }}
+    </button>
+    <span class="body-light text-dark-gray text--center">{{ 'customer.register.data_protection' | t }}</span>
+  {% endform %}
+</section>
+
+{% schema %}
+{
+  "name": "Customer Register",
+  "presets": [
+    {
+      "name": "Customer Register"
+    }
+  ]
+}
+{% endschema %}

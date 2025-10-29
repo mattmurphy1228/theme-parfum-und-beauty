@@ -1,0 +1,561 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Korres-Gesichtspflege-White-Pine.jpg",
+        "video": "shopify://files/videos/Korres.mp4",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Korres",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Korres steht für moderne Hautpflege mit Wurzeln in der ersten homöopathischen Apotheke Griechenlands. Seit den Anfängen in Athen verbindet die Marke traditionelles Wissen über die griechische Flora mit präziser Forschung. Botaniker, Chemieingenieure und Wissenschaftler arbeiten zusammen, damit natürliche Inhaltsstoffe ihr volles Potenzial entfalten. Jede Formel beginnt in der Natur Griechenlands und wird dort ebenso entwickelt und hergestellt. Vom Samen bis zum Produkt bleibt der Weg transparent. Griechischer Joghurt, Wildrose, Granatapfel oder Olympus Tea stehen beispielhaft für diese Expertise. Wenn Sie Pflege suchen, die Ihre Haut respektiert und zugleich die Schönheit der mediterranen Landschaft spürbar macht, lädt Korres Sie zu einer authentischen Reise ein.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/korres",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "korres",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten Korres Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>In der Korres Community haben sich einige Klassiker zu festen Favoriten entwickelt. Sie vereinen griechische Pflanzenkraft mit moderner Forschung und schenken Ihrer Pflegeroutine spürbare Ergebnisse. Zu den Topstars zählen die sanft reinigende <a href=\"/products/greek-yoghurt-emulgierende-waschcreme\" title=\"GREEK YOGHURT Emulgierende Waschcreme\"><strong>Greek Yoghurt Emulgierende Waschcreme</strong></a> und die erfrischenden Olympus Tea Detox-Reinigungstücher. Sie bereiten die Haut auf die Pflege vor und respektieren die Hautbalance. Beliebt ist auch die feuchtigkeitsspendende <a href=\"/products/apothecary-wild-rose-intensiv-feuchtigkeitsspendende-creme-fuer-strahlenden-teint\" title=\"APOTHECARY WILD ROSE Intensiv Feuchtigkeitsspendende Creme für strahlenden Teint\"><strong>Apothecary Wild Rose Tagescreme</strong></a> mit aufhellendem Effekt. </p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Meilensteine einer griechischen Erfolgsgeschichte.",
+            "content": "<p>Im Jahr 1996 gründete er Korres Natural Products. Das erste Produkt war die Wildrose 24-Stunden-Feuchtigkeits- und Aufhellungscreme. Sie wurde zum Bestseller und prägt die Marke bis heute. Zwei Jahre später entdeckte ein amerikanischer Einkäufer die Produkte in einer Apotheke auf Kreta und öffnete der jungen Marke die Tür zur Welt. Mit dem griechischen Joghurt würdigte Korres 2003 ein Stück Alltagswissen und brachte ein beruhigendes Kühlungsgel auf den Markt, das international gefeiert wurde. Im Jahr 2006 folgte die Auszeichnung als innovativste Marke durch International Cosmetic News. </p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Foudner-Giorgos-Korres.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_rRUiW6": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Von der Pflanzenkunde zur Anti-Aging-Innovation.",
+            "content": "<p>Bis 2009 hatte Korres die erste Kräuterextraktionseinheit Griechenlands aufgebaut und die heimische Flora kartiert, um die Kraft endemischer Pflanzen verantwortungsvoll zu nutzen. Im Jahr 2012 stellte die Marke die Linie Schwarzkiefer vor. Sie beruhte auf eigener Forschung zu Proteasomen und Hautalterung, die bereits 2004 begonnen hatte. </p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-Foudner-Lena-and-Giorgos.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_VNqH6T": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Apothekertradition trifft Hightech-Labor.",
+            "content": "<p>Partnerschaften mit landwirtschaftlichen Gemeinschaften sichern bis heute die Qualität der Marke. An Giorgos Seite steht die Mitgründerin Lena Philippou. Sie ist Chemieingenieurin und leitet die Forschungs und Produktentwicklungsteams sowie das globale Wissenschaftlernetzwerk. Unter ihrer Führung entstehen Formeln, die sensorisch begeistern und durch Daten gestützt sind. Das Entwicklungsteam wird maßgeblich von Frauen getragen. Hinter jeder Formel steht eine konkrete Pflegefrage aus dem echten Leben der Forschenden. So wird aus Beobachtung Forschung und aus Forschung wirksame Pflege. Die Marke verbindet Apothekertradition mit moderner Forschung und lädt Sie ein, die Schönheit und die Kraft mediterraner Pflanzen in Ihrem täglichen Ritual zu erleben.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-Foudner-2.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_rRUiW6",
+        "content_VNqH6T"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#f3efe4",
+        "main_image": "shopify://shop_images/Korres-Foudner-Giorgos.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Korres ist die Geschichte zweier Menschen, die der griechischen Natur eine klare Stimme geben. Giorgos Korres wuchs in der Apotheke seiner Mutter in Athen auf und entdeckte zwischen Mörsern und Tinkturen früh seine Faszination für Heilpflanzen. Während des Pharmaziestudiums arbeitete er in der ältesten homöopathischen Apotheke Griechenlands, übernahm sie 1992 und baute ein Labor für pflanzliche Arzneimittel auf. Dort lernt er, natürliche Wirkstoffe präzise zu extrahieren und in wirksame, ausgewogene Formeln zu verwandeln. Aus diesem Wissensschatz mit tausenden Heilmitteln entstand die Vision, natürliche Pflege zu entwickeln, die sinnlich ist und zugleich klinisch wirksam. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Sanfte Reinigung und tiefenwirksame Hydration",
+            "content": "<p>Der erste Schritt jeder Pflegeroutine ist die Reinigung. Sie entfernt Talg, Schmutz und Make-up, ohne die natürliche Schutzfunktion der Haut zu beeinträchtigen. Der Korres Cleansing Guide empfiehlt je nach Hauttyp unterschiedliche Texturen. Die sanft emulgierende <a href=\"/products/greek-yoghurt-emulgierende-waschcreme\" title=\"GREEK YOGHURT Emulgierende Waschcreme\"><strong>Greek Yoghurt Waschcreme</strong></a> beruhigt und eignet sich auch für empfindliche Haut. Die <a href=\"/products/olympus-tea-detox-reinigungscreme\" title=\"Olympus Tea Detox-Reinigungscreme\"><strong>Olympus Tea Detox Reinigungscreme</strong></a> bietet einen Anti-Pollution-Effekt und entfernt Make-up gründlich. Die <a href=\"/products/apothecary-wild-rose-ausgleichende-essenz-fuer-strahlenden-teint\" title=\"APOTHECARY WILD ROSE Ausgleichende Essenz für strahlenden Teint\"><strong>Apothecary Wild Rose Essenz</strong></a> verleiht zusätzlich neue Strahlkraft. Für unterwegs sind die Olympus Tea Detox Reinigungstücher mit belebendem Bergtee eine praktische Lösung. Verwenden Sie zur Reinigung lauwarmes Wasser und tupfen Sie die Haut anschließend sanft trocken. Hydration ist die Grundlage jeder effektiven Pflegeroutine. Korres setzt dabei auf echten griechischen Joghurt, reich an Proteinen sowie Prä- und Probiotika. Diese Kombination unterstützt das natürliche Mikrobiom der Haut und bringt es wieder ins Gleichgewicht. Die Pflegelinie spendet bis zu 48 Stunden intensive Feuchtigkeit und sorgt für ein angenehm kühlendes, beruhigendes Hautgefühl. Das Ergebnis ist ein frischer, praller Teint mit gestärkter Hautbarriere. Ideal bei Trockenheit, Empfindlichkeit oder immer dann, wenn die Haut nach besonders sanfter Pflege und Komfort verlangt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-Gesichtspflege-15.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_8zeAKQ": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Korres Black Pine: Pflanzliche Power für reife Haut",
+            "content": "<p>Ab etwa Mitte zwanzig verlangsamt sich die natürliche Regeneration der Haut, und die körpereigene Kollagenproduktion nimmt ab. Ein grosser Teil sichtbarer Hautalterung ist auf Umwelteinflüsse und UV-Strahlung zurückzuführen. Korres begegnet diesen Veränderungen mit wissenschaftlich entwickelten Pflegelinien wie Black Pine. Der <a href=\"/products/black-pine-belebendes-nachtserum\" title=\"BLACK PINE Belebendes Nachtserum\"><strong>Extrakt</strong></a> der Schwarzkiefer ist reich an Polyphenolen, während die innovative <a href=\"/products/black-pine-4d-bio-shapelift-straffende-feuchtigkeitscreme\" title=\"BLACK PINE 4D Bio-ShapeLift™ Straffende Feuchtigkeitscreme\"><strong>4D Bio ShapeLift Technologie</strong></a> gezielt Straffheit und definierte Konturen unterstützt. Ergänzt wird die Linie durch speziell entwickelte Texturen für die empfindliche Augenpartie, hochkonzentrierte Seren für die Nacht und schützende Tagescremes. So entsteht eine durchdachte Pflege, die der Haut neue Kraft und Ausstrahlung verleiht.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-Gesichtspflege-12.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_Q7WdnJ": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "So gestalten Sie Ihre persönliche Pflegeroutine mit Korres",
+            "content": "<p>Reinigen Sie morgens und abends passend zu Ihrem Hauttyp. Verwenden Sie anschließend ein Serum, das ausgleichend wirkt oder die Haut strafft. Tragen Sie danach eine Feuchtigkeitscreme auf, die optimal zu Ihren Bedürfnissen passt. Empfindliche Haut profitiert von besonders sanften Formulierungen, Mischhaut von porenverfeinernden Texturen und reife Haut von straffenden Pflegeprodukten. Entdecken Sie auch die sorgfältig zusammengestellten Gesichtspflege-Sets von Korres, die alle wichtigen Schritte in einer harmonischen Kombination vereinen. Sie eignen sich ideal, um in die Routine einzusteigen oder Ihr bestehendes Pflegeritual zu perfektionieren.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_8zeAKQ",
+        "content_Q7WdnJ"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Korres-Gesichtspflege-16.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Strahlende Haut mit wirksamer Gesichtspflege",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Gesichtspflege von Korres verbindet das Wissen um griechische Pflanzen mit moderner Forschung zu wirksamen, sinnlichen Pflegeerlebnissen. Für jedes Hautbedürfnis gibt es eine perfekt abgestimmte Pflegelinie. Greek Yoghurt stärkt die Hautbarriere und versorgt intensiv mit lang anhaltender Feuchtigkeit. Apothecary Wild Rose schenkt der Haut neue Leuchtkraft. Santorini Grape verfeinert das Hautbild und sorgt für ein ebenmäßiges Erscheinungsbild. Black Pine unterstützt die Festigkeit der Haut und verleiht ihr ein strafferes Aussehen. So entsteht eine Pflegeroutine, die verwöhnt und sichtbar wirkt. Mit Korres findet jeder Hauttyp die passende Reinigung, das ideale Serum, eine auf die Bedürfnisse abgestimmte Creme und sanfte Augenpflege.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Dusch- und Körperpflege mit botanischer Kraft",
+            "content": "<p>Die Duschgele von Korres verwandeln sich unter Wasser in einen zarten, cremigen Schaum. Mit aktiver Aloe, Weizenproteinen und Eibischwurzel helfen sie, den natürlichen Feuchtigkeitsgehalt der Haut zu bewahren. Das Ergebnis ist ein sauberes, glattes und angenehm gepflegtes Hautgefühl. Ein Beispiel dafür ist das Pure Greek Olive Duschgel mit Olive Blossom, das die sanfte Frische griechischer Olivenblüten auf die Haut bringt. Für anhaltende Pflege empfiehlt sich die glättende <a href=\"/products/guava-glaettende-koerpermilch\" title=\"GUAVA Glättende Körpermilch\"><strong>Körpermilch</strong></a>, die dank Mandelöl, aktiver Aloe und Provitamin B5 intensiv Feuchtigkeit spendet und schnell einzieht. Die Haut wirkt prall, geschmeidig und rundum versorgt. Düfte wie Guava, Jasmine oder Santorini Grape entführen in unterschiedliche Duftwelten, vereinen jedoch denselben pflegenden Kern und einen hohen Anteil an Inhaltsstoffen natürlichen Ursprungs.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-Koerperpflege-3.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_8dLqPJ": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Feuchtigkeit, Nährstoffe und Luxusgefühl",
+            "content": "<p>Wenn Ihre Haut nach besonders reichhaltiger Pflege verlangt, greifen Sie zu einer nährenden Körperbutter oder pflegenden Ölen. Die Körperbutter spendet intensive Feuchtigkeit und sorgt für eine glatter wirkende Haut. Das Pure Greek Olive Nähröl für Gesicht, Körper und Haar kombiniert extra natives Olivenöl mit den Vitaminen C, E und F sowie Omega-6-Fettsäuren. Die seidige Textur hinterlässt ein geschmeidiges Hautgefühl, verbessert die Elastizität und verleiht selbst trockener Haut neue Strahlkraft und Weichheit. Ergänzend empfiehlt sich ein bis zwei Mal pro Woche ein sanftes <a href=\"/products/verfeinerndes-koerperpeeling-duftneutral\" title=\"VERFEINERNDES KÖRPERPEELING duftneutral\"><strong>Körperpeeling</strong></a>. Es entfernt abgestorbene Hautzellen mit feinen Peelingpartikeln und nährenden natürlichen Ölen. Dadurch wirkt die Haut glatter, kann nachfolgende Pflege besser aufnehmen und zeigt einen ebenmäßigeren Teint. Pflegeprodukte gleiten leichter darüber und schenken ein besonders luxuriöses Hautgefühl.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-Koerperpflege-1.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_f6pe4p": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Für gepflegte Hände zu jeder Jahreszeit",
+            "content": "<p>Auch Ihre Hände verdienen besondere Aufmerksamkeit. Die <a href=\"/products/almond-oil-shea-butter-naehrende-handcreme\" title=\"ALMOND OIL & SHEA BUTTER Nährende Handcreme\"><strong>Handcremes</strong></a> von Korres pflegen intensiv, ohne ein fettiges Gefühl zu hinterlassen. Mandelöl, Sheabutter und Provitamin B5 schenken selbst sehr trockenen Händen neue Geschmeidigkeit, während Vitamin E als Antioxidans die Haut zusätzlich schützt. Die Varianten der Pure Greek Olive Linie enthalten zudem Olivenblattextrakt, der die Haut nährt und stärkt. Wer gezielt Pigmentflecken mindern möchte, greift zur Anti-Spot-Handcreme mit Vitamin C und Lichtschutzfaktor 15, die für ein ebenmäßigeres Hautbild sorgt.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_8dLqPJ",
+        "content_f6pe4p"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Korres-Koerperpflege-7.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Griechische Wohlfühlmomente für den Körper",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Körperpflege von Korres ist ein tägliches Ritual, das die Sinne verwöhnt und die Haut zugleich stärkt. Die Formulierungen vereinen die Kraft griechischer Pflanzen mit moderner Forschung und schaffen Pflege, die reinigt, nährt und duftet, als stünde man in einem sonnendurchfluteten Garten auf Kreta. Das Sortiment reicht von cremig schäumenden Reinigern über federleichte <a href=\"/products/grapefruit-sunrise-glaettende-koerpermilch\" title=\"GRAPEFRUIT SUNRISE Glättende Körpermilch\"><strong>Körpermilch</strong></a> bis hin zu reichhaltigen Buttertexturen und seidigen Ölen. Wählen Sie aus Düften wie Guava, Jasmine, Santorini Grape oder Olive Blossom und gestalten Sie Ihre ganz persönlichen Wohlfühlmomente.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_TyyCwH": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Düfte, inspiriert von Griechenland",
+            "content": "<p>Das Duftportfolio umfasst sowohl Eau de Toilette als auch ausgewählte Eau de Parfum. Beide Varianten tragen die unverwechselbare Handschrift der Marke, die Klarheit mit moderner Eleganz vereint. Die Unisex-Reihe fängt die vielfältigen Stimmungen Griechenlands ein. <a href=\"/products/lefko-edt\" title=\"LEFKO\"><strong>Lefko</strong></a> duftet sanft und pudrig mit Maiglöckchen und einer feinen floralen Leichtigkeit. <a href=\"/products/sikinos-edt\" title=\"SIKINOS\"><strong>Sikinos</strong></a> trägt den Namen einer Kykladeninsel und verströmt mediterrane Helligkeit. Philosia verbindet frische Zitrusnoten mit der beruhigenden Tiefe harziger Waldakkorde zu einem Duftbild, das zugleich strahlend und geerdet wirkt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-Parfum-Lefko.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_HNYfBM": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Eau de Toilette oder Eau de Parfum",
+            "content": "<p>Für eine dezente Ausstrahlung eignet sich ein Eau de Toilette, während ein Eau de Parfum wie <a href=\"/products/cashmere-kumquat-edt\" title=\"CASHMERE KUMQUAT\"><strong>Cashmere Kumquat</strong></a> mehr Präsenz schenkt. Diese Komposition aus weicher Wärme und spritziger Frische verleiht jedem Tag eine elegante Signatur. Jede Kreation folgt einer klaren Pyramide aus Kopf-, Herz- und Basisnoten, was die Auswahl nach Stimmung und Anlass erleichtert. Wer maskuline Akzente bevorzugt, findet ebenfalls ausdrucksstarke Optionen. <a href=\"/products/mountain-pepper-edt\" title=\"MOUNTAIN PEPPER\"><strong>Mountain Pepper</strong></a> besticht mit würziger Frische und markantem Profil, während <a href=\"/products/oceanic-amber-edt\" title=\"OCEANIC AMBER\"><strong>Oceanic Amber</strong></a><strong> </strong>an eine salzige Meeresbrise und warme Mineralität erinnert. Viele Düfte sind auch als praktische Reisegrößen erhältlich. Ideal, um sie unkompliziert auf der Haut zu testen oder den persönlichen Favoriten überallhin mitzunehmen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-Parfum-2.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_3bYPzP": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Saisonale Duftempfehlungen von Korres",
+            "content": "<p>Die Jahreszeit prägt, wie Düfte wahrgenommen werden. Im Herbst und Winter wirken warme, würzige Noten besonders harmonisch. Korres empfiehlt für die kühleren Tage Kompositionen mit sinnlichen, orientalisch inspirierten Akkorden. Die Eau-de-Toilette-Kollektion entsteht in Zusammenarbeit mit führenden Parfümhäusern und setzt auf hochwertige Rohstoffe sowie eine ausgewogene Duftbalance. Für ein vollständiges Ritual lassen sich die Düfte perfekt mit der passenden Körperpflege kombinieren. Abgestimmte Duschgele und Körpermilch verlängern den Duft sanft auf der Haut. Geschenksets enthalten je nach Variante ein Eau de Toilette mit Bodylotion für Sie oder ein Eau de Toilette mit Aftershave für Ihn. So gelingt das Layering mühelos und verleiht dem Duftbild zusätzliche Tiefe.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_TyyCwH",
+        "content_HNYfBM",
+        "content_3bYPzP"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Korres-Parfum-1.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Duftreisen in die Ägäis",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Düfte von Korres fangen das Licht, das Meer und die aromatischen Kräuter der Ägäis ein. Die Kollektion umfasst langanhaltende Kompositionen für Sie und Ihn, viele davon vegan und tierversuchsfrei. Die Marke legt Wert auf umweltfreundliche Formulierungen und setzt auf natürliche Konservierungsstoffe. Zudem verzichtet Korres vollständig auf polyzyklische Moschusverbindungen und Phthalate. So verbinden sich sinnliche Duftakkorde mit einem verantwortungsbewussten Anspruch zu einem harmonischen Gesamterlebnis.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_AgCCHM": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_HR3d4B": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Korres Haarpflege, perfekt abgestimmt auf Ihren Haartyp",
+            "content": "<p>Die Shampoos von Korres sind gezielt auf unterschiedliche Haarbedürfnisse abgestimmt. Aloe and Dittany ist eine milde Wahl für normales Haar und hilft, das natürliche Gleichgewicht der Kopfhaut zu bewahren. Das Pure Greek Olive Nährende Shampoo pflegt mit Olivenblattextrakt und extra nativem Olivenöl aus Kreta. Für trockene, zu Schuppen neigende Kopfhaut empfiehlt sich das Laurel and Echinacea Anti-Schuppen-Shampoo, das der Schuppenbildung entgegenwirkt und ein sauberes, geschmeidiges Haargefühl hinterlässt. Reinigen Sie das Haar stets gründlich und spülen Sie es sorgfältig aus, damit die aktiven Pflegestoffe ihre Wirkung optimal entfalten können. Coloriertes Haar benötigt besondere Pflege. Korres bietet dafür ein abgestimmtes System mit Argan Oil Shampoo, Conditioner und Maske. Das Shampoo hilft, ein Verblassen der Farbe zu verhindern, während Conditioner und Maske die Farbbrillanz verlängern, Geschmeidigkeit schenken und Glanz verleihen. Als leichte Ergänzung eignet sich die Sunflower and Mountain Tea Pflegespülung, die die Haarfarbe schützt und die Kämmbarkeit verbessert. So bleibt der Farbton leuchtend und das Haar fühlt sich gesund und gepflegt an.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-Haarpflege-5.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_7dm3qh": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Intensivpflege für trockenes und strapaziertes Haar",
+            "content": "<p>Für trockenes oder strapaziertes Haar empfiehlt sich der Fokus auf reichhaltige, nährende Texturen. Die Almond and Linseed Pflegespülung repariert die Haarstruktur mit Mandel- und Leinsamenöl und beugt Haarbruch sowie Spliss vor. Tragen Sie den Conditioner vor allem in den Längen und Spitzen auf, lassen Sie ihn kurz einwirken und kämmen Sie das Haar sanft mit den Fingern oder einem grobzinkigen Kamm durch, bevor Sie gründlich ausspülen. Das Ergebnis ist spürbar weicheres, geschmeidiger fallendes Haar mit gesundem Glanz. Die Haarmasken von Korres setzen auf konzentriert und nährende Inhaltsstoffe, um die Haarstruktur nachhaltig zu verbessern. Bereits ein bis zwei Anwendungen pro Woche genügen. Verteilen Sie die Maske gleichmäßig in den Längen, lassen Sie sie einige Minuten einwirken und spülen Sie sie anschließend vollständig aus. Die Haarfasern fühlen sich kräftiger an, die Oberfläche wirkt glatter und reflektiert das Licht intensiver.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-Haarpflege-3.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_HR3d4B",
+        "content_7dm3qh"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Korres-Haarpflege-1.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Shampoos und Conditioner: Pflanzenkraft für gesundes Haar",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Haarpflege von Korres vereint die Kraft griechischer Pflanzen mit moderner Formulierungskunst. Die Kollektion bietet Lösungen von sanfter Reinigung bis hin zu intensivem Aufbau und setzt auf sorgfältig ausgewählte botanische Inhaltsstoffe. So wird das Haar stärkt, pflegt und zugleich mit feinen Düften verwöhnt. Wählen Sie Shampoos, Conditioner, Masken und Pflegeprodukte passend zu Ihrem Haartyp und Ihrem persönlichen Stil.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_cFBtct": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_aTj4zA": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Kühlende Pflege mit umfassendem Schutz",
+            "content": "<p>Im Mittelpunkt steht die Yoghurt Linie, inspiriert vom traditionellen griechischen Hausmittel mit echtem Joghurt. Sie versorgt die Haut mit wertvollen Proteinen, Mineralien und Vitaminen. Die leichten Texturen kühlen angenehm, ziehen schnell ein und hinterlassen ein federleichtes Gefühl auf der Haut. Das <a href=\"/products/yoghurt-sonnencreme-fuer-das-gesicht-spf30\" title=\"YOGHURT Sonnencreme für das Gesicht SPF30\"><strong>Yoghurt Sonnencreme-Gel für das Gesicht mit SPF 30</strong></a> oder <a href=\"/products/yoghurt-sonnencreme-fuer-das-gesicht-spf50\" title=\"YOGHURT Sonnencreme für das Gesicht SPF50\"><strong>SPF 50</strong></a> bietet umfassenden Schutz, während Vogelknöterich-Extrakt zusätzlich vor Infrarotstrahlen schützt und die Elastizität der Haut bewahrt. Für ein ebenmäßiges Finish gibt es eine <a href=\"/products/yoghurt-getoente-sonnencreme-fuer-das-gesicht-spf50\" title=\"YOGHURT Getönte Sonnencreme für das Gesicht SPF50\"><strong>getönte Variante</strong></a> mit SPF 50. So finden Sie genau die richtige Balance aus Schutz, Komfort und Ausstrahlung für Ihren Alltag.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-Sonnenpflege-5.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_UNNMfy": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Sonnenschutz für die ganze Familie",
+            "content": "<p>Für den Körper bietet Korres ebenfalls verschiedene Sonnenschutzformate an. Zur Auswahl stehen eine schützende Emulsion mit <a href=\"/products/yoghurt-sonnenschutz-emulsion-fuer-koerper-und-gesicht-spf30\" title=\"YOGHURT Sonnenschutz-Emulsion für Körper und Gesicht SPF30\"><strong>SPF 30</strong></a> oder <a href=\"/products/yoghurt-sonnenschutz-emulsion-fuer-koerper-und-gesicht-spf50\" title=\"YOGHURT Sonnenschutz-Emulsion für Körper und Gesicht SPF50\"><strong>SPF 50</strong></a> sowie ein <a href=\"/products/yoghurt-sonnenspray-emulsion-fuer-gesicht-und-koerper-spf50\" title=\"YOGHURT Sonnenspray-Emulsion für Gesicht und Körper SPF50\"><strong>praktisches Spray</strong></a>. Die Linie ist wasserfest, schweißresistent und laut Marke frei von Silikonen, OMC und Octocrylen. Dadurch eignet sie sich besonders für empfindliche oder zu Unreinheiten neigende Haut und schont beim Baden die Meere. Auch Kinderhaut erhält besondere Aufmerksamkeit: Das Yoghurt Komfort-<a href=\"/products/yoghurt-komfort-sonnenschutzspray-fuer-kinder-fuer-gesicht-koerper-spf50\" title=\"YOGHURT Komfort Sonnenschutzspray für Kinder für Gesicht & Körper SPF50\"><strong>Sonnenschutzspray für Kinder mit SPF 50</strong></a> wurde speziell für sensible Haut entwickelt. Es lässt sich leicht verteilen, fühlt sich angenehm an und bietet langanhaltenden Schutz. Ideal für Strandtage, Spielplatzbesuche oder den Tag im Freibad.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-Sonnenpflege-YOGHURT-2.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_D7TnHT": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "After Sun Pflege mit Verantwortung",
+            "content": "<p>Nach einem Tag in der Sonne braucht die Haut vor allem Kühlung und intensive Feuchtigkeit. Das <a href=\"/products/yoghurt-kuehlendes-after-sun-gel\" title=\"YOGHURT Kühlendes After-Sun Gel\"><strong>Yoghurt After Sun Creme-Gel</strong></a> mit echtem Joghurt beruhigt sofort, spendet nachhaltig Feuchtigkeit und enthält laut Produktangabe einen hohen Anteil natürlicher Inhaltsstoffe. Die angenehm frische Textur unterstützt die Regeneration der Haut, besonders wenn Gesicht oder Schultern spannen. Dermatologisch getestet und in einer recycelbaren Verpackung erhältlich, verbindet es wirksame Pflege mit einem verantwortungsvollen Anspruch. Korres engagiert sich für den Schutz der Meere und arbeitet mit dem Archipelagos Institute of Marine Conservation zusammen, das Posidonia-Seegraswiesen im Mittelmeer erforscht und aufforstet. Diese wertvollen Unterwasserwiesen speichern große Mengen Kohlenstoff und stabilisieren die Küsten. Zudem verzichtet Korres in seinen Sonnenschutzlinien bewusst auf Octinoxat und Octocrylen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-YOGHURT-After-Sun-2.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_ABTNGq": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Für die Anwendung gilt eine klare Regel",
+            "content": "<p>Tragen Sie Sonnenschutz als letzten Pflegeschritt am Morgen auf. Verwenden Sie im Gesicht etwa einen halben Teelöffel und für den Körper rund sechs Teelöffel, um den angegebenen Schutz zu erreichen. Erneuern Sie den Auftrag regelmäßig und nach dem Schwimmen. Meiden Sie in der Mittagszeit direkte Sonne und ergänzen Sie am Abend mit After Sun, damit die Haut wieder ins Gleichgewicht findet.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_aTj4zA",
+        "content_UNNMfy",
+        "content_D7TnHT",
+        "content_ABTNGq"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Korres-Sonnenpflege-3.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Sicher in der Sonne. Kühler Komfort mit griechischem Joghurt",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Sonne ist ein fester Bestandteil des griechischen Lebensgefühls, verlangt jedoch auch Achtsamkeit. Korres vereint beides in einer Sonnenpflege, die zuverlässig schützt und zugleich angenehm zu tragen ist. Die Formulierungen bieten einen Breitbandschutz vor UVA- und UVB-Strahlen, während ausgewählte Produkte zusätzlich stressbedingte Hautschäden durch Infrarotstrahlung mindern. So bleibt die Haut auch bei intensiver Sonneneinstrahlung entspannt, geschmeidig und sichtbar gepflegt.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_DGwhgn": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_kHEHJL": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Aftershave-Komfort und gezielte Anti-Aging-Pflege",
+            "content": "<p>Nach der Rasur braucht die Haut besondere Ruhe und Pflege. Der beruhigende Aftershave-Balsam spendet sofort Feuchtigkeit, kühlt angenehm und hinterlässt ein wohltuendes Gefühl. Schafgarbe und Ringelblume wirken lindernd, während Provitamin B5 die Spannkraft der Haut unterstützt. Die schnell einziehende Textur eignet sich auch für empfindliche Haut und rundet das Rasurritual mit spürbarem Komfort und einem gepflegten Hautgefühl ab. Für die tägliche Pflege bietet Korres zwei Schwerpunkte. Die Anti-Aging-Creme für Gesicht und Augen kombiniert Baobab und Schafgarbe, um die Elastizität zu verbessern, erste Fältchen zu mildern und die Haut langanhaltend mit Feuchtigkeit zu versorgen. Die Maple Anti-Aging-Creme verfeinert mit Walnussextrakt, natürlichen Polysacchariden und Betain das Hautbild und sorgt für ein frisches, vitales Aussehen. Beide Formulierungen sind leicht, nicht fettend und speziell auf die Bedürfnisse von Männerhaut abgestimmt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-Maennerpflege.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_gzQtJK": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Von der Dusche zum perfekten Styling",
+            "content": "<p>Haar und Körper lassen sich unter der Dusche unkompliziert zugleich pflegen. Das 2-in-1 Shampoo und Duschgel reinigt sanft und belebt mit Schafgarbe, Majoran und Vitamin B3 für ein erfrischtes Haut- und Haargefühl. Für die anschließende Pflege und das Styling empfiehlt sich das 4-in-1 Männerpflegeöl für Haare und Bart. Abessinieröl spendet Feuchtigkeit und Glanz, Mandelöl pflegt, ohne zu beschweren, und Olivenöl liefert wertvolle Nährstoffe sowie Kontrolle über Frizz. Das Ergebnis ist ein gepflegter, weicher und natürlicher Look. Wer sein Pflegeritual abrunden möchte, findet in der Kategorie Männerkörperpflege passende Duschgele und Bodylotions mit markanten oder leichten Duftprofilen. So lässt sich das Frischegefühl nach Sport oder Arbeit verlängern und die Pflege auf den gewünschten Duft abstimmen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_kHEHJL",
+        "content_gzQtJK"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Korres-Gesichtspflege-17.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Männerpflege mit Korres",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Pflege sollte effizient, sinnlich und unkompliziert in den Alltag integrierbar sein. Die Athenian Grooming Linie vereint traditionelle Barbershop-Expertise mit der Kraft griechischer Pflanzenwirkstoffe wie Schafgarbe, Majoran und Olivenöl. So entstehen Formulierungen, die die Haut beruhigen, das Haar pflegen und mit einem gepflegten, maskulinen Duft begleiten. Das Reinigungsgel für Gesicht und Bart entfernt Schmutz und überschüssigen Talg, ohne die Haut auszutrocknen. Antioxidantienreicher Schafgarbenextrakt und Salicylsäure sorgen für ein erfrischtes Hautgefühl, machen Barthaare geschmeidiger und hinterlassen ein klares, glattes Hautbild.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_aVqjca": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_La3BNq": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Pflegesets für jede Haut und jeden Duftwunsch",
+            "content": "<p>Innerhalb der Gesichtspflege bieten die Sets von Korres gezielte Lösungen für die wichtigsten Hautbedürfnisse. Zur Auswahl stehen intensive Feuchtigkeit, porenverfeinernder Ausgleich, straffende Pflege oder strahlende Leuchtkraft. Sorgfältig zusammengestellte Kombinationen vereinen Reinigung, Serum, Creme und Augenpflege zu einer klar strukturierten Routine. So lernen Sie die Wirksysteme kennen und sehen schneller sichtbare Ergebnisse. Für Duft-Fans gibt es <a href=\"/products/mountain-pepper-fragrance-set\" title=\"Mountain Pepper Fragrance Set\"><strong>Sets mit Duschgel und ergänzendem Eau de Toilette</strong></a>. Die Linie Pure Greek Olive steht beispielhaft für sinnliche Pflege mit nativem Olivenöl und feinen Duftwelten. Ein <a href=\"/products/hand-and-lip-care-set\" title=\"Hand and lip care set\"><strong>Hand- und Lippenpflegeset</strong></a> rundet das tägliche Ritual ab, schenkt Frische und macht die Haut geschmeidig. Diese Zusammenstellungen sind ideal für alle, die unkomplizierte Verwöhnmomente suchen und zugleich Wert auf natürliche Inhaltsstoffe legen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-Sets.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_KMU36z": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Attraktive Geschenksets",
+            "content": "<p>Ein besonderes Highlight sind die <a href=\"/products/korres-adventskalender-2024\" title=\"Korres Adventskalender\"><strong>saisonalen Geschenksets</strong></a> von Korres. Sie sind bereits ansprechend gestaltet, kommen zum Vorteilspreis und eignen sich für Anlässe von Geburtstagen bis zu festlichen Feiertagen. Dank der fertigen Präsentation entfällt zusätzliches Verpacken.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-Sets-Christmas.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_La3BNq",
+        "content_KMU36z"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Korres-Gesichtspflege-8.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Clever kombiniert: Die Korres-Sets für jede Routine",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Pflegesets von Korres vereinen beliebte Produkte in harmonisch aufeinander abgestimmten Kombinationen. Sie bieten fertige Routinen für Gesicht, Körper, Haar und Duft. Die Sets sind ansprechend präsentiert und liebevoll verpackt, ideal auch als Geschenk. Der Vorteil liegt in der sorgfältigen Produktauswahl, dem attraktiven Preisvorteil und dem unkomplizierten Einstieg in eine wirksame Pflege. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_CbQKC7": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_64WKdb": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Schwarzkiefer, Wild Rose, Santorini Grape und Olympus Tea",
+            "content": "<p>Schwarzkiefer steht bei Korres für Straffheit und klar definierte Konturen. Der Pflanzenextrakt ist reich an Polyphenolen und ergänzt die 4D Bio ShapeLift Technologie, die gezielt sichtbaren Zeichen von Elastizitätsverlust entgegenwirkt. Seren und Cremes dieser Linie unterstützen ein festeres Hautgefühl und ein geglättetes Erscheinungsbild, während sich die angenehm leichten Texturen mühelos verteilen und schnell einziehen. Apothecary Wild Rose liefert eine natürliche Quelle an Vitamin C und wertvollen Fettsäuren. Die Linie steht für strahlende Leuchtkraft und ein ebenmäßigeres Hautbild. Santorini Grape hilft, Poren zu verfeinern und die Feuchtigkeitsbalance zu bewahren. Olympus Tea stammt aus den zarten Blättern am Fuß des Olymps und unterstützt die Haut dabei, sich von Unreinheiten und Schadstoffen zu befreien. So lassen sich unterschiedliche Hautbedürfnisse mit klaren, botanisch inspirierten Profilen gezielt ansprechen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-Inhaltsstoffe-2.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_xMxCMd": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Mediterrane Inhaltsstoffe mit Tradition und Wirkung",
+            "content": "<p>Die emulgierende Greek Yoghurt Waschcreme kombiniert Prä- und Probiotika mit Amaranthsamen, Geißblatt und mineralstoffreichem Meereswasser. Sie entfernt Rückstände gründlich und bleibt dabei sanft zur Haut. So bereitet sie optimal auf die nachfolgenden Pflegeschritte vor, ohne ein Spannungsgefühl zu hinterlassen. Pure Greek Olive zelebriert das Herz Kretas. Extra natives Olivenöl und Olivenblattextrakt liefern wertvolle Antioxidantien und pflegende Lipide. In Duschgels und Lotionen ergänzen aktive Aloe, Weizenproteine und Eibischwurzel die Pflegewirkung, sodass sich die Haut nach der Reinigung glatt, geschmeidig und angenehm anfühlt. Auch in der Haarpflege sorgt Olive für bessere Kämmbarkeit und spürbare Geschmeidigkeit. Auch andere ikonische Rohstoffe von Korres bieten gezielte Vorteile. Goldener Krokus mit wertvollem Safran verleiht der Haut neue Vitalität und Fülle. Granatapfel sorgt für ein verfeinertes Hautbild und ergänzt ausgleichende Pflegeroutinen. Diese Inhaltsstoffe spiegeln die Vielfalt der griechischen Flora wider und verbinden Wirksamkeit mit einem klaren Sinneseindruck bei jeder Anwendung.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Korres-Inhaltsstoffe-3.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_64WKdb",
+        "content_xMxCMd"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Korres-Inhaltsstoffe-1.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Inhaltsstoffe mit klarer Herkunft",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Jede Rezeptur von Korres hat ihren Ursprung in einem traditionellen Heilmittel und wird in modernen Laboren weiterentwickelt. Die Marke beschreibt diesen Ansatz als Weg vom Samen bis zum fertigen Produkt auf Ihrer Haut. So bleiben Herkunft, Qualität und Wirksamkeit jederzeit transparent und klar mit einem Ziel verbunden. Griechischer Joghurt ist eines der Markenzeichen von Korres. Er ist reich an Proteinen, Mineralien und Vitaminen. In den Pflegeprodukten sorgt er für ein angenehm kühlendes Gefühl, beruhigt empfindliche Haut und stärkt die Hautbarriere. Prä- und Probiotika unterstützen das natürliche Gleichgewicht des Mikrobioms und fördern ein pralles, frisches und gesund aussehendes Hautbild.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_m3Lwyg",
+    "image_with_text_AgCCHM",
+    "image_with_text_cFBtct",
+    "image_with_text_DGwhgn",
+    "image_with_text_aVqjca",
+    "image_with_text_CbQKC7"
+  ]
+}

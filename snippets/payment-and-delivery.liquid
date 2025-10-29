@@ -1,0 +1,18 @@
+<link
+  rel="preload"
+  href="{{ 'payment-and-delivery.css' | asset_url }}"
+  as="style"
+  onload="this.onload = null; this.rel = 'stylesheet' ; "
+>
+
+{% comment %}
+  blocks
+{% endcomment %}
+
+<div class="pad">
+  {% for icon in blocks %}
+    <picture>
+      {{ icon.settings.banner_svg | image_url: width: 75 | image_tag: class: 'contain' }}
+    </picture>
+  {% endfor %}
+</div>

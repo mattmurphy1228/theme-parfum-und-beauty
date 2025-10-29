@@ -1,0 +1,221 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Zoologist_Zusammenfassung_umgewandelt.jpg",
+        "preload_image": true,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "ZOOLOGIST",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<h4>Zoologist: Die Marke der außergewöhnlichen Dandy-Animals – instinktiv, eindrucksvoll, real</h4><h4><strong><br/></strong></h4><p>Der beißende Geruch mächtiger Rauchschwaden eines Vulkans, die ein Tyrannosaurus-Rex durchschreitet … der sanfte Duft von Bambus, zwischen denen ein Panda sitzt … die lieblichen Noten einer blühenden Wiese gemischt mit der Süße von Honig verkörpert von einer Biene.<br/></p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/zoologist",
+        "less_padding": "none"
+      }
+    },
+    "text_collection_3dfxED": {
+      "type": "text-collection",
+      "settings": {
+        "heading": "",
+        "main_text": "<p>Bei der <strong>kanadischen Marke Zoologist</strong> werden die Parfümeur:innen zu Zoologinnen und Zoologen, die den Duft eines Tieres in ein einzigartiges Parfum übersetzen.<br/><strong>Absolut einmalig & unkonventionell, absolut exklusiv in der Welt der Nischenparfums</strong>.</p><p>Manche Tiere verschlagen uns den Atem, andere bringen uns aufgrund ihrer Tollpatschigkeit zum Lachen und wieder andere erstaunen uns durch ihr Geschick und ihre Schnelligkeit. Die Tierwelt kennt keine Grenzen, und genauso grenzenlos sind die exklusiven Parfums selbst in den <strong>künstlerischen Flakons von Zoologist</strong> – fesselnd, ungewöhnlich, humorvoll, schockierend und immer wieder überraschend.</p>",
+        "youtube_video": ""
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+
+        ],
+        "collection": "zoologist",
+        "take_collection_data": false,
+        "heading": "Zoologist",
+        "upper_heading": "Entecken Sie",
+        "description": "<p>Werden Sie mit Zoologist Teil des Abenteuers und der berauschenden Schönheit der Natur, die Sie in ihren Bann ziehen wird. <strong>Kaufen Sie die Extrait de Parfums von Zoologist online bei DASPARFUM & Beauty</strong>.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Die kanadische Parfummarke für einzigartige Luxus- und Nischenparfums mit Sitz in Toronto wurde 2013 von <strong>Victor Wong</strong> gegründet.<br/>Die heute weltweit vertretene Parfummarke mit bereits <strong>21 herausgebrachten Düften</strong> in den Jahren seit der Gründung arbeitet heute mit <strong>international renommierten Parfümeur:innen</strong> zusammen und ist aus der Indie-Parfumszene gar nicht mehr wegzudenken.<br/>Inspiriert von den Lebensräumen, Verhaltensweisen und dem Aussehen der zahlreichen Tiere fangen die verschiedenen Parfümeur:innen mit ihren Düfte die Erhabenheit, Einzigartigkeit und Schönheit der Tierwelt ein.</p><p>Der Gründer von Zoologist, Victor Wong konnte seinen Erfolg zuerst gar nicht fassen. Was ursprünglich als Hobby begann, entwickelte sich zu einer Leidenschaft fürs Leben. Wong kündigte seinen alten Job im Videospielsektor und verschrieb sich seiner <strong>Marke mit der außergewöhnlichen Idee: die Düfte der Tierwelt als exklusive Nischenparfums</strong> herzustellen. Die Parfums von Zoologist stehen für die <strong>Rückkehr zur Natur</strong>, zu unseren Instinkten, zur <strong>Einfachheit</strong> und dennoch dem <strong>Besonderen</strong>.</p><p>Der Schlüsselmoment, der den entscheidenden Wendepunkt in Victor Wongs Karriere ausmachte, war der Aufenthalt in einem Hotel. <strong>Die feinen Kosmetikartikel und ihre Düfte begeisterten den Zoologist-Gründer derart, dass er die Parfumkunst als Hobby aufnahm</strong>.<br/>Mit viel Herzblut gewann er dank der ungewöhnlichen Idee die Zustimmung zahlreicher angesehener Parfümeur:innen, die für ausgewählte Tiere bereits Düfte gefertigt haben – und das Tier-Duft-Repertoire wird stetig weiter wachsen.</p><p>Das Besondere an der Marke, wahrlich <strong>„Zoologist-like“</strong>, ist neben den absolut <strong>einzigartigen Düften</strong> das ausgesprochen <strong>kreative Design</strong>: elegante Flakons in den Farben Schwarz und Gold und aufgedruckt: Ein Rhinozeros in stattlicher Uniform, ein Bieber in edlem Anzug und mit Fliege oder ein Tintenfisch mit muschelverziertem Kragen und herrschaftlichem Zepter.</p><p>Bereits drei Jahre nach der Gründung hat ein Tier aus der Zoologist Riege den <strong>Arts and Olfaction Award</strong> abgeräumt: Bat wurde 2016 ausgezeichnet und die Marke sogar in einem <strong>preisgekrönten Artikel in der New York Times</strong> besprochen.<br/>2020 waren gleich zwei Zoologist-Parfums unter den Finalisten für den Arts and Olfaction Award: Bee und Squid. Mit diesem Preis werden in der Parfumszene besonders künstlerische und experimentelle Parfums ausgezeichnet, die von unabhängigen Parfummarken herausgebracht wurden.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_cjYKBX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Was macht die exklusiven Parfums der Marke Zoologist so überaus erfolgreich? <strong>DASPARFUM & Beauty geht den Inhaltsstoffen der Nischenparfums inspiriert von der Tierwelt im Abschnitt Wirkstoffe auf den Grund</strong>.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_cjYKBX"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Zoologist_Markenportrait_umgewandelt.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "GRÜNDER UND GESCHICHTE",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>Von ungezähmten Tierwelten & einzigartigen Designs: Nischenparfums von Zoologist<br/><br/></h4><p>Selbst für die Nischenwelt sind die Parfums von Zoologist eine Besonderheit. Inspiriert aus der Tierwelt fangen die intensiven Extrait de Parfums jedes Tier mit seinen Eigenheiten perfekt in einen Duft ein. Doch wie kam der einstige Entwickler von Videospielen auf diese unkonventionelle Idee?</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Facettenreich, exotisch und vor allem intensiv – die Duftaromen der Zoologist-Parfums scheinen keine Grenzen zu kennen. Anders als alle anderen Parfummarken versuchen die Düfte von Zoologist nicht an das Maß eines wohlriechendes Parfums heranzukommen. Sie stehen für <strong>authentische Düfte, die die Natur wiedergeben</strong>. Nicht gefertigt für die breite Masse nehmen sie in der Welt der Nischenparfümerie einen besonderen Platz ein.</p><p>Wir möchten anhand von <strong>zwei Parfums und ihren Zusammensetzungen</strong> schauen, mit welchen Fertigkeiten die Parfümeur:innen jonglieren, um die einzigartigen Düfte der Tierwelt zu imitieren. <strong>Es geht um die zwei Finalisten des Art and Olfaction Awards 2020: Bee und Squid, kreiert von Cristiano Canali und Celine Barel</strong>.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        },
+        "content_id9NcR": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "„Bee“ (Biene) von Cristiano Canali",
+            "content": "<p>Für seine Abschlussarbeit des Studiums der Pharmazie beschäftigte sich Cristiano Canali viel mit ayurvedischen Produkten aus der hinduistischen Heilkunst. Die enge Zusammenarbeit mit lokalen Produzenten in seiner Heimat Italien hat ihn nicht nur reichlich Wissen über natürliche Wirkstoffe gelehrt, sondern auch sein Interesse an der Parfumkunst geweckt. In seinen Parfumkompositionen setzt er die Inhaltsstoffe so ein, dass er die <strong>Synergien und Kontraste perfekt hervorheben kann</strong>. Diese Art und Weise erlaubt immer neuartige Kompositionen, je nachdem welche Inhaltsstoffe gewählt werden. Sein unangefochtener Favorit unter den Inhaltsstoffen in Parfums sind <strong>Sandelholz und Bienenwachs</strong>, welche er auch in die Duftnoten von Bee miteinfließen lässt.<br/><br/>Als Inspiration diente ihm die Natur mit ihrem Minimalismus und gleichzeitig ihrer Komplexität: Eine pollenreiche Blumenwiese, der tropfende Nektar der Blüten, aber auch schwere Moschusnoten gemischt mit der cremigen Textur von Sandelholz bereichern den unglaublich facettenreichen Duft von Bee. Kontrastreich stellt er die rauchigen Aromen von Benzoe einer zarten Vanille gegenüber. Der Parfümeur betont, dass in seinem Duft für die Honigbiene <strong>kein echter Honig </strong>verwendet wurde. Den „Gelee Royale“-Akkord bringt er durch eine andere Schlüsselzutat ein, nämlich Bienenwachs. Diese Komponente zieht sich durch Kopf-, Herz- und Basisnote, um den Flügelschlag der eifrigen Bienen widerhallen zu lassen. Umgeben von lieblichem Orangenkonzentrat, Ingwersirup, Ginster und Mimose erschafft Canali ein Szenario von einer blütenreichen Wiese, die mit sanften und zuckrigen Akzenten gespickt ist. Bee lädt mit den überzeugend <strong>authentischen Inhaltsstoffen </strong>auf eine olfaktorische Reise einer Biene ein, die Sie die Welt durch ihre Augen erleben lässt. Der stete Fokus bei der Komposition des Duftes: die Konzentration auf die Wahrnehmung, die eigene Intuition, die Sillage des Parfums und eine gewisse Intimität.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_MtbB86": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "„Squid“ (Tintenfisch) von Celine Barel",
+            "content": "<p>Der Herausforderung, den Duft eines Tintenfisches einzufangen, hat sich Celine Barel gestellt. Angetan von der brillanten Idee hinter Zoologist, konnte sich die Parfümeurin direkt mit der fantasievollen Tierwelt identifizieren und wollte auch dem Tintenfisch eine „olfaktorische Identität“ verschaffen. Das Parfum „Squid“ hat nichts mit dem üblichen Fischgeruch zu tun, sondern <strong>entführt in die dunklen und etwas unheimlichen Tiefen des Ozeans zwischen all die Riesenkalmare. </strong>Für das Intro wählt Celine Barel eine gute Mischung aus etwas Melancholie und natürlich Tinte, charakteristisch für einen Tintenfisch. Auch sie legt viel Wert auf <strong>Kontraste</strong>: die Differenz zwischen einem hellen und dunklen Gemüt, der stürmischen und sanften Seite eines Tintenfisches.<br/><br/>Die Entdeckung ihrer Basisnote geschah unverhofft in einem Urlaub, bevor sie die Arbeit an Squid begann. Sie verletzte sich an einem <strong>Tintenfischknochen</strong>und entdeckte dabei seinen außergewöhnlich eindringlichen Duft. Er bildet nun die Basisnote und bildet mit seinen <strong>luftig-leichten</strong>, aber auch sehr <strong>salzigen Noten </strong>die Grundakkorde. Der Tintenfischknochen beinhaltet aber auch ätherische und florale Noten, weshalb Barel etwas Weihrauch in der Kopfnote mitklingen lässt. Die sanften und doch extremen Aromen des Tintenfischknochens kann die Parfümeurin dank natürlich vorkommenden Rohstoffen in ihre Duftkomposition miteinbringen, die sich <strong>„Solar Salycylate“ </strong>nennen. Dieser Rohstoff vereint die kontrastreichen Komponenten: kraftvoll, salzig, floral, luftig, ätherisch.<br/>Die blaue Farbgebung des Parfums steht für den Tintenakkord. Für diesen ist die Parfümeurin auf die Suche nach blauen Rohstoffen gegangen, um den Eindruck der salzig-samtigen Noten, die sie mit der Tinte eines Tintenfisches verbindet, auszudrücken. Um die besondere Dichte und Textur zu erschaffen, verarbeitet sie <strong>Balsame und Harze </strong>zu der azurblauen Essenz des Parfums. Das Ergebnis ist ein <strong>mariner Duft </strong>von ganz anderer Art und nicht vergleichbar mit d</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_id9NcR",
+        "content_MtbB86"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Zoologist_Wirkstoffe_umgewandelt.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "INHALTSSTOFFE & HERSTELLUNG",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>Die Komposition von tierischen Duftessenzen: Zoologist-Parfümeur:innen verraten ihr Rezept<br/></h4><p><strong><br/></strong>Den Duft eines Tieres in ein Parfum übersetzen – eine scheinbar unmögliche Aufgabe? Die Pafümeur:innen von Zoologist vollführen dieses Wunderwerk immer wieder. Zwei verraten ihre Herangehensweise für die tierisch guten Düfte.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Die Idee hinter Zoologist ist, sich etwas aus der Tierwelt abzuschauen. Die beflügelte Art eines Vogels, den Schaffensmut eines Biebers und die Besonnenheit eines Elefanten. Die Parfümeur:innen wählen die Wirkstoffe für ihre Tier-Düfte genau so, dass die jeweiligen Eigenschaften des Tieres und ihre charakteristischen Verhaltensweisen perfekt nachgebildet werden und sich auf die Trägerin oder den Träger übertragen. Sie schaffen quasi <strong>figurative und realistische Düfte</strong>, wie keine andere Parfummarke es zu tun vermag.</p><p>Laut Victor Wong vermittelt jedes Zoologist-Parfum ein anderes Lebensgefühl. „Sloth“ zum Beispiel, also der Duft eines <strong>Faultieres</strong>, ist mit entspannenden Aromen versehen, die zur <strong>Entschleunigung</strong> ermutigen. Viele beruhigende Inhaltsstoffe der Aromatherapie kombiniert mit moosartigen Akzenten, verkörpern die Ruhe des Faultiers. Die Moos-Aromen wurden aufgrund der extremen Langsamkeit der Faultiere gewählt, die eine Kultivierung von Moos auf ihrem Fell ermöglicht.<br/>Mit Sloth hat der Zoologist-Gründer schon viele Komplimente bekommen: Er wirke ausgeglichen und rieche wie ein gut gekleideter Gentleman. Die Essenz von Zoologist auf den Punkt gebracht – das Konzept scheint aufzugehen.</p><p>Seine Absichten, die guten Eigenschaften der Tiere zu den eigenen werden zu lassen, erreicht er unter anderem durch die <strong>extrem hohe Duftölkonzentration von bis zu 25 %</strong>, die das Tragen des Duftes zu einem sehr intensiven und einprägsamen Erlebnis werden lassen.<br/>Da die Parfums alle Extraits sind, empfehlen wir ihnen nur sehr wenig der exklusiven Düfte aufzutragen, da bereits eine kleine Menge sehr stark und langanhaltend riecht.</p><p>Suchen Sie sich das Tier unter den Zoologist-Parfums aus, dessen Lebensgefühl Sie teilen wollen und nehmen Sie den natürlichen Duft der Tierwelt an. <strong>Bestellen Sie jetzt Ihr Zoologist Parfum online bei DASPARFUM & Beauty</strong>.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Zoologist_Anwendung_umgewandelt.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "ANWENDUNG",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>Free as a bird and strong like a Rhino: Das tierische Lebensgefühl am eigenen Leib erfahren</h4><h4><br/></h4><p>Intensiv und absolut andersartig gut – mit den Parfums von Zoologist lernen Sie das Lebensgefühl von Tieren kennen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_jM999U": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Zoologist_Pressestimmen_umgewandelt2.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "PRESSESTIMMEN",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Harper's BAZAAR</strong><em><br/>„Each scent is eerily realistic and natural smelling too. Not to mention, the bottle design and illustrations of each animal are just to die for. The perfumes are all extrait de parfum concentration so, it’s going to be mega strong and long-lasting. Explore the animal kingdom with Zoologist perfumes.”</em><br/><a href=\"https://www.harpersbazaar.com.sg/beauty/fragrances/niche-perfume-indie-fragrances/\" title=\"https://www.harpersbazaar.com.sg/beauty/fragrances/niche-perfume-indie-fragrances/\">Zur Rezension</a><br/><strong><br/>The New York Times</strong><br/><em>„Zoologist Dodo (…) This is a green that is sprouting up from the pavement.”</em><br/><a href=\"https://www.nytimes.com/2019/06/18/style/herbal-perfume.html\" title=\"https://www.nytimes.com/2019/06/18/style/herbal-perfume.html\">Zur Rezension</a><br/></p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "text_collection_3dfxED",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_jM999U"
+  ]
+}

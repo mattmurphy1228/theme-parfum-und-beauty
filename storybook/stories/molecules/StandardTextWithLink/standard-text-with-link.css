@@ -1,0 +1,16 @@
+.standart-text-with-image {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+@media screen and (min-width: 1024px) {
+  .standart-text-with-image {
+    gap: 16px;
+  }
+
+  .standart-text-with-image--less-gap {
+    gap: 8px;
+  }
+}

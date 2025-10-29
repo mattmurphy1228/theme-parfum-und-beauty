@@ -1,0 +1,27 @@
+.mobile-menu-item {
+  padding: 16px 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  border-bottom: 1px solid var(--Medium-Grey, #ccc);
+}
+
+.mobile-menu-item__left {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 16px;
+}
+
+.mobile-menu-item__image {
+  width: 32px;
+  height: 32px;
+}
+
+.mobile-menu-item__icon {
+  padding-inline: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

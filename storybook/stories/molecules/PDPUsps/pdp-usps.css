@@ -1,0 +1,15 @@
+.pdp-usps {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pdp-usp {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.pdp-usp svg {
+  flex-shrink: 0;
+}

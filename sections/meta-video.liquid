@@ -1,0 +1,36 @@
+<link
+  rel="stylesheet"
+  href="{{ 'default-video.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% if collection.metafields.custom.optional_brand_video != blank %}
+  <section
+    class="default-video-parent"
+
+    {% if collection.metafields.custom.vendor_color != blank %}
+      style="background-color: {{ collection.metafields.custom.vendor_color }};"
+    {% else %}
+      style="background-color: #FFFFFF"
+    {% endif %}
+  >
+    <div class="page-width default-video">
+      {{ collection.metafields.custom.optional_brand_video.value | video_tag: controls: true, image_size: '1200x' }}
+    </div>
+  </section>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Meta Video",
+  "presets": [
+    {
+      "name": "Meta Video"
+    }
+  ],
+  "enabled_on": {
+    "templates": ["collection"]
+  }
+}
+{% endschema %}

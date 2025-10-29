@@ -1,0 +1,128 @@
+<link
+  rel="stylesheet"
+  href="{{ 'accordion.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'accordion-item.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<link
+  rel="stylesheet"
+  href="{{ 'pdp-accordion.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'AccordionModule.js' | asset_url }}"></script>
+
+{% comment %}
+  product
+{% endcomment %}
+
+<div class="accordion">
+  <div class="accordion-item isOpen">
+    <button class="accordion__head" data-scroll-me="yes">
+      <span class="h4 text-black">{{ 'products.product.description' | t }}</span>
+      <div class="accordion__arrow">
+        <svg xmlns="http://www.w3.org/2000/svg" width="51" height="51" viewBox="0 0 51 51" fill="none">
+          <path d="M18.5996 22.999L25.2996 29.6992L31.9998 22.999" stroke="black"></path>
+        </svg>
+      </div>
+    </button>
+    <div class="accordion__content">
+      <div class="body-light text-black richtext">
+        {{ product.description }}
+        <br>
+        <span class="body-medium text-dark-gray">Art.-Nr.: </span>
+        <span class="js-art-nummer">{{- product.selected_or_first_available_variant.sku }}</span>
+      </div>
+    </div>
+  </div>
+  {% if product.metafields.custom.anwendung %}
+    <div class="accordion-item">
+      <button class="accordion__head" data-scroll-me="yes">
+        <span class="h4 text-black">{{ 'products.product.usage' | t }}</span>
+        <div class="accordion__arrow">
+          <svg xmlns="http://www.w3.org/2000/svg" width="51" height="51" viewBox="0 0 51 51" fill="none">
+            <path d="M18.5996 22.999L25.2996 29.6992L31.9998 22.999" stroke="black"></path>
+          </svg>
+        </div>
+      </button>
+      <div class="accordion__content">
+        <p class="body-light text-black">{{ product.metafields.custom.anwendung }}</p>
+      </div>
+    </div>
+  {% endif %}
+  {% if product.metafields.custom.weitere_informationen %}
+    <div class="accordion-item">
+      <button class="accordion__head" data-scroll-me="yes">
+        <span class="h4 text-black">{{ 'products.product.further_information' | t }}</span>
+        <div class="accordion__arrow">
+          <svg xmlns="http://www.w3.org/2000/svg" width="51" height="51" viewBox="0 0 51 51" fill="none">
+            <path d="M18.5996 22.999L25.2996 29.6992L31.9998 22.999" stroke="black"></path>
+          </svg>
+        </div>
+      </button>
+      <div class="accordion__content">
+        <p class="body-light text-black">{{ product.metafields.custom.weitere_informationen }}</p>
+      </div>
+    </div>
+  {% endif %}
+  <div class="accordion-item">
+    <button class="accordion__head" data-scroll-me="yes">
+      <span class="h4 text-black">{{ 'products.product.shippment_and_return' | t }}</span>
+      <div class="accordion__arrow">
+        <svg xmlns="http://www.w3.org/2000/svg" width="51" height="51" viewBox="0 0 51 51" fill="none">
+          <path d="M18.5996 22.999L25.2996 29.6992L31.9998 22.999" stroke="black"></path>
+        </svg>
+      </div>
+    </button>
+    <div class="accordion__content">
+      <p class="text body-black text-black">{{ 'products.product.shippment_germany' | t }}</p>
+
+      <div class="pdp__shipping-methods">
+        <div class="pdp__shipping-method">
+          {% if product.metafields.custom.lieferzeit %}
+            <span class="pdp__shipping-method-heading">
+              {{- 'products.product.dhl' | t }}
+              {% render 'icon-dhl' -%}
+            </span>
+            <span class="body-light text-black"
+              ><span class="body-medium text-dark-gray">{{ 'products.product.shipping_time' | t }} </span>
+              {{ product.metafields.custom.lieferzeit.value.lieferzeit }}
+            </span>
+            <span class="body-light text-black"
+              ><span class="body-medium text-dark-gray">{{ 'products.product.shipping_cost' | t }} </span>
+              {{- 'products.product.free_shipping_dhl_de' | t -}}
+            </span>
+          {% endif %}
+        </div>
+        <div class="pdp__shipping-method">
+          {% if product.metafields.custom.lieferzeit %}
+            <span class="pdp__shipping-method-heading">
+              {{ 'products.product.dhl_express' | t }}
+              {% render 'icon-dhl' -%}
+            </span>
+            <span class="body-light text-black"
+              ><span class="body-medium text-dark-gray">{{ 'products.product.shipping_time' | t }} </span>
+              {{ 'products.product.dhl_express_shipping_time' | t }}
+            </span>
+            <span class="body-light text-black"
+              ><span class="body-medium text-dark-gray">{{ 'products.product.shipping_cost' | t }} </span>
+              {{ 'products.product.free_shipping_dhl_express_de' | t }}
+            </span>
+          {% endif %}
+        </div>
+      </div>
+      <div class="body-light text-black">
+        {{ block.shippment_text }}
+      </div>
+    </div>
+  </div>
+</div>

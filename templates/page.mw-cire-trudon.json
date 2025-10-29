@@ -1,0 +1,287 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Cire_Trudon_Zusammenfassung.jpg",
+        "preload_image": true,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "CIRE TRUDON",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<h4>Duftkerzen von Cire Trudon: Die Lieblingskerzen von Sonnenkönig Ludwig dem XIV.</h4><h4><strong><br/></strong></h4><p>Kerzenlicht schafft eine ganz besondere Stimmung. Und Duftkerzen ergänzen dieses sinnliche Erlebnis noch durch angenehme Düfte, die Körper und Geist vollkommen zur Ruhe kommen lassen.<strong>Ihr Zuhause als gemütlicher Rückzugsort im Kerzenschein – erleben Sie die Schönheit der Duftkerzen von Cire Trudon</strong>.<br/></p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/cire-trudon",
+        "less_padding": "none"
+      }
+    },
+    "text_collection_4H8arY": {
+      "type": "text-collection",
+      "settings": {
+        "heading": "",
+        "main_text": "<p>Bereits zu Zeiten des Sonnenkönigs Ludwig dem XIV. waren die Kerzen aus dem Hause Cire Trudon ein Zeichen für <strong>hochwertige Handwerks- und Kerzenkunst sowie purem Luxus</strong>. Gefertigt in der ersten und einzigen royalen Wachsmanufaktur Frankreichs sind die <strong>langlebigen Duftkerzen aus der Familienmanufaktur </strong>seit 1643 etwas ganz Besonderes – eine Hommage an die Bienen der Normandie, die das kostbare Wachs für die Cire Trudon Kerzen herstellen. Die Liebe und Verbundenheit zu den französischen Wurzeln sowie die traditionellen Werte sind jeder liebevoll gefertigten Kerze von Cire Trudon anzumerken. </p>",
+        "youtube_video": ""
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+
+        ],
+        "collection": "cire-trudon",
+        "take_collection_data": false,
+        "heading": "CIRE TRUDON",
+        "upper_heading": "Kaufen Sie besondere Duftkerzen von Cire Trudon online bei DASPARFUM & Beauty.",
+        "description": "<p>Mit dem Motto „Deo Regique Laborant“, übersetzt „Die Bienen arbeiten für Gott und den König“ trägt Cire Trudon diese Leidenschaft in die Welt hinaus und lädt Sie ein, sich selbst wie Königin und König zu fühlen – dank des royalen Luxus der exklusiven Duftkerzen.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>1700 wurde die Familie Trudon aufgrund ihrer hochgeschätzten Leistungen vom König in den <strong>Adelsstand</strong> erhoben und kurz darauf der Familienmanufaktur der Titel der <strong>ersten und einzigen königlichen Wachsmanufaktur Frankreichs</strong> verliehen. Als Beleuchtung bei jeglichen Festivitäten überstanden die luxuriösen Duftkerzen die Französische Revolution und auch trotz zunehmender Modernisierung verloren die Kerzen von Cire Trudon nicht an Beliebtheit. 1889 wurden sie auf der Weltausstellung mit ihrer ersten von vielen Goldmedaillen geehrt. Ab April 1929 gilt die älteste Wachsmanufaktur der Welt als <strong>historisches Baudenkmal</strong>, das noch heute besichtigt werden kann.</p><p>Neben den klassischen Kerzen überrascht Cire Trudon gerne mit besonderen Duftkerzen-Linien wie der <strong>limitierten Weihnachtskollektion</strong> von 2020 oder den neuen <strong>Alabaster-Kerzen</strong>. Für die Festtage mit Blattgold versehen oder in edle Alabaster-Gefäße gehüllt, machen die außergewöhnlichen Duftkerzen jeden Raum zu einem <strong>olfaktorischen und ästhetischen Hingucker</strong>.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_XtCYXC": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Wussten Sie schon?",
+            "content": "<p><strong>Cire Trudon steht für den Umwelt- und Naturschutz </strong>ein. Als Teil des regionalen Naturparks Perche schützt die Marke die <strong>Biodervisität in der Normandie und der Umwelt</strong>. Sie spenden beim Verkauf ihrer Produkte rund 4 % aller Verkaufseinnahmen an das Projekt Orne Dark Bee Conservatory, um die <strong>Erhaltung der Dunklen Europäischen Biene </strong>zu unterstützen.</p><p><strong>Überzeugen Sie sich selbst von dem außergewöhnlichen Luxus und der herausstechenden Eleganz von Cire Trudon und kaufen die Premium-Duftkerzen online bei DASPARFUM & Beauty.</strong></p>",
+            "text_center": true,
+            "youtube_video": "https://www.youtube.com/watch?v=_CZoygXpyMc"
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_XtCYXC"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Cire_Trudon_Markenportrait.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "MARKENPORTRAIT",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>Maison Cire Trudon: Die einzige königliche & älteste Wachsmanufaktur Frankreichs</h4><h4><br/></h4><p>Mit <strong>Claude Trudon </strong>dem Gründer und Namensgeber von Maison Cire Trudon nahm alles seinen Anfang. Er führte einst einen bescheidenen Laden in der Rue Saint Honoré in Paris. Dort verkaufte er neben Lebensmitteln auch Kerzen und Gewürze, seine eigentliche Passion. Als Wachszieher aus Leidenschaft verkaufte er seine Kerzen zunächst an Privatkunden und Kirchengemeinden. Die Gründung der <strong>Familienmanufaktur </strong>war der Beginn von steigender Bekanntheit. Durch seinen Sohn Jaques, der auch Kerzenzieher und Drogist war, wurde die Königsfamilie auf die kleine Kerzenmanufaktur aufmerksam. Als Apotheker und Brandweinbrenner agierte Jaques nämlich im Auftrag von Königin Marie-Thérèse und war häufiger Gast am Hof.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "",
+            "content": "<p>Aus den <strong>regionalen Bienenstöcken der Normandie</strong> geborgen, wird das feine Wachs gereinigt und in mehreren Bädern gebleicht, bevor es in Streifen geschnitten im Freien unter der Sonne getrocknet wird.</p><p>Die Marke steht nicht nur für <strong>außerordentliche Qualität</strong>, sondern auch für <strong>liebevolle Handarbeit</strong>. Nachdem die Dochte in den Glasbehältern ausgerichtet wurden, wird das fein-glänzende Wachs per Hand eingefüllt. Kurz zuvor wurde es noch mit dem Duftstoff gemischt, damit dieser bis zuletzt sein gesamtes Potenzial entfalten kann. Während des Aushärtens werden die Dochte noch einmal per Hand zentral ausgerichtet. Die Oberfläche der Kerze wird zuletzt durch leichtes Anschmelzen eben und einheitlich gemacht.</p><p>Die Düfte der Luxuskerzen von Cire Trudon mit <strong>Namen von Persönlichkeiten aus dem Zeitalter des Barock</strong> werden von erlesenen Parfümeur:innen kreiert. Das edle Glasgefäß, angelehnt an einen Champagnerkübel, wird in der italienischen Stadt Vinci gefertigt. Mit einer Vielzahl von Farben reichend von einem anmutigen Dunkelgrün über majestätisches Rot und royales Blau bis hin zu puristischen weißen Behältnissen wird der luxuriöse Charakter der exklusiven Duftkerzen unterstreichen. Das Bienenstock-Emblem ist inspiriert vom Basrelief der königlichen Wachsmanufaktur und repräsentiert die Wertschätzung ihrer Wurzeln – <strong>im Zeichen der Biene stehen die Luxuskerzen von Cire Trudon nicht nur für ausgezeichnete Qualität, sondern auch ein Bewusstsein für die Umwelt</strong>.</p><p>Regelmäßige Dufttests gewährleisten ein <strong>ideales Abbrennen</strong>. Der Duftausstoß wird bei den Brenntests je nach Erwärmung ermittelt und der Docht dementsprechend angepasst, damit stets eine <strong>angenehme Duftstärke</strong> abgegeben wird.</p><p>Der <strong>Docht aus reiner Baumwolle</strong> ist besonders fest und ermöglicht ein sauberes Abbrennen und eine <strong>stete Leuchtkraft</strong>. Eine überdurchschnittlich lange <strong>Brenndauer von 55 bis zu 60 Stunden</strong> zeichnen die hochwertigen Duftkerzen von Cire Trudon aus.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_ND8xXq": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Alle Vorteile auf einen Blick:",
+            "content": "<ol><li>Traditionelle Herstellungsverfahren & Handarbeit</li><li>Feine Duftkompositionen kreiert von den besten Parfümeur:innen</li><li>Natürliche Bienen- & Pflanzenwachse</li><li>Qualitativer Baumwolldocht</li><li>55 – 60 Stunden Brenndauer</li><li>Beitrag zum Umweltschutz</li></ol>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_ND8xXq"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Cire_Trudon_Inhaltsstoffe2.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "WIRKSTOFFE & HERSTELLUNG",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>Exklusive Duftkerzen von Cire Trudon ohne Paraffin – meisterhaft königlich dank traditioneller Herstellungsverfahren<br/></h4><p><br/>Das <strong>überlieferte Savoir-faire französischer Kerzenzieher-Meister </strong>ist den Qualitätskerzen von Cire Trudon anzumerken. Nur <strong>zertifizierte Pflanzen- und Bienenwachse </strong>finden neben natürlichen und wenigen synthetischen Rohstoffen Einzug in die exklusiven Kerzenkompositionen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "1.",
+            "heading": "",
+            "content": "<p>Lassen Sie Ihre Duftkerze von Cire Trudon so lange brennen, bis die <strong>gesamte Wachsoberfläche flüssig ist</strong>.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_pzFE7p": {
+          "type": "content",
+          "settings": {
+            "count": "2.",
+            "heading": "",
+            "content": "<p>Das <strong>erste Kerzendrittel sollte maximal 3 Stunden</strong> am Stück brennen. Die restlichen Zweidrittel der Kerze bestenfalls nur 1-2 Stunden.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_dLW9xk": {
+          "type": "content",
+          "settings": {
+            "count": "3.",
+            "heading": "",
+            "content": "<p>Lassen Sie Ihre Duftkerze bitte immer <strong>nur unter Aufsicht brennen</strong> und halten Sie sie fern von Vorhängen, Tieren und Kindern.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_QDpfLW": {
+          "type": "content",
+          "settings": {
+            "count": "4.",
+            "heading": "",
+            "content": "<p>Wählen Sie einen <strong>luftgeschützten Standort</strong> mit einer geraden Oberfläche.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_gga8ez": {
+          "type": "content",
+          "settings": {
+            "count": "5.",
+            "heading": "",
+            "content": "<p>Richten Sie einen verschobenen Docht nur solange das Wachs noch geschmolzen ist.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_b9cnn8": {
+          "type": "content",
+          "settings": {
+            "count": "6.",
+            "heading": "",
+            "content": "<p>Für ein optimales Abbrennen sollte der Docht <strong>stets auf ca. 6 mm gekürzt werden</strong>, damit keine Rußbildung entsteht.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_ngHxTf": {
+          "type": "content",
+          "settings": {
+            "count": "7.",
+            "heading": "",
+            "content": "<p>Lassen Sie Ihre Duftkerze von Cire Trudon <strong>nicht vollständig abbrennen</strong>. Ca. ein halber Zentimeter sollte noch über dem Boden nicht geschmolzen sein.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_BnaxEf": {
+          "type": "content",
+          "settings": {
+            "count": "8.",
+            "heading": "",
+            "content": "<p>Achten Sie darauf, dass Sie Ihre Kerze nach dem Brennen <strong>mit einer Glasglocke oder Ähnlichem abdecken</strong>, um sie vor dem Einstauben zu schützen.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_pzFE7p",
+        "content_dLW9xk",
+        "content_QDpfLW",
+        "content_gga8ez",
+        "content_b9cnn8",
+        "content_ngHxTf",
+        "content_BnaxEf"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Cire_Trudon_Anwendung.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "ANWENDUNG",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<h4>How to? So bleibt Ihnen Ihre Cire Trudon Luxuskerze lange erhalten:</h4><h4><br/></h4><p><strong>Wir wollen, dass Sie lange Freude an Ihrem intensiven Dufterlebnis mit den Luxuskerzen von Cire Trudon haben</strong>. Deshalb hier aufgelistet ein paar <strong>Expertentipps</strong>, wie die Pflege Ihrer ganz besonderen Duftkerze nicht schief gehen kann:</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_jM999U": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Cire_Trudon_Pressestimmen.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "PRESSESTIMMEN",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>VOGUE</strong><em><br/>„Cire Trudon’s Maduraï candle, which layers benzoin resin, jasmine, and ylang-ylang, flickers through metallic midnight blue glass.”</em><br/><a href=\"https://www.faz.net/aktuell/stil/drinnen-draussen/julien-pruvost-von-cire-trudon-ueber-den-erfolg-von-duftkerzen-in-der-pandemie-17056860.html /\" title=\"https://www.faz.net/aktuell/stil/drinnen-draussen/julien-pruvost-von-cire-trudon-ueber-den-erfolg-von-duftkerzen-in-der-pandemie-17056860.html /\">Zur Rezension</a><br/><strong><br/>FAZ</strong><br/><em>„Plötzlich standen Kerzen höher im Kurs als Kleidung“</em><br/><a href=\"https://www.scentbird.com/blog/scented-story-sara-carner-founder-carner-barcelona/\" title=\"https://www.scentbird.com/blog/scented-story-sara-carner-founder-carner-barcelona/\">Zur Rezension</a><br/><br/><strong>Ueber-Brands</strong><br/><em>„The candle brand Cire Trudon (Trudon Wax) provides a wonderful illustration of how an extensive history is transformed into a rich heritage and the creation of myth and meaning that the acquirer of these exquisite luxury candles can take home and dissipate – quite literally.”</em><br/><a href=\"https://ueberbrands.com/2012/09/17/cire-trudon-leveraging-history-to-create-heritage-myth-and-meaning/\" title=\"https://ueberbrands.com/2012/09/17/cire-trudon-leveraging-history-to-create-heritage-myth-and-meaning/\">Zur Rezension</a></p>",
+        "verlinkung": "none",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "text_collection_4H8arY",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_jM999U"
+  ]
+}

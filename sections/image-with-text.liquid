@@ -1,0 +1,394 @@
+<link
+  rel="stylesheet"
+  href="{{ 'image-with-text.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'ImageWithTextModule.js' | asset_url }}"></script>
+
+{% assign display_collection = false %}
+{% if template.name == 'collection'
+  and section.settings.take_collection
+  and collection.featured_image
+  or collection.metafields.custom.default_collection_video
+%}
+  {% assign display_collection = true %}
+{% endif %}
+
+{% assign main_class = 'image-with-text page-width' %}
+{% if section.settings.less_padding == 'both' %}
+  {% assign main_class = main_class | append: ' image-with-text__no-padding-top image-with-text__no-padding-bottom' %}
+{% endif %}
+{% if section.settings.less_padding == 'bottom' %}
+  {% assign main_class = main_class | append: ' image-with-text__no-padding-bottom' %}
+{% endif %}
+{% if section.settings.less_padding == 'top' %}
+  {% assign main_class = main_class | append: ' image-with-text__no-padding-top' %}
+{% endif %}
+{% if section.settings.verlinkung == 'text' %}
+  {% assign main_class = main_class | append: ' image-with-text__no-padding-bottom' %}
+{% endif %}
+
+{% assign image_class = 'image-with-text__image' %}
+{% if section.settings.image_position == 'right' %}
+  {% assign image_class = image_class | append: ' image-with-text__image--right' %}
+{% endif %}
+{% if section.settings.image_shape == 'portrait' %}
+  {% assign image_class = image_class | append: ' image-with-text__image--portrait' %}
+{% endif %}
+
+{% assign text_class = 'image-with-text__text' %}
+{% if section.settings.align_content == 'right' %}
+  {% assign text_class = text_class | append: ' image-with-text__text--right' %}
+{% endif %}
+{% if section.settings.align_content == 'center' %}
+  {% assign text_class = text_class | append: ' image-with-text__text--center' %}
+{% endif %}
+{% if section.settings.image_shape == 'portrait' %}
+  {% assign text_class = text_class | append: ' image-with-text__text--wider' %}
+{% endif %}
+
+{% if section.settings.main_image != blank or display_collection %}
+  <text-with-image
+    class="image-with-text-parent"
+    style="--iwt-background-color: rgba({{ section.settings.background_color.rgba }});"
+  >
+    <div class="{{ main_class }}">
+      <picture class="{{ image_class }}">
+        {% if display_collection %}
+          {% if collection.metafields.custom.default_collection_video != blank %}
+            {{
+              collection.metafields.custom.default_collection_video.value
+              | video_tag:
+                controls: false,
+                autoplay: true,
+                loop: true,
+                muted: true,
+                image_size: '1200x',
+                preload: section.settings.preload_image
+            }}
+          {% else %}
+            {{
+              collection.featured_image
+              | image_url: width: 1028
+              | image_tag: class: 'cover', preload: section.settings.preload_image
+            }}
+          {% endif %}
+        {% else %}
+          {% if section.settings.video != blank %}
+            {{
+              section.settings.video
+              | video_tag:
+                controls: false,
+                autoplay: true,
+                loop: true,
+                muted: true,
+                image_size: '1200x',
+                preload: section.settings.preload_image
+            }}
+          {% else %}
+            {{
+              section.settings.main_image
+              | image_url: width: 1028
+              | image_tag: class: 'cover', preload: section.settings.preload_image
+            }}
+          {% endif %}
+        {% endif %}
+      </picture>
+      <div class="{{ text_class }}">
+        {% if section.settings.heading_tag == 'h1' %}
+          <h1 class="{% if section.settings.heading_style == "h1" %} h1 {%else %} h2 {% endif %} text-black">
+            {% if display_collection %}
+              {{ collection.title }}
+            {% else %}
+              {{- section.settings.heading -}}
+            {% endif %}
+          </h1>
+        {% else %}
+          <h2 class="{% if section.settings.heading_style == "h1" %} h1 {% else %} h2 {% endif %} text-black">
+            {% if display_collection %}
+              {{ collection.title }}
+            {% else %}
+              {{- section.settings.heading -}}
+            {% endif %}
+          </h2>
+        {% endif %}
+
+        <div class="body-light text-black richtext">
+          {% if display_collection %}
+            {{ collection.description }}
+          {% else %}
+            {{ section.settings.text }}
+          {% endif %}
+        </div>
+        {% if section.settings.verlinkung == 'button' %}
+          <a class="button button--black button--small" href="{{ section.settings.btn_link }}">
+            {{- section.settings.btn_text -}}
+          </a>
+        {% elsif section.settings.verlinkung == 'text' and section.blocks.size != 0 %}
+          <button class="button button--underline button--small image-with-text__text--align-start js-twi-weiterlesen-btn">
+            {{ 'misc.read_more' | t }}
+          </button>
+        {% endif %}
+      </div>
+    </div>
+    {% if section.settings.verlinkung == 'text' and section.blocks.size > 0 %}
+      <ul class="image-with-text__hidden-content js-twi-hidden-content">
+        {% for block in section.blocks %}
+          {% assign item = block.settings %}
+          {% render 'list-item',
+            heading: item.heading,
+            contentText: item.content,
+            counter: item.count,
+            image: item.list_image,
+            textCenter: item.text_center,
+            yt_video: item.youtube_video,
+            eb_video: item.video
+          %}
+        {% endfor %}
+      </ul>
+    {% endif %}
+  </text-with-image>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Image With Text",
+  "settings": [
+    {
+      "type": "checkbox",
+      "label": "Beziehe Daten aus der Collection",
+      "info": "Funktioniert nur auf einer Collection page",
+      "id": "take_collection"
+    },
+    {
+      "type": "paragraph",
+      "content": "Diese Checkbox zu setzen zwingt die Sektion Daten aus der Collection der Seite zu ziehen. Zu diesen Daten gehöhren: Collection titel, collection featured_image und collection description, und ersetzen die gesetzten Felder im Editor. Formatierung der Sektion erfolgt normal."
+    },
+    {
+      "type": "color",
+      "label": "Hintergrund Farbe",
+      "id": "background_color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "image_picker",
+      "id": "main_image",
+      "label": "Main Image"
+    },
+    {
+      "type": "video",
+      "id": "video",
+      "label": "Shopify hosted Video",
+      "info": "Bevorzugt dieses Video dem Bild wenn gesetzt"
+    },
+    {
+      "type": "checkbox",
+      "id": "preload_image",
+      "label": "Preload Media",
+      "info": "Wichtig wenn das media direkt oben zu sehen sein wird, wodurch jumps verhindert werden",
+      "default": false
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "left",
+      "label": "Image Position"
+    },
+    {
+      "type": "select",
+      "id": "align_content",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        }
+      ],
+      "default": "left",
+      "label": "Content Ausrichtung"
+    },
+    {
+      "type": "select",
+      "id": "image_shape",
+      "options": [
+        {
+          "value": "landscape",
+          "label": "Landscape"
+        },
+        {
+          "value": "portrait",
+          "label": "Portrait"
+        }
+      ],
+      "default": "landscape",
+      "label": "Image Shape"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "select",
+      "id": "heading_tag",
+      "options": [
+        {
+          "value": "h1",
+          "label": "H1"
+        },
+        {
+          "value": "h2",
+          "label": "H2"
+        }
+      ],
+      "default": "h2",
+      "label": "Heading Tag"
+    },
+    {
+      "type": "select",
+      "id": "heading_style",
+      "options": [
+        {
+          "value": "h1",
+          "label": "H1"
+        },
+        {
+          "value": "h2",
+          "label": "H2"
+        }
+      ],
+      "default": "h2",
+      "label": "Heading Style"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text"
+    },
+    {
+      "type": "select",
+      "id": "verlinkung",
+      "options": [
+        {
+          "value": "text",
+          "label": "Weiterlesen"
+        },
+        {
+          "value": "button",
+          "label": "Button"
+        },
+        {
+          "value": "none",
+          "label": "Keine"
+        }
+      ],
+      "default": "button",
+      "label": "Verlinkungs Art"
+    },
+    {
+      "type": "text",
+      "id": "btn_text",
+      "label": "Button Text"
+    },
+    {
+      "type": "url",
+      "id": "btn_link",
+      "label": "Button Link"
+    },
+    {
+      "type": "select",
+      "id": "less_padding",
+      "options": [
+        {
+          "value": "none",
+          "label": "Normales Padding"
+        },
+        {
+          "value": "both",
+          "label": "Oben und Unten weniger"
+        },
+        {
+          "value": "top",
+          "label": "Nur Oben weniger"
+        },
+        {
+          "value": "bottom",
+          "label": "Nur Unten weniger"
+        }
+      ],
+      "default": "none",
+      "label": "Padding der Sektion"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Weiter lesen Content",
+      "type": "content",
+      "settings": [
+        {
+          "type": "text",
+          "id": "count",
+          "label": "Counter",
+          "info": "Wenn counter nicht gesetzt wird auch Heading nicht gerendert"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "Text"
+        },
+        {
+          "type": "checkbox",
+          "id": "text_center",
+          "default": false,
+          "label": "Text Center"
+        },
+        {
+          "type": "image_picker",
+          "id": "list_image",
+          "label": "Bild"
+        },
+        {
+          "type": "video_url",
+          "label": "Optional Video",
+          "id": "youtube_video",
+          "accept": ["youtube"]
+        },
+        {
+          "type": "video",
+          "label": "Optional Embedded Video",
+          "id": "video"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Image With Text"
+    }
+  ]
+}
+{% endschema %}

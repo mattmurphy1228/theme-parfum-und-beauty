@@ -1,0 +1,191 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/activist-header.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Activist",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p><strong>Vielseitig anwendbar und so natürlich – Manuka Honig von ACTIVIST Mit antibakterieller Wirkung dank zertifiziertem MGO-Gehalt</strong></p><p>Wir hören das leise Meeresrauschen, genießen die reine Luft und lauschen dem geschäftigen Summen der fleißigen Bienen – wir befinden uns in Neuseeland, dem Ort, an dem der einzigartige Manuka Honig von ACTIVIST hergestellt wird. Ein Honig mit einem besonderen Inhaltsstoff: Methylglyoxal, kurz MGO. Durch die Bestäubung des Manuka-Baums durch die Bienen von ACTIVIST gelangt der wertvolle Wirkstoff in den Honig. Bei Verzehr oder äußerlicher Anwendung, beispielsweise als Gesichtsmaske, wirkt er entzündungshemmend und antibakteriell und sorgt für eine reine, gesunde Haut. Eine wahre Wunderwaffe für das Immunsystem und die Haut – und dazu noch so lecker! Überzeugen Sie sich selbst und probieren Sie den hochwertigen Manuka Honig von ACTIVIST in drei exklusiven Sorten.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/activist",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [
+
+        ],
+        "collection": "activist",
+        "take_collection_data": true,
+        "heading": "",
+        "upper_heading": "ENTDECKEN SIE",
+        "description": "<p>Activist, grün und du</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Surfen mit den Imkern",
+            "content": "<p>Als familiengeführtes Unternehmen ist ACTIVIST nun dabei, den einzigartigen Manuka Honig mit dem wertvollen Inhaltsstoff Methylglyoxal für alle zugänglich zu machen. Mit vielen Tipps zur Anwendung und leckeren Rezepten, helfen Luke und Gabrielle uns dabei, einen gesunden und bewussten Lebensstil zu genießen. Dabei sind sie als Gründer auch selbst noch sehr involviert – sei es in Bezug auf ihre Imker, mit denen sie sogar zusammen Surfen gehen, oder zu Kunden und Geschäftspartnern weltweit. Gemeinsam mit ihrem Sohn, Cisco, lebt das Paar aktuell im sonnigen Kalifornien und leben ihren ikonischen, entspannten und rundum bewussten Lifestyle.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_VHWC7P": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Authentischer Manuka Honig aus Neuseeland",
+            "content": "<p>Es geht den ACTIVIST-Gründern Luke und Gabrielle nicht um den schnellen Profit. Vielmehr nehmen sie das langsamere Wachstum gerne in Kauf, um ihren Manuka Honig aus Neuseeland authentisch und ehrlich den Kunden anbieten zu können, die nach genau diesem Lifestyle suchen. Hergestellt im Einklang mit der Natur soll der Manuka Honig von ACTIVIST möglichst roh und unbehandelt bleiben, um seine natürliche Wirkung zu erhalten. Gleichzeitig möchte das Paar ein Zeichen setzen und die inzwischen weltweit stark gefährdeten Honigbienen unterstützen. Leidenschaft und Engagement für die Natur – das verkörpert der Manuka Honig von ACTIVIST.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_VHWC7P"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/activist-gruender.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "GRÜNDER UND GESCHICHTE",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Manuka Honig von ACTIVIST – Den Lifestyle zum Unternehmen machen</strong></p><p>Meet Gabrielle und Luke – Er ist leidenschaftlicher Surfer, sie war Art Director der US Vogue und Harper´s Bazaar. Beide verbindet ihre Liebe zur Natur und ihre Kindheit in Neuseeland. Luke war die treibende Kraft hinter der Gründung des nachhaltigen Unternehmens. Durch seine große Leidenschaft – das Surfen – und seine Liebe zur neuseeländischen Küstenlandschaft, wusste er, welche wichtige Rolle Bienen für unsere Umwelt spielen. Gabrielle sehnte sich während ihrer Zeit als Art Director in New York City nach Entschleunigung und Themen außerhalb der schnelllebigen Fashion-Welt. Ihr Interesse an einem gesunden Lebensstil, Naturheilkunde und bewusster Ernährung war schon immer sehr groß. Gemeinsam entschlossen sie sich, ACTIVIST zu gründen. Auf diese Weise möchten sie ihren Lifestyle an uns alle weitergeben.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Unabhängig getestet und zertifiziert: Manuka Honig von ACTIVIST ist exklusiv und authentisch",
+            "content": "<p>Activist Mānuka wird in Neuseeland unabhängig getestet und zertifiziert. Das MGO-Bewertungssystem gibt den gehalt von Methylglyoxal im Honig an und verifiziert authentischen Manuka Honig.<br/>Die MGO-Zertifizierung ist wissenschaftlich, präzise und transparent und lässt keinen Raum für Irreführung. Produkte, die keine MGO- oder UMF-Bewertung aufweisen, sind wahrscheinlich kein echter Manuka Honig.<br/>Der rohe Manuka Honig von ACTIVIST ist unpasteurisiert und minimal verarbeitet, um sicherzustellen, dass der Honig, den Sie erhalten, genau so ist, wie die Natur ihn vorgesehen hat - roh und unberührt.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_k4yRT7": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "MGO-Bewertung – ein Zeichen echter Wirksamkeit",
+            "content": "<p>Die MGO-Bewertung ist ein anerkanntes Zeichen für echten Manuka Honig. Sie beurteilt die natürlichen Merkmale des manuka Honigs und garantiert Reinheit und Qualität. Je höher die MGO-Bewertung, desto höher ist die antibakteriellen Aktivität des einzigartigen Honigs. In unserem Sortiment finden Sie drei Stufen des Manuka Honig:</p><p></p><ul><li>ACTIVIST Manuka Honig 100+ MGO hat einen therapeutischen Effekt auf Ihren Körper und Ihr Wolbefinden</li><li>ACTIVIST Manuka Honig 300+ MGO hat eine nachweisliche antibakterielle Wirkung</li><li>ACTIVIST Manuka Honig 850+ MGO weist bereits eine medizinische Wirkung auf</li></ul><p>Tun Sie sich und Ihrem Körper etwas Gutes! Der natürliche Manuka Honig aus Neuseeland ist der perfekte Helfer für einen bewussten Lebensstil und einen gesunden Alltag.</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_k4yRT7"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/activist-wirkstoffe-mgo.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "WIRKSTOFFE",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Der Boost für Ihr Immunsystem: Manuka Honig aus Neuseeland</strong></p><p>Was macht den Manuka Honig von ACTIVIST so besonders? Es ist der natürliche Wirkstoff Methylglyoxal. Er wirkt enzündungshemmend, antibakteriell und unterstützt aktiv das Immunsystem. Gewonnen wird er durch die ACTIVIST Bienen, die in einem kleinen zeitfenster zwische Frühling und Sommer den neuseeländischen Manuka Busch bestäuben und dort diesen wertvollen Wirkstoff aufnehmen und in ihren Honig verarbeiten.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "ACTIVIST Manuka Honig 100 + MGO Kakao-Granola",
+            "content": "<p><em>Das benötigen Sie:</em></p><ul><li>3 Tassen glutenfreie Haferlocken</li><li>3 Tassen Kokos-Flocken</li><li>1 Tasse gehackte Haselnüsse</li><li>1 Tasse gehackte Mandeln</li><li>¼ Tasse Chia-Samen</li><li>½ Teelöffel Himalaya-Salz</li><li>½ Tasse ACTIVIST Manuka Honig 100+ MGO</li><li>2/3 Tasse Kokosnussöl</li><li>1 Teelöffel Vanilleextrakt</li><li>½ Tasse Kakaopulver</li></ul>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        },
+        "content_TTTM67": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Zubereitung:",
+            "content": "<ol><li> Ofen auf 180 Grad vorheizen</li><li>Haferflocken, Kokos-Flocken, gehackte Nüsse und Chia-Samen in einer großen Schüssel vermischen</li><li>Das Kokonussöl bei leichter Hitze schmelzen; Manuka Honig, Vanilleextrakt, Salz und Kakaopulver dazugeben</li><li>Alle Zutaten gründlich miteinander vermischen</li><li>Mischung auf einem Backblech ausbreiten und 20 Minuten backen. Aus dem Ofen nehmen und gut umrühren. Weitere 10 Minuten backen, bis es geröstet ist. Dabei darauf achten, dass es nicht verbrennt. Die dunkle Farbe des Müslis kann es schwierig machen, zu erkennen, ob es fertig ist oder nicht.</li></ol><p>Guten Appetit!</p>",
+            "text_center": false,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_TTTM67"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/activist-anwendung.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "ANWENDUNG, TIPPS & REZEPTE",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><strong>Leckere und gesunde Rezepte mit Manuka Honig</strong></p><p>Der Manuka Honig aus Neuseeland ist vielseitig einsetzbar. Neben dem herkömmlichen Verzehr kann man ihn beispeilsweise auch äußerlich anwenden, um die Haut strahlend schön und gesund zu pflegen. Wir haben drei ganz besonders leckere und wohltuende Rezepte und Anwendungen für Sie zusammengetragen:</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL"
+  ]
+}

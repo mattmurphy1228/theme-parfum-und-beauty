@@ -1,0 +1,314 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Sublime-Skin-Comfort-Zone.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Comfort Zone",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Comfort Zone steht für ein ganzheitliches Hautpflegekonzept, das Wirkung, Wohlbefinden und Nachhaltigkeit miteinander verbindet. Seit über 25 Jahren entwickelt die italienische Marke hochwirksame, vegane Kosmetik, die wissenschaftlich fundiert ist und dabei auf natürliche Inhaltsstoffe setzt. Das Ziel: die Haut in ihr natürliches Gleichgewicht zurückzubringen – und gleichzeitig Körper und Geist in Einklang zu bringen. Alle Produkte von Comfort Zone werden in Italien entwickelt und produziert, im hauseigenen „Scientific Garden“ in Parma. Die Rezepturen sind frei von Silikonen, Parabenen, tierischen Inhaltsstoffen und Mikroplastik.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/comfort-zone",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "comfort-zone",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten Comfort Zone Produkte.",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Mit hochwirksamen, pflanzenbasierten Formulierungen, die deine Hautbedürfnisse ernst nehmen, lädt Comfort Zone zu einer Reise ins Gleichgewicht ein. Von intensiv pflegenden Seren bis hin zu luxuriösen Cremes – jedes Produkt vereint Wissenschaft, Natur und Spa-Gefühl.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Made in Italy – Wo Forschung auf Nachhaltigkeit trifft",
+            "content": "<p>Der Hauptsitz von Comfort Zone liegt im italienischen Parma, eingebettet in den sogenannten „Davines Village“ – ein visionärer Campus, der Architektur, Wissenschaft und Natur harmonisch verbindet. Hier befindet sich auch der hauseigene „Scientific Garden“ – ein botanischer Forschungsgarten, in dem Pflanzen mit kosmetischem Potenzial erforscht und kultiviert werden. Die gesamte Produktentwicklung und Herstellung erfolgt lokal in Italien – energieeffizient, CO₂-neutral und mit höchsten Standards an Qualität und Umweltbewusstsein. Die Labore von Comfort Zone kombinieren modernste Technologie mit natürlichen Inhaltsstoffen, um wirkungsvolle, dermatologisch getestete Formulierungen zu schaffen. Dabei verzichtet die Marke konsequent auf Silikone, Parabene, tierische Bestandteile und synthetische Duftstoffe – alles mit dem Ziel, die Haut in ihr natürliches Gleichgewicht zu bringen, ohne dabei den Planeten zu belasten.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Hydramemory-Anwendung.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_c9hKpk": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Mehr als Pflege – eine Marke mit ethischem Herz",
+            "content": "<p>Comfort Zone ist heute weltweit in über 90 Ländern vertreten und fester Bestandteil der internationalen Spa- und Kosmetikszene. Doch trotz des globalen Erfolgs bleibt die Marke ihren ethischen Wurzeln treu. Als Teil der <strong>Davines Group</strong>, einem zertifizierten B Corp-Unternehmen, verpflichtet sich Comfort Zone zu fairen Arbeitsbedingungen, transparenten Lieferketten und sozialem Engagement. Nachhaltigkeit ist kein Trend, sondern tief im Marken-DNA verankert: von recycelbaren Verpackungen über klimaneutrale Produktion bis hin zu Initiativen zum Schutz der Biodiversität. Auch in der Kommunikation setzt Comfort Zone auf Ehrlichkeit, Inklusion und Achtsamkeit – mit dem Ziel, nicht nur schöne Haut zu schaffen, sondern ein bewusstes Leben zu fördern.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_c9hKpk"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#f9f9f9",
+        "main_image": "shopify://shop_images/Comfort-Zone-Certified.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Comfort Zone wurde 1996 von dem italienischen Apotheker und Kosmetikexperten <strong>Dr. Davide Bollati</strong> gegründet. Mit einem Masterabschluss in Kosmetikwissenschaften von der renommierten Universität von Ferrara und einer tiefen Leidenschaft für Hautgesundheit wollte Bollati eine Marke erschaffen, die mehr ist als nur „Schönheit von außen“. Für ihn ist Hautpflege eine ganzheitliche Erfahrung – ein Zusammenspiel aus Natur, Wissenschaft und Achtsamkeit. Als visionärer Unternehmer sah er früh die Bedeutung von nachhaltiger Kosmetik und entwickelte Produkte, die auf wissenschaftlicher Forschung basieren, ohne auf Umwelt- oder Hautverträglichkeit zu verzichten. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Maßgeschneiderte Pflege für individuelle Bedürfnisse",
+            "content": "<p>Comfort Zone versteht, dass jede Haut einzigartig ist – und bietet deshalb maßgeschneiderte Lösungen für unterschiedliche Hautbedürfnisse und Lebensphasen. Die Produktlinien sind gezielt entwickelt worden, um spezifische Probleme wie Feuchtigkeitsmangel, Hautalterung, Empfindlichkeit oder Pigmentflecken zu adressieren. Die Linie <strong>Hydramemory</strong> versorgt dehydrierte Haut mit intensiver Feuchtigkeit, während <strong>Sublime Skin</strong> gezielt gegen Zeichen der Hautalterung wirkt – mit innovativen Wirkstoffen wie Acetyl-Hexapeptiden, Pflanzenextrakten und Biofermenten. Für sensible Haut gibt es die duftfreie <strong>Remedy-Linie</strong>, deren beruhigende Rezepturen die Hautbarriere stärken und Irritationen mildern. Auch die neuere <strong>Luminant-Serie</strong> überzeugt mit einer 3-Bright-Technologie zur Aufhellung von Hyperpigmentierung. So wird jede Pflegeroutine zu einem Ritual, das nicht nur auf die Oberfläche wirkt, sondern in die Tiefe geht.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Tranquillity_Comfort_Zone_Home.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_hBxi6M": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Ein ganzheitliches Pflegeerlebnis – inspiriert vom Spa",
+            "content": "<p>Was die Produkte von Comfort Zone besonders macht, ist ihr Ursprung in der professionellen Spa-Welt. Viele Formulierungen wurden gemeinsam mit Kosmetikern, Hautspezialisten und Spa-Therapeuten entwickelt – und genau das spürt man bei der Anwendung. Die Texturen sind luxuriös, die Düfte fein abgestimmt, das Hautgefühl unvergleichlich. Von Reinigungsbalsamen über Seren bis zu Körperpflegeprodukten wie der ikonischen <a href=\"/products/tranquillity-body-lotion\" title=\"Tranquillity Body Lotion\"><strong>Tranquillity™ Body Lotion</strong></a>: Jedes Produkt soll nicht nur sichtbar pflegen, sondern auch emotional berühren. Deshalb achtet Comfort Zone auf multisensorische Erlebnisse – mit wohltuenden Texturen, natürlichen Aromen und einer klaren, minimalistischen Ästhetik. Die Pflegeroutine wird so zu einem persönlichen Moment der Entschleunigung, der Körper, Geist und Haut in Einklang bringt.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_hBxi6M"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Hydramemory-Comfort-Zone.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Hautpflege mit Tiefgang",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Produkte von Comfort Zone sind mehr als nur Kosmetik – sie sind Ausdruck eines bewussten Lebensstils. Die Marke kombiniert modernste dermatologische Forschung mit pflanzenbasierten, veganen Inhaltsstoffen, die nach strengen Kriterien ausgewählt werden. Alle Formulierungen werden in den eigenen Labors in Parma, Italien, entwickelt und getestet – mit einem klaren Fokus auf Wirksamkeit, Verträglichkeit und Nachhaltigkeit. Dabei verfolgt Comfort Zone einen „Clean Beauty“-Ansatz: Die Marke setzt auf hautähnliche Texturen und natürliche Wirkstoffe wie Extrakte aus Feigenkaktus, Marula oder Süßholzwurzel und Hightech-Komplexe wie Makro-Hyaluronsäure.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Feuchtigkeit, Frische und Schutz bei trockener Haut",
+            "content": "<p>Trockene, fahle oder dehydrierte Haut wirkt oft müde, spannt unangenehm und verliert ihre Strahlkraft. Die Lösung liegt in intensiver, langanhaltender Feuchtigkeitsversorgung – genau hier setzt die <strong>Hydramemory-Linie</strong> von Comfort Zone an. Im Mittelpunkt steht die Kombination aus Makro-Hyaluronsäure und Feigenkaktus-Extrakt, die gemeinsam für eine tiefenwirksame Hydratisierung sorgen und die Haut sofort geschmeidiger erscheinen lassen. Die besonders beliebte <a href=\"/products/hydramemory-rich-sorbet-cream\" title=\"Hydramemory Rich Sorbet Cream\"><strong>Hydramemory Rich Sorbet Cream</strong></a> umhüllt die Haut mit einer samtigen Textur, die sofort einzieht und ein frisches, revitalisiertes Hautgefühl hinterlässt. Ergänzt wird die Linie durch das <a href=\"/products/hydramemory-water-source-serum\" title=\"Hydramemory Water Source Serum\"><strong>Hydramemory Serum</strong></a>, das als Feuchtigkeitsbooster unter jeder Pflege funktioniert – ideal auch unter dem Make-up. Diese Linie eignet sich perfekt für alle Hauttypen, insbesondere bei saisonalen Herausforderungen wie Heizungsluft im Winter oder trockener Sommerhitze.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Hydramemory-Comfort-Zone-Products.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_FfnEit": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Regeneration, Anti-Aging und Glow bei reifer oder gestresster Haut",
+            "content": "<p>Reifere oder gestresste Haut zeigt oft Anzeichen wie Elastizitätsverlust, Fältchen, Müdigkeit oder einen fahlen Teint. Comfort Zone begegnet diesen Herausforderungen mit der kraftvollen <strong>Sublime Skin-Linie</strong>, die gezielt gegen Hautalterung wirkt – ohne Kompromisse bei der Hautverträglichkeit. Innovative Inhaltsstoffe wie Acetyl-Hexapeptide, Biofermente und pflanzliche Stammzellen regen die Zellerneuerung an, verbessern die Hautdichte und sorgen für ein strafferes, geglättetes Erscheinungsbild. Besonders wirkungsvoll ist das <a href=\"/products/sublime-skin-intensive-serum\" title=\"Sublime Skin Intensive Serum\"><strong>Sublime Skin Intensive Serum</strong></a>, das mit seiner leichten, schnell einziehenden Textur die Haut aufpolstert und für einen sofortigen Lifting-Effekt sorgt. Die Linie eignet sich besonders für Haut ab 35, in hormonellen Umstellungsphasen oder für alle, die sich eine effektive Anti-Aging-Routine wünschen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_FfnEit"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Remedy-Comfort-Zone.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gezielte Pflege für empfindliche und gereizte Haut",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Empfindliche Haut braucht besondere Aufmerksamkeit – und genau darauf ist die <strong>Remedy-Linie</strong> von Comfort Zone spezialisiert. Rötungen, Spannungsgefühle oder Irritationen entstehen oft durch eine geschwächte Hautbarriere oder äußere Stressfaktoren wie Umweltverschmutzung, UV-Strahlung oder Temperaturschwankungen. Die Remedy-Produkte wurden speziell für diese Bedürfnisse entwickelt: Sie sind duftfrei, besonders sanft und reich an beruhigenden Wirkstoffen wie Marula-Öl, Mexikanischem Kaktusfeigenextrakt oder fermentierten Inhaltsstoffen, die die Hautflora stabilisieren.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_xkV7pG": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Ganzheitliches Umweltengagement – über das Produkt hinaus",
+            "content": "<p>Comfort Zone denkt Nachhaltigkeit nicht nur in der Herstellung, sondern über die gesamte Wertschöpfungskette hinweg. Als Teil der <strong>Davines Group</strong>, einer zertifizierten B Corp, verfolgt die Marke das Ziel, „das Gute für die Welt“ zu tun – sozial, ökologisch und wirtschaftlich. Dazu gehören transparente Lieferketten, ethisch einwandfreie Rohstoffgewinnung, faire Arbeitsbedingungen sowie Initiativen wie Partnerschaften mit <strong>Plastic Bank</strong>, um den Ozeanen aktiv Plastik zu entziehen. Auch bei der Produktnutzung wird an Umwelt und Zukunft gedacht: So führt Comfort Zone nachfüllbare Verpackungen ein, fördert Zero-Waste-Spa-Praktiken und klärt Konsument:innen über bewussten Konsum auf.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_xkV7pG"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Comfort-Zone-Davines-Village.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Verantwortungsvolle Herstellung in Italien",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die gesamte Entwicklung und Produktion der Comfort Zone Produkte findet im Davines Village in Parma, Italien, statt – einem Ort, der Forschung, Architektur, Natur und Nachhaltigkeit miteinander verbindet. Hier wird jedes Produkt vom Konzept bis zur finalen Abfüllung mit größter Sorgfalt und unter strengsten Umweltstandards hergestellt. Die Labore arbeiten mit erneuerbarer Energie, die Verpackungen bestehen aus recycelten oder recycelbaren Materialien, und die CO₂-Emissionen der Produktion werden kontinuierlich reduziert oder kompensiert. Comfort Zone setzt zudem auf kurze Transportwege und einen ressourcenschonenden Umgang mit Wasser und Energie. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_AgCCHM": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_kxxnm3": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Wissenschaftlich fundiert – Hochwirksame Inhaltsstoffe für maximale Ergebnisse",
+            "content": "<p>Die Wirksamkeit der /skin regimen/Lx Linie basiert auf präzise ausgewählten, hochkonzentrierten Wirkstoffen, die in wissenschaftlich entwickelten Formulierungen zusammenwirken. Zu den Highlights zählt die <a href=\"/products/skin-regimen-tripeptide-creme\" title=\"Skin Regimen Tripeptide Creme\"><strong>Tripeptide Cream</strong></a><strong>. </strong>Diese<strong> </strong>enthält biomimetische Peptide, die die Hautfestigkeit verbessern und feine Linien glätten. Alle Produkte sind klinisch getestet, vegan und frei von synthetischen Duftstoffen. Die Texturen sind leicht, nicht komedogen und für alle Hauttypen geeignet. Damit bietet /skin regimen/Lx eine intelligente, anpassbare Pflegeroutine, die sichtbare Ergebnisse liefert – ohne Kompromisse bei Hautverträglichkeit oder Nachhaltigkeit.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Skin-Regimen-Logo.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_4Dbm6a": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Ein urbanes Selbstfürsorgeritual",
+            "content": "<p>/skin regimen/Lx ist nicht nur eine Pflegelinie, sondern ein Statement für einen bewussteren Umgang mit sich selbst in einer hektischen Welt. Die Anwendung der Produkte ist als tägliches Ritual gedacht, das Achtsamkeit fördert und eine Pause vom digitalen Overload schafft. Die Linie wurde entwickelt, um nicht nur die Haut zu schützen, sondern auch das allgemeine Wohlbefinden zu steigern – mit minimalistischen Formulierungen, klarer Kommunikation und einer unisex Ausrichtung, die sich an moderne, offene Lebenskonzepte richtet. Die Verpackung ist nachhaltig gestaltet, aus recycelbarem Glas und Aluminium, und wird klimaneutral produziert. Auch die Inhaltsstoffe stammen aus kontrollierten, ethischen Quellen. Wer sich für /skin regimen/Lx entscheidet, entscheidet sich für eine Hautpflege, die mitdenkt, schützt, stärkt und inspiriert – für Menschen, die viel leisten und gleichzeitig achtsam mit sich und der Welt umgehen wollen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Skin-Regimen.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_kxxnm3",
+        "content_4Dbm6a"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Skin-Regimen-Comfort-Zone.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "/skin regimen/Lx – Moderne Hautpflege für den urbanen Lebensstil",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Linie <strong>/skin regimen/Lx</strong> wurde speziell für die Herausforderungen des modernen, urbanen Lebens entwickelt. Täglicher Stress, Luftverschmutzung, Bildschirmlicht und Schlafmangel hinterlassen sichtbare Spuren auf der Haut: Sie wirkt müde, verliert an Spannkraft und altert schneller. Mit /skin regimen/Lx bietet Comfort Zone eine innovative Antwort auf diese Belastungen. Die Produkte kombinieren moderne Dermatologie mit einem ganzheitlichen Verständnis von Hautgesundheit.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_3kxXrP": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_Hcj87a": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Sonnenschutz mit Umweltbewusstsein – respektvoll gegenüber Meer und Mensch",
+            "content": "<p>Comfort Zone denkt Sonnenschutz ganzheitlich – auch in Hinblick auf ökologische Verantwortung. Die <strong>Sun Soul Produkte</strong> sind so formuliert, dass sie nicht nur sicher für die Haut, sondern auch <strong>verträglich für die Meeresumwelt</strong> sind. Auf <strong>umweltschädliche Filter wie Oxybenzon oder Octinoxat</strong> wird konsequent verzichtet. Stattdessen verwendet die Marke biologisch abbaubare Inhaltsstoffe, setzt auf <strong>wasserfeste, nicht-weiße Formulierungen</strong> und produziert klimaneutral in Italien. Die Verpackungen bestehen aus recyceltem oder recycelbarem Material, und durch den bewussten Verzicht auf Mikroplastik wird die Umwelt zusätzlich entlastet. Für Comfort Zone ist nachhaltiger Sonnenschutz ein aktiver Beitrag zum Schutz von Korallenriffen, Meerestieren und dem gesamten Ökosystem – ohne dabei Kompromisse bei der Schutzwirkung einzugehen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Sun-Soul-Suncream.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_Hcj87a"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Sun-Soul.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Ganzheitlicher UV-Schutz! Hightech-Formulierungen für sonnige Tage",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die <a href=\"/collections/sonnenpflege-comfort-zone\" title=\"Sonnenpflege Comfort Zone\"><strong>Sun Soul</strong></a> Linie von Comfort Zone bietet modernen, zuverlässigen Sonnenschutz, der weit über das Übliche hinausgeht. Die Formulierungen basieren auf photostabilen, <strong>nanofreien UVA- und UVB-Filtern</strong>, die klinisch erprobt sind und gleichzeitig die Haut vor schädlichen Umwelteinflüssen schützen. Ergänzt werden sie durch leistungsstarke Wirkstoffe wie <strong>DNA-Defense-Peptide</strong>, <strong>antioxidative Acerola-Extrakte</strong> und <strong>Vitamin E</strong>, die freie Radikale neutralisieren und lichtbedingter Hautalterung vorbeugen. Dabei setzt Comfort Zone auf eine Vielzahl an Texturen – von reichhaltigen Cremes über leichte Milch-Sprays bis hin zu beruhigenden After-Sun-Produkten – alle mit angenehm dezentem Duft und hoher Verträglichkeit.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_m3Lwyg",
+    "image_with_text_AgCCHM",
+    "image_with_text_3kxXrP"
+  ]
+}

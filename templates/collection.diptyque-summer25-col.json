@@ -1,0 +1,146 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_kbfXYh": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": true,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Kilian_Paris.jpg",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Kilian Paris",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>KILIAN HENNESSY is constantly creating surprising products that epitomise the highest level of sophistication and timeless luxury.<br/><br/>KILIAN PARIS began in 2007 with a body of ten vibrant fragrances that celebrated life's most amazing dualities. Today, KILIAN PARIS offers a menu of fragrances in five olfactory families - The Fresh, The Narcotics, The Cellars, The Smokes and The Liquors.</p>",
+        "verlinkung": "none",
+        "btn_text": "Jetzt entdecken",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "featured_collection_D6G3K3": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "is_vendor_collection": true,
+        "heading": "Trending now",
+        "sub_text": "",
+        "collection_list": [
+          "frauen",
+          "funkelnd",
+          "herren",
+          "frontpage",
+          "hubsch"
+        ]
+      }
+    },
+    "collection_display_Lk9HKw": {
+      "type": "collection-display",
+      "settings": {
+        "custom_collection": ""
+      }
+    },
+    "image_with_text_z6hjgF": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/LEau_des_Hesperides_Eau_de_Toilette.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Eau de Toilette: Frisch. Lebendig. Sommerlich.",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>L’Eau des Hespérides ist ein spritzig-grüner Duft, der die Sinne mit mediterraner Leichtigkeit umhüllt. Bitterorange, Zitrone und Pampelmuse eröffnen die Komposition mit einer vibrierenden Zitrusfrische, während Pfefferminze und würzige Hölzer eine kühle Tiefe verleihen. Inspiriert von den Gärten der Hesperiden, bringt dieses Eau de Toilette Licht und Bewegung auf die Haut – wie ein Spaziergang durch einen sonnenverwöhnten Obstgarten. Die limitierte Sommeredition zeigt sich in neuem Design, illustriert von Marie-Victoire de Bascher.</p>",
+        "verlinkung": "button",
+        "btn_text": "Produkt entdecken",
+        "btn_link": "shopify://products/leau-des-hesperides-eau-de-toilette",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_4Fzbbd": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Zitronengras_Koerperspray.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Körperspray: Erfrischung pur! Wie ein Sommerwind auf der Haut.",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Das sommerliche Körperspray von Diptyque mit Zitronengras und Geranie ist eine duftende Hommage an sonnige Tage im Freien. Ätherische Öle aus Zitronengras, Geranie und Eukalyptus vereinen sich zu einer belebenden, grünen Frische – wunderbar kühlend und zugleich aromatisch floral. Der Duft wirkt nicht nur erfrischend, sondern unterstützt auch auf natürliche Weise beim Schutz vor Mücken. Ideal für heiße Tage auf der Haut oder über der Kleidung.</p>",
+        "verlinkung": "button",
+        "btn_text": "Produkt entdecken",
+        "btn_link": "shopify://products/zitronengras-geranie-sommerliches-korperspray",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_nUX9RV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Citronnelle_Kerze_b78fd167-c85b-4870-9f9a-77c182f6af6d.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Kerze: Sommerduft für laue Abende.",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Citronnelle Kerze von Diptyque bringt mit ihrem frischen, zitrischen Duft nach Zitronengras ein Gefühl von Leichtigkeit und Sommer ins Zuhause oder den Garten. Die Kombination aus spritziger Zitrusfrische und aromatischen Kräuternoten schafft eine Atmosphäre voller Klarheit und Wohlbefinden. Ganz nebenbei hilft die Kerze dank ätherischer Öle auch dabei, Mücken fernzuhalten – ganz natürlich und stilvoll. </p>",
+        "verlinkung": "button",
+        "btn_text": "Produkt entdecken",
+        "btn_link": "shopify://products/citronnelle-zitronengras-kerze-limited-edition",
+        "less_padding": "none"
+      }
+    },
+    "featured_collection_fbYEd4": {
+      "type": "featured-collection",
+      "settings": {
+        "is_vendor_collection": true,
+        "heading": "Ihr Parfum-Online-Shop für Damen und Herren – exklusive Nischendüfte trägt jeder gern",
+        "sub_text": "<p>Parfum und Beauty sind unsere Passion. Deshalb sind wir stets auf der Suche nach innovativen Parfümeuren:innen und ihren einzigartigen Kreationen, um sie Ihnen aus erster Hand zu präsentieren. Ob leichtes Eau de Toilette, ein langanhaltendes Eau de Parfum oder ein opulenter Oud-Duft, jeder Duft hat seine eigene Spezialität. Als kleine Inspiration stellen wir Ihnen im Folgenden ein paar unserer exklusivsten Marken an Nischendüften für Damen und Herren vor:</p>",
+        "collection_list": [
+          "damen-parfum",
+          "herren-parfum",
+          "unisexduefte"
+        ]
+      }
+    },
+    "text_collection_LApeX4": {
+      "type": "text-collection",
+      "settings": {
+        "heading": "Luxus- und Nischenparfums! Was macht sie so einzigartig?",
+        "main_text": "<p>Purer Luxus ist kein selbstverständliches Gut. Darauf basiert auch das Konzept von Nischendüften, die für gerade jenen Luxus bekannt sind. Die exklusiven Duftkompositionen bestehen jeweils aus handverlesenen Ingredienzen, wobei die Kreationen allein den Visionen des Parfümeurs entspringen. Die besonderen Zusammenstellungen sind quasi einzigartige Schöpfungswerke, die es nur in limitierten Stückzahlen gibt.</p>",
+        "youtube_video": ""
+      }
+    }
+  },
+  "order": [
+    "image_with_text_kbfXYh",
+    "featured_collection_D6G3K3",
+    "collection_display_Lk9HKw",
+    "image_with_text_z6hjgF",
+    "image_with_text_4Fzbbd",
+    "image_with_text_nUX9RV",
+    "featured_collection_fbYEd4",
+    "text_collection_LApeX4"
+  ]
+}

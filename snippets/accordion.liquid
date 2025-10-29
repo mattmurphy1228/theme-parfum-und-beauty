@@ -1,0 +1,25 @@
+<link
+  rel="preload"
+  href="{{ 'accordion.css' | asset_url }}"
+  as="style"
+  onload="this.onload = null; this.rel = 'stylesheet' ; "
+>
+
+<link
+  rel="preload"
+  href="{{ 'accordion-item.css' | asset_url }}"
+  as="style"
+  onload="this.onload = null; this.rel = 'stylesheet' ; "
+>
+
+<script defer src="{{ 'AccordionModule.js' | asset_url }}"></script>
+
+{% comment %}
+  blocks
+{% endcomment %}
+
+<div class="accordion">
+  {% for block in blocks %}
+    {% render 'accordion-item', head: block.head, text: block.text %}
+  {% endfor %}
+</div>

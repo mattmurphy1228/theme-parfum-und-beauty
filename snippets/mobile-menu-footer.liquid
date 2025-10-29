@@ -1,0 +1,15 @@
+<link
+  rel="stylesheet"
+  href="{{ 'mobile-menu-footer.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<footer class="mobile-menu-footer">
+  <a href="mailto:shop@dasparfum-beauty.de"
+    ><span class="body-light text-black text--underline">shop@dasparfum-beauty.de</span></a
+  ><a href="tel:{{ shop.phone }}"
+    ><span class="body-light text-black text--underline">{{ shop.phone }}</span></a
+  >
+  {% render 'socials' %}
+</footer>

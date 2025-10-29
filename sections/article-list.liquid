@@ -1,0 +1,71 @@
+<link
+  rel="stylesheet"
+  href="{{ 'article-list.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="article-list">
+  {% if section.settings.title != blank %}
+    <h2 class="text h1 article-list__title text-black">{{ section.settings.title }}</h2>
+  {% endif %}
+  <div class="article-list__articles">
+    {% if section.blocks.size == 0 %}
+      {% for article in blog.articles limit: 3 -%}
+        {% assign author_text = article.metafields.custom.author.value.text | default: article.author %}
+        {% assign author_url = article.metafields.custom.author.value.url %}
+        {% render 'article-card',
+          article: article,
+          image: article.image,
+          date: article.created_at,
+          author: author_text,
+          title: article.title,
+          category: blog.title,
+          article_url: article.url,
+          author_url: author_url
+        %}
+      {% endfor %}
+    {% else %}
+      {% for block in section.blocks %}
+        {% assign article = block.settings.featured_article %}
+        {% assign author_text = article.metafields.custom.author.value.text | default: article.author %}
+        {% assign author_url = article.metafields.custom.author.value.url %}
+        {% render 'article-card',
+          article: article,
+          image: article.image,
+          date: article.created_at,
+          author: author_text,
+          title: article.title,
+          category: blog.title,
+          article_url: article.url,
+          author_url: author_url
+        %}
+      {% endfor %}
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Article List",
+  "settings": [
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Beitrag",
+      "type": "beitrag",
+      "settings": [{ "type": "article", "id": "featured_article", "label": "Hervorgehobener Beitrag" }]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Article List"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,71 @@
+.media-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 540px;
+  align-self: center;
+}
+
+.media-card__video {
+  aspect-ratio: 16/11;
+  width: 100%;
+  position: relative;
+}
+
+.media-card__video-svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 72px;
+  height: 72px;
+}
+
+.media-card__video-svg:active {
+  transform: translate(-50%, -50%) scale(0.95);
+}
+
+.media-card__content {
+  padding-inline: 24px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.media-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.media-card__banner {
+  padding: 4px 8px;
+  background-color: black;
+  color: white;
+  font-family: "Avenir";
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+@media screen and (min-width: 768px) {
+  .media-card__video {
+    aspect-ratio: 16/9;
+  }
+
+  .media-card {
+    gap: 16px;
+    max-width: 400px;
+  }
+
+  .media-card__banner {
+    font-size: 10px;
+  }
+
+  .media-card__content {
+    padding-inline: 0;
+  }
+}

@@ -1,0 +1,200 @@
+<link
+  rel="stylesheet"
+  href="{{ 'herren-text-with-image.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% assign container_class = 'herren-text-with-image__banner-heading-container' %}
+{% if section.settings.text_on_image_top %}
+  {% if section.settings.banner_heading_position_horizontal == 'right' %}
+    {% assign container_class = container_class | append: ' herren-text-with-image__banner-heading-container--right' %}
+  {% endif %}
+  {% if section.settings.banner_heading_position_vertical == 'bottom' %}
+    {% assign container_class = container_class | append: ' herren-text-with-image__banner-heading-container--bottom' %}
+  {% endif %}
+{% endif %}
+
+{% assign main_class = 'herren-text-with-image page-width' %}
+{% if section.settings.floating__heading != blank %}
+  {% assign main_class = main_class | append: ' herren-text-with-image--floating-heading' %}
+{% endif %}
+{% if section.settings.less_padding != 'none' %}
+  {% if section.settings.less_padding == 'both' %}
+    {% assign main_class = main_class
+      | append: ' herren-text-with-image--less-padding-bottom herren-text-with-image--less-padding-top'
+    %}
+  {% elsif section.settings.less_padding == 'top' %}
+    {% assign main_class = main_class | append: ' herren-text-with-image--less-padding-top' %}
+  {% endif %}
+{% elsif section.settings.less_padding == 'bottom' %}
+  {% assign main_class = main_class | append: ' herren-text-with-image--less-padding-bottom' %}
+{% endif %}
+
+{% assign image_class = 'herren-text-with-image__image' %}
+{% assign content_class = 'herren-text-with-image__content' %}
+{% if section.settings.image_position == 'right' %}
+  {% assign content_class = content_class | append: ' herren-text-with-image__content--right' %}
+  {% assign image_class = image_class | append: ' herren-text-with-image__image--right' %}
+{% endif %}
+
+<article class="herren-text-with-image--parent">
+  <div class="{{ main_class }}">
+    <picture class="{{ image_class }}">
+      <a href="{{ section.settings.button_link }}">
+      {{ section.settings.main_image | image_url: width: 1200 | image_tag: class: 'cover' }}
+      </a>
+      {% if section.settings.floating__heading != blank %}
+        <h1 class="h1 text-white text--center herren-text-with-image__floating-heading">
+          {{ section.settings.floating__heading }}
+        </h1>
+      {% endif %}
+      {% if section.settings.text_on_image_top != blank or section.settings.text_on_image_bottom != blank %}
+        <div class="{{ container_class }}">
+          {% if section.settings.text_on_image_top != blank %}
+            <div class="herren-text-with-image__banner-heading">
+              <span class="body-medium text-white text--uppercase">{{ section.settings.text_on_image_top }}</span>
+            </div>
+          {% endif %}
+          {% if section.settings.text_on_image_bottom != blank %}
+            <div class="herren-text-with-image__banner-heading">
+              <span class="body-medium text-white text--uppercase">{{ section.settings.text_on_image_bottom }}</span>
+            </div>
+          {% endif %}
+        </div>
+      {% endif %}
+    </picture>
+    <div class="{{ content_class }}">
+      <h2 class="h2 text-white">{{ section.settings.heading }}</h2>
+      <div class="body-light text-white">
+        {{ section.settings.text }}
+      </div>
+      <a href="{{ section.settings.button_link }}" class="button button--underline-link-white button--small">
+        {{- 'misc.shoppen' | t -}}
+      </a>
+    </div>
+  </div>
+</article>
+
+{% schema %}
+{
+  "name": "Herren Magazine",
+  "settings": [
+    {
+      "type": "image_picker",
+      "label": "Main Image",
+      "id": "main_image"
+    },
+    {
+      "type": "text",
+      "label": "Heading",
+      "id": "heading"
+    },
+    {
+      "type": "richtext",
+      "label": "Text",
+      "id": "text"
+    },
+    {
+      "type": "url",
+      "label": "Button Link",
+      "id": "button_link"
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "left",
+      "label": "Bild Position"
+    },
+    {
+      "type": "text",
+      "label": "Schwebende Überschrift",
+      "id": "floating__heading",
+      "info": "Wird nur angezeigt wenn gesetzt und ist optional"
+    },
+    {
+      "type": "text",
+      "label": "Oberer Text auf dem Bild",
+      "id": "text_on_image_top",
+      "info": "Wird nur angezeigt wenn gesetzt und ist optional"
+    },
+    {
+      "type": "text",
+      "label": "Unterer Text auf dem Bild",
+      "id": "text_on_image_bottom",
+      "info": "Wird nur angezeigt wenn gesetzt und ist optional"
+    },
+    {
+      "type": "select",
+      "id": "banner_heading_position_vertical",
+      "options": [
+        {
+          "value": "top",
+          "label": "Oben"
+        },
+        {
+          "value": "bottom",
+          "label": "Unten"
+        }
+      ],
+      "default": "top",
+      "label": "Text auf dem Bild vertikale Positionierung"
+    },
+    {
+      "type": "select",
+      "id": "banner_heading_position_horizontal",
+      "options": [
+        {
+          "value": "left",
+          "label": "Links"
+        },
+        {
+          "value": "right",
+          "label": "Rechts"
+        }
+      ],
+      "default": "left",
+      "label": "Text auf dem Bild horizontale Positionierung"
+    },
+    {
+      "type": "select",
+      "id": "less_padding",
+      "options": [
+        {
+          "value": "none",
+          "label": "Normales Padding"
+        },
+        {
+          "value": "both",
+          "label": "Oben und Unten weniger"
+        },
+        {
+          "value": "top",
+          "label": "Nur Oben weniger"
+        },
+        {
+          "value": "bottom",
+          "label": "Nur Unten weniger"
+        }
+      ],
+      "default": "none",
+      "label": "Padding der Sektion"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Herren Magazine"
+    }
+  ]
+}
+{% endschema %}

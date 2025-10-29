@@ -1,0 +1,55 @@
+<link
+  rel="stylesheet"
+  href="{{ 'hero-content.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% comment %}
+  upperheading,
+  heading,
+  description,
+  buttontitle,
+  buttonlink,
+  imageMobile,
+  imageDesktop1,
+  imageDesktop2,
+  video
+{% endcomment %}
+<article class="hero-slide">
+  <div class="hero-content">
+    <div class="hero-content__header">
+      <h2 class="hero-text text-white hero-content__upper-heading">{{ upperheading }}</h2>
+      <h1 class="h1 text-white">{{ heading }}</h1>
+    </div>
+    <p class="body-light text-white hero-content__text">
+      {{ description }}
+    </p>
+    <a class="hero-slider-button button button--white button--small button--no-stretch" href="{{ buttonlink }}">
+      {{- buttontitle -}}
+    </a>
+  </div>
+  {% if video_hosted != blank %}
+    {{ video_hosted | video_tag: image_size: '1200x', autoplay: true, loop: true, muted: true, controls: false }}
+  {% elsif video_yt != blank %}
+    <iframe
+      class="hero-slide__video"
+      src="https://www.youtube.com/embed/{{- video_yt.id -}}?autoplay=1&mute=1&rel=0&controls=0&modestbranding=1&loop=1"
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+  {% else %}
+    <picture class="hero-content__mobile">
+      {{- imageMobile | image_url: width: 768, height: 750 | image_tag: class: 'cover', preload: true -}}
+    </picture>
+    <picture class="hero-content__left">
+      {{- imageDesktop1 | image_url: width: 1000 | image_tag: class: 'cover', preload: true -}}
+    </picture>
+    <picture class="hero-content__right">
+      {{- imageDesktop2 | image_url: width: 1000 | image_tag: class: 'cover', preload: true -}}
+    </picture>
+  {% endif %}
+</article>

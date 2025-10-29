@@ -1,0 +1,26 @@
+<link
+  rel="stylesheet"
+  href="{{ 'team-card.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+{% comment %}
+  image,
+  job,
+  full_name,
+  btn_link
+{% endcomment %}
+
+<article class="team-card">
+  <picture class="team-card__image">
+    {{ image | image_url: width: 750 | image_tag: class: 'cover' }}
+  </picture>
+  <div class="team-card__content">
+    <h4 class="h4 text-black">{{ job }}</h4>
+    <h2 class="h2 text-black">{{ full_name }}</h2>
+    {% if btn_link != blank %}
+      <a href="{{ btn_link }}" class="button button--black button--small button--no-stretch">Mehr</a>
+    {% endif %}
+  </div>
+</article>

@@ -1,0 +1,125 @@
+{%- doc -%}
+  Locale dialog trigger button for country and language selection.
+  Displays a button that shows:
+  1. Country flag
+  2. Country name and currency
+  3. Language options in order:
+     - Currently selected language
+     - Country's fitting language (if different)
+     - English as fallback (if not already shown)
+  
+  Supported languages in /locales:
+  - de (German)
+  - en (English)
+  - es (Spanish)
+  - fr (French)
+  - it (Italian)
+  - pl (Polish)
+{%- enddoc -%}
+
+{%- liquid
+  assign current_lang = localization.language.iso_code
+  assign country_code = localization.country.iso_code
+
+  # First determine the fitting language for each country
+  case country_code
+    when 'DE', 'AT', 'CH'
+      assign fitting_lang = 'de'
+    when 'IT'
+      assign fitting_lang = 'it'
+    when 'FR', 'BE'
+      assign fitting_lang = 'fr'
+    when 'PL'
+      assign fitting_lang = 'pl'
+    when 'ES', 'MX', 'AR', 'CO'
+      assign fitting_lang = 'es'
+    else
+      # Default to English for all other countries including BR
+      assign fitting_lang = 'en'
+  endcase
+
+  # Start with current language as a string with comma
+  assign available_languages = current_lang | append: ','
+
+  # Add fitting language if it's different from current
+  if fitting_lang != current_lang
+    assign available_languages = available_languages | append: fitting_lang | append: ','
+  endif
+
+  # Add English if it's not already included
+  if current_lang != 'en' and fitting_lang != 'en'
+    assign available_languages = available_languages | append: 'en' | append: ','
+  endif
+
+  # Remove trailing comma and split into array
+  assign available_languages = available_languages | remove_last: ',' | split: ','
+
+  # Ensure all languages in the list are actually supported
+  assign supported_languages = 'de,en,es,fr,it,pl' | split: ','
+  assign final_languages = ''
+
+  for lang in available_languages
+    if supported_languages contains lang
+      assign final_languages = final_languages | append: lang | append: ','
+    endif
+  endfor
+
+  assign available_languages = final_languages | split: ','
+-%}
+
+<link
+  rel="stylesheet"
+  href="{{ 'locale-modal.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'locale-modal.js' | asset_url }}" type="module"></script>
+
+<button class="js-locale-modal-button locale-selector">
+  <img
+    src="https://flagcdn.com/w20/{{ localization.country.iso_code | downcase }}.png"
+    srcset="https://flagcdn.com/w40/{{ localization.country.iso_code | downcase }}.png 2x"
+    width="20"
+    height="15"
+    alt="{{ localization.country.name }}"
+    class="locale-selector__flag"
+  >
+  <span class="locale-selector__text">
+    {{ localization.country.name }}, {{ localization.country.currency.symbol }}
+    {{ localization.country.currency.iso_code }}
+  </span>
+  <span class="locale-selector__divider">|</span>
+  <span class="locale-selector__codes">
+    {%- for lang in available_languages -%}
+      {%- if forloop.index > 1 -%}
+        <span class="locale-selector__separator">|</span>
+      {%- endif -%}
+
+      {%- # Set target language for URL generation -%}
+      {%- assign target_lang = lang -%}
+      {%- render 'locale-url-handler' -%}
+
+      {%- if lang == current_lang -%}
+        <span class="locale-selector__lang locale-selector__lang--current">
+          {{ lang | upcase }}
+        </span>
+      {%- else -%}
+        {% form 'localization' %}
+          <input type="hidden" name="language_code" value="{{ lang }}">
+          <input type="hidden" name="country_code" value="{{ localization.country.iso_code }}">
+          <input type="hidden" name="return_to" value="{{ final_url }}">
+          <button
+            type="submit"
+            class="locale-selector__lang{% if lang == fitting_lang %} locale-selector__lang--fitting{% endif %}{% if lang == 'en' and country_code == 'BR' %} locale-selector__lang--default{% endif %}"
+            data-lang="{{ lang }}"
+          >
+            {{ lang | upcase -}}
+            {%- if lang == fitting_lang and country_code != 'BR' %}{% endif -%}
+            {%- if lang == 'en' and country_code == 'BR' %} {% endif %}
+          </button>
+        {% endform %}
+      {%- endif -%}
+    {%- endfor -%}
+  </span>
+</button>

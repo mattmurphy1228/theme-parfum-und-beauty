@@ -1,0 +1,43 @@
+<link
+  rel="stylesheet"
+  href="{{ 'mobile-menu-drawer.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'MobileMenuDrawerModule.js' | asset_url }}"></script>
+
+<dialog class="js-mobile-menu-drawer base-dialog menu-drawer-dialog slide-in">
+  <header class="mobile-menu-drawer">
+    {% render 'mobile-menu-header' %}
+    {% render 'mobile-header-nav', menu: section.settings.menu, collection_list: section.settings.collection_list %}
+    {% render 'mobile-menu-footer' %}
+  </header>
+</dialog>
+
+{% schema %}
+{
+  "name": "Mobile Menu Drawer",
+  "settings": [
+    {
+      "type": "link_list",
+      "label": "Menu",
+      "id": "menu"
+    },
+    {
+      "type": "collection_list",
+      "limit": 2,
+      "label": "Top 2 Collections",
+      "id": "collection_list"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Mobile Menu Drawer"
+    }
+  ],
+  "enabled_on": {
+    "groups": ["header"]
+  }
+}
+{% endschema %}

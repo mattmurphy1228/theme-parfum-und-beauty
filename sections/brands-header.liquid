@@ -1,0 +1,100 @@
+<link
+  rel="stylesheet"
+  href="{{ 'brands-header.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="page-width">
+  <div class="brands-header--mobile">
+    <picture class="brands-header__image">
+      {{-
+        collection.metafields.custom.vendor_banner
+        | image_url: width: 800
+        | image_tag: class: 'cover', preload: true
+      -}}
+    </picture>
+    <div class="brands-header__content">
+      <picture class="brands-header__logo">
+        {{-
+          collection.metafields.custom.vendor_logo_monochrom
+          | image_url: width: 800
+          | image_tag: class: 'contain', preload: true
+        -}}
+      </picture>
+      <h2 class="h2 text-black">{{ collection.title }}</h2>
+      <div class="body-light text-black">
+        {{ collection.metafields.custom.vendor_short_description | metafield_tag }}
+      </div>
+      {% if collection.metafields.custom.marken_welt_page != blank %}
+        <a
+          href="{{ collection.metafields.custom.marken_welt_page.value.url }}"
+          class="button button--black button--small"
+        >
+          {{ 'misc.discover' | t }}
+        </a>
+      {% endif %}
+    </div>
+  </div>
+  <div class="brands-header--desktop">
+    <picture class="brands-header__logo">
+      {{-
+        collection.metafields.custom.vendor_logo_monochrom
+        | image_url: width: 1000
+        | image_tag: class: 'contain', preload: true
+      -}}
+    </picture>
+    <div class="brands-header--desktop__layout">
+      <div class="brands-header--desktop__left-side">
+        {% if collection.metafields.custom.vendor_collections != blank %}
+          {% for child_collection in collection.metafields.custom.vendor_collections.value %}
+            <a href="{{ child_collection.url }}" class="h4 text-black default-link">{{ child_collection.title }}</a>
+          {% endfor %}
+        {% endif %}
+      </div>
+
+      <div class="brands-header--desktop__right-side">
+        <picture class="brands-header__image">
+          {{-
+            collection.metafields.custom.vendor_banner
+            | image_url: width: 1600
+            | image_tag: class: 'cover', preload: true
+          -}}
+        </picture>
+        <div class="brands-header__content">
+          <div class="brands-header__content-text">
+            <h2 class="h2 text-black">{{ collection.title }}</h2>
+            <div class="body-light text-black">
+              {{ collection.metafields.custom.vendor_short_description | metafield_tag }}
+            </div>
+          </div>
+          {% if collection.metafields.custom.marken_welt_page != blank %}
+            <a
+              href="{{ collection.metafields.custom.marken_welt_page.value.url }}"
+              class="button button--black button--small button--no-stretch brands-header__no-shrink"
+            >
+              {{ 'misc.discover' | t }}
+            </a>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Brands Header",
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Diese Sektion bezieht alle seine Daten aus den Metafeldern der Marken collection! Darunter zählen Logo, banner, short description, und collectionen der brand"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Brands Header"
+    }
+  ]
+}
+{% endschema %}

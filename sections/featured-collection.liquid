@@ -1,0 +1,91 @@
+<link
+  rel="stylesheet"
+  href="{{ 'featured-collection.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<script defer src="{{ 'FeaturedCollectionsModule.js' | asset_url }}"></script>
+
+{% if section.settings.is_vendor_collection %}
+  <section class="featured-collection page-width">
+    {% if section.settings.sub_text != blank %}
+      <div class="featured-collection__head featured-collection__head--center">
+        <h2 class="h2 text-black">{{ section.settings.heading }}</h2>
+        <div class="richtext body-light text-black">
+          {{ section.settings.sub_text }}
+        </div>
+      </div>
+    {% else %}
+      <div class="featured-collection__head">
+        <h2 class="h2 text-black">{{ section.settings.heading }}</h2>
+      </div>
+    {% endif %}
+
+    <div class="swiper featured-collection-swiper js-vendor-collections-swiper">
+      <div
+        class="swiper-wrapper featured-collection--vendor"
+      >
+        {% for collection in section.settings.collection_list %}
+          <div class="swiper-slide">
+            {% render 'collection-card', collection: collection, vendorCollection: true %}
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+{% else %}
+  <section class="featured-collection page-width">
+    <div class="featured-collection__head">
+      <h2 class="h2 text-black">{{ section.settings.heading }}</h2>
+    </div>
+    <div class="swiper featured-collection-swiper js-default-collections-swiper">
+      <div
+        class="swiper-wrapper featured-collection--default"
+      >
+        {% for collection in section.settings.collection_list %}
+          <div class="swiper-slide">
+            {% render 'collection-card', collection: collection, vendorCollection: false %}
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Featured Collections",
+  "settings": [
+    {
+      "type": "checkbox",
+      "label": "Layout mit Collection Beschreibung",
+      "id": "is_vendor_collection"
+    },
+    {
+      "type": "paragraph",
+      "content": "Wenn gesetzt werden die Karten größer. Außerdem wird collection.description begrenzt truncated auf 5 lines zu gezogen"
+    },
+    {
+      "type": "text",
+      "label": "Heading",
+      "id": "heading"
+    },
+    {
+      "type": "richtext",
+      "label": "Sub Text",
+      "id": "sub_text"
+    },
+    {
+      "type": "collection_list",
+      "label": "Collection List",
+      "id": "collection_list"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Featured Collections"
+    }
+  ]
+}
+{% endschema %}

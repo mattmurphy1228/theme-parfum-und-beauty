@@ -1,0 +1,429 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_with_text_zkQQfV": {
+      "type": "image-with-text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Sommer-Parfum-Montale-Paris-2.jpg",
+        "video": "shopify://files/videos/Montale Paris.mp4",
+        "preload_image": true,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Montale Paris",
+        "heading_tag": "h1",
+        "heading_style": "h1",
+        "text": "<p>Tauchen Sie ein in die faszinierende Welt von Montale Paris, einer Duftmarke, die orientalische Luxus-Inspiration mit französischer Parfümkunst vereint. Gegründet wurde Montale im Jahr 2003 von Pierre Montale, einem Visionär, der seine Leidenschaft für seltene Duftstoffe aus dem Mittleren Osten mit der Pariser Eleganz verschmolz. Montale war das erste französische Parfumhaus, das sich auf Oud spezialisierte, ein edles Harzholz, das in der arabischen Welt seit Jahrhunderten verehrt wird. Die Düfte von Montale zeichnen sich durch ihre außergewöhnliche Intensität, Langlebigkeit und hochwertige Verarbeitung aus. Reine, natürliche Rohstoffe wie saudi-arabische Rose, Vanille aus Madagaskar, Weihrauch, Amber oder Patchouli vereinen sich in hoher Konzentration zu unverwechselbaren Kompositionen.</p>",
+        "verlinkung": "button",
+        "btn_text": "Jetzt shoppen",
+        "btn_link": "shopify://collections/montale",
+        "less_padding": "none"
+      }
+    },
+    "product_slider_NRcnFr": {
+      "type": "product-slider",
+      "settings": {
+        "featured_products": [],
+        "collection": "montale",
+        "take_collection_data": true,
+        "heading": "Die beliebtesten Montale Paris Produkte",
+        "upper_heading": "Jetzt entdecken",
+        "description": "<p>Montale steht für charakterstarke Düfte mit hohem Wiedererkennungswert. Einige Kreationen haben sich längst zu internationalen Kultfavoriten entwickelt. In der Duftwelt von Montale stechen besonders jene Kompositionen hervor, die Intensität, Tiefe und Komplexität auf außergewöhnliche Weise vereinen und weltweit von Duftliebhaberinnen und Duftliebhabern geschätzt werden. Besonders begehrt ist <a href=\"/products/arabians-tonka\" title=\"Arabians Tonka\"><strong>Arabians Tonka</strong></a>, eine kraftvolle und zugleich verführerische Komposition aus Tonkabohne, Oud, Rose und Safran. Der Duft gilt als orientalisches Meisterwerk mit animalischen und gourmandigen Nuancen.</p>"
+      }
+    },
+    "image_with_text_hiMqbV": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wYnbCX": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Ein olfaktorisches Erbe zwischen Orient und Okzident.",
+            "content": "<p>In der Wüste Arabiens begegnete Pierre Montale einem jahrhundertealten Parfumverständnis, das sich durch die Verwendung seltener Rohstoffe und intensiver Konzentrationen auszeichnet. Besonders das seltene und kostbare Oud, auch als „flüssiges Gold“ bezeichnet, faszinierte ihn zutiefst. Er erkannte das Potenzial, diese Essenz in die europäische Parfumwelt zu bringen, jedoch ohne ihre spirituelle Tiefe und ursprüngliche Kraft zu verlieren. Mit der Rückkehr nach Paris begann die Erfolgsgeschichte von Montale Paris. Die Marke wurde zu einer der ersten in Europa, die sich auf Oud-Parfums spezialisierte. Pierre Montale entwickelte eine Kollektion, die nicht nur die Magie des Orients widerspiegelt, sondern auch das künstlerische Parfumhandwerk Frankreichs vereint. Seine Düfte sind oft reich an Kontrasten: kraftvoll und sanft, rauchig und süß, würzig und pudrig. Sie wirken wie Reisen in ferne Länder, durchzogen von Erinnerungen, Farben und Texturen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Montale-Paris-1.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_RqrWYH": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Design, Duft und Geheimnis: was Montale so einzigartig macht",
+            "content": "<p>Die Verpackung spielt dabei eine besondere Rolle. Statt traditioneller Glasflakons verwendet Montale edle Aluminiumflaschen, die das Parfum effektiv vor Licht schützen. Gleichzeitig erinnern sie an antike Parfumbehältnisse aus dem Orient. Jeder Flakon ist dabei nicht nur Behälter, sondern Ausdruck der Ästhetik und Kultur, die Montale verkörpert. Pierre Montale bleibt bis heute eine geheimnisvolle Figur. Er tritt selten öffentlich auf, lässt seine Kreationen für sich sprechen und schützt so die Aura des Geheimnisvollen, die seine Marke umgibt. Genau diese Mystik macht Montale so faszinierend.</p><p><br/></p><p>„Oud is a raw material that proposes itself, then imposes itself, gently and persistently. Its strength comes from the dents of the ages and the lands that have borne it, and its splendor, immediately perceptible, can be discovered and known only through time“ </p><p>- Pierre Montale -</p><p><br/></p><p>Heute ist Montale Paris ein weltweites Symbol für exklusive Nischenparfums mit Charakter. Die Düfte sind in über 70 Ländern erhältlich und finden ihren Platz in den renommiertesten Parfümerien der Welt. Trotz des Erfolgs ist die Handschrift von Pierre Montale in jeder Kreation spürbar. Sie trägt seine Vision weiter: Menschen mit außergewöhnlichen Düften zu berühren, ihre Sinne zu wecken und Geschichten zu erzählen, die tief unter die Haut gehen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wYnbCX",
+        "content_RqrWYH"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Montale-Paris-2.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Gründer und Geschichte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Hinter der Gründung von Montale Paris steht eine Persönlichkeit mit einer tiefen Leidenschaft für Düfte: Pierre Montale. Bevor er 2003 sein Parfumhaus in Paris eröffnete, verbrachte er viele Jahre in Saudi-Arabien, wo er exklusiv für das Königshaus und Mitglieder des Adels maßgeschneiderte Parfums entwickelte. Diese Erfahrung prägte nicht nur seine Duftästhetik, sondern auch seine Verbindung aus französischer Raffinesse und orientalischer Dufttradition.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_RA8fhD": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_7bp8mn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Ein Bekenntnis zu Reinheit, Intensität und Emotion.",
+            "content": "<p>Noten wie Oud, Rose, Amber, Patchouli, Sandelholz oder Vanille werden mit großer Sorgfalt ausgewählt und miteinander kombiniert, sodass komplexe und dennoch harmonische Kompositionen entstehen. Besonders prägend ist der orientalische Charakter vieler Montale-Parfums. Düfte wie <a href=\"/products/oud-dream\" title=\"Oud Dream\"><strong>Oud Dream</strong></a><strong>, </strong><a href=\"/products/pure-gold\" title=\"Pure Gold\"><strong>Pure Gold</strong></a> oder <a href=\"/products/mukhallat\" title=\"Mukhallat\"><strong>Mukhallat</strong></a> transportieren den Träger in ferne Länder. Gleichzeitig bringt Montale durch frische, florale und fruchtige Akkorde eine moderne Balance in seine Kollektionen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Parfums-Montale-Paris-4.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_JqrTFe": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Charakter, Struktur und Vielfalt: so duftet Montale",
+            "content": "<p>Ein Alleinstellungsmerkmal ist das edle Aluminiumflakon, das nicht nur für einen hohen Wiedererkennungswert sorgt, sondern auch einen funktionalen Zweck erfüllt. Es schützt die Duftmoleküle optimal und bewahrt so die Qualität und Langlebigkeit des Parfums. Montale bietet eine breite Palette an Duftfamilien. Darunter rauchige und würzige, süße und gourmande oder frische und aquatische Düfte. Dadurch findet jeder Typ seinen ganz persönlichen Favoriten. Ob als Signature-Scent oder für besondere Anlässe, Montale-Parfums bieten Individualität und Ausdrucksstärke. Die Kollektion ist in klaren Serien gegliedert: „Oud“, „Fresh“, „Amber“, „Fruity“, „Floral“, „Gourmand“ und viele mehr. Innerhalb dieser Linien finden sich sowohl ikonische Bestseller als auch ausgefallene Nischendüfte, die in ihrer Originalität und Qualität kaum Vergleichbares kennen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Parfums-Montale-Paris-3.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_7bp8mn",
+        "content_JqrTFe"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Parfums-Montale-Paris-2.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Orientalische Opulenz in moderner Form: die Parfums von Montale Paris",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Düfte von Montale sind emotionale Kunstwerke, die aus einer Symbiose von orientalischer Inspiration und französischem Handwerk entstehen. Jeder Duft erzählt eine Geschichte, erschafft eine Stimmung und berührt die Sinne auf tiefgreifende Weise. Im Zentrum steht die Verwendung hochkonzentrierter, natürlicher Rohstoffe. Die Marke verwendet einen außergewöhnlich hohen Anteil an reinen ätherischen Ölen, was den Düften ihre unverwechselbare Tiefe und langanhaltende Präsenz verleiht. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_TX3XeL": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_bTiAdD": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Cremiger Moschus und edles Leder.",
+            "content": "<p>Im Mittelpunkt steht die Note weißer Moschus, die dem Duft seine reine, cremige Tiefe verleiht. Moschus ist bei Montale nicht nur ein Basisakkord, sondern eine tragende Figur der Komposition. In Arabians Musk wird er von einer kraftvollen Ledernote begleitet, die dem Duft einen noblen, fast majestätischen Charakter verleiht. Hinzu kommen Patchouli, Amber und Zedernholz, die für Wärme und erdige Tiefe sorgen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Arabians-Musk-Montale-Paris-2.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_L9NzDC": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Maskuline Kraft und weiche Sinnlichkeit.",
+            "content": "<p>Die besondere Raffinesse entsteht durch die Kombination dieser kräftigen Akkorde mit floralen Elementen wie Rose und Jasmin. Diese bringen eine subtile Leichtigkeit in die Komposition, ohne die dunkle, mystische Aura zu stören. Es ist diese Spannung zwischen maskuliner Kraft und weicher Sinnlichkeit, die Arabians Musk zu einem ganz besonderen Erlebnis macht. Arabians Musk ist ein Duft, der Raum einnimmt, ohne laut zu sein. Er bleibt nicht an der Oberfläche, sondern wirkt in der Tiefe. Der Moschus hüllt die Haut in eine sanfte, fast hautähnliche Wärme, während Leder und Hölzer Struktur und Präsenz verleihen. Arabians Musk ist für Menschen, die Düfte mit Charakter lieben und sinnlich, edel, kraftvoll und geheimnisvoll zugleich sind.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Arabians-Musk-Montale-Paris-3.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_bTiAdD",
+        "content_L9NzDC"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Arabians-Musk-Montale-Paris-4.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Hochkarätige Sinnlichkeit mit Moschus: Das Arabians Musk",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Mit <a href=\"/products/arabians-musk\" title=\"Arabians Musk\"><strong>Arabians Musk</strong></a> hat Montale ein Parfum geschaffen, das die Essenz der orientalischen Duftkultur in sich trägt und gleichzeitig moderne Eleganz ausstrahlt. Inspiriert vom Erbe arabischer Reitkunst und der symbolträchtigen Kraft des Pferdes, entfaltet sich Arabians Musk als ein sinnlicher, animalischer und zugleich äußerst raffinierter Duft, der Stärke und Sanftheit auf eindrucksvolle Weise miteinander verbindet.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_m3Lwyg": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_AEx8Hn": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Tonkabohne und Oud im Gleichklang.",
+            "content": "<p>Im Zentrum der Komposition steht die Tonkabohne, die mit ihren süßen, vanillig-nussigen Facetten eine köstliche Gourmandnote liefert. Sie bringt Wärme, Fülle und einen Hauch Nostalgie. Die Herznote aus Oud verleiht dem Duft hingegen Struktur und Tiefe. Oud, auch als Adlerholz bekannt, gilt als einer der kostbarsten Duftstoffe der Welt und sorgt in dieser Kreation für eine rauchige, dunkle Sinnlichkeit.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Arabians-Tonka-Montale-Paris-3.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_Th4j9i": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Sinnliche Balance und markante Präsenz.",
+            "content": "<p>Diese beiden Hauptakteure werden meisterhaft ergänzt durch edle Noten von Bulgarischer Rose, Safran, Amber, Bergamotte, Zuckerrohr und Eichenmoos. So entsteht ein fein ausbalanciertes Parfum, das zwischen süßer Leichtigkeit und animalischer Tiefe changiert. Die Rose bringt eine zarte Romantik ein, während das Moos und die Gewürze den Duft am Boden verankern und ihm eine fast raue Noblesse verleihen. Arabians Tonka ist ein Parfum mit Präsenz. Es trägt sich wie ein Maßanzug und ist dabei kraftvoll, markant und doch elegant. Auf der Haut entwickelt es sich dynamisch: anfangs hell und würzig, dann süß und cremig, zum Schluss erdig und samtig. Die Haltbarkeit ist außergewöhnlich. Ein Sprühstoß reicht aus, um den Duft über viele Stunden hinweg zu begleiten, ohne an Ausdruckskraft zu verlieren.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_AEx8Hn",
+        "content_Th4j9i"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Arabians-Tonka-Montale-Paris-2.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Würzige Tiefe trifft süße Versuchung: Das Arabians Tonka",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p><a href=\"/products/arabians-tonka\" title=\"Arabians Tonka\"><strong>Arabians Tonka</strong></a> ist eine der ikonischsten Duftkreationen aus dem Hause Montale und gilt als Sinnbild für opulente Orient-Düfte mit moderner Raffinesse. Der Duft vereint die Wärme der Tonkabohne mit der mystischen Tiefe von Oud und kreiert ein olfaktorisches Erlebnis, das zugleich verführerisch, kraftvoll und geheimnisvoll wirkt. Inspiriert von der Wüstenromantik arabischer Nächte und der wilden Eleganz orientalischer Pferde, entfaltet Arabians Tonka eine vielschichtige, fast filmische Aura.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_AgCCHM": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_MhYePy": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Das flüssige Gold des Orients: Oud bei Montale neu interpretiert",
+            "content": "<p>Oud, auch Agarholz genannt, ist ein seltener und edler Rohstoff, der für seine holzig-balsamische, teils rauchige Tiefe bekannt ist. In seiner reinsten Form verströmt es eine mystische Aura und wird seit Jahrhunderten in der arabischen Welt für religiöse Zeremonien und königliche Parfums verwendet. Montale interpretiert diese Tradition neu und bringt das kostbare Harz in verschiedenste, oft gewagte Kombinationen. </p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Oud-Parfum-Montale-Paris-1.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_4xiPHy": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Oud in seiner schönsten Vielfalt.",
+            "content": "<p>In der Kollektion finden sich mehr als 40 verschiedene Oud-Parfums, von klassisch-orientalisch bis avantgardistisch-modern. Duftikonen wie <a href=\"/products/oud-dream\" title=\"Oud Dream\"><strong>Oud Dream</strong></a>, <a href=\"/products/oudyssee\" title=\"Oudyssee\"><strong>Oudyssee</strong></a>, <a href=\"/products/oud-pashmina\" title=\"Oud Pashmina\"><strong>Oud Pashmina</strong></a>, <a href=\"/products/oud-tobacco\" title=\"Oud Tobacco\"><strong>Oud Tobacco</strong></a> oder <a href=\"/products/oudmazing\" title=\"Oudmazing\"><strong>Oudmazing</strong></a> zeigen die unglaubliche Wandelbarkeit des Rohstoffs. Oud wird dabei mit floralen Akkorden wie Rose, Jasmin oder Ylang-Ylang kombiniert, aber auch mit Zitrusfrüchten, Gewürzen, Leder oder Vanille. So entstehen komplexe Duftbilder, die nicht nur betören, sondern auch überraschen. Die Oud-Düfte von Montale zeichnen sich durch außergewöhnliche Tiefe, starke Präsenz und extreme Haltbarkeit aus. Sie sind kraftvoll, aber niemals aufdringlich. Sie entwickeln sich mit der Haut, entfalten über Stunden hinweg immer neue Facetten und lassen sich sowohl von Männern als auch von Frauen tragen.</p>",
+            "text_center": true,
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_MhYePy",
+        "content_4xiPHy"
+      ],
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Oud-Parfum-Montale-Paris-2.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Das Herz des Orients: die Oud-Düfte von Montale Paris",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Wenn es ein Element gibt, das die Handschrift von Montale Paris besonders prägt, dann ist es Oud. Es ist jener dunkle, kostbare Harzduft, der tief aus dem Inneren des Adlerholzbaums gewonnen wird. Montale war eines der ersten europäischen Parfumhäuser, das die spirituelle Kraft und sinnliche Komplexität von Oud in den Mittelpunkt seiner Kollektionen stellte. Seitdem gilt die Marke als Pionier in der Oud-Parfumkunst und hat eine unvergleichliche Duftlinie geschaffen, die den orientalischen Charakter des Rohstoffs auf eindrucksvolle Weise zelebriert.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_JQkFeJ": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_Bjy9Kb": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Sonnenstrahlen in Duftform: die sommerlichen Highlights von Montale",
+            "content": "<p>Zu den Highlights der Kollektion gehört <strong>Day Dreams</strong>, ein verträumter Duft, der die Atmosphäre eines Sonnenuntergangs auf einer griechischen Insel einfängt. Mit sizilianischer Orange, Neroli, Tiaré-Blüte und Kokosmilch bringt er ein Gefühl von Geborgenheit und Sonne in jeder Note. Der Duft <strong>So Amber</strong> wiederum zeigt, wie sinnlich ein Sommerduft sein kann. Die Kombination aus Amber, Rose, Sandelholz und Himbeere schafft ein warmes, leuchtendes Bouquet. <strong>Aqua Gold</strong> hingegen versprüht mediterrane Frische mit Lavendel, Jasmin und italienischer Zitrone und erinnert an eine Brise über dem Meer.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Sommer-Parfum-Montale-Paris-3.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_twwcKY": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Sommer auf der Haut, Stil im Flakon.",
+            "content": "<p>Montale spielt in seinen Sommerdüften gekonnt mit Kontrasten. Zitrusfrüchte treffen auf Vanille, Kokosnuss auf Moschus, Blüten auf Holz. So entstehen Düfte, die nicht flüchtig sind, sondern bleiben. Auch die Flakons spiegeln das sommerliche Lebensgefühl wider. Ihr Design besticht durch helle, glänzende Farben wie Weiß, Gold, Türkis oder Rosé und machen die Parfums zu echten Hinguckern und wahren Reisebegleitern. Trotz ihrer Leichtigkeit bleiben die Sommerdüfte von Montale unverkennbar in ihrer Handschrift: luxuriös, hochwertig, facettenreich. Für alle, die mit ihrem Duft den Sommer verlängern möchten, oder ihn schon im Frühling auf die Haut holen wollen.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Sommer-Parfum-Montale-Paris-6.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_Bjy9Kb",
+        "content_twwcKY"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Sommer-Parfum-Montale-Paris-1.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Duftreisen in die Sonne: die Sommerdüfte",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Sommerdüfte von Montale Paris sind wie eine olfaktorische Flaschenpost aus fernen Paradiesen. Sie erzählen von tropischen Stränden, mediterraner Leichtigkeit und lauen Nächten voller Lebensfreude. In der Kollektion vereint Montale sonnige Kompositionen, die Frische, Leichtigkeit und Exotik zu einem sinnlichen Erlebnis machen. Die Sommerdüfte sind ideal für warme Tage und den Urlaub auf der Haut. Montale versteht es meisterhaft, fruchtige, florale und aquatische Noten so zu kombinieren, dass sie lebendig, erfrischend und dennoch elegant wirken. Sie umhüllen nicht nur, sie entführen.</p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_yzn6C8": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_yCaxXz": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Tiefenwirksame Pflege mit Duftsignatur.",
+            "content": "<p>Dank der hochwertigen Formulierung mit Sheabutter, Süßmandelöl, Vitamin E und Aloe Vera spendet sie tiefenwirksame Feuchtigkeit und schützt gleichzeitig vor äußeren Einflüssen. Trockene Hautpartien werden intensiv gepflegt, ohne ein fettiges Gefühl zu hinterlassen. Was die Körpercreme von Montale besonders macht, ist ihre Duftintensität. Anders als viele herkömmliche Bodylotions ist sie stark parfümiert und kann entweder als Ergänzung zum Lieblingsduft oder eigenständig getragen werden. Beliebte Varianten wie <a href=\"/products/body-cream-intense-cafe\" title=\"Body Cream Intense Cafe\"><strong>Intense Café</strong></a>, Rose Elixir oder Vanille Absolu sind auch in der Body-Cream-Edition erhältlich. Durch das Layering mit dem passenden Parfum entsteht ein besonders intensiver, langanhaltender Effekt. Der Duft verankert sich tief in der Haut und wirkt subtil, sinnlich und präsent. Auch das Design der Creme ist typisch Montale. In einer eleganten, matten-glänzenden Trube, ist sie ein stilvoller Blickfang im Badezimmer oder auf dem Schminktisch. </p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Body-Cream-Montale-Paris-3.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_yCaxXz"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Body-Cream-Montale-Paris-2.jpg",
+        "preload_image": false,
+        "image_position": "left",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Die Körpercreme von Montale Paris",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Körpercremes von Montale Paris ist weit mehr als nur ein Pflegeprodukt. Sie sind die luxuriöse Verlängerung der Duftwelt der Marke auf die Haut. Hier verschmelzen sinnliche Pflege und intensive Duftwirkung zu einem ganzheitlichen Erlebnis. Inspiriert von den ikonischen Montale-Parfums, verwöhnen die Körpercremes mit kostbaren Inhaltsstoffen und verführerischen Duftnoten, die den ganzen Tag über präsent bleiben. Die Textur ist samtig und reichhaltig, zieht jedoch schnell ein und hinterlässt ein geschmeidiges, gepflegtes Hautgefühl. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    },
+    "image_with_text_U9FUh9": {
+      "type": "image-with-text",
+      "blocks": {
+        "content_wCAkRk": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "50 Stunden sinnlicher Luxus: Montales Duftkerzen im Detail",
+            "content": "<p>Die Brenndauer beträgt etwa 50 Stunden, sodass jeder Raum über viele Abende hinweg in eine luxuriöse Duftlandschaft gehüllt wird. Im Zentrum stehen die Montale-typischen Kompositionen. Besonders beliebt ist Intense Café, das mit Noten von Kaffee, Rose und Vanille eine warme, einladende Atmosphäre schafft. Dark Vanille bringt süße Geborgenheit, während Roses Elixir eine blumig-frische Klarheit entfaltet. Das Design der Kerzen ist edel und modern zugleich. Sie kommen in minimalistischen Gläsern mit metallisch glänzenden Details, die perfekt zum Gesamtbild der Marke passen. Je nach Duftvariante ist das Glas in Schwarz, Violett oder Pink gehalten. Sie sind stilvoll, luxuriös und ein echtes Statement auf jedem Sideboard oder Couchtisch. </p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Kerzen-Montale-Paris-3.jpg",
+            "youtube_video": ""
+          }
+        },
+        "content_WnjX78": {
+          "type": "content",
+          "settings": {
+            "count": "",
+            "heading": "Ein Zuhause voller Duft und Stil.",
+            "content": "<p>Die Montale-Kerzen eignen sich nicht nur für den Eigengebrauch, sondern sind auch beliebte Geschenke. Sie vereinen Funktionalität mit Ästhetik und machen jeden Raum zu einem Ort der Ruhe, Sinnlichkeit und Stilbewusstheit. Besonders im Zusammenspiel mit einem passenden Parfum oder einer Körpercreme entsteht ein ganzheitliches Dufterlebnis. Der Raumduft harmoniert mit dem eigenen Duft und schafft eine durchdachte, elegante Duftsignatur, die das Zuhause in ein sinnliches Refugium verwandelt.</p>",
+            "text_center": true,
+            "list_image": "shopify://shop_images/Kerzen-Montale-Paris-5.jpg",
+            "youtube_video": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_wCAkRk",
+        "content_WnjX78"
+      ],
+      "name": "Image With Text",
+      "settings": {
+        "take_collection": false,
+        "background_color": "#ffffff",
+        "main_image": "shopify://shop_images/Kerzen-Montale-Paris-1.jpg",
+        "preload_image": false,
+        "image_position": "right",
+        "align_content": "left",
+        "image_shape": "landscape",
+        "heading": "Duftende Kerzen und goldene Wärme",
+        "heading_tag": "h2",
+        "heading_style": "h2",
+        "text": "<p>Die Duftkerzen von Montale Paris sind eine Hommage an die sinnliche Kraft des Feuers und der Raumdüfte. Sie transformieren die legendären Parfumkreationen der Marke in eine neue Dimension und schaffen eine atmosphärische Rauminszenierung. Jede Kerze ist ein kleines Kunstwerk, das nicht nur für angenehme Düfte sorgt, sondern auch visuell und emotional beeindruckt. Gefertigt aus hochwertigem Wachs und mit einem sorgfältig ausgewählten Baumwolldocht versehen, garantieren die Montale-Kerzen eine gleichmäßige, saubere Verbrennung und eine exzellente Duftverteilung. </p>",
+        "verlinkung": "text",
+        "btn_text": "",
+        "btn_link": "",
+        "less_padding": "none"
+      }
+    }
+  },
+  "order": [
+    "image_with_text_zkQQfV",
+    "product_slider_NRcnFr",
+    "image_with_text_hiMqbV",
+    "image_with_text_RA8fhD",
+    "image_with_text_TX3XeL",
+    "image_with_text_m3Lwyg",
+    "image_with_text_AgCCHM",
+    "image_with_text_JQkFeJ",
+    "image_with_text_yzn6C8",
+    "image_with_text_U9FUh9"
+  ]
+}

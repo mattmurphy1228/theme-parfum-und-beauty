@@ -1,0 +1,68 @@
+<link
+  rel="stylesheet"
+  href="{{ 'usps.css' | asset_url }}"
+  media="print"
+  onload="this.media='all'; this.onload=null;"
+>
+
+<section class="usps__background">
+  <div class="usps page-width">
+    {% for block in section.blocks %}
+      <article class="usps__item">
+        <picture class="usps__svg">
+          {{ block.settings.usp_svg | image_url: width: 250 | image_tag: class: 'contain' }}
+        </picture>
+        <h3 class="h3 text-black">{{ block.settings.usp_heading }}</h3>
+        <div class="usps__item__info">
+          <div class="body-light text-black">{{ block.settings.usp_text }}</div>
+          {% if forloop.index == 2 %}
+            <a href="tel:{{- shop.phone }}"
+              ><span class="telefon-text text-black">{{ shop.phone }}</span></a
+            >
+          {% endif %}
+          {% if forloop.index == 3 %}
+            <a href="tel:+49(0)170.2318697"><span class="telefon-text text-black">+49 (0) 170 . 231 8697</span></a>
+          {% endif %}
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "USPs",
+  "blocks": [
+    {
+      "name": "usp",
+      "type": "usp",
+      "limit": 3,
+      "settings": [
+        {
+          "type": "image_picker",
+          "label": "SVG",
+          "id": "usp_svg"
+        },
+        {
+          "type": "text",
+          "id": "usp_heading",
+          "label": "Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "usp_text",
+          "label": "Text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "USPs"
+    }
+  ],
+  "enabled_on": {
+    "groups": ["footer"]
+  }
+}
+{% endschema %}

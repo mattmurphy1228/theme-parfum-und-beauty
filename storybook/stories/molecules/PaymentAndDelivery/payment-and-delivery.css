@@ -1,0 +1,24 @@
+.pad {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  row-gap: 24px;
+  column-gap: 40px;
+  justify-content: center;
+}
+
+.pad > * {
+  width: 80px;
+  height: 36px;
+}
+
+@media screen and (min-width: 1024px) {
+  .pad {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    row-gap: unset;
+    column-gap: unset;
+    justify-content: space-between;
+  }
+}

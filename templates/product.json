@@ -1,0 +1,135 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "17295953210ffdf3a8": {
+      "type": "apps",
+      "blocks": {
+        "schema_breadcrumbs_by_bogdan_product_block_Njnxkz": {
+          "type": "shopify://apps/schema-breadcrumbs-by-bogdan/blocks/product-block/b5b4b35d-8c76-40f1-b83c-b869ed5c50ef",
+          "settings": {
+            "home": "none",
+            "home_link": "/",
+            "menu": "main-menu",
+            "separator": "/",
+            "custom_class": "",
+            "bb_show_hide": false,
+            "hide_product": false,
+            "bb_show_more": false,
+            "enable_custom_feature": false,
+            "bb_custom_inheritance": true,
+            "bb_capitalize": true,
+            "bb_font_size": 13,
+            "bb_padding": 55,
+            "bb_mobile_padding": 55,
+            "bb_top_padding": 55,
+            "bb_mobile_top_padding": 55,
+            "bb_margin": 0,
+            "bb_mobile_margin": 0,
+            "bb_align": "center",
+            "bb_color": "#c0c0c0",
+            "bb_hover_color": "",
+            "bb_home_color": "",
+            "truncator": 20
+          }
+        }
+      },
+      "block_order": [
+        "schema_breadcrumbs_by_bogdan_product_block_Njnxkz"
+      ],
+      "settings": {}
+    },
+    "pdp_Hqc7RW": {
+      "type": "pdp",
+      "blocks": {
+        "vendor_TdpjAN": {
+          "type": "vendor",
+          "settings": {}
+        },
+        "title_MyPLpY": {
+          "type": "title",
+          "settings": {}
+        },
+        "duftrichtungen_AFrjeK": {
+          "type": "duftrichtungen",
+          "settings": {}
+        },
+        "short_description_CVgLyT": {
+          "type": "short_description",
+          "settings": {}
+        },
+        "price_Vwaa4m": {
+          "type": "price",
+          "settings": {}
+        },
+        "duftnoten_LtFbPw": {
+          "type": "duftnoten",
+          "settings": {}
+        },
+        "variant_picker_rcmEzX": {
+          "type": "variant_picker",
+          "settings": {}
+        },
+        "buy_logic_bqKqJT": {
+          "type": "buy_logic",
+          "settings": {}
+        },
+        "usps_dPhkPt": {
+          "type": "usps",
+          "settings": {
+            "usp_array": "Kostenloser Versand mit DHL ab 38€ | Gratis Rücklieferungen | Mit Liebe Handverpackt | Inklusive 3 Gratisproben"
+          }
+        },
+        "accordion_TGEtqw": {
+          "type": "accordion",
+          "settings": {
+            "shippment_text": "<p>Lieferungen in die Schweiz erfolgen ohne MwSt. - beachten Sie bitte die abweichenden Bedingungen. Für den Versand ins Ausland gelten andere Versandkosten.</p>"
+          }
+        },
+        "collection_slider_HtRqpV": {
+          "type": "collection_slider",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "vendor_TdpjAN",
+        "title_MyPLpY",
+        "duftrichtungen_AFrjeK",
+        "short_description_CVgLyT",
+        "price_Vwaa4m",
+        "duftnoten_LtFbPw",
+        "variant_picker_rcmEzX",
+        "buy_logic_bqKqJT",
+        "usps_dPhkPt",
+        "accordion_TGEtqw",
+        "collection_slider_HtRqpV"
+      ],
+      "settings": {}
+    },
+    "product_recommendations_slider_y8UNxb": {
+      "type": "product-recommendations-slider",
+      "settings": {
+        "heading": "Das könnte Ihnen auch gefallen",
+        "upper_heading": "Ähnliche Produkte",
+        "description": ""
+      }
+    },
+    "vendor_entry_kKidUm": {
+      "type": "vendor-entry",
+      "settings": {}
+    }
+  },
+  "order": [
+    "17295953210ffdf3a8",
+    "pdp_Hqc7RW",
+    "product_recommendations_slider_y8UNxb",
+    "vendor_entry_kKidUm"
+  ]
+}

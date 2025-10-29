@@ -1,0 +1,47 @@
+<link
+  rel="preload"
+  href="{{ 'buy-group-pdp.css' | asset_url }}"
+  as="style"
+  onload="this.onload = null; this.rel = 'stylesheet' ; "
+>
+
+{% comment %}
+  product,
+{% endcomment %}
+<div class="buy-group-pdp">
+  <div class="buy-group-pdp__interaction">
+    <div class="buy-group-pdp__qty">
+      {% render 'quantity-selector', on_pdp: true, product: product %}
+    </div>
+    <div class="buy-group-pdp__wishlist">
+      {% render 'wishlist-button' %}
+    </div>
+    {% if product.selected_or_first_available_variant.available %}
+      <buy-button class="buy-group-pdp__buy-btn" data-variant-id="{{ product.selected_or_first_available_variant.id }}">
+        <button class="button button--black button--large">{{ 'products.product.add_to_cart' | t }}</button>
+      </buy-button>
+    {% else %}
+      <buy-button
+        class="buy-group-pdp__buy-btn"
+        data-variant-id="{{ product.selected_or_first_available_variant.id }}"
+        id="add-to-cart"
+      >
+      </buy-button>
+      <div class="buy-group-pdp__not-available-container">
+        {% render 'icon-exclamation-mark' %}
+        <div class="body-light text-black">
+          {% if shop.metaobjects.pdp_not_available_message['out-of-stock'] %}
+            {{ shop.metaobjects.pdp_not_available_message['out-of-stock'].message | metafield_tag }}
+          {% else %}
+            <p>
+              Dieser Artikel ist sehr beliebt und leider gerade vergriffen. Sobald dieser wieder verfügbar ist,
+              informieren Wir sie gern per E-Mail. Senden Sie uns dazu gern Ihre Anfrage an
+              <a href="mailto:shop@dasparfum-beauty.de" class="telefon-text">shop@dasparfum-beauty.de</a> oder rufen Sie
+              uns an unter <a href="tel:{{ shop.phone }}" class="telefon-text">{{ shop.phone }}</a>.
+            </p>
+          {% endif %}
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</div>

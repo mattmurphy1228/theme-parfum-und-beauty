@@ -1,0 +1,30 @@
+.standart-text-with-image {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.stwi__heading {
+  overflow-wrap: break-word;
+  width: 100%;
+}
+
+.stwi__text {
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+}
+
+@media screen and (min-width: 1024px) {
+  .standart-text-with-image {
+    gap: 16px;
+  }
+
+  .standart-text-with-image--less-gap {
+    gap: 8px;
+  }
+}
